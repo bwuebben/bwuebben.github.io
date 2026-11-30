@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Integral reconstruction and quantitative metric degeneration of K3 bundle moduli</title>
+      <link>https://bwuebben.github.io/papers/integral-reconstruction/</link>
+      <guid>https://bwuebben.github.io/papers/integral-reconstruction/#update-2026-11-29</guid>
+      <description>The revised account of metric degeneration in K3 bundle moduli cites Gromov for the Gromov–Hausdorff distance and Burago, Burago and Ivanov for its bound by correspondence distortion. The abstract identifies the basepoints for the cotangent-Grassmannian limit and specifies the degree-eight boundary restriction.</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Geometry beyond sight: a gallery of imagined and computed geometry</title>
       <link>https://bwuebben.github.io/gallery/</link>
       <guid>https://bwuebben.github.io/gallery/#update-2026-11-27</guid>

@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "Integral reconstruction and quantitative metric degeneration of K3 bundle moduli",
+    "url": "/papers/integral-reconstruction/",
+    "description": "The revised account of metric degeneration in K3 bundle moduli cites Gromov for the Gromov–Hausdorff distance and Burago, Burago and Ivanov for its bound by correspondence distortion. The abstract identifies the basepoints for the cotangent-Grassmannian limit and specifies the degree-eight boundary restriction."
+  },
+  {
     "date": "2026-11-27",
     "title": "Geometry beyond sight: a gallery of imagined and computed geometry",
     "url": "/gallery/",
