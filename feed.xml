@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Circle exchange for stable pairs on balanced local curves</title>
+      <link>https://bwuebben.github.io/papers/all-orders-circle-exchange/</link>
+      <guid>https://bwuebben.github.io/papers/all-orders-circle-exchange/#update-2026-12-02</guid>
+      <description>The Euler characteristic grading of a stable pair becomes a torus weight when two fixed threefolds over a balanced local curve exchange roles. In every positive genus and curve degree the resulting indices agree in integral algebraic K-theory over the Picard variety. The local identity holds separately for each Young diagram.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Integral reconstruction and quantitative metric degeneration of K3 bundle moduli</title>
       <link>https://bwuebben.github.io/papers/integral-reconstruction/</link>
       <guid>https://bwuebben.github.io/papers/integral-reconstruction/#update-2026-11-29</guid>

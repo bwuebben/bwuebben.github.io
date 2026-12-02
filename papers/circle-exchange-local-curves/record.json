@@ -59,6 +59,10 @@
     {
       "label": "The quadratic and cubic coefficients of circle exchange for balanced local curves",
       "url": "https://bwuebben.github.io/papers/quadratic-cubic-circle-exchange/"
+    },
+    {
+      "label": "Circle exchange for stable pairs on balanced local curves",
+      "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
     }
   ],
   "verified_on": "2026-11-26",

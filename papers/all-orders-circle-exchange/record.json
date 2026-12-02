@@ -1,0 +1,69 @@
+{
+  "slug": "all-orders-circle-exchange",
+  "catalogue_title": "Circle exchange for stable pairs on balanced local curves",
+  "catalogue_anchor": "all-orders-circle-exchange",
+  "title": "Circle exchange for stable pairs on balanced local curves",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-11-28",
+  "revision_date": "2026-12-02",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.24760268",
+    "version_doi": "10.5281/zenodo.24760269",
+    "url": "https://doi.org/10.5281/zenodo.24760268",
+    "deposited_at": "2026-12-02T19:48:22.549029+00:00"
+  },
+  "citation_doi": "10.5281/zenodo.24760268",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/circle_exchange_all_orders/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact checks",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/circle_exchange_all_orders"
+    }
+  ],
+  "related": [
+    {
+      "label": "The quadratic and cubic coefficients of circle exchange for balanced local curves",
+      "url": "https://bwuebben.github.io/papers/quadratic-cubic-circle-exchange/"
+    },
+    {
+      "label": "The first variation and the one-mark coefficient of circle exchange for balanced local curves",
+      "url": "https://bwuebben.github.io/papers/refined-circle-exchange-local-curves/"
+    },
+    {
+      "label": "The topological string on balanced local curves from two circle actions on a Calabi–Yau fivefold",
+      "url": "https://bwuebben.github.io/papers/circle-exchange-local-curves/"
+    },
+    {
+      "label": "Universal curve counting programme",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+    },
+    {
+      "label": "Topological strings and curve counting",
+      "url": "https://bwuebben.github.io/research/physics/#topological-strings"
+    }
+  ],
+  "verified_on": "2026-12-02",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/b2c27774c42ae00da0a7992c68eb8c5421a315f2/circle_exchange_all_orders/main.tex",
+  "abstract_html": "<p>Let <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"C\"><mi>C</mi></math> be a smooth projective complex curve of genus <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"g ≥ 1\"><mrow><mi>g</mi><mo>≥</mo><mn>1</mn></mrow></math>, and let <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"L\"><mi>L</mi></math> vary in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"Picᵍ⁻¹(C)\"><msup><mi mathvariant=\"normal\">Pic</mi><mrow><mi>g</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>(</mo><mi>C</mi><mo>)</mo></math>. The total space of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"L ⊕ (K_C ⊗ L⁻¹)\"><mi>L</mi><mo>⊕</mo><mo>(</mo><msub><mi>K</mi><mi>C</mi></msub><mo>⊗</mo><msup><mi>L</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>)</mo></math> and the product <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"C × 𝔸²\"><mi>C</mi><mo>×</mo><msup><mi>𝔸</mi><mn>2</mn></msup></math> occur as fixed loci of two torus actions on a common Calabi–Yau fivefold. We prove that the modified stable-pair indices defined by these embeddings agree in every positive curve degree <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"m\"><mi>m</mi></math>. The Euler characteristic variable on each side becomes a torus weight on the other, with <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"m(g−1)\"><mi>m</mi><mo>(</mo><mi>g</mi><mo>−</mo><mn>1</mn><mo>)</mo></math> added to the Euler grading on <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"C × 𝔸²\"><mi>C</mi><mo>×</mo><msup><mi>𝔸</mi><mn>2</mn></msup></math>. Each coefficient of the common normalized series is a Laurent polynomial in the product of the weights on <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"L\"><mi>L</mi></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"K_C ⊗ L⁻¹\"><msub><mi>K</mi><mi>C</mi></msub><mo>⊗</mo><msup><mi>L</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></math>, with values in the integral algebraic <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"K\"><mi>K</mi></math>-theory of the Picard variety. On a formal disk the exchange holds separately for each Young diagram. We express the contribution of a diagram as a matrix entry of a product along its boundary. The slope factorization of the quantum toroidal <math xmlns=\"http://www.w3.org/1998/Math/MathML\" aria-label=\"R\"><mi>R</mi></math>-matrix gives a single change of basis that realizes the exchange for both horizontal and vertical steps.</p>",
+  "pdf": {
+    "sha256": "77e44639a14f8644410d06d39e755c10aa0d8d33a62e4568f6935104b44cd334",
+    "size_bytes": 430894,
+    "pages": 20,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/b2c27774c42ae00da0a7992c68eb8c5421a315f2/circle_exchange_all_orders/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/circle_exchange_all_orders/main.pdf",
+    "source_commit": "b2c27774c42ae00da0a7992c68eb8c5421a315f2",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "circle_exchange_all_orders/main.pdf"
+  }
+}

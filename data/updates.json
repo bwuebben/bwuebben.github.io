@@ -1,5 +1,11 @@
 [
   {
+    "title": "Circle exchange for stable pairs on balanced local curves",
+    "url": "/papers/all-orders-circle-exchange/",
+    "date": "2026-12-02",
+    "description": "The Euler characteristic grading of a stable pair becomes a torus weight when two fixed threefolds over a balanced local curve exchange roles. In every positive genus and curve degree the resulting indices agree in integral algebraic K-theory over the Picard variety. The local identity holds separately for each Young diagram."
+  },
+  {
     "date": "2026-11-29",
     "title": "Integral reconstruction and quantitative metric degeneration of K3 bundle moduli",
     "url": "/papers/integral-reconstruction/",
