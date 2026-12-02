@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-24",
+  "as_of": "2026-12-02",
   "papers": [
     {
       "slug": "af-cobordism-i",
@@ -16,6 +16,10 @@
     {
       "slug": "cy-conifold-relations",
       "significance": "On the specified components of Batyrev mirror families, Morrison’s predicted codimension follows from a stronger integral comparison. The relations among exceptional curves on one side agree with those among vanishing three-spheres on the mirror. The theorem determines exactly which integral combinations vanish."
+    },
+    {
+      "slug": "all-orders-circle-exchange",
+      "significance": "Exchanging two circles in a Calabi–Yau fivefold turns the variable recording the Euler characteristic of a stable pair on a balanced local curve into a plane rotation weight on the other fixed threefold. The two indices determine one another in every positive genus and curve degree. Their equality in integral K-theory over the Picard variety detects the theta divisor already in degree one."
     },
     {
       "slug": "integral-generators-threefold-curves",
