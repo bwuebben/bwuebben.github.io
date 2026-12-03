@@ -1,0 +1,101 @@
+"""Paper subjects and reading groups for the public catalogue."""
+from typing import NamedTuple
+
+
+class Subject(NamedTuple):
+    key: str
+    label: str
+    description: str
+    guide: str
+    groups: list  # (optional heading, optional anchor, ordered paper slugs)
+    aliases: tuple = ()
+
+
+def catalogue_subjects(programs, guide_groups):
+    program = {p['slug']: p['slugs'] for p in programs}
+    series = {anchor: slugs for groups in guide_groups.values() for _, anchor, slugs in groups}
+    circle_math = [
+        'refined-circle-exchange-local-curves', 'quadratic-cubic-circle-exchange',
+        'all-orders-circle-exchange',
+    ]
+    curve_counts = [s for s in series['universal-curve-counting'] if s not in circle_math]
+    return [
+        Subject('markets', 'Markets & inference',
+                'Evidence, investment models and portfolio construction.', 'markets/',
+                [(None, None, program['markets'])], ('markets',)),
+        Subject('topology', 'Knots, four-manifolds & Floer theory',
+                'Knot homology, cobordism maps and the smooth topology of four-manifolds.', 'topology/', [
+                    ('Knot homology & the pillowcase', 'knot-instanton-homology', series['knots']),
+                    ('Atiyah–Floer theory', 'atiyah-floer', series['atiyah-floer']),
+                    ('Four-manifold topology', 'exotic-four-manifolds-series', series['wider-problems']),
+                ], ('mathematics',)),
+        Subject('smoothability', 'Calabi–Yau smoothability & mirror symmetry',
+                'Local deformations, global smoothing obstructions and mirror conifold relations.',
+                'calabi-yau/smoothability/', [(None, None, series['six-paper-guide'])],
+                ('field-calabi-yau', 'calabi-yau-smoothability')),
+        Subject('curve-counting', 'Universal curve counting & topological strings',
+                'Integral curve counts, specialization under conifold transitions and circle exchange on local curves.',
+                'calabi-yau/universal-curve-counting/', [
+                    ('Universal curve counting', 'universal-curve-counting', curve_counts),
+                    ('Circle exchange & topological strings', 'topological-strings',
+                     series['topological-strings'] + circle_math),
+                ]),
+        Subject('bundle-stability', 'Bundle stability & Hermitian–Yang–Mills flow',
+                'Hermitian–Einstein metrics, small eigenvalues and the evolution of bundle metrics near stability walls.',
+                'geometry/quantitative-moduli/', [(None, None, [
+                    'small-dolbeault-stability-walls', 'small-dolbeault-eigenvalues',
+                    'uniform-hermitian-einstein-spectra', 'repeated-factor-he-spectra',
+                    'metric-response-hym-flow', 'three-step-he-metrics', 'local-hym-reduction',
+                    'hym-initial-condition-phase', 'hym-wall-unstable-flow', 'uniform-hym-phase',
+                    'singular-hym-metric-growth', 'point-defects-hym-flow',
+                ])], ('field-geometry', 'stability-degeneration')),
+        Subject('moduli-spaces', 'Moduli spaces, metrics & compactifications',
+                'Metrics near reducible connections, wall crossing for K3 bundles and the geometry of compactified moduli spaces.',
+                'geometry/quantitative-moduli/#k3-wall-crossing', [(None, None, [
+                    'relative-metrics-reducible-yang-mills', 'wall-moduli-metrics', 'repeated-factor-moduli',
+                    'k3-metric-wall-crossing', 'quiver-metric-wall-crossing', 'exceptional-cycles',
+                    'integral-reconstruction', 'integral-attachments', 'canonical-metrics-singular-k3-moduli',
+                    'l2-hodge-llv', 'l2-metric-uhlenbeck-boundary',
+                ] + series['inverse-moduli'])]),
+        Subject('degenerating-spaces', 'Degenerating curves & threefolds',
+                'How nodes and vanishing cycles govern small eigenvalues and the flow of bundle metrics.',
+                'geometry/quantitative-moduli/#degenerating-spaces', [
+                    ('Spectra & vanishing cycles in degenerations', None, [
+                        'curve-intersection-spectrum', 'cy-conifold-hodge-spectrum', 'nodal-threefold-spectrum',
+                        'relative-hodge-conifold-smoothings', 'conifold-integral-reconstruction',
+                    ]),
+                    ('Hermitian–Yang–Mills flow on degenerating spaces', None, [
+                        'effective-hym-nodal-curves', 'global-gluing-hym-curves', 'type-k-hym-dynamics',
+                        'all-time-hym-curves', 'conifold-hym-dynamics',
+                    ]),
+                ]),
+        Subject('toric-geometry', 'Toric geometry',
+                'Tangent-bundle stability, fan symmetries and exceptional collections on toric Fano varieties.',
+                'geometry/quantitative-moduli/#chambers', [
+                    ('Tangent-bundle stability', 'toric-tangent-stability-series', [
+                        'toric-tangent-stability', 'toric-tangent-blowups-bundles',
+                        'toric-local-stability-chambers', 'nonsimplicial-toric-stability-chambers',
+                    ]),
+                    ('Equivariant quantum geometry', 'equivariant-quantum-geometry', series['equivariant-quantum-geometry']),
+                ]),
+        Subject('categorical-kahler', 'Categorical Kähler geometry',
+                'Minimizing flows on quiver complexes, acyclic cancellation and harmonic paths.',
+                'geometry/categorical-kahler-geometry/', [(None, None,
+                    series['categorical-kahler-geometry'] + ['mass-increase-acyclic-cancellation'])],
+                ('categorical-kahler-geometry',)),
+        Subject('open-fjrw', 'Open FJRW theory & wall crossing',
+                'Central charge, wall-crossing factorizations and scattering in open Fan–Jarvis–Ruan–Witten theory.',
+                'geometry/#fjrw-scattering', [(None, None, series['fjrw-scattering'])], ('open-fjrw',)),
+        Subject('string-compactifications', 'String compactifications & gauge enhancement',
+                'Higgs transitions in compact M-theory vacua and light gauge fields in heterotic K3 compactifications.',
+                'physics/#compact-higgs', [
+                    ('Compact Higgs transitions', 'compact-higgs-transitions', series['compact-higgs']),
+                    ('Heterotic K3 compactification', 'heterotic-k3', series['heterotic-k3']),
+                ], ('field-physics', 'physics')),
+        Subject('black-holes', 'Black holes & quantum information',
+                'Page curves, replica wormholes and the recovery of information from Hawking radiation.',
+                'physics/#black-hole-information', [(None, None, series['black-hole-information'])], ('black-hole-information',)),
+        Subject('ai-institutions', 'AI, institutions & power',
+                'Machine economies, institutional design and international order.', 'ai-institutions/',
+                [(None, None, program['ai-institutions'])], ('ai', 'politics')),
+    ]

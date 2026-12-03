@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build or check the compact Papers catalogue after generating paper pages."""
+from collections import Counter
 from pathlib import Path
 import argparse
 import hashlib
@@ -9,6 +10,8 @@ import re
 import runpy
 import subprocess
 import sys
+
+from catalogue_subjects import catalogue_subjects
 
 ROOT = Path(__file__).resolve().parents[1]
 E = html.escape
@@ -23,44 +26,25 @@ programs = editorial['programs']
 entries = {m[1]: m[0] for m in re.finditer(r'<li id="([^"]+)">\s*<span class="entry-title">.*?</li>', source, re.S)}
 assert set(entries) == {p['catalogue_anchor'] for p in papers.values()}
 
-# Preserve the existing programme and category anchors as well as every paper anchor.
-aliases = {
-    'markets': ['markets'],
-    'topology': ['mathematics', 'knot-instanton-homology', 'atiyah-floer', 'exotic-four-manifolds-series'],
-    'calabi-yau': ['calabi-yau-smoothability', 'universal-curve-counting'],
-    'geometry': ['toric-tangent-stability-series', 'open-fjrw', 'stability-degeneration', 'categorical-kahler-geometry', 'equivariant-quantum-geometry'],
-    'physics': ['physics', 'compact-higgs-transitions', 'heterotic-k3', 'topological-strings', 'black-hole-information'],
-    'ai-institutions': ['ai', 'politics'],
-}
-labels = {
-    'markets': 'Markets & inference',
-    'topology': 'Topology & Floer theory',
-    'calabi-yau': 'Calabi–Yau geometry',
-    'geometry': 'Geometry & moduli',
-    'physics': 'Theoretical physics',
-    'ai-institutions': 'AI, institutions & power',
-}
-descriptions = {
-    'markets': 'Evidence, investment models and portfolio construction.',
-    'topology': 'Knots, four-manifolds and the maps between Floer theories.',
-    'calabi-yau': 'Smoothability, mirror relations and curve counting.',
-    'geometry': 'Stability, moduli spaces, categorical Kähler geometry and equivariant quantum geometry.',
-    'physics': 'Compact Higgs transitions, topological strings, black holes and information.',
-    'ai-institutions': 'Machine economies, institutional design and international order.',
-}
-metadata = {'fields': [], 'papers': [], 'aliases': aliases}
+subjects = catalogue_subjects(programs, editorial['GROUPS'])
+home_program = {slug: p['slug'] for p in programs for slug in p['slugs']}
+legacy_fields = {'calabi-yau': 'Calabi–Yau geometry', 'geometry': 'Geometry & moduli', 'physics': 'Theoretical physics'}
+metadata = {'fields': [], 'papers': [], 'legacyFields': legacy_fields}
 nav = [f'<a href="#catalogue-results" data-field="all" aria-current="true"><span>All papers</span><span>{len(papers)}</span></a>']
+options = [f'<option value="all">All papers ({len(papers)})</option>']
 sections = []
-for program in programs:
-    key = program['slug']
-    slugs = program['slugs']
-    metadata['fields'].append({'id': key, 'label': labels[key]})
-    nav.append(f'<a href="#field-{key}" data-field="{key}"><span>{E(labels[key])}</span><span>{len(slugs)}</span></a>')
-    groups = editorial['GROUPS'].get(key, [(None, None, slugs)])
+for subject in subjects:
+    key = subject.key
+    label = E(subject.label)
+    count = sum(len(slugs) for _, _, slugs in subject.groups)
+    metadata['fields'].append({'id': key, 'label': subject.label})
+    nav.append(f'<a href="#field-{key}" data-field="{key}"><span>{label}</span><span>{count}</span></a>')
+    options.append(f'<option value="{key}">{label} ({count})</option>')
     parts = []
-    for group_name, anchor, group_slugs in groups:
+    for group_name, anchor, group_slugs in subject.groups:
         if group_name:
-            parts.append(f'<h3 class="series-heading">{E(group_name)}</h3>')
+            anchor_attr = f' id="{anchor}"' if anchor else ''
+            parts.append(f'<h3 class="series-heading"{anchor_attr}>{E(group_name)}</h3>')
         parts.append('<ul class="entries">')
         for slug in group_slugs:
             p = papers[slug]
@@ -72,8 +56,8 @@ for program in programs:
             else:
                 read_url, read_label = slug + '/paper.pdf', 'PDF'
             metadata['papers'].append({
-                'anchor': p['catalogue_anchor'], 'slug': slug, 'field': key,
-                'title': p['catalogue_title'], 'series': group_name or labels[key],
+                'anchor': p['catalogue_anchor'], 'slug': slug, 'field': key, 'program': home_program[slug],
+                'title': p['catalogue_title'], 'series': group_name or subject.label,
                 'archive': archive['name'] if archive else 'No archive listed',
                 'publication_date': p['publication_date'],
                 'date': p.get('revision_date') or p['publication_date'],
@@ -81,18 +65,21 @@ for program in programs:
                 'read_url': read_url, 'read_label': read_label,
             })
         parts.append('</ul>')
-    preserved = ''.join(f'<span id="{a}" class="catalogue-anchor"></span>' for a in aliases[key])
+    preserved = ''.join(f'<span id="{a}" class="catalogue-anchor"></span>' for a in subject.aliases)
     sections.append(f'''<section class="catalogue-field" id="field-{key}" data-field-section="{key}">
-{preserved}<header class="field-heading"><div><h2>{E(labels[key])}</h2><p>{E(descriptions[key])}</p></div>
-<a href="../research/{key}/">Reading guide <span aria-hidden="true">↗</span></a></header>
+{preserved}<header class="field-heading"><div><h2>{label}</h2><p>{E(subject.description)}</p></div>
+<a href="../research/{E(subject.guide)}">Reading guide <span aria-hidden="true">↗</span></a></header>
 {''.join(parts)}</section>''')
 
-assert len(metadata['papers']) == len(papers) == len({p['slug'] for p in metadata['papers']})
+assigned = Counter(p['slug'] for p in metadata['papers'])
+missing = set(papers).difference(assigned)
+duplicates = sorted(slug for slug, count in assigned.items() if count > 1)
+if missing or duplicates:
+    raise ValueError(f'Catalogue subject assignments: missing {sorted(missing)}, duplicated {duplicates}')
 archive_names = sorted({p['archive'] for p in metadata['papers']}, key=str.casefold)
 archive_sections = ''.join(f'''<section class="catalogue-field" data-archive="{E(name)}" hidden>
 <header class="field-heading"><h2>{E(name)}</h2></header><ul class="entries"></ul></section>''' for name in archive_names)
-subject_options = f'<option value="all">All papers ({len(papers)})</option>' + ''.join(
-    f'<option value="{p["slug"]}">{E(labels[p["slug"]])} ({len(p["slugs"])})</option>' for p in programs)
+subject_options = ''.join(options)
 body = f'''<main id="main" class="wrap paper-browser" tabindex="-1">
   <header class="masthead"><div class="catalogue-intro"><div><p class="catalogue-kicker">The research collection</p><h1>Papers.</h1></div>
 <p>Open a title for its full abstract and manuscript.<br><a class="catalogue-ranking-link" href="mathematics-ranking/">Highlights of my mathematical work&nbsp;<span aria-hidden="true">↗</span></a></p></div></header>
@@ -108,7 +95,7 @@ body = f'''<main id="main" class="wrap paper-browser" tabindex="-1">
 <label class="visually-hidden" for="paper-search">Search papers</label><input id="paper-search" type="search" placeholder="Search titles, subjects or summaries" autocomplete="off"><button type="button" id="clear-search" hidden aria-label="Clear search">×</button></div>
 <div class="catalogue-toolbar"><p id="catalogue-count" role="status" aria-live="polite">All subjects · {len(papers)} papers</p>
 <div class="catalogue-options"><label class="catalogue-summary-toggle"><input type="checkbox" id="show-summaries"> Show summaries</label>
-<label class="visually-hidden" for="catalogue-sort">Sort papers</label><select id="catalogue-sort"><option value="programme">By programme</option><option value="original">Original publication date</option><option value="archive">By archive</option><option value="newest">Newest version</option><option value="title">Title A–Z</option></select></div></div></div>
+<label class="visually-hidden" for="catalogue-sort">Sort papers</label><select id="catalogue-sort"><option value="programme">By subject</option><option value="original">Original publication date</option><option value="archive">By archive</option><option value="newest">Newest version</option><option value="title">Title A–Z</option></select></div></div></div>
 <div id="catalogue-results">{''.join(sections)}{archive_sections}</div>
 <div id="catalogue-empty" hidden><h2>No papers found.</h2><p>Try a broader term or search across all subjects.</p><button type="button" id="reset-catalogue">Reset search and subjects</button></div>
 </div></div><footer class="catalogue-footer"><span>Bernd Johannes Wuebben</span><a href="../research/">Research programmes ↗</a><a href="../about/">About &amp; contact</a></footer>
@@ -128,4 +115,4 @@ if args.check:
 else:
     (ROOT / 'papers/index.html').write_text(source)
 subprocess.run([sys.executable, str(ROOT / 'tools/update-site.py')] + (['--check'] if args.check else []), check=True)
-print(f'{"Checked" if args.check else "Built"} compact catalogue: {len(papers)} unchanged entries, {len(programs)} subjects.')
+print(f'{"Checked" if args.check else "Built"} compact catalogue: {len(papers)} unchanged entries, {len(subjects)} subjects.')

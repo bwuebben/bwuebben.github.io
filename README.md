@@ -17,7 +17,7 @@ navigation and stylesheet links when the site's configuration changes.
 ## Site structure
 
 The top navigation is Home, Research Programs, Explorers, Writing, Papers, Gallery,
-Updates, and About. The catalogue has six subject views, title and date
+Updates, and About. The catalogue has thirteen subject views, title and date
 rows, search, sorting, direct manuscript links, and expandable descriptions.
 Individual paper pages retain their full abstracts. Its routes include `/research/` and six
 subject guides, `/explorers/`, `/gallery/`, `/writing/` and its interactive essays,
@@ -170,7 +170,10 @@ Run the complete rebuild above after changes.
 The compact Papers catalogue's layout and controls live in
 `assets/catalogue-browser.css` and `assets/catalogue-browser.js`. The normal
 paper build refreshes its layout and asset versions; `--check` also checks the
-catalogue. For layout-only edits, run `python3 tools/build-compact-catalogue.py`.
+catalogue. The thirteen subjects and their reading groups are defined in
+`tools/catalogue_subjects.py`. The build checks that every paper belongs to exactly
+one subject. The six research guides retain their own reading orders.
+For catalogue-only edits, run `python3 tools/build-compact-catalogue.py`.
 It reuses every existing
 catalogue entry, paper record, manuscript link, and paper anchor. Without
 JavaScript the full descriptions and subject anchors remain available.

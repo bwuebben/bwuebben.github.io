@@ -12,7 +12,9 @@
   const links = Array.from(root.querySelectorAll('[data-field]'));
   const sections = Array.from(results.querySelectorAll('[data-field-section]'));
   const archiveSections = Array.from(results.querySelectorAll('[data-archive]'));
-  const fieldNames = Object.fromEntries(data.fields.map(f => [f.id, f.label]));
+  const fieldNames = {...data.legacyFields, ...Object.fromEntries(data.fields.map(f => [f.id, f.label]))};
+  // These older links can span several of today's subjects.
+  const legacyOption = new Option();
   const monthFormat = new Intl.DateTimeFormat('en-GB', {month: 'short', year: 'numeric', timeZone: 'UTC'});
   const dayFormat = new Intl.DateTimeFormat('en-GB', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'});
   function formatDate(value) {
@@ -26,7 +28,7 @@
     const row = document.getElementById(paper.anchor);
     const note = row.querySelector('.entry-note');
     const container = row.parentElement;
-    const text = normalize([paper.title, paper.series, fieldNames[paper.field], note.textContent].join(' '));
+    const text = normalize([paper.title, paper.series, fieldNames[paper.field], fieldNames[paper.program], note.textContent].join(' '));
     const meta = document.createElement('div');
     meta.className = 'record-meta';
     const time = document.createElement('time');
@@ -63,7 +65,8 @@
 
   function stateFromUrl() {
     const params = new URLSearchParams(location.search);
-    field = fieldNames[params.get('subject')] ? params.get('subject') : 'all';
+    const subject = params.get('subject');
+    field = Object.hasOwn(fieldNames, subject) ? subject : 'all';
     search.value = params.get('q') || '';
     sort.value = params.get('sort') || 'programme';
     if (sort.selectedIndex < 0) sort.value = 'programme';
@@ -82,7 +85,7 @@
     const byOriginalDate = byArchive || sort.value === 'original';
     const dateKey = byOriginalDate ? 'publication_date' : 'date';
     const tokens = normalize(search.value.trim()).split(/\s+/).filter(Boolean);
-    const visible = records.filter(p => (field === 'all' || p.field === field) && tokens.every(t => p.text.includes(t)));
+    const visible = records.filter(p => (field === 'all' || p.field === field || p.program === field) && tokens.every(t => p.text.includes(t)));
     const shown = new Set(visible);
     for (const paper of records) {
       paper.container.append(paper.row);
@@ -121,6 +124,13 @@
       else link.removeAttribute('aria-current');
     }
     const scope = field === 'all' ? 'All subjects' : fieldNames[field];
+    if (Object.hasOwn(data.legacyFields, field)) {
+      legacyOption.value = field;
+      legacyOption.textContent = scope;
+      if (!legacyOption.isConnected) subjectSelect.add(legacyOption);
+    } else {
+      legacyOption.remove();
+    }
     subjectSelect.value = field;
     document.getElementById('catalogue-count').textContent = `${scope} · ${visible.length} ${visible.length === 1 ? 'paper' : 'papers'}${tokens.length ? ' matching your search' : ''}`;
     document.getElementById('catalogue-empty').hidden = !!visible.length;
@@ -130,15 +140,17 @@
   function revealHash() {
     const anchor = decodeURIComponent(location.hash.slice(1));
     if (!anchor) return;
-    const paper = records.find(p => p.anchor === anchor);
-    const group = Object.keys(data.aliases).find(key => data.aliases[key].includes(anchor) || anchor === 'field-' + key);
-    if (paper || group) {
-      field = paper ? paper.field : group;
-      search.value = '';
-      sort.value = 'programme';
-      render();
-      requestAnimationFrame(() => document.getElementById(anchor)?.scrollIntoView({block:'start'}));
-    }
+    const target = document.getElementById(anchor);
+    const section = target?.closest('[data-field-section]');
+    const paper = records.find(record => record.anchor === anchor);
+    if (!section && !paper) return;
+    const oldField = anchor.replace(/^field-/, '');
+    field = paper ? paper.field : section.dataset.fieldSection;
+    if (Object.hasOwn(data.legacyFields, oldField)) field = oldField;
+    search.value = '';
+    sort.value = 'programme';
+    render();
+    requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
   }
   function showSubject(value) {
     field = value;
