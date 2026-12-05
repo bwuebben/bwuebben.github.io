@@ -171,17 +171,8 @@
       "href": "/papers/"
     },
     {
-      "label": "Media",
-      "children": [
-        {
-          "label": "Gallery",
-          "href": "/gallery/"
-        },
-        {
-          "label": "Films",
-          "href": "/films/"
-        }
-      ]
+      "label": "Gallery",
+      "href": "/gallery/"
     },
     {
       "label": "Updates",

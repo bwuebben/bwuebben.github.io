@@ -16,11 +16,11 @@ navigation and stylesheet links when the site's configuration changes.
 
 ## Site structure
 
-The top navigation is Home, Research Programs, Explorers, Writing, Papers, Media
-(Gallery and Films), Updates, and About. The catalogue has thirteen subject views, title and date
+The top navigation is Home, Research Programs, Explorers, Writing, Papers, Gallery,
+Updates, and About. The catalogue has thirteen subject views, title and date
 rows, search, sorting, direct manuscript links, and expandable descriptions.
 Individual paper pages retain their full abstracts. Its routes include `/research/` and six
-subject guides, `/explorers/`, `/gallery/`, `/films/`, `/writing/` and its interactive essays,
+subject guides, `/explorers/`, `/gallery/`, `/writing/` and its interactive essays,
 `/about/`, `/updates/`, and `/feed.xml`.
 
 The Research Programs menu starts with Overview, followed by the six topic guides
@@ -120,7 +120,6 @@ beyond-hrp-lab/         interactive signal-aware portfolio laboratory
 at-the-wall/            stability chambers, small spectra, metric response and flow
 when-walls-collide/     exact wall crossing, annular holonomy and period comparison
 gallery/                Geometry beyond sight: three sets of images of Calabi–Yau geometry
-films/                  the Geometry beyond sight film, embedded from YouTube on demand
 not-enough.html         Not Enough, an essay with interactive figures (self-contained:
                          its drum eigenmodes are embedded as data)
 poem.html               Gradient of Mind (a poem)
@@ -198,7 +197,7 @@ are kept there. Layout, navigation, responsive rules, and page styles live in
 `assets/style.css`.
 
 **Navigation:** edit the links in `site.json` or their outer markup in
-`templates/navigation.html`. The top level contains Home, Research Programs, Explorers, Writing, Papers, Media, Updates, and About.
+`templates/navigation.html`. The top level contains Home, Research Programs, Explorers, Writing, Papers, Gallery, Updates, and About.
 Explorers contains Pillow Case, Conifold Transitions, Atiyah–Floer Cobordism, Beyond HRP, At the Wall and When Walls Collide; add future explorers
 to that group's `children` list.
 Writing's `children` list contains the writing index, Not Enough, Institutional knowledge, Physical limits, the eight essays from Black holes & markets to Nothing condenses alone, and Gradient of Mind. An item with a `children` list becomes a group, rendered as a native HTML
@@ -376,7 +375,7 @@ file layout and the scope of the illustration: it is educational, not a backtest
 ## The Gallery
 
 `gallery/index.html`, titled *Geometry beyond sight*, is the Gallery entry in the
-Media menu. It uses the shared navigation, fonts and light/dark theme; its
+top navigation. It uses the shared navigation, fonts and light/dark theme; its
 styles are scoped to `.gallery-app` in `gallery/style.css`, and the plates keep a
 dark ground in both appearances because every image has one. Preview it at
 <http://127.0.0.1:8000/gallery/>.
@@ -404,20 +403,17 @@ it. `app.js` enlarges a plate in a native dialog; without JavaScript the link
 opens the image file. Run `python3 tools/update-site.py` after editing
 `style.css` or `app.js` to refresh their versions.
 
-## Films
+### The film
 
-`films/index.html` is the Films entry in the Media menu. It shows the short film
-*Geometry beyond sight* (YouTube `dwxV-vijsow`, 2:41). The page loads no YouTube
-code until a visitor presses play: `app.js` then replaces the poster
-(`geometry-beyond-sight-poster.webp`, the film's own thumbnail) with a
-youtube-nocookie player that loops (`loop=1` with the video as its own
-`playlist`, which YouTube requires for looping). The chapter timeline and the three movement cards seek
-within the player; each timeline segment's width is its share of the running
-time, set by `--from` and `--to` in seconds. Without JavaScript every play link
-opens the film on YouTube. The movement cards reuse Gallery images and must keep
-the same provenance statements as the Gallery sets. The page carries a
-`VideoObject` JSON-LD block. Run `python3 tools/update-site.py` after editing
-`style.css` or `app.js`.
+The last section, `#film`, shows the short film *Geometry beyond sight*
+(YouTube `dwxV-vijsow`, 2:41). The page loads no YouTube code until a visitor
+presses play: `app.js` then replaces the poster (`images/film-poster.webp`, the
+film's own thumbnail) with a youtube-nocookie player that loops (`loop=1` with
+the video as its own `playlist`, which YouTube requires for looping). The
+chapter timeline seeks within the player; each segment's width is its share of
+the running time, set by `--from` and `--to` in seconds. Without JavaScript
+every play link opens the film on YouTube. The page head carries a
+`VideoObject` JSON-LD block for the film.
 
 ## The papers page
 

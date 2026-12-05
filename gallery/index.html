@@ -13,8 +13,11 @@
 <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)">
 <!-- /site:styles -->
-<link rel="stylesheet" href="style.css?v=693da7f887d9">
-<script defer src="app.js?v=fad4d68a30c4"></script>
+<link rel="stylesheet" href="style.css?v=a367ab2931e6">
+<script defer src="app.js?v=de58e408f275"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"What Does a Calabi–Yau Manifold Look Like? | Geometry Beyond Sight","description":"A short film on Calabi–Yau geometry and the Fermat quintic, from imagined forms through interpretations of the quintic to projections computed from the curve u⁵ + v⁵ = 1.","thumbnailUrl":"https://bwuebben.github.io/gallery/images/film-poster.webp","uploadDate":"2026-12-05T12:32:43-08:00","duration":"PT2M41S","contentUrl":"https://www.youtube.com/watch?v=dwxV-vijsow","embedUrl":"https://www.youtube-nocookie.com/embed/dwxV-vijsow","author":{"@type":"Person","name":"Bernd Johannes Wuebben","url":"https://bwuebben.github.io/"}}
+</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>∑</text></svg>">
 </head>
 <body>
@@ -85,15 +88,7 @@
         </details>
       </li>
       <li><a href="../papers/">Papers</a></li>
-      <li>
-        <details class="nav-group is-current">
-          <summary>Media</summary>
-          <ul class="nav-submenu">
-            <li><a href="./" aria-current="page">Gallery</a></li>
-            <li><a href="../films/">Films</a></li>
-          </ul>
-        </details>
-      </li>
+      <li><a href="./" aria-current="page">Gallery</a></li>
       <li><a href="../updates/">Updates</a></li>
       <li><a href="../about/">About</a></li>
     </ul>
@@ -119,7 +114,7 @@
     <figcaption>Frontispiece · AI-generated geometric artwork</figcaption>
   </figure>
 </header>
-<nav class="chapter-nav" aria-label="Gallery sections"><a href="#set-01"><span>01</span> Imagination</a><a href="#set-02"><span>02</span> Interpretation</a><a href="#set-03"><span>03</span> Computation</a><a href="#mathematics">The mathematics</a></nav>
+<nav class="chapter-nav" aria-label="Gallery sections"><a href="#set-01"><span>01</span> Imagination</a><a href="#set-02"><span>02</span> Interpretation</a><a href="#set-03"><span>03</span> Computation</a><a href="#mathematics">The mathematics</a><a href="#film">The film</a></nav>
 
 <section class="collection" id="set-01" aria-labelledby="set-01-title">
   <div class="section-head"><div><span class="chapter-number">01 / Imagined geometry</span><h2 id="set-01-title">The freedom of the image</h2></div><p>Four sculptural studies in emerald, copper and gold. Inspired by the visual language of complex geometry, they evoke a space that cannot be seen directly.</p></div>
@@ -163,6 +158,25 @@
     <p>The computed images sample <span class="formula"><var>u</var> = ζ<sup><var>j</var></sup>(cos <var>w</var>)<sup>2/5</sup></span>, <span class="formula"><var>v</var> = ζ<sup><var>k</var></sup>(sin <var>w</var>)<sup>2/5</sup></span>, with <span class="formula">ζ = exp(2π<var>i</var>/5)</span> and consistent branches. This is a projection of part of a curve within <var>X</var>, not a direct visualization of <var>X</var> itself.</p>
     <p class="small"><a href="metal_quintic.py" download>Rendering source code ↓</a></p>
   </div>
+</section>
+
+<section class="film" id="film" aria-labelledby="film-title">
+  <div class="section-head"><div><span class="chapter-number">Film / Geometry in motion</span><h2 id="film-title">What does a <span class="nowrap">Calabi–Yau</span> manifold look like?</h2></div><p>The three sets above, set in motion: a short film that moves from geometry that is only imagined, through interpretations of the quintic, to the projections computed from it. The contrast is the point. The player loads from YouTube only after you press play.</p></div>
+  <div class="screen" id="screen" data-video="dwxV-vijsow">
+    <a class="poster" href="https://www.youtube.com/watch?v=dwxV-vijsow" data-start="0">
+      <img src="images/film-poster.webp" width="1280" height="720" loading="lazy" decoding="async" alt="A frame from the film: a mirrored green and gold surface with tubular openings around three coordinate axes, titled Reflective geometry">
+      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></span>
+      <span class="poster-label"><span class="visually-hidden">Play </span>Geometry beyond sight <span class="runtime">2:41</span></span>
+    </a>
+  </div>
+  <ol class="timeline" aria-label="Chapters">
+    <li class="minor" style="--from:0;--to:10"><a href="https://www.youtube.com/watch?v=dwxV-vijsow&amp;t=0s" data-start="0"><span class="tc">0:00</span><span class="tl">Prologue</span></a></li>
+    <li style="--from:10;--to:66"><a href="https://www.youtube.com/watch?v=dwxV-vijsow&amp;t=10s" data-start="10"><span class="tc">0:10</span><span class="tl">01 · Imagined</span></a></li>
+    <li style="--from:66;--to:108"><a href="https://www.youtube.com/watch?v=dwxV-vijsow&amp;t=66s" data-start="66"><span class="tc">1:06</span><span class="tl">02 · Interpreted</span></a></li>
+    <li style="--from:108;--to:150"><a href="https://www.youtube.com/watch?v=dwxV-vijsow&amp;t=108s" data-start="108"><span class="tc">1:48</span><span class="tl">03 · Computed</span></a></li>
+    <li class="minor" style="--from:150;--to:161"><a href="https://www.youtube.com/watch?v=dwxV-vijsow&amp;t=150s" data-start="150"><span class="tc">2:30</span><span class="tl">End</span></a></li>
+  </ol>
+  <p class="credits"><span>5 December 2026</span><span>2 min 41 s</span><span>Music: “Weightless Awe”, generated with Suno</span><a href="https://www.youtube.com/watch?v=dwxV-vijsow">Watch on YouTube ↗</a></p>
 </section>
 
 <p class="endnote">Explore the <a href="../research/calabi-yau/">Calabi–Yau research</a>, read the <a href="../research/calabi-yau/smoothability/">smoothability guide</a>, or pass through a singularity in the <a href="../conifold-lab/">Conifold Transitions explorer</a>.</p>
