@@ -3,7 +3,7 @@
     "date": "2026-12-06",
     "title": "Fan symmetries and exceptional collections on toric Fano varieties",
     "url": "/papers/fan-symmetries-exceptional-collections/",
-    "description": "The revised introduction explains how a full exceptional collection permuted by fan automorphisms answers the question of Castravet and Tevelev in the Fano case. For every form of a smooth projective split toric Fano variety over an arbitrary field, the geometric Grothendieck group has an integral basis permuted by the Galois group."
+    "description": "Every smooth projective complex toric Fano variety admits a full exceptional collection permuted by its fan automorphisms, with each object linearizable under its stabilizer. This answers the question of Castravet and Tevelev for actions induced by fan automorphisms. The Klein four action on the projective line shows why stabilizer linearizations can fail for other groups normalizing the dense torus."
   },
   {
     "title": "Circle exchange for stable pairs on balanced local curves",
@@ -79,21 +79,9 @@
   },
   {
     "date": "2026-11-22",
-    "title": "DOI references in the finite-Planck Higgs-branch paper",
-    "url": "/papers/compact-higgs-finite-planck/",
-    "description": "References [3] and [4] in the finite-Planck Higgs-branch paper now link to the Zenodo records for the companion preprints on global Higgsing constraints and bulk quantum couplings."
-  },
-  {
-    "date": "2026-11-22",
     "title": "Antidiagonal factorization in full integral homology",
     "url": "/papers/antidiagonal-universal-curve-counting/",
     "description": "Assuming Pardon’s Gromov–Witten evaluation for analytic families, the universal series of every smooth projective Calabi–Yau threefold factors with integral exponents indexed by effective classes in full integral homology. The elementary-cluster evaluation determines the compatible universal factor. Among split local curves with the antidiagonal action, agreement with the cluster in degree two forces the two normal line bundles to have equal degree."
-  },
-  {
-    "date": "2026-11-21",
-    "title": "DOI references in the universal curve-counting papers",
-    "url": "/research/calabi-yau/#universal-curve-counting",
-    "description": "The bibliographies of the conifold specialization and integrality counterexample papers now link to the Zenodo records for the companion and background preprints."
   },
   {
     "date": "2026-11-21",
@@ -250,12 +238,6 @@
     "title": "Scalar scattering across separated Higgs scales",
     "url": "/papers/heterotic-k3-enhancement/",
     "description": "Scalar scattering in a smooth heterotic K3 family admits a uniform light-vector comparison as the Higgs scales separate. The complete leading Yang–Mills tree amplitude includes every internal vector and scalar mode, below the heavier Higgs masses and away from the light poles. Actual harmonic-state estimates and an exact contact–exchange cancellation also give a selected curvature coefficient with uniform inverse-square growth. Relative vector corrections, quadratic potential mixing with K3 metric deformations and universal graviton exchange are controlled separately; the complete next heterotic coefficient and finite-string-scale remainders remain open."
-  },
-  {
-    "date": "2026-11-08",
-    "title": "Clickable bibliography DOIs for heterotic K3 enhancement",
-    "url": "/papers/heterotic-k3-enhancement/",
-    "description": "The DOI references to the two companion geometric papers now open their archived versions directly. The printed text, mathematical results and physical approximations are unchanged."
   },
   {
     "date": "2026-11-08",
