@@ -5517,13 +5517,13 @@
       "label": "",
       "status": "Preprint",
       "publication_date": "2026-11-17",
-      "revision_date": "2026-11-21",
+      "revision_date": "2026-12-06",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.24341631",
         "url": "https://doi.org/10.5281/zenodo.24341631",
-        "deposited_at": "2026-11-21T18:00:51.892429+00:00",
-        "version_doi": "10.5281/zenodo.24424474"
+        "deposited_at": "2026-12-07T00:14:50.556552+00:00",
+        "version_doi": "10.5281/zenodo.24910397"
       },
       "citation_doi": "10.5281/zenodo.24341631",
       "resources": [
@@ -5546,16 +5546,16 @@
           "url": "https://bwuebben.github.io/research/geometry/#equivariant-quantum-geometry"
         }
       ],
-      "verified_on": "2026-11-21",
-      "abstract_html": "<p>Every smooth projective complex toric Fano variety has a full exceptional collection permuted by the automorphism group of its fan. We construct a semisimple point of big quantum cohomology fixed by this group. At each admissible lifted phase the objects can be chosen so that their individual classes give the integral Gamma asymptotic basis indexed by the primitive idempotents at that point. Distinct objects with the same Euler eigenvalue are orthogonal in every degree. One mirror equivalence identifies the fan action on Lefschetz thimbles with toric pullback on perfect complexes. Testing a second equivalence on mirror disks associated with ample polytopes determines the integral classes of its thimble images. Comparing the equivalences recovers the fan action on these images. The objects have rational models on the split variety, and their Galois orbits give division-algebra components on every form in characteristic zero. Over the locus in the nonarchimedean fixed quantum base where the number of distinct Euler eigenvalues is maximal, the reduced Euler cover is the quotient of the primitive-idempotent cover by the fan group. Its connected components give the local equivariant Hodge atoms.</p>",
-      "abstract_source": "https://github.com/bwuebben/equivariant-quantum-geometry/blob/037c3e7228cbdecbadd68b86c50faf619105fd7b/01_equivariant_toric_atoms/main.tex",
+      "verified_on": "2026-12-06",
+      "abstract_html": "<p>Every smooth projective complex toric Fano variety <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>X</mi></math> has a full exceptional collection in <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>D</mi><mi>b</mi></msup><mrow><mi mathvariant=\"normal\">Coh</mi><mo>(</mo><mi>X</mi><mo>)</mo></mrow></math> permuted by the automorphism group of its fan. This answers a question of Castravet and Tevelev in the Fano case. We construct a semisimple point of big quantum cohomology fixed by the fan group. At each admissible lifted phase the collection can be chosen so that its individual classes give the integral Gamma asymptotic basis indexed by the primitive idempotents at this point. Distinct objects with the same Euler eigenvalue are orthogonal in every degree. We compare two mirror equivalences on the same Lefschetz thimbles. One identifies the fan action with toric pullback. For the other, tests on disks associated with ample polytopes determine the integral classes of the thimble images. The objects have models on the split toric variety over <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>ℚ</mi></math>. For each characteristic-zero form, the Galois orbits on the geometric collection index a semiorthogonal decomposition into categories of perfect modules over division algebras. Where the number of distinct Euler eigenvalues on the nonarchimedean fixed quantum base is maximal, the reduced Euler cover is the quotient of the primitive-idempotent cover by the fan group. Its connected components are the local equivariant Hodge atoms.</p>",
+      "abstract_source": "https://github.com/bwuebben/equivariant-quantum-geometry/blob/6e5602c0e487048b1739836e0d2e6a6b28c9057a/01_equivariant_toric_atoms/main.tex",
       "pdf": {
-        "sha256": "7a03912c6f68c78df218bd55515878db8b886960c60f2b8c41d80499c52d76d9",
-        "size_bytes": 646630,
+        "sha256": "6d3c06fc73e8f837bced1df3d60f5fee7975d34fcbb4ce6a13b995c9feebf76f",
+        "size_bytes": 647672,
         "pages": 64,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/equivariant-quantum-geometry/037c3e7228cbdecbadd68b86c50faf619105fd7b/01_equivariant_toric_atoms/main.pdf",
+        "download_url": "https://raw.githubusercontent.com/bwuebben/equivariant-quantum-geometry/6e5602c0e487048b1739836e0d2e6a6b28c9057a/01_equivariant_toric_atoms/main.pdf",
         "source_url": "https://github.com/bwuebben/equivariant-quantum-geometry/blob/main/01_equivariant_toric_atoms/main.pdf",
-        "source_commit": "037c3e7228cbdecbadd68b86c50faf619105fd7b",
+        "source_commit": "6e5602c0e487048b1739836e0d2e6a6b28c9057a",
         "source_repository": "https://github.com/bwuebben/equivariant-quantum-geometry",
         "source_path": "01_equivariant_toric_atoms/main.pdf"
       },
@@ -5564,6 +5564,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.24341632",
           "url": "https://zenodo.org/records/24341632"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.24424474",
+          "url": "https://zenodo.org/records/24424474"
         }
       ]
     },

@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Fan symmetries and exceptional collections on toric Fano varieties</title>
+      <link>https://bwuebben.github.io/papers/fan-symmetries-exceptional-collections/</link>
+      <guid>https://bwuebben.github.io/papers/fan-symmetries-exceptional-collections/#update-2026-12-06</guid>
+      <description>The revised introduction explains how a full exceptional collection permuted by fan automorphisms answers the question of Castravet and Tevelev in the Fano case. For every form of a smooth projective split toric Fano variety over an arbitrary field, the geometric Grothendieck group has an integral basis permuted by the Galois group.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Circle exchange for stable pairs on balanced local curves</title>
       <link>https://bwuebben.github.io/papers/all-orders-circle-exchange/</link>
       <guid>https://bwuebben.github.io/papers/all-orders-circle-exchange/#update-2026-12-02</guid>

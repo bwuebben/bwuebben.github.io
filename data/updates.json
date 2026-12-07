@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Fan symmetries and exceptional collections on toric Fano varieties",
+    "url": "/papers/fan-symmetries-exceptional-collections/",
+    "description": "The revised introduction explains how a full exceptional collection permuted by fan automorphisms answers the question of Castravet and Tevelev in the Fano case. For every form of a smooth projective split toric Fano variety over an arbitrary field, the geometric Grothendieck group has an integral basis permuted by the Galois group."
+  },
+  {
     "title": "Circle exchange for stable pairs on balanced local curves",
     "url": "/papers/all-orders-circle-exchange/",
     "date": "2026-12-02",
