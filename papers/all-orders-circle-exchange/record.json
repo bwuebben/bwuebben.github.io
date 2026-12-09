@@ -14,13 +14,11 @@
   "publication_date": "2026-11-28",
   "revision_date": "2026-12-06",
   "archive": {
-    "name": "Zenodo",
-    "doi": "10.5281/zenodo.24760268",
-    "version_doi": "10.5281/zenodo.24912019",
-    "url": "https://doi.org/10.5281/zenodo.24760268",
-    "deposited_at": "2026-12-07T01:48:06.681638+00:00"
+    "name": "arXiv",
+    "doi": "10.48550/arXiv.2612.13019",
+    "url": "https://arxiv.org/abs/2612.13019"
   },
-  "citation_doi": "10.5281/zenodo.24760268",
+  "citation_doi": "10.48550/arXiv.2612.13019",
   "resources": [
     {
       "label": "current version (PDF)",
@@ -53,8 +51,8 @@
       "url": "https://bwuebben.github.io/research/physics/#topological-strings"
     }
   ],
-  "verified_on": "2026-12-06",
-  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/7f8366ab0a4f4f953404c749cc8b92a3087a96c1/circle_exchange_all_orders/main.tex",
+  "verified_on": "2026-12-08",
+  "abstract_source": "https://arxiv.org/abs/2612.13019v1",
   "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>C</mi></mrow></math> be a smooth projective complex curve of genus <math aria-label=\"g ≥ 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>g</mi><mo>&#x02265;</mo><mn>1</mn></mrow></math> and let <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>L</mi></mrow></math> vary in <math aria-label=\"B = Pic^(g−1)(C)\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>B</mi><mo>&#x0003D;</mo><msup><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">c</mi></mrow><mrow><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">&#x00028;</mo><mi>C</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. The local curve <math aria-label=\"Tot_C(L ⊕ (K_C ⊗ L⁻¹))\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mrow><mi mathvariant=\"normal\">T</mi><mi mathvariant=\"normal\">o</mi><mi mathvariant=\"normal\">t</mi></mrow><mi>C</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>L</mi><mo>&#x02295;</mo><mo stretchy=\"false\">&#x00028;</mo><msub><mi>K</mi><mi>C</mi></msub><mo>&#x02297;</mo><msup><mi>L</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">&#x00029;</mo></mrow></math> and the product <math aria-label=\"C × 𝔸²\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>C</mi><mo>&#x000D7;</mo><msup><mi>&#x1D538;</mi><mn>2</mn></msup></mrow></math> are the fixed threefolds of two circles in a common family of Calabi–Yau fivefolds. We prove that their modified stable-pair indices agree in every curve degree <math aria-label=\"m ≥ 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>m</mi><mo>&#x02265;</mo><mn>1</mn></mrow></math>. The Euler characteristic variable on each side becomes a torus character on the other, with the Euler grading on <math aria-label=\"C × 𝔸²\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>C</mi><mo>&#x000D7;</mo><msup><mi>&#x1D538;</mi><mn>2</mn></msup></mrow></math> shifted by <math aria-label=\"m(g−1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>m</mi><mo stretchy=\"false\">&#x00028;</mo><mi>g</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. If <math aria-label=\"κ\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>&#x003BA;</mi></mrow></math> is the product of the two fiber weights on the local curve, multiplying the common index by <math aria-label=\"κ^(m(g−1)/2)\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>&#x003BA;</mi><mrow><mi>m</mi><mo stretchy=\"false\">&#x00028;</mo><mi>g</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0002F;</mo><mn>2</mn></mrow></msup></mrow></math> gives coefficients in <math aria-label=\"K⁰(B)[κ^±1]\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>K</mi><mn>0</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>B</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><msup><mi>&#x003BA;</mi><mrow><mi>&#x000B1;</mi><mn>1</mn></mrow></msup><mo stretchy=\"false\">]</mo></mrow></math>, where <math aria-label=\"K⁰(B)\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>K</mi><mn>0</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>B</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math> is the integral Grothendieck ring of vector bundles on <math aria-label=\"B\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>B</mi></mrow></math>. For each Young diagram the normalized one-legged stable-pair vertex on a formal disk is invariant under simultaneous exchange of the length and fiber-weight variables and of the two deformation parameters, whose product is the cotangent character of the disk. We construct from the slope factorization of the quantum toroidal <math aria-label=\"R\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>R</mi></mrow></math>-matrix a single operator intertwining the horizontal and vertical steps of the diagram boundary.</p>",
   "pdf": {
     "sha256": "779fb76985b8fe813ca2b5fe1b3770a96cddaae0a9bc7fdbb05f90b8dacd0a7b",
@@ -71,6 +69,17 @@
       "name": "Zenodo",
       "doi": "10.5281/zenodo.24760269",
       "url": "https://zenodo.org/records/24760269"
+    },
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.24912019",
+      "url": "https://zenodo.org/records/24912019"
+    },
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.24760268",
+      "url": "https://doi.org/10.5281/zenodo.24760268"
     }
-  ]
+  ],
+  "citation_doi_pending": true
 }

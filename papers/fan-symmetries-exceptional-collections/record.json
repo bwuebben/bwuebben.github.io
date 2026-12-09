@@ -14,13 +14,11 @@
   "publication_date": "2026-11-17",
   "revision_date": "2026-12-06",
   "archive": {
-    "name": "Zenodo",
-    "doi": "10.5281/zenodo.24341631",
-    "url": "https://doi.org/10.5281/zenodo.24341631",
-    "deposited_at": "2026-12-07T01:13:16.579692+00:00",
-    "version_doi": "10.5281/zenodo.24911312"
+    "name": "arXiv",
+    "doi": "10.48550/arXiv.2612.13018",
+    "url": "https://arxiv.org/abs/2612.13018"
   },
-  "citation_doi": "10.5281/zenodo.24341631",
+  "citation_doi": "10.48550/arXiv.2612.13018",
   "resources": [
     {
       "label": "current version (PDF)",
@@ -41,9 +39,9 @@
       "url": "https://bwuebben.github.io/research/geometry/#equivariant-quantum-geometry"
     }
   ],
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "abstract_html": "<p>Every smooth projective complex toric Fano variety <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>X</mi></math> admits a full exceptional collection in <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>D</mi><mi>b</mi></msup><mrow><mi mathvariant=\"normal\">Coh</mi><mo>(</mo><mi>X</mi><mo>)</mo></mrow></math> permuted by the automorphism group of its fan. Each object admits a linearization under its stabilizer, answering the question of Castravet and Tevelev for actions induced by fan automorphisms on <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>X</mi></math>. We construct a fixed semisimple point of big quantum cohomology where, for each admissible lifted phase, the individual classes of such a collection form the integral Gamma asymptotic basis indexed by the primitive idempotents. Distinct objects with the same Euler eigenvalue are mutually orthogonal in every degree. We compare two mirror equivalences on the same Lefschetz thimbles. One identifies the fan action with toric pullback, and the other determines the individual classes by tests against disks associated with ample polytopes. The objects have models on the split variety over <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>ℚ</mi></math>. On each characteristic-zero form their Galois orbits give a semiorthogonal decomposition into categories of perfect modules over division algebras. Where the number of distinct Euler eigenvalues on the nonarchimedean fixed quantum base is maximal, the reduced Euler cover is the quotient of the primitive-idempotent cover by the fan group. Monodromy orbits in a fibre of this quotient index the local equivariant Hodge atoms.</p>",
-  "abstract_source": "https://github.com/bwuebben/equivariant-quantum-geometry/blob/7ab20759ff0b2c3307278fd45d193c0d30f2a130/01_equivariant_toric_atoms/main.tex",
+  "abstract_source": "https://arxiv.org/abs/2612.13018v1",
   "pdf": {
     "sha256": "408a13ea5a2c8a26827b84a9c7055ff21e4652935b5994a78582d195b2bb78d9",
     "size_bytes": 648302,
@@ -69,6 +67,17 @@
       "name": "Zenodo",
       "doi": "10.5281/zenodo.24910397",
       "url": "https://zenodo.org/records/24910397"
+    },
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.24911312",
+      "url": "https://zenodo.org/records/24911312"
+    },
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.24341631",
+      "url": "https://doi.org/10.5281/zenodo.24341631"
     }
-  ]
+  ],
+  "citation_doi_pending": true
 }
