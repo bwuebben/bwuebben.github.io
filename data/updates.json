@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "The optimal trace bound for the minimizing flow on Kronecker complexes",
+    "url": "/papers/phase-flow-convergence-kronecker/",
+    "description": "For the Schur product that controls arrow energy in a two-term Kronecker complex, the trace of the negative part is at most (√2 − 1)/2 times the trace of the product. A rank-two example approaches equality. For ordered vertex charges, this bound gives strict decrease of the phase potential whenever the total phase is at least π(√2 − 1)/2. The exact threshold for total dissipation remains open."
+  },
+  {
     "date": "2026-12-06",
     "title": "Fan symmetries and exceptional collections on toric Fano varieties",
     "url": "/papers/fan-symmetries-exceptional-collections/",
