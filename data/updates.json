@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-11",
+    "title": "A crossing formula for the refined index of spectral cubics through length three",
+    "url": "/papers/spectral-cubic-crossing-formula/",
+    "description": "The first three logarithmic coefficients of the Hilbert-scheme index of a spectral cubic are finite pushforwards from its crossing points after division by the smooth Hodge series. A vertical double meeting a third point produces a double pole in the genus-four quadratic coefficient. The numerical stable-pair comparison covers Euler characteristics −18 through −15."
+  },
+  {
+    "date": "2026-12-11",
     "title": "Spectral covers and poles of the stable-pair index on balanced local curves",
     "url": "/papers/spectral-cover-poles/",
     "description": "Deck transformations on smooth spectral covers determine the highest possible polar coefficients of the stable-pair index on a balanced local curve. In degree two the four possible poles and Monavari’s refined limit recover the genus-two index. Two integrals over spectral families describe how the cohomological count changes with the fiber weights."

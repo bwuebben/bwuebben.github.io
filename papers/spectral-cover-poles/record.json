@@ -39,6 +39,10 @@
     {
       "label": "Universal curve counting programme",
       "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+    },
+    {
+      "label": "A crossing formula for the refined index of spectral cubics through length three",
+      "url": "https://bwuebben.github.io/papers/spectral-cubic-crossing-formula/"
     }
   ],
   "verified_on": "2026-12-11",

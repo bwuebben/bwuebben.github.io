@@ -1,0 +1,57 @@
+{
+  "slug": "spectral-cubic-crossing-formula",
+  "catalogue_title": "A crossing formula for the refined index of spectral cubics through length three",
+  "catalogue_anchor": "spectral-cubic-crossing-formula",
+  "title": "A crossing formula for the refined index of spectral cubics through length three",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-11",
+  "revision_date": "2026-12-11",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25110013",
+    "url": "https://doi.org/10.5281/zenodo.25110013",
+    "deposited_at": "2026-12-12T01:53:32.401847+00:00",
+    "version_doi": "10.5281/zenodo.25110014"
+  },
+  "citation_doi": "10.5281/zenodo.25110013",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/spectral_curve_crossing_formula/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact calculations",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/spectral_curve_crossing_formula"
+    }
+  ],
+  "related": [
+    {
+      "label": "Spectral covers and poles of the stable-pair index on balanced local curves",
+      "url": "https://bwuebben.github.io/papers/spectral-cover-poles/"
+    },
+    {
+      "label": "Universal curve counting programme",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+    }
+  ],
+  "verified_on": "2026-12-11",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/7cd5b00b912762aff726bc9e3470a0d745a51763/spectral_curve_crossing_formula/main.tex",
+  "abstract_html": "<p>Let <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>L</mi></mrow></math> be a line bundle of positive degree on a smooth projective curve <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>C</mi></mrow></math>. The zero section and the double cover of the spectral cubic <math aria-label=\"y(y² + a) = 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>y</mi><mo stretchy=\"false\">&#x00028;</mo><msup><mi>y</mi><mn>2</mn></msup><mo>&#x0002B;</mo><mi>a</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mn>0</mn></mrow></math> meet at the zeros of <math aria-label=\"0 ≠ a ∈ H⁰(C, L²)\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mn>0</mn><mo>&#x02260;</mo><mi>a</mi><mo>&#x02208;</mo><msup><mi>H</mi><mn>0</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>C</mi><mo>&#x0002C;</mo><msup><mi>L</mi><mn>2</mn></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. Divide the virtual <math aria-label=\"χ₋κ\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mi>&#x003C7;</mi><mrow><mo>&#x02212;</mo><mi>&#x003BA;</mi></mrow></msub></mrow></math> series of relative Hilbert schemes of points by the smooth symmetric-product Hodge series. We express the first three coefficients of the logarithm of this quotient as finite pushforwards from the universal zero divisor of <math aria-label=\"a\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>a</mi></mrow></math>. Over a completed local base these classes split over the distinct roots. For a root of multiplicity <math aria-label=\"m\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>m</mi></mrow></math> we compute the character of the specified class under the scaling of the germ <math aria-label=\"a = ξᵐ\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>a</mi><mo>&#x0003D;</mo><msup><mi>&#x003BE;</mi><mi>m</mi></msup></mrow></math>. For general <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>L</mi></mrow></math> of degree three in genus four, we determine the principal parts of the numerical degree-three stable-pair index on <math aria-label=\"Tot_C(L ⊕ K_C L⁻¹)\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msub><mo>Tot</mo><mi>C</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>L</mi><mo>&#x02295;</mo><msub><mi>K</mi><mi>C</mi></msub><msup><mi>L</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math> at the fibre involution <math aria-label=\"t = −1\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>t</mi><mo>&#x0003D;</mo><mo>&#x02212;</mo><mn>1</mn></mrow></math> in Euler characteristics <math aria-label=\"−18, −17, −16, −15\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>&#x02212;</mo><mn>18</mn><mo>&#x0002C;</mo><mo>&#x02212;</mo><mn>17</mn><mo>&#x0002C;</mo><mo>&#x02212;</mo><mn>16</mn><mo>&#x0002C;</mo><mo>&#x02212;</mo><mn>15</mn></mrow></math>. For <math aria-label=\"x = 1 − t⁻²\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>x</mi><mo>&#x0003D;</mo><mn>1</mn><mo>&#x02212;</mo><msup><mi>t</mi><mrow><mo>&#x02212;</mo><mn>2</mn></mrow></msup></mrow></math> and length variable <math aria-label=\"q\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>q</mi></mrow></math>, the coefficient of <math aria-label=\"x²q³\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mi>x</mi><mn>2</mn></msup><msup><mi>q</mi><mn>3</mn></msup></mrow></math> in the Hilbert-scheme quotient has leading Laurent term <math aria-label=\"24/(κ − 1)²\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mn>24</mn><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>&#x003BA;</mi><mo>&#x02212;</mo><mn>1</mn><msup><mo stretchy=\"false\">&#x00029;</mo><mn>2</mn></msup></mrow></math> at <math aria-label=\"κ = 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>&#x003BA;</mi><mo>&#x0003D;</mo><mn>1</mn></mrow></math>. This pole comes from the component where a vertical double meets a third point on the zero section.</p>",
+  "pdf": {
+    "sha256": "dc644c160b690391c528c1a5391cd244590a9f58ac509ceac52820804ad80d5b",
+    "size_bytes": 336616,
+    "pages": 13,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/7cd5b00b912762aff726bc9e3470a0d745a51763/spectral_curve_crossing_formula/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/spectral_curve_crossing_formula/main.pdf",
+    "source_commit": "7cd5b00b912762aff726bc9e3470a0d745a51763",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "spectral_curve_crossing_formula/main.pdf"
+  }
+}

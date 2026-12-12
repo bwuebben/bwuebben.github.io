@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>A crossing formula for the refined index of spectral cubics through length three</title>
+      <link>https://bwuebben.github.io/papers/spectral-cubic-crossing-formula/</link>
+      <guid>https://bwuebben.github.io/papers/spectral-cubic-crossing-formula/#update-2026-12-11</guid>
+      <description>The first three logarithmic coefficients of the Hilbert-scheme index of a spectral cubic are finite pushforwards from its crossing points after division by the smooth Hodge series. A vertical double meeting a third point produces a double pole in the genus-four quadratic coefficient. The numerical stable-pair comparison covers Euler characteristics −18 through −15.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Spectral covers and poles of the stable-pair index on balanced local curves</title>
       <link>https://bwuebben.github.io/papers/spectral-cover-poles/</link>
       <guid>https://bwuebben.github.io/papers/spectral-cover-poles/#update-2026-12-11</guid>
