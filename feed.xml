@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Circle exchange and universal curve counting</title>
+      <link>https://bwuebben.github.io/papers/all-orders-circle-exchange/</link>
+      <guid>https://bwuebben.github.io/papers/all-orders-circle-exchange/#update-2026-12-12</guid>
+      <description>The circle that defines the positive-genus factors in the compact Calabi–Yau product formula also records the shifted Euler characteristic of stable pairs on a curve times a plane. The revised introduction explains this connection and distinguishes the local index identity from the open question of refining the compact formula.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>A crossing formula for the refined index of spectral cubics through length three</title>
       <link>https://bwuebben.github.io/papers/spectral-cubic-crossing-formula/</link>
       <guid>https://bwuebben.github.io/papers/spectral-cubic-crossing-formula/#update-2026-12-11</guid>

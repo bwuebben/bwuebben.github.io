@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Circle exchange and universal curve counting",
+    "url": "/papers/all-orders-circle-exchange/",
+    "description": "The circle that defines the positive-genus factors in the compact Calabi–Yau product formula also records the shifted Euler characteristic of stable pairs on a curve times a plane. The revised introduction explains this connection and distinguishes the local index identity from the open question of refining the compact formula."
+  },
+  {
     "date": "2026-12-11",
     "title": "A crossing formula for the refined index of spectral cubics through length three",
     "url": "/papers/spectral-cubic-crossing-formula/",
