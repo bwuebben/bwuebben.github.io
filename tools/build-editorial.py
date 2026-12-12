@@ -312,7 +312,8 @@ SUBGUIDES={
    image="conifold",hero_fragment="universal-curve-weights",stylesheet="assets/universal-curve-counting.css",
    stem="universal-curve-counting-guide",section="universal-curve-counting",
    companion_slugs={"circle-exchange-local-curves"},
-   section_links={"circle-exchange"},
+   paper_anchors={"spectral-cover-poles":"spectral-covers",
+                  "spectral-cubic-crossing-formula":"spectral-cubics"},
    overview="For smoothability, mirror relations and the geometry of the transition, see the",
    groups=[("Integral generators and local factors","integral-generators",["integral-generators-threefold-curves","universal-integrality-counterexample","antidiagonal-universal-curve-counting","geometric-universal-curve-product","triple-curves-unbounded-denominators"]),
            ("Circle exchange and spectral curves","circle-exchange",["circle-exchange-local-curves"]+CIRCLE_MATH),
@@ -346,6 +347,8 @@ SUBGUIDES={
         image="geometry",hero_fragment="categorical-kahler-figure",stem="categorical-kahler-guide",
         section="categorical-kahler-geometry",overview="For stability walls, equivariant quantum geometry and related research, see the",
         companion_slugs={"mass-increase-acyclic-cancellation"},
+        paper_anchors={"phase-flow-convergence-kronecker":"cancellation",
+                       "kempf-ness-function-quiver-complexes":"potential"},
         series_starts={"related-work":11,"filtration":1,"harmonic-paths":12},
         groups=[("Precursor · Stability & Degeneration","related-work",["mass-increase-acyclic-cancellation"]),
                 ("Quiver-flow trilogy","filtration",["phase-flow-convergence-kronecker","kempf-ness-function-quiver-complexes","phase-flow-acyclic-quivers"]),
@@ -389,11 +392,10 @@ def paper_contexts():
         # A paper treated in a focused guide points there; the stage is that of the programme the guide presents.
         for sg in SUBGUIDES.get(p["slug"],[]):
             for _,anchor,slugs in sg["groups"]:
-                url=f'/research/{p["slug"]}/{sg["slug"]}/'
-                if anchor in sg.get("section_links", ()):
-                    url+="#"+anchor
                 for slug in slugs:
                     if slug in by_slug and slug not in sg.get("companion_slugs", ()):
+                        target=sg.get("paper_anchors",{}).get(slug,anchor)
+                        url=f'/research/{p["slug"]}/{sg["slug"]}/#{target}'
                         result[slug]=dict(guide=p["name"],url=url,section=sg["name"],status=sections[sg["section"]]["status"])
     assert set(result)=={x["slug"] for x in papers},"Every paper needs one home guide"
     return result

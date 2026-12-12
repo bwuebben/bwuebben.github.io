@@ -145,7 +145,42 @@ def context_line(c):
     return f'    <p class="paper-context">In the research guides: {link}' + (f'<span class="paper-context-detail">{detail}</span>' if detail else '') + '</p>'
 
 
-def render(p, template, css_version, context):
+def reading_section(paper, choices, by_slug, context):
+    """Write recommendations using the displayed manuscript titles, retaining all other links."""
+    seen = {context['url']}
+    rows = []
+    for choice in choices:
+        target = choice['paper']
+        url = f'/papers/{target}/'
+        reason = choice['reason'].strip()
+        if target not in by_slug or target == paper['slug'] or url in seen or not reason:
+            raise ValueError(f'{paper["slug"]}: invalid reading suggestion for {target}')
+        seen.add(url)
+        rows.append(f'        <li><a href="{url}">{esc(by_slug[target]["title"])}</a>\n'
+                    f'          <p>{esc(reason)}</p></li>')
+    extra = []
+    for item in paper['related']:
+        url = item['url']
+        href = url[len(BASE):] if url.startswith(BASE + '/') else url
+        if href not in seen:
+            extra.append(f'          <li><a href="{esc(href)}">{esc(item["label"])}</a></li>')
+            seen.add(href)
+    if not rows and not extra:
+        return ''
+    lines = ['    <section class="paper-reading" aria-labelledby="where-next">',
+             '      <h2 id="where-next">Where to go next</h2>']
+    if rows:
+        lines.extend(['      <ul class="paper-suggestions">', *rows, '      </ul>'])
+    if extra:
+        if rows:
+            lines.extend(['      <details>', '        <summary>More related reading</summary>'])
+        lines.extend(['        <ul class="paper-related">', *extra, '        </ul>'])
+        if rows:
+            lines.append('      </details>')
+    return '\n'.join([*lines, '    </section>'])
+
+
+def render(p, template, css_version, context, reading):
     canonical = f'{BASE}/papers/{p["slug"]}/'
     author_names = ', '.join(a['name'] for a in p['authors'])
     metas = [('citation_title', p['title'])]
@@ -190,8 +225,6 @@ def render(p, template, css_version, context):
     citation_status = p['status']
     if p.get('revision_date'):
         citation_status += ', revised ' + pretty_date(p['revision_date'])
-    related = ''.join(f'<a href="{esc(r["url"])}">{esc(r["label"])}</a> · ' for r in p['related'])
-    related += f'<a href="../#{esc(p["catalogue_anchor"])}">Browse all papers</a>.'
     structured = {'@context': 'https://schema.org', '@type': 'ScholarlyArticle', 'headline': p['title'], 'url': canonical, 'author': [{'@type': 'Person', 'name': a['name'], 'sameAs': a['orcid']} for a in p['authors']], 'datePublished': date, 'inLanguage': 'en', 'isAccessibleForFree': True}
     if p.get('revision_date'):
         structured['dateModified'] = p['revision_date']
@@ -207,9 +240,9 @@ def render(p, template, css_version, context):
         citation_meta=citation_meta, structured_data=json.dumps(structured, ensure_ascii=False).replace('</', '<\\/'),
         paper_css_version=css_version, catalogue_anchor=esc(p['catalogue_anchor']), series_line=series_line,
         authors=authors, dates=dates, read_link=read_link, abstract_html=p['abstract_html'],
-        status_note=f'<p class="paper-status-note">{esc(p["status_note"])}</p>' if p.get('status_note') else '',
+        status_note=f'\n      <p class="paper-status-note">{esc(p["status_note"])}</p>' if p.get('status_note') else '',
         resources=links, citation_status=esc(p['status']), year=year,
-        citation_link=citation_link, related=related,
+        citation_link=citation_link, reading=reading,
         context=context_line(context))
     bib_title = p.get('bibtex_title', p['title'])
     for char in ('&', '%', '#', '_'):
@@ -279,6 +312,11 @@ def main():
     template = string.Template((ROOT / 'templates/paper.html').read_text())
     css_version = hashlib.sha256((ROOT / 'assets/paper.css').read_bytes()).hexdigest()[:12]
     contexts = research_contexts()
+    by_slug = {p['slug']: p for p in papers}
+    suggestions = json.loads((ROOT / 'data/paper-reading.json').read_text())
+    for slug, choices in suggestions.items():
+        if slug not in by_slug or not 1 <= len(choices) <= 2:
+            raise ValueError(f'{slug}: expected a known paper and one or two reading suggestions')
     pending = []
     for p in papers:
         directory = ROOT / 'papers' / p['slug']
@@ -286,7 +324,9 @@ def main():
             target, pdf = pdf_bytes(p, args.fetch_pdfs)
             if not target.exists():
                 pending.append((target, pdf))
-        page, bib = render(p, template, css_version, contexts[p['slug']])
+        context = contexts[p['slug']]
+        reading = reading_section(p, suggestions.get(p['slug'], []), by_slug, context)
+        page, bib = render(p, template, css_version, context, reading)
         existing = directory / 'index.html'
         if existing.exists():
             shared = {m[1]: m[0] for m in SHARED.finditer(existing.read_text())}

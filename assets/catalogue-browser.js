@@ -22,13 +22,44 @@
     const format = value.length === 7 ? monthFormat : dayFormat;
     return format.format(new Date(value));
   }
-  const normalize = text => text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[–—−-]/g, ' ');
+  // Use the same vocabulary for the index and the query. Expand whole words
+  // only, so e.g. PT does not match the middle of "asymptotic".
+  const terms = {
+    hym: 'hermitian yang mills', he: 'hermitian einstein', gw: 'gromov witten',
+    pt: 'stable pair', cy: 'calabi yau', af: 'atiyah floer', hn: 'harder narasimhan',
+    hrp: 'hierarchical risk parity', llv: 'looijenga lunts verbitsky',
+  };
+  const normalize = text => text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/[‐‑‒–—−-]/g, ' ')
+    .replace(/\b[a-z]+\b/g, word => Object.hasOwn(terms, word) ? terms[word] : word)
+    // Keep this phrase together. "Stable factors" and "pairwise" can occur
+    // in the same bundle abstract without any connection to stable pairs.
+    .replace(/\b(?:pandharipande thomas|stable pairs?)(?: theory)?\b/g, 'stable_pair');
+
+  // Match a pasted reference against its own archive. Historical Zenodo
+  // editions are searchable even after the reading link moves to arXiv.
+  function reference(query) {
+    const value = query.toLowerCase().trim().replace(/[.,;)]+$/, '');
+    const doi = value.match(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi\.org\/|https?:\/\/zenodo\.org\/doi\/)?(10\.\d+\/[\w.]+)$/);
+    if (doi) return doi[1];
+    const arxiv = value.match(/^(?:arxiv:?\s*|https?:\/\/arxiv\.org\/(?:abs|pdf)\/)?(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$/);
+    if (arxiv) return '10.48550/arxiv.' + arxiv[1];
+    const zenodo = value.match(/^(?:zenodo:?\s*|https?:\/\/zenodo\.org\/records?\/)(\d+)\/?$/);
+    if (zenodo) return '10.5281/zenodo.' + zenodo[1];
+    const ssrn = value.match(/^(?:ssrn:?\s*|https?:\/\/papers\.ssrn\.com\/sol3\/papers\.cfm\?abstract_id=)(\d+)$/);
+    return ssrn ? '10.2139/ssrn.' + ssrn[1] : null;
+  }
   let field = 'all';
   const records = data.papers.map((paper, index) => {
     const row = document.getElementById(paper.anchor);
     const note = row.querySelector('.entry-note');
     const container = row.parentElement;
-    const text = normalize([paper.title, paper.series, fieldNames[paper.field], fieldNames[paper.program], note.textContent].join(' '));
+    const dois = paper.dois.map(doi => doi.toLowerCase());
+    // Keep archive-name searches scoped to the displayed archive, while
+    // allowing a bare record number to find any edition.
+    const numbers = dois.map(doi => doi.replace(/^.*?\/[a-z]+\./, ''));
+    const text = normalize([paper.title, paper.full_title, paper.series, fieldNames[paper.field],
+      fieldNames[paper.program], note.textContent, ...numbers].join(' '));
     const meta = document.createElement('div');
     meta.className = 'record-meta';
     const time = document.createElement('time');
@@ -56,7 +87,7 @@
     summary.textContent = 'Summary & links';
     detail.append(summary, note);
     row.append(meta, actions, detail);
-    return {...paper, row, container, text, index, detail, subject, time};
+    return {...paper, dois, row, container, text, index, detail, subject, time};
   });
   const flat = document.createElement('ul');
   flat.className = 'entries';
@@ -85,7 +116,9 @@
     const byOriginalDate = byArchive || sort.value === 'original';
     const dateKey = byOriginalDate ? 'publication_date' : 'date';
     const tokens = normalize(search.value.trim()).split(/\s+/).filter(Boolean);
-    const visible = records.filter(p => (field === 'all' || p.field === field || p.program === field) && tokens.every(t => p.text.includes(t)));
+    const doi = reference(search.value);
+    const visible = records.filter(p => (field === 'all' || p.field === field || p.program === field)
+      && (doi ? p.dois.includes(doi) : tokens.every(t => p.text.includes(t))));
     const shown = new Set(visible);
     for (const paper of records) {
       paper.container.append(paper.row);

@@ -1,0 +1,852 @@
+{
+  "validation-bottleneck": [
+    {
+      "paper": "ai-native-asset-manager",
+      "reason": "What would an investment firm look like if testing a hypothesis took much longer than proposing one?"
+    },
+    {
+      "paper": "beyond-de-prado-and-cotton",
+      "reason": "Once a forecast survives validation, how much should it change the portfolio?"
+    }
+  ],
+  "ai-native-asset-manager": [
+    {
+      "paper": "validation-bottleneck",
+      "reason": "Two experiments put a limit on how much evidence a research team can extract from the same market history."
+    }
+  ],
+  "beyond-de-prado-and-cotton": [
+    {
+      "paper": "validation-bottleneck",
+      "reason": "Before a forecast enters a portfolio, how much independent evidence supports it?"
+    }
+  ],
+  "traceless-characters-instanton-gradings": [
+    {
+      "paper": "pillowcase-torus-knots",
+      "reason": "Compare the instanton gradings for the (3,n) torus knots with a calculation on the pillowcase."
+    },
+    {
+      "paper": "s-complex-torus-knots",
+      "reason": "For torus knots, when does the differential vanish?"
+    }
+  ],
+  "pretzel-instanton-pillowcase": [
+    {
+      "paper": "pretzel-maurer-cartan",
+      "reason": "Change the tangle decomposition of the same pretzel knots and see why bounding cochains enter the comparison."
+    }
+  ],
+  "pretzel-maurer-cartan": [
+    {
+      "paper": "pretzel-instanton-pillowcase",
+      "reason": "A different cut of the pretzel knot gives a useful comparison with the conditional calculation here."
+    }
+  ],
+  "s-complex-torus-knots": [
+    {
+      "paper": "pillowcase-torus-knots",
+      "reason": "The (3,n) family lets you compare the algebraic calculation with intersections on the pillowcase."
+    }
+  ],
+  "pillowcase-torus-knots": [
+    {
+      "paper": "traceless-characters-instanton-gradings",
+      "reason": "Return to the instanton side to compare the generators and their gradings."
+    },
+    {
+      "paper": "pretzel-instanton-pillowcase",
+      "reason": "What changes when a hyperbolic pretzel knot takes the place of a torus knot?"
+    }
+  ],
+  "af-point-operations": [
+    {
+      "paper": "af-cobordism-iii",
+      "reason": "Compare the conventions for the point operations with those for signed cobordism maps."
+    }
+  ],
+  "af-cobordism-i": [
+    {
+      "paper": "af-cobordism-ii",
+      "reason": "Passing from parity to signed counts raises an orientation question for each cobordism."
+    },
+    {
+      "paper": "af-point-operations",
+      "reason": "How does the comparison treat a marked point, and where do the genus corrections enter?"
+    }
+  ],
+  "af-cobordism-ii": [
+    {
+      "paper": "af-cobordism-iii",
+      "reason": "Follow the remaining sign through the comparison with the usual singular gauge maps."
+    },
+    {
+      "paper": "af-cobordism-i",
+      "reason": "To isolate the effect of orientations, compare the same cobordism maps over the field of two elements."
+    }
+  ],
+  "af-cobordism-iii": [
+    {
+      "paper": "af-point-operations",
+      "reason": "A marked point tests how the comparison handles bubbling and genus-dependent corrections."
+    }
+  ],
+  "one-bubble-neighborhoods": [
+    {
+      "paper": "inverse-moduli-theory",
+      "reason": "Which gluing data can arise from a compactified moduli space? The neighbourhood of a bubble is one example of this inverse problem."
+    },
+    {
+      "paper": "l2-metric-uhlenbeck-boundary",
+      "reason": "For a metric perspective on bubbling, follow a family of stable bundles to the Uhlenbeck boundary."
+    }
+  ],
+  "toric-tangent-stability": [
+    {
+      "paper": "toric-tangent-blowups-bundles",
+      "reason": "Test tangent stability on explicit families of blowups and projective bundles."
+    },
+    {
+      "paper": "toric-local-stability-chambers",
+      "reason": "What changes if the variety stays fixed and the polarization moves?"
+    }
+  ],
+  "toric-tangent-blowups-bundles": [
+    {
+      "paper": "toric-local-stability-chambers",
+      "reason": "Varying the polarization turns a single stability test into a description of chambers."
+    },
+    {
+      "paper": "fan-symmetries-exceptional-collections",
+      "reason": "What else can the fan determine? Its symmetries also act on a full exceptional collection."
+    }
+  ],
+  "toric-local-stability-chambers": [
+    {
+      "paper": "nonsimplicial-toric-stability-chambers",
+      "reason": "See how a tangent bundle can give a chamber with more walls than its dimension."
+    },
+    {
+      "paper": "small-dolbeault-stability-walls",
+      "reason": "As a polarization approaches a wall, which eigenvalues become small?"
+    }
+  ],
+  "cy-non-smoothable": [
+    {
+      "paper": "cy-toric-pairs",
+      "reason": "When does deforming the ambient toric pair provide a smoothing?"
+    },
+    {
+      "paper": "cy-vanishing-cycle",
+      "reason": "Even when every singularity admits a local smoothing, a global relation can prevent them from smoothing together."
+    }
+  ],
+  "cy-toric-pairs": [
+    {
+      "paper": "cy-mirror-pairs",
+      "reason": "Compare the singularities on the two sides of a Batyrev mirror pair."
+    },
+    {
+      "paper": "cy-non-smoothable",
+      "reason": "A local obstruction in the polygon can rule out a smoothing before the ambient construction begins."
+    }
+  ],
+  "cy-mirror-pairs": [
+    {
+      "paper": "cy-conifold-relations",
+      "reason": "In the conifold case, compare integral relations among exceptional curves with relations among vanishing spheres on the mirror."
+    }
+  ],
+  "cy-vanishing-cycle": [
+    {
+      "paper": "cy-mixed-smoothing",
+      "reason": "Which global relations are compatible with the local smoothing components when several types of singularity occur?"
+    },
+    {
+      "paper": "toric-link-periods",
+      "reason": "See how the relations among cycles appear in periods on the links of the singularities."
+    }
+  ],
+  "cy-mixed-smoothing": [
+    {
+      "paper": "partial-smoothings-degree-six",
+      "reason": "A partial smoothing raises a finer question. Which degree-six cones can persist together?"
+    },
+    {
+      "paper": "stratified-cy-deformation-germs",
+      "reason": "The marked deformation space also records how different smoothing components meet."
+    }
+  ],
+  "cy-conifold-relations": [
+    {
+      "paper": "cy-conifold-hodge-spectrum",
+      "reason": "How do exceptional periods on a resolution determine the small eigenvalues on a smoothing?"
+    },
+    {
+      "paper": "universal-conifold-counting",
+      "reason": "Follow the curve classes through the transition and see which ones can contribute to the count."
+    }
+  ],
+  "partial-smoothings-degree-six": [
+    {
+      "paper": "stratified-cy-deformation-germs",
+      "reason": "Pass from the list of surviving cones to the analytic space that parametrizes the deformations."
+    },
+    {
+      "paper": "compact-higgs-global-constraints",
+      "reason": "The physics of a partial transition depends on which local Higgs deformations can occur together."
+    }
+  ],
+  "stratified-cy-deformation-germs": [
+    {
+      "paper": "toric-link-periods",
+      "reason": "Follow a cubic obstruction from the local toric cone to the compact threefold."
+    }
+  ],
+  "toric-link-periods": [
+    {
+      "paper": "stratified-cy-deformation-germs",
+      "reason": "Compare two compact examples whose infinitesimal structure is distinguished by multiplication in the nilradical."
+    }
+  ],
+  "universal-conifold-counting": [
+    {
+      "paper": "cy-conifold-relations",
+      "reason": "The relations among exceptional curves explain why different classes can have the same image after a transition."
+    },
+    {
+      "paper": "geometric-universal-curve-product",
+      "reason": "For a fixed threefold, what does each exponent in the product count?"
+    }
+  ],
+  "universal-integrality-counterexample": [
+    {
+      "paper": "triple-curves-unbounded-denominators",
+      "reason": "The first fraction has denominator three. How large can denominators become on a single threefold?"
+    },
+    {
+      "paper": "antidiagonal-universal-curve-counting",
+      "reason": "Change the two circle weights and compare the resulting exponents with elementary cluster counts."
+    }
+  ],
+  "antidiagonal-universal-curve-counting": [
+    {
+      "paper": "geometric-universal-curve-product",
+      "reason": "A geometric argument identifies the exponents directly with signed cluster multiplicities."
+    },
+    {
+      "paper": "integral-generators-threefold-curves",
+      "reason": "Which integral generators account for all covering multiplicities?"
+    }
+  ],
+  "geometric-universal-curve-product": [
+    {
+      "paper": "integral-generators-threefold-curves",
+      "reason": "The cycle algebra gives a route from the product formula to a wider class of Kähler threefolds."
+    },
+    {
+      "paper": "all-orders-circle-exchange",
+      "reason": "Follow the same circle action into the stable-pair index of a balanced local curve."
+    }
+  ],
+  "fjrw-central-charge-threshold": [
+    {
+      "paper": "fjrw-slope-ordered-factorization",
+      "reason": "Once the count depends on the boundary condition, how can the change be separated into individual rays?"
+    }
+  ],
+  "fjrw-slope-ordered-factorization": [
+    {
+      "paper": "fjrw-annular-scattering",
+      "reason": "See how the ordered factors fit together on an affine annulus for the quartic example."
+    }
+  ],
+  "fjrw-annular-scattering": [
+    {
+      "paper": "fjrw-central-charge-threshold",
+      "reason": "Return to the central charge threshold to see why the choice of boundary condition matters here."
+    }
+  ],
+  "small-dolbeault-eigenvalues": [
+    {
+      "paper": "small-dolbeault-stability-walls",
+      "reason": "Compare the evolving graph with the equilibrium spectrum as a polarization approaches a stability wall."
+    },
+    {
+      "paper": "hym-initial-condition-phase",
+      "reason": "Which trajectory of the finite system tracks a given initial bundle metric?"
+    }
+  ],
+  "small-dolbeault-stability-walls": [
+    {
+      "paper": "uniform-hermitian-einstein-spectra",
+      "reason": "What happens when different positive eigenvalues approach zero at very different rates?"
+    },
+    {
+      "paper": "toric-local-stability-chambers",
+      "reason": "For concrete examples, see which walls a toric tangent bundle can encounter."
+    }
+  ],
+  "uniform-hermitian-einstein-spectra": [
+    {
+      "paper": "repeated-factor-he-spectra",
+      "reason": "When stable factors repeat, matrices take the place of scalar weights in the small modes."
+    },
+    {
+      "paper": "metric-response-hym-flow",
+      "reason": "Follow the small eigenvalues into the response of the metric to a change in polarization."
+    }
+  ],
+  "repeated-factor-he-spectra": [
+    {
+      "paper": "repeated-factor-moduli",
+      "reason": "In a rank-five example, six matrix modes also govern the geometry of a local quotient."
+    },
+    {
+      "paper": "local-hym-reduction",
+      "reason": "How much of the spectral comparison survives for a general locally free polystable bundle?"
+    }
+  ],
+  "nonsimplicial-toric-stability-chambers": [
+    {
+      "paper": "metric-response-hym-flow",
+      "reason": "On the same family of tangent bundles, follow a change of polarization through to the metric and the flow."
+    }
+  ],
+  "metric-response-hym-flow": [
+    {
+      "paper": "hym-initial-condition-phase",
+      "reason": "How does the initial metric select a particular trajectory of the reduced flow?"
+    },
+    {
+      "paper": "three-step-he-metrics",
+      "reason": "Compare the response to a change of polarization in a three-step extension."
+    }
+  ],
+  "three-step-he-metrics": [
+    {
+      "paper": "repeated-factor-moduli",
+      "reason": "See what changes in a three-step extension when one of the stable factors occurs more than once."
+    },
+    {
+      "paper": "wall-moduli-metrics",
+      "reason": "Moving the bundle as well as the polarization brings the metric on the moduli space into view."
+    }
+  ],
+  "wall-moduli-metrics": [
+    {
+      "paper": "k3-metric-wall-crossing",
+      "reason": "Track distances through a wall where part of a K3 moduli space collapses."
+    },
+    {
+      "paper": "local-hym-reduction",
+      "reason": "The general local comparison retains the higher terms of the deformation equations."
+    }
+  ],
+  "repeated-factor-moduli": [
+    {
+      "paper": "quiver-metric-wall-crossing",
+      "reason": "Compare the rank-five calculation with a K3 example where five walls interact."
+    },
+    {
+      "paper": "relative-metrics-reducible-yang-mills",
+      "reason": "Compare the quotient metric with the gauge-theoretic model near a reducible connection on a surface."
+    }
+  ],
+  "hym-initial-condition-phase": [
+    {
+      "paper": "hym-wall-unstable-flow",
+      "reason": "What remains of the initial condition when the polarization lies on the wall or beyond it?"
+    },
+    {
+      "paper": "uniform-hym-phase",
+      "reason": "Extend the question of initial conditions to repeated factors and obstructed deformations."
+    }
+  ],
+  "hym-wall-unstable-flow": [
+    {
+      "paper": "singular-hym-metric-growth",
+      "reason": "A singular quotient on a surface can change the predicted growth of the metric."
+    },
+    {
+      "paper": "small-dolbeault-eigenvalues",
+      "reason": "Follow the small eigenvalues along the flow through a graph whose edge weights change with time."
+    }
+  ],
+  "singular-hym-metric-growth": [
+    {
+      "paper": "point-defects-hym-flow",
+      "reason": "For an isolated reduced defect, zoom in on the concentration profile and compare it with the growth away from the point."
+    }
+  ],
+  "relative-metrics-reducible-yang-mills": [
+    {
+      "paper": "wall-moduli-metrics",
+      "reason": "Compare the surface gauge quotient with the harmonic metric near a stability wall for bundles."
+    }
+  ],
+  "inverse-moduli-theory": [
+    {
+      "paper": "one-bubble-neighborhoods",
+      "reason": "Examine the gluing data and regularity assumptions in a concrete construction near the first bubbling stratum."
+    }
+  ],
+  "exotic-four-manifolds": [
+    {
+      "paper": "one-bubble-neighborhoods",
+      "reason": "For a different four-manifold problem, see how bubbling enters the comparison of Donaldson and Seiberg–Witten invariants."
+    }
+  ],
+  "compact-higgs-global-constraints": [
+    {
+      "paper": "compact-higgs-quantum-transition",
+      "reason": "Follow an explicit coupled transition from its integral charge lattice to its quantum thresholds."
+    },
+    {
+      "paper": "partial-smoothings-degree-six",
+      "reason": "On the geometry side, which singular points can survive together in a partial smoothing?"
+    }
+  ],
+  "compact-higgs-quantum-transition": [
+    {
+      "paper": "compact-higgs-magnetic-sheaves",
+      "reason": "Compare the magnetic sheaves and their stability on the two sides of the transition."
+    },
+    {
+      "paper": "compact-higgs-finite-planck",
+      "reason": "How does coupling to gravity change the local geometry of the Higgs branch?"
+    }
+  ],
+  "compact-higgs-magnetic-sheaves": [
+    {
+      "paper": "compact-higgs-quantum-transition",
+      "reason": "Return to the charge lattice and the thresholds of the underlying compact transition."
+    }
+  ],
+  "compact-higgs-finite-planck": [
+    {
+      "paper": "compact-higgs-global-constraints",
+      "reason": "Before studying the metric, which local Higgs deformations can a compact threefold support simultaneously?"
+    },
+    {
+      "paper": "heterotic-k3-enhancement",
+      "reason": "Compare the quotient description with light vector masses and scalar scattering in a heterotic K3 family."
+    }
+  ],
+  "page-curve-transition": [
+    {
+      "paper": "page-curve-higher-dimensions",
+      "reason": "How does the width of a Page transition depend on fluctuations in a higher-dimensional model?"
+    },
+    {
+      "paper": "page-curve-not-enough",
+      "reason": "Even with the transition resolved, can the entropy curve identify the underlying quantum channel?"
+    }
+  ],
+  "page-curve-higher-dimensions": [
+    {
+      "paper": "page-curve-transition",
+      "reason": "Compare finite-size broadening with the order-one entropy correction in the west-coast model."
+    }
+  ],
+  "page-curve-not-enough": [
+    {
+      "paper": "hawking-to-marchenko-pastur",
+      "reason": "Work back through the random-state calculation to see which spectral information enters the entropy."
+    },
+    {
+      "paper": "informational-singularities",
+      "reason": "What would a complete account of information recovery tell us about the geometry inside a black hole?"
+    }
+  ],
+  "hawking-to-marchenko-pastur": [
+    {
+      "paper": "page-curve-transition",
+      "reason": "Follow the random matrix calculation into the transition region, where the diagonal approximation misses an order-one term."
+    },
+    {
+      "paper": "page-curve-not-enough",
+      "reason": "Compare explicit examples in which the same entropy data conceal different microscopic behaviour."
+    }
+  ],
+  "informational-singularities": [
+    {
+      "paper": "page-curve-not-enough",
+      "reason": "Test the limits of entropy as evidence for information recovery in explicit models of quantum channels."
+    }
+  ],
+  "prediction-markets-machine-economy": [
+    {
+      "paper": "institutional-plumbing-machine-economy",
+      "reason": "A price can signal risk. Who carries the liability when an autonomous transaction fails?"
+    }
+  ],
+  "institutional-plumbing-machine-economy": [
+    {
+      "paper": "prediction-markets-machine-economy",
+      "reason": "How might autonomous agents obtain a market estimate of risk before they transact?"
+    }
+  ],
+  "material-deployment-power": [
+    {
+      "paper": "algorithmic-plausible-deniability",
+      "reason": "Once a system is deployed, who can be held responsible for a decision made through it?"
+    }
+  ],
+  "algorithmic-plausible-deniability": [
+    {
+      "paper": "institutional-plumbing-machine-economy",
+      "reason": "Consider how identity, reputation and settlement records might help trace responsibility in machine commerce."
+    },
+    {
+      "paper": "material-deployment-power",
+      "reason": "Who controls the physical infrastructure needed to put an algorithmic decision into effect?"
+    }
+  ],
+  "mass-increase-acyclic-cancellation": [
+    {
+      "paper": "phase-flow-convergence-kronecker",
+      "reason": "A two-term Kronecker complex shows when the acyclic part disappears at an exponential rate."
+    },
+    {
+      "paper": "kempf-ness-function-quiver-complexes",
+      "reason": "If mass can increase, when does a potential decrease along the flow?"
+    }
+  ],
+  "harmonic-paths-and-honeycombs": [
+    {
+      "paper": "phase-flow-acyclic-quivers",
+      "reason": "Compare the boundary norms here with the lengths that recover a filtration along a quiver flow."
+    }
+  ],
+  "k3-metric-wall-crossing": [
+    {
+      "paper": "quiver-metric-wall-crossing",
+      "reason": "Move from a rank-three model to a rank-five example with five interacting walls."
+    },
+    {
+      "paper": "exceptional-cycles",
+      "reason": "How do the local collapsing cycles sit inside a compact K3 moduli space?"
+    }
+  ],
+  "quiver-metric-wall-crossing": [
+    {
+      "paper": "local-hym-reduction",
+      "reason": "Go back to the local metric comparison to see why it remains effective as stabilizers change."
+    },
+    {
+      "paper": "exceptional-cycles",
+      "reason": "Follow the exceptional cycles out of the local chart and into the compact fourfold."
+    }
+  ],
+  "local-hym-reduction": [
+    {
+      "paper": "quiver-metric-wall-crossing",
+      "reason": "See the metric comparison at work where several walls meet on a projective K3 surface."
+    },
+    {
+      "paper": "uniform-hym-phase",
+      "reason": "The same obstruction equations enter a dynamical question. Which finite trajectory tracks the evolving bundle metric?"
+    }
+  ],
+  "uniform-hym-phase": [
+    {
+      "paper": "conifold-hym-dynamics",
+      "reason": "How does the reduction work for a nonflat bundle on a smoothing of a conifold?"
+    },
+    {
+      "paper": "singular-hym-metric-growth",
+      "reason": "A singular graded sheaf tests the limits of a description based on locally free factors."
+    }
+  ],
+  "exceptional-cycles": [
+    {
+      "paper": "integral-attachments",
+      "reason": "Compute how the integral classes on the complement restrict to the boundary of each exceptional fibre."
+    },
+    {
+      "paper": "integral-reconstruction",
+      "reason": "What data suffice to reconstruct the topology when several collapsing pieces are attached?"
+    }
+  ],
+  "integral-reconstruction": [
+    {
+      "paper": "integral-attachments",
+      "reason": "Work through the restriction maps and the wall correspondences in the six-chamber example."
+    },
+    {
+      "paper": "canonical-metrics-singular-k3-moduli",
+      "reason": "Compare the collapsing metrics with a canonical metric defined directly on a singular moduli space."
+    }
+  ],
+  "integral-attachments": [
+    {
+      "paper": "exceptional-cycles",
+      "reason": "See the exceptional fibres themselves and the scales at which their metrics collapse."
+    }
+  ],
+  "canonical-metrics-singular-k3-moduli": [
+    {
+      "paper": "l2-hodge-llv",
+      "reason": "How do the hyperkähler operators act on square-integrable harmonic forms across the singular strata?"
+    },
+    {
+      "paper": "l2-metric-uhlenbeck-boundary",
+      "reason": "Compare completion across reducible bundles with completion at a boundary where curvature concentrates."
+    }
+  ],
+  "heterotic-k3-enhancement": [
+    {
+      "paper": "local-hym-reduction",
+      "reason": "The mathematical comparison explains how to resolve small eigenvalues even when their scales separate."
+    }
+  ],
+  "cy-conifold-hodge-spectrum": [
+    {
+      "paper": "relative-hodge-conifold-smoothings",
+      "reason": "Let different nodes smooth at independent rates and follow the small eigenvalues and their eigenlines."
+    },
+    {
+      "paper": "conifold-integral-reconstruction",
+      "reason": "Turn the calculation around. How accurately must the periods be known to recover integral vanishing cycles?"
+    }
+  ],
+  "curve-intersection-spectrum": [
+    {
+      "paper": "effective-hym-nodal-curves",
+      "reason": "Replace scalar functions on the components by bundle metrics. How does the graph evolution change?"
+    },
+    {
+      "paper": "nodal-threefold-spectrum",
+      "reason": "Compare the scalar spectrum of a curve with the two-form spectrum of a nodal threefold."
+    }
+  ],
+  "nodal-threefold-spectrum": [
+    {
+      "paper": "cy-conifold-hodge-spectrum",
+      "reason": "What changes when the smoothing carries its Ricci-flat metric in place of an induced Kähler metric?"
+    }
+  ],
+  "effective-hym-nodal-curves": [
+    {
+      "paper": "global-gluing-hym-curves",
+      "reason": "Allow noncommuting gluing maps and vary the neck lengths independently."
+    },
+    {
+      "paper": "curve-intersection-spectrum",
+      "reason": "For the scalar problem, the component areas and intersection numbers determine the small eigenvalues."
+    }
+  ],
+  "global-gluing-hym-curves": [
+    {
+      "paper": "all-time-hym-curves",
+      "reason": "What extra control extends the comparison from bounded time intervals to all time for small initial data?"
+    },
+    {
+      "paper": "type-k-hym-dynamics",
+      "reason": "Follow the weak modes into a nonflat rank-four example on a compact threefold."
+    }
+  ],
+  "type-k-hym-dynamics": [
+    {
+      "paper": "conifold-hym-dynamics",
+      "reason": "Compare the weak modes on the type-K family with those of a bundle on a conifold smoothing."
+    }
+  ],
+  "all-time-hym-curves": [
+    {
+      "paper": "conifold-hym-dynamics",
+      "reason": "See how all-time tracking interacts with the metric on the moduli space in a threefold example."
+    }
+  ],
+  "relative-hodge-conifold-smoothings": [
+    {
+      "paper": "conifold-integral-reconstruction",
+      "reason": "Which integral relations can be recovered from the same marked periods that control the small spectrum?"
+    },
+    {
+      "paper": "conifold-hym-dynamics",
+      "reason": "Compare the two-form eigenvalues with the weak modes of a nonflat bundle on a smoothing."
+    }
+  ],
+  "conifold-hym-dynamics": [
+    {
+      "paper": "conifold-integral-reconstruction",
+      "reason": "Which integral vanishing cycles can be recovered from the periods of this family?"
+    },
+    {
+      "paper": "uniform-hym-phase",
+      "reason": "How does the choice of initial bundle metric enter an all-time comparison with a finite flow?"
+    }
+  ],
+  "conifold-integral-reconstruction": [
+    {
+      "paper": "cy-conifold-relations",
+      "reason": "Compare recovery from marked periods with a mirror construction of the integral relation lattice."
+    },
+    {
+      "paper": "relative-hodge-conifold-smoothings",
+      "reason": "See how independent period scales affect the small eigenvalues and their eigenspaces."
+    }
+  ],
+  "point-defects-hym-flow": [
+    {
+      "paper": "singular-hym-metric-growth",
+      "reason": "The rank-two obstruction explains why a defect at one point can affect growth away from it."
+    },
+    {
+      "paper": "l2-metric-uhlenbeck-boundary",
+      "reason": "What does curvature concentration do to distances on the moduli space?"
+    }
+  ],
+  "l2-metric-uhlenbeck-boundary": [
+    {
+      "paper": "point-defects-hym-flow",
+      "reason": "Follow the formation of a charge-one concentration profile along the metric flow."
+    },
+    {
+      "paper": "canonical-metrics-singular-k3-moduli",
+      "reason": "Compare the bubbling boundary with singularities caused by a bundle splitting into stable factors."
+    }
+  ],
+  "l2-hodge-llv": [
+    {
+      "paper": "canonical-metrics-singular-k3-moduli",
+      "reason": "The local approximation by hyperkähler cones supplies the metric setting for the harmonic forms."
+    }
+  ],
+  "phase-flow-convergence-kronecker": [
+    {
+      "paper": "phase-flow-acyclic-quivers",
+      "reason": "What does the flow recover on a single representation, before a differential enters the problem?"
+    },
+    {
+      "paper": "kempf-ness-function-quiver-complexes",
+      "reason": "When can the decrease of a potential be used to study a complex, and what fails in the three-term example?"
+    }
+  ],
+  "kempf-ness-function-quiver-complexes": [
+    {
+      "paper": "phase-flow-convergence-kronecker",
+      "reason": "Work through the cancellation estimate in a two-term complex with a surjective source differential."
+    },
+    {
+      "paper": "mass-increase-acyclic-cancellation",
+      "reason": "How can the acyclic part of a complex disappear even when the mass increases?"
+    }
+  ],
+  "phase-flow-acyclic-quivers": [
+    {
+      "paper": "phase-flow-convergence-kronecker",
+      "reason": "Pass from a representation to a complex and ask when the limit sees only the cohomology."
+    },
+    {
+      "paper": "harmonic-paths-and-honeycombs",
+      "reason": "Compare growth along a flow with the problem of prescribing three boundary norms on a plane."
+    }
+  ],
+  "fan-symmetries-exceptional-collections": [
+    {
+      "paper": "toric-tangent-stability",
+      "reason": "On the same class of toric Fano varieties, what can the fan tell us about the stability of the tangent bundle?"
+    }
+  ],
+  "integral-generators-threefold-curves": [
+    {
+      "paper": "geometric-universal-curve-product",
+      "reason": "On a projective Calabi–Yau threefold, the exponents acquire a geometric interpretation as signed cluster multiplicities."
+    },
+    {
+      "paper": "triple-curves-unbounded-denominators",
+      "reason": "Replace opposite weights by equal weights and see why denominators can grow even at divisibility three."
+    }
+  ],
+  "triple-curves-unbounded-denominators": [
+    {
+      "paper": "universal-integrality-counterexample",
+      "reason": "Start with a single compact calculation where the fractional part of the exponent is two thirds."
+    },
+    {
+      "paper": "integral-generators-threefold-curves",
+      "reason": "Which choice of local generators restores integrality in every covering multiplicity?"
+    }
+  ],
+  "unramified-local-gw-wall-crossing": [
+    {
+      "paper": "branched-triples-local-wall-crossing",
+      "reason": "A branched triple cover detects a change that the unramified determinant signs through degree seven miss."
+    },
+    {
+      "paper": "spin-local-gw-of-curves",
+      "reason": "Instead of comparing adjacent chambers, compute an absolute local count from spin data under a holonomy hypothesis."
+    }
+  ],
+  "branched-triples-local-wall-crossing": [
+    {
+      "paper": "unramified-local-gw-wall-crossing",
+      "reason": "Compare the branched crossing with the joint effect of two independent unramified double covers."
+    }
+  ],
+  "spin-local-gw-of-curves": [
+    {
+      "paper": "unramified-local-gw-wall-crossing",
+      "reason": "How do the local counts change when two double-cover walls meet?"
+    }
+  ],
+  "circle-exchange-local-curves": [
+    {
+      "paper": "all-orders-circle-exchange",
+      "reason": "Keep the volume character free and vary the splitting over the Picard variety. What information survives in the family?"
+    },
+    {
+      "paper": "refined-circle-exchange-local-curves",
+      "reason": "The first variation isolates the first-order dependence on the volume character."
+    }
+  ],
+  "refined-circle-exchange-local-curves": [
+    {
+      "paper": "quadratic-cubic-circle-exchange",
+      "reason": "Look at exchanged gradings two and three with the volume character left unrestricted."
+    },
+    {
+      "paper": "circle-exchange-local-curves",
+      "reason": "Start with the two circle actions on the fivefold to see why a rotation weight can record an Euler characteristic."
+    }
+  ],
+  "quadratic-cubic-circle-exchange": [
+    {
+      "paper": "all-orders-circle-exchange",
+      "reason": "Pass from the first few exchanged gradings to the identity in every positive curve degree."
+    }
+  ],
+  "all-orders-circle-exchange": [
+    {
+      "paper": "spectral-cover-poles",
+      "reason": "After taking the numerical index, which symmetries of a cover can still be detected at a pole?"
+    },
+    {
+      "paper": "geometric-universal-curve-product",
+      "reason": "The circle that records the shifted Euler characteristic also defines local factors in a compact curve count."
+    }
+  ],
+  "spectral-cover-poles": [
+    {
+      "paper": "spectral-cubic-crossing-formula",
+      "reason": "A half-turn fixes one sheet of the invariant cubic and exchanges the other two. What do the crossing points contribute?"
+    },
+    {
+      "paper": "all-orders-circle-exchange",
+      "reason": "Before taking numerical ranks, the family index can detect the theta divisor already in degree one."
+    }
+  ],
+  "spectral-cubic-crossing-formula": [
+    {
+      "paper": "spectral-cover-poles",
+      "reason": "Compare the reducible cubic with a smooth cover whose deck transformation permutes the sheets."
+    },
+    {
+      "paper": "all-orders-circle-exchange",
+      "reason": "Return to the family of balanced splittings to see where the two gradings of the index come from."
+    }
+  ]
+}

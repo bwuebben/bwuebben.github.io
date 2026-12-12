@@ -178,6 +178,18 @@ It reuses every existing
 catalogue entry, paper record, manuscript link, and paper anchor. Without
 JavaScript the full descriptions and subject anchors remain available.
 
+Search uses the short and full titles, subjects, series and summaries. It also
+accepts a DOI, a DOI link, an archive number or an arXiv, SSRN or Zenodo record
+URL. The build includes identifiers from `archive` and `archive_history`, so a
+reference to an earlier edition finds the same paper. The record's preferred
+citation still controls its BibTeX. The abbreviation list in
+`assets/catalogue-browser.js` applies to both queries and indexed text.
+
+With the preview server running, use `node tools/check-paper-navigation.cjs`
+with Playwright and Chromium to test search, titles, identifiers, reading
+suggestions and keyboard access to the additional links. Set
+`BROWSER_CHANNEL=chrome` for installed Chrome.
+
 The catalogue introduction links to [Selected papers in mathematics](papers/mathematics-ranking/).
 The selection, order and explanations live in
 `data/mathematics-ranking.json`. The editorial build takes the paper titles from the catalogue.
@@ -259,6 +271,12 @@ than generated page files. Each `record.json` is a generated copy of the paper's
 metadata, including its public source and PDF checksum. Manuscript dates,
 revision dates, and archive deposit dates are distinct. Stable slugs and existing
 catalogue anchors must survive title changes.
+
+For “Where to go next”, add one or two entries under the source paper's slug
+in `data/paper-reading.json`. Each entry gives a destination slug in `paper`
+and a short explanation of the connection in `reason`. The builder takes the
+destination title from the manifest. It keeps the remaining `related` links
+under “More related reading” and avoids repeating the main guide link.
 
 ```sh
 python3 tools/update-papers.py
@@ -561,7 +579,8 @@ curves, conifold specialization and local wall crossing. Its source is
 examples at `#universal-curve-counting`. The two-circle introduction belongs to
 Physics. The mathematical papers in `CIRCLE_MATH` in `tools/build-editorial.py`
 share the `#circle-exchange` reading route, the Physics companion list and a
-catalogue series with a direct link to the section.
+catalogue series with a direct link to the section. The two spectral papers
+link directly to `#spectral-covers` and `#spectral-cubics` in that section.
 
 ## Focused guides
 
@@ -571,6 +590,8 @@ nested below that guide, such as
 under Knots, four-manifolds & Floer theory. Its sections live in one fragment,
 `content/atiyah-floer-guide.html`; `SUBGUIDES` in `tools/build-editorial.py` names
 the fragment, the question and intro, and the manuscripts in reading order.
+Each group anchor is the default destination from its paper pages. Use
+`paper_anchors` for finer destinations within the focused guide.
 When adding a focused guide, add its short title and route to the Research Programs
 menu's Focused guides section in `site.json`, and run `python3 tools/update-site.py`.
 The manuscripts list may name a manuscript in preparation (`FORTHCOMING`), which is

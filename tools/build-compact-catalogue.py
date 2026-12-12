@@ -33,6 +33,14 @@ metadata = {'fields': [], 'papers': [], 'legacyFields': legacy_fields}
 nav = [f'<a href="#catalogue-results" data-field="all" aria-current="true"><span>All papers</span><span>{len(papers)}</span></a>']
 options = [f'<option value="all">All papers ({len(papers)})</option>']
 sections = []
+
+
+def search_dois(paper):
+    """Include historical editions for lookup without changing the preferred citation."""
+    archives = [paper.get('archive') or {}, *paper.get('archive_history', [])]
+    return sorted({a[k] for a in archives for k in ('doi', 'version_doi') if a.get(k)})
+
+
 for subject in subjects:
     key = subject.key
     label = E(subject.label)
@@ -61,6 +69,8 @@ for subject in subjects:
             metadata['papers'].append({
                 'anchor': p['catalogue_anchor'], 'slug': slug, 'field': key, 'program': home_program[slug],
                 'title': p['catalogue_title'], 'series': group_name or subject.label,
+                'dois': search_dois(p),
+                **({'full_title': p['title']} if p['title'] != p['catalogue_title'] else {}),
                 'archive': archive['name'] if archive else 'No archive listed',
                 'publication_date': p['publication_date'],
                 'date': p.get('revision_date') or p['publication_date'],
@@ -95,7 +105,7 @@ body = f'''<main id="main" class="wrap paper-browser" tabindex="-1">
 <p class="aside-detail">These are the papers I consider among my most significant, with a brief account of what each proves.</p></div></aside>
 <div class="catalogue-content"><div class="catalogue-tools" hidden>
 <div class="catalogue-search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
-<label class="visually-hidden" for="paper-search">Search papers</label><input id="paper-search" type="search" placeholder="Search titles, subjects or summaries" autocomplete="off"><button type="button" id="clear-search" hidden aria-label="Clear search">×</button></div>
+<label class="visually-hidden" for="paper-search">Search titles, subjects, summaries, DOIs or archive numbers</label><input id="paper-search" type="search" placeholder="Search titles, topics or DOIs" autocomplete="off"><button type="button" id="clear-search" hidden aria-label="Clear search">×</button></div>
 <div class="catalogue-toolbar"><p id="catalogue-count" role="status" aria-live="polite">All subjects · {len(papers)} papers</p>
 <div class="catalogue-options"><label class="catalogue-summary-toggle"><input type="checkbox" id="show-summaries"> Show summaries</label>
 <label class="visually-hidden" for="catalogue-sort">Sort papers</label><select id="catalogue-sort"><option value="programme">By subject</option><option value="original">Original publication date</option><option value="archive">By archive</option><option value="newest">Newest version</option><option value="title">Title A–Z</option></select></div></div></div>
