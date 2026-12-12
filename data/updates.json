@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-11",
+    "title": "Spectral covers and poles of the stable-pair index on balanced local curves",
+    "url": "/papers/spectral-cover-poles/",
+    "description": "Deck transformations on smooth spectral covers determine the highest possible polar coefficients of the stable-pair index on a balanced local curve. In degree two the four possible poles and Monavari’s refined limit recover the genus-two index. Two integrals over spectral families describe how the cohomological count changes with the fiber weights."
+  },
+  {
+    "date": "2026-12-11",
     "title": "The optimal trace bound for the minimizing flow on Kronecker complexes",
     "url": "/papers/phase-flow-convergence-kronecker/",
     "description": "For the Schur product that controls arrow energy in a two-term Kronecker complex, the trace of the negative part is at most (√2 − 1)/2 times the trace of the product. A rank-two example approaches equality. For ordered vertex charges, this bound gives strict decrease of the phase potential whenever the total phase is at least π(√2 − 1)/2. The exact threshold for total dissipation remains open."

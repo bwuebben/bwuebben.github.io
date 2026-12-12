@@ -1,0 +1,57 @@
+{
+  "slug": "spectral-cover-poles",
+  "catalogue_title": "Spectral covers and poles of the stable-pair index on balanced local curves",
+  "catalogue_anchor": "spectral-cover-poles",
+  "title": "Spectral covers and poles of the stable-pair index on balanced local curves",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-11",
+  "revision_date": null,
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25108832",
+    "url": "https://doi.org/10.5281/zenodo.25108832",
+    "deposited_at": "2026-12-12T00:13:55.828097+00:00",
+    "version_doi": "10.5281/zenodo.25108833"
+  },
+  "citation_doi": "10.5281/zenodo.25108832",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/spectral_cover_poles/main.pdf"
+    },
+    {
+      "label": "LaTeX source and quartic calculation",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/spectral_cover_poles"
+    }
+  ],
+  "related": [
+    {
+      "label": "Circle exchange for stable pairs on balanced local curves",
+      "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+    },
+    {
+      "label": "Universal curve counting programme",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+    }
+  ],
+  "verified_on": "2026-12-11",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/03a09e344637b343fe1d5b8f56a07e81b77f4c4e/spectral_cover_poles/main.tex",
+  "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>C</mi></mrow></math> be a smooth projective complex curve of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>g</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math> and <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>L</mi></mrow></math> a general line bundle of degree <math aria-label=\"g − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math>. For stable pairs on the total space of <math aria-label=\"L ⊕ K_C L⁻¹\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>L</mi><mo>&#x02295;</mo><msub><mi>K</mi><mi>C</mi></msub><msup><mi>L</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math>, we compute the coefficient of the highest possible pole order in one fiber character, with the product of the two characters fixed. At each root of unity whose order divides the curve degree, this coefficient in each Euler grading is an explicit weight factor times a deck-transformation trace on a symmetric product of a smooth spectral cover. In degree two the pole order is at most <math aria-label=\"g − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math>, and in genus two Monavari’s refined limit and the four principal parts determine the index. For the cohomological invariant, the change from opposite fiber weights is the sum of two integrals of Chern–Schwartz–MacPherson classes associated to the Euler characteristics of point Hilbert schemes on spectral curves. This formula holds in degree two in every genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mi>g</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math>, and in degree three in genus two and for a general line bundle on a general plane quartic.</p>",
+  "pdf": {
+    "sha256": "0b9f1e8f70d388ef063879c024313c038d42020a9deb5cdaf9e78d819ed5d27b",
+    "size_bytes": 362197,
+    "pages": 12,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/03a09e344637b343fe1d5b8f56a07e81b77f4c4e/spectral_cover_poles/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/spectral_cover_poles/main.pdf",
+    "source_commit": "03a09e344637b343fe1d5b8f56a07e81b77f4c4e",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "spectral_cover_poles/main.pdf"
+  }
+}

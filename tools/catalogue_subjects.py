@@ -16,7 +16,7 @@ def catalogue_subjects(programs, guide_groups):
     series = {anchor: slugs for groups in guide_groups.values() for _, anchor, slugs in groups}
     circle_math = [
         'refined-circle-exchange-local-curves', 'quadratic-cubic-circle-exchange',
-        'all-orders-circle-exchange',
+        'all-orders-circle-exchange', 'spectral-cover-poles',
     ]
     curve_counts = [s for s in series['universal-curve-counting'] if s not in circle_math]
     return [
