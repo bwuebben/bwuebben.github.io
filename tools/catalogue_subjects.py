@@ -11,13 +11,16 @@ class Subject(NamedTuple):
     aliases: tuple = ()
 
 
-def catalogue_subjects(programs, guide_groups):
+# Reading destinations for series that need a more specific route than their subject.
+SERIES_GUIDES = {
+    'equivariant-quantum-geometry': 'geometry/#equivariant-quantum-geometry',
+    'topological-strings': 'calabi-yau/universal-curve-counting/#circle-exchange',
+}
+
+
+def catalogue_subjects(programs, guide_groups, circle_math):
     program = {p['slug']: p['slugs'] for p in programs}
     series = {anchor: slugs for groups in guide_groups.values() for _, anchor, slugs in groups}
-    circle_math = [
-        'refined-circle-exchange-local-curves', 'quadratic-cubic-circle-exchange',
-        'all-orders-circle-exchange', 'spectral-cover-poles', 'spectral-cubic-crossing-formula',
-    ]
     curve_counts = [s for s in series['universal-curve-counting'] if s not in circle_math]
     return [
         Subject('markets', 'Markets & inference',
@@ -34,7 +37,7 @@ def catalogue_subjects(programs, guide_groups):
                 'calabi-yau/smoothability/', [(None, None, series['six-paper-guide'])],
                 ('field-calabi-yau', 'calabi-yau-smoothability')),
         Subject('curve-counting', 'Universal curve counting & topological strings',
-                'Integral curve counts, specialization under conifold transitions and circle exchange on local curves.',
+                'Integral curve counts, conifold transitions, circle exchange and spectral curves.',
                 'calabi-yau/universal-curve-counting/', [
                     ('Universal curve counting', 'universal-curve-counting', curve_counts),
                     ('Circle exchange & topological strings', 'topological-strings',

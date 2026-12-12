@@ -547,17 +547,21 @@ repository's Pages settings.
 ## Calabi–Yau reading guide
 
 The [Calabi–Yau guide](https://bwuebben.github.io/research/calabi-yau/) gives
-separate routes through the six mathematical papers, with the four compact-Higgs
-papers as optional physics companions. The main physics sequence is 1 → 2 → 4;
+routes through smoothability, deformation spaces, mirror relations and universal
+curve counting. The compact-Higgs papers are optional physics companions. The main physics sequence is 1 → 2 → 4;
 Paper 3 is a specialist branch after 2. Its source fragments are
 `content/calabi-yau-reading-guide.html` and
 `content/calabi-yau-physics-companions.html`, rendered by `tools/build-editorial.py`.
 Maintain the reached-component and physical-model qualifications.
 
 The [Universal curve counting guide](research/calabi-yau/universal-curve-counting/)
-gives reading paths through integral generators, conifold specialization and local
-wall crossing. Its source is `content/universal-curve-counting-guide.html`. The
-parent guide keeps the transition examples at `#universal-curve-counting`.
+gives reading paths through integral generators, circle exchange and spectral
+curves, conifold specialization and local wall crossing. Its source is
+`content/universal-curve-counting-guide.html`. The parent guide keeps the transition
+examples at `#universal-curve-counting`. The two-circle introduction belongs to
+Physics. The mathematical papers in `CIRCLE_MATH` in `tools/build-editorial.py`
+share the `#circle-exchange` reading route, the Physics companion list and a
+catalogue series with a direct link to the section.
 
 ## Focused guides
 
@@ -714,6 +718,8 @@ The compact-curve gluing, type-K threefold and all-time curve results extend the
 The [paper atlas](https://bwuebben.github.io/research/geometry/quantitative-moduli/atlas/) combines a documented dependency graph, an editorial importance ranking, a rank-versus-follow-on plot, a paper-by-paper explanatory guide and suggested reading paths. The shared site theme supplies typography and light/dark colours; the graph uses supplementary strand colours with labels.
 
 Edit `data/stability-degeneration-atlas.json` for ranking rationales, explanations and source evidence, and `content/stability-degeneration-atlas.html` for the page structure. `tools/stability_atlas.py`, called by the editorial builder, refreshes publication metadata from `data/papers.json`, generates the browser data and renders a complete paper guide that remains readable without JavaScript. The page links to existing paper pages and verified PDF mirrors; it keeps no duplicate manuscripts.
+
+The paper generator uses the series IDs in the atlas data to link each paper directly to its own reading card, independently of rank.
 
 The 34-paper ranking is editorial. Its 56 selected theorem/method arrows and eight optional thematic links retain separate meanings; direct follow-on counts exclude thematic links. Evidence links point to the exact public source commit. A change of ranking date or dependency evidence needs an explicit content review. No framework or npm installation is required to build or serve the atlas. Run `node tools/check-stability-atlas.cjs` after atlas changes; optional DOM interaction checks use an externally installed `jsdom` via `NODE_PATH`.
 

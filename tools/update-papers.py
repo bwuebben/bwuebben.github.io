@@ -125,7 +125,12 @@ def research_contexts():
     spec = importlib.util.spec_from_file_location('build_editorial', ROOT / 'tools/build-editorial.py')
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
-    return module.paper_contexts()
+    contexts = module.paper_contexts()
+    # Use the series number, independent of reading order or editorial rank.
+    atlas = json.loads((ROOT / 'data/stability-degeneration-atlas.json').read_text())
+    for item in atlas['papers']:
+        contexts[item['slug']]['atlas_id'] = item['id']
+    return contexts
 
 
 def context_line(c):
@@ -133,6 +138,10 @@ def context_line(c):
     detail = esc(c['guide']) if c['section'] else ''
     if c['status']:
         detail += f' · <span class="paper-context-status">{esc(c["status"])}</span>'
+    if 'atlas_id' in c:
+        number = c['atlas_id']
+        link += (f' · <a href="../../research/geometry/quantitative-moduli/atlas/#paper-guide-{number:02}">'
+                 f'Paper {number} in the Stability &amp; Degeneration atlas</a>')
     return f'    <p class="paper-context">In the research guides: {link}' + (f'<span class="paper-context-detail">{detail}</span>' if detail else '') + '</p>'
 
 

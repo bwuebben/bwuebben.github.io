@@ -1,4 +1,6 @@
-.edition .focus > p {
+.edition .focus > p,
+#circle-exchange > details,
+#circle-exchange > .guide-aside {
   max-width: 74ch;
 }
 .curve-weights {
@@ -24,4 +26,41 @@
   max-width: 61ch;
   margin: 1.4rem 0;
   font-size: 1.3rem;
+}
+
+.spectral-crossing {
+  margin: 1.75rem 0;
+  max-width: 74ch;
+  border-block: 1px solid var(--rule);
+  background: var(--bg-panel);
+}
+.spectral-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 1rem 0 .5rem;
+}
+.spectral-panels svg {
+  display: block;
+  width: 100%;
+  fill: var(--ink);
+  font: 17px var(--serif);
+  text-anchor: middle;
+}
+.spectral-panels svg + svg { border-left: 1px solid var(--rule); }
+.spectral-panels .sheet-label { font-style: italic; }
+.spectral-fibre { stroke: var(--ink-soft); stroke-dasharray: 2 4; }
+.spectral-cover, .spectral-zero { stroke-width: 2.25; fill: none; }
+.spectral-cover { stroke: var(--green); }
+.spectral-points { fill: var(--green); }
+.spectral-zero { stroke: var(--accent); }
+.spectral-crossing figcaption {
+  border-top: 1px solid var(--rule);
+  padding: .9rem 1.25rem;
+  color: var(--ink-soft);
+  font: .87rem/1.6 var(--serif);
+}
+@media (max-width: 540px) {
+  .spectral-panels { grid-template-columns: 1fr; gap: 1rem; }
+  .spectral-panels svg { max-width: 19rem; margin: auto; }
+  .spectral-panels svg + svg { border: 0; border-top: 1px solid var(--rule); padding-top: 1rem; }
 }

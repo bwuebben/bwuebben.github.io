@@ -2,7 +2,7 @@
 """Check local links, metadata, preservation, and research coverage."""
 from pathlib import Path
 from html.parser import HTMLParser
-from urllib.parse import urlsplit, unquote
+from urllib.parse import urljoin, urlsplit, unquote
 import json,re,subprocess,xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 BASE="d3e1bf2"  # Published baseline before the authorized trilogy release.
@@ -129,12 +129,26 @@ for p in old_papers:
  assert {k:v for k,v in p.items() if k not in allowed}=={k:v for k,v in current.items() if k not in allowed},"Existing manuscript metadata changed: "+p["slug"]
  assert all(r in current["related"] for r in p["related"]),"Existing related links removed: "+p["slug"]
 assert set(new_entries)=={p["catalogue_anchor"] for p in papers},"Catalogue and manifest differ"
-# The six subject guides at research/<guide>/ cover the catalogue exactly once. Focused guides nested
-# below them (research/<guide>/<slug>/) repeat the papers they treat and are checked for links only.
+# The six subject guides at research/<guide>/ cover the catalogue exactly once.
 guide_links=[]
 for guide in (ROOT/"research").glob("*/index.html"):
  guide_links+=re.findall(r'<h3><a href="/papers/([^/]+)/">',guide.read_text())
 assert len(guide_links)==len(papers) and set(guide_links)=={p["slug"] for p in papers},"Research guides must cover every paper exactly once"
+# Check return routes in the article itself, excluding the shared navigation menu.
+article_links={}
+for slug in by_slug:
+ article=(ROOT/"papers"/slug/"index.html").read_text().split("<article>",1)[1].split("</article>",1)[0]
+ base=f"https://bwuebben.github.io/papers/{slug}/"
+ article_links[slug]=[urlsplit(urljoin(base,href)) for href in Page(article).links]
+for guide in (ROOT/"research").glob("*/*/index.html"):
+ route="/"+guide.parent.relative_to(ROOT).as_posix()+"/"
+ for slug in re.findall(r'<h3><a href="/papers/([^/]+)/">',guide.read_text()):
+  assert any(u.netloc=="bwuebben.github.io" and u.path==route for u in article_links[slug]),f"{slug}: no return link to {route}"
+atlas_path="/research/geometry/quantitative-moduli/atlas/"
+for item in json.loads((ROOT/"data/stability-degeneration-atlas.json").read_text())["papers"]:
+ links=article_links[item["slug"]]
+ cards=[u.fragment for u in links if u.netloc=="bwuebben.github.io" and u.path==atlas_path]
+ assert cards==[f'paper-guide-{item["id"]:02}'],f'{item["slug"]}: expected one link to its atlas entry'
 # Outside the catalogue and the paper pages, a manuscript link leads to arXiv or SSRN when the paper is
 # archived there and otherwise to its paper page; a "Read the paper" button follows the same rule and never
 # points at a repository PDF. The paper pages and the catalogue keep "current version (PDF)" links.

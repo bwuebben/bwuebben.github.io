@@ -7,13 +7,62 @@
   <h3>Where a fraction first appears</h3>
   <p>In a compact example, a primitive class α has genus-three cluster multiplicity −14. At three times that class, the genus-ten exponent in scalar factors has fractional part 2/3. The two products encode the same curve spaces. It is the change of local factors that introduces the denominator. For projective Calabi–Yau threefolds with torsion-free second homology, scalar integrality holds in classes of divisibility one and two. <a href="/papers/universal-integrality-counterexample/">A counterexample to integral product exponents</a></p>
   <p>The size of the discrepancy is already visible in a local calculation. In odd genus <i>g</i> = 2<i>k</i> + 1, the scalar class of the tripled zero section has exact denominator 3<sup><i>k</i></sup> in the integral algebra. Globally, a single smooth projective Calabi–Yau threefold has scalar exponents of unbounded denominator even among classes of divisibility three. The scalar-to-antidiagonal comparison is known in prime degree, with explicit results in degrees four and six. Determining the denominators in arbitrary composite degree remains open. <a href="/papers/triple-curves-unbounded-denominators/">Triple curves and unbounded denominators</a></p>
-  <h3>How rotation detects a family of curves</h3>
-  <p>On a balanced local curve, exchanging two circle actions turns the Euler-characteristic grading into the rotation weight of a plane. For a doubled genus-two curve the two descriptions give the same first variation at the lowest Euler characteristic. At exchanged grading two, the Chern character is twelve times the principal polarization of the Picard variety, a family class that vanishes on any single target. <a href="/papers/circle-exchange-local-curves/">The topological string from two circle actions</a></p>
-  <p>For curves of any positive genus, the determinant-normalized indices agree to first order in the volume character, in every curve degree and both counting gradings. Keeping that character free, the coefficient at exchanged grading one agrees for each Young diagram separately. <a href="/papers/refined-circle-exchange-local-curves/">The first variation and the one-mark coefficient</a> · <a href="/research/physics/#topological-strings">Topological strings programme</a></p>
-  <p>The <a href="/papers/quadratic-cubic-circle-exchange/">quadratic and cubic coefficients</a> count two or three modifications of the plane quotient. For each Young diagram the two disk calculations agree at every Euler characteristic with the volume character free. The <a href="/papers/all-orders-circle-exchange/">all-orders theorem</a> gives the disk identity in every grading and, after summing diagrams, an equality in integral <i>K</i>-theory over the Picard variety for every positive genus and curve degree.</p>
-  <p>The circle that acts with opposite weights on the two normal lines defines the positive-genus factors in the <a href="/papers/geometric-universal-curve-product/">compact product formula</a>. In the second description its character records the shifted Euler characteristic of a stable pair on the product of the curve with a plane. Whether this symmetry extends to a refinement of the compact product remains open.</p>
-  <p>The <a href="/papers/spectral-cover-poles/">spectral-cover formula</a> computes polar terms of the common numerical index from the action of a deck transformation on a smooth cover. In degree two, the two spectral families also give separate contributions when the fiber weights vary.</p>
-  <p>The <a href="/papers/spectral-cubic-crossing-formula/">crossing formula for spectral cubics</a> places the first three logarithmic coefficients on the divisor where the zero section meets the double cover. In genus four the length-three term detects a vertical double meeting a third point.</p>
+</section>
+
+<section class="section-block focus" id="circle-exchange">
+  <p class="kicker">Circle exchange and spectral curves</p>
+  <h2>What does the stable-pair index remember?</h2>
+  <p class="focus-lede">A count can vanish on every member of a family and still tell us where a line bundle acquires a section. To see this, keep the curve fixed and vary its two normal lines.</p>
+  <h3>Why does counting become rotation?</h3>
+  <p>Let <i>C</i> be a smooth projective complex curve of genus <i>g</i> ≥ 1. Choose a line bundle <i>L</i> of degree <i>g</i> − 1. The total space of the direct sum <i>L</i> ⊕ (<i>K</i><sub><i>C</i></sub> ⊗ <i>L</i><sup>−1</sup>) is the balanced local curve. Add two trivial lines to obtain a Calabi–Yau fivefold. Rotating the trivial lines with opposite weights fixes the local curve. Rotating the original pair with opposite weights fixes <i>C</i> × ℂ².</p>
+  <p>A stable pair consists of a pure one-dimensional sheaf of proper support and a section with zero-dimensional cokernel. The index counts such pairs with weights, grouping them by the Euler characteristic of the sheaf. In the <a href="/papers/circle-exchange-local-curves/">two-circle calculation</a>, the variable that records this integer on the local curve measures a rotation of the plane on the other threefold. In the reverse direction, the rotation character records the Euler characteristic on <i>C</i> × ℂ² shifted by <i>m</i>(<i>g</i> − 1), where <i>m</i> is the curve degree.</p>
+  <p>As <i>L</i> varies over the Picard variety, the <a href="/papers/all-orders-circle-exchange/">all-orders theorem</a> identifies the normalized indices coefficient by coefficient in integral K-theory, for every positive curve degree. The product κ of the two fibre weights remains free. On a formal disk the identity holds separately for every Young diagram.</p>
+  <details><summary>How the first coefficients work</summary>
+    <p>The <a href="/papers/refined-circle-exchange-local-curves/">first variation</a> compares every pair of gradings to first order at κ = 1. With κ unrestricted, the first exchanged coefficient is a sum over removable boxes of a Young diagram. For the <a href="/papers/quadratic-cubic-circle-exchange/">quadratic and cubic coefficients</a>, two or three modifications of the plane quotient give an identity between a Macdonald expectation and a sum over reverse plane partitions.</p>
+  </details>
+  <h3 id="theta-divisor">What disappears on a single fibre?</h3>
+  <p>Already in curve degree one, the difference between the dimensions of the spaces of sections of <i>L</i> and <i>K</i><sub><i>C</i></sub> ⊗ <i>L</i><sup>−1</sup> is zero by Riemann–Roch. Both dimensions can jump. The line bundles with a nonzero section form the theta divisor Θ on the Picard variety.</p>
+  <p>Across the family the cohomology of <i>L</i> gives a virtual bundle of rank zero whose determinant is 𝒪(−Θ). In the degree-one formula the linear term of the exterior-power quotient is this virtual bundle multiplied by 1 − κ<sup>−1</sup>. Taking ranks on individual fibres loses the divisor. <a href="/papers/all-orders-circle-exchange/paper.pdf#page=3">See the degree-one calculation.</a></p>
+  <h3 id="spectral-covers">What can the poles still detect?</h3>
+  <p>Take the numerical index for a general <i>L</i> in genus at least two. Hold κ fixed and vary one fibre weight <i>t</i>. The support of a stable pair can move away from the zero section as a cover of <i>C</i>. A rotation can preserve that cover while permuting its sheets.</p>
+  <p>For <i>m</i> ≥ 2 and a root of unity whose order divides <i>m</i>, the <a href="/papers/spectral-cover-poles/">spectral-cover formula</a> gives the coefficient of the highest possible pole at that root in each Euler grading. It uses the trace of a deck transformation on a symmetric product of a smooth cover. The coefficient can vanish. In degree two and genus two the four principal parts, together with Monavari’s refined limit, recover the numerical index. In the cohomological count in degree two, varying the fibre weights separates the contributions of the two spectral families, one for each normal line.</p>
+  <h3 id="spectral-cubics">What changes in degree three?</h3>
+  <p>The involution <i>y</i> ↦ −<i>y</i> exchanges the two sheets of a double cover. Its order, two, does not divide three. On a fibre with three distinct points it must fix one. The invariant spectral cubic has equation <i>y</i>(<i>y</i>² + <i>a</i>) = 0, where <i>a</i> is a section of <i>L</i>². The fixed sheet is the zero section. It meets the double cover at the zeros of <i>a</i>.</p>
+  <figure class="spectral-crossing">
+    <div class="spectral-panels">
+      <svg viewBox="0 0 300 178" role="img" aria-labelledby="double-cover-title">
+        <title id="double-cover-title">The smooth double cover y squared equals x. Reflection exchanges the two points over a positive real x.</title>
+        <text x="150" y="21">Degree two</text>
+        <path class="spectral-fibre" d="M207 34V160"/>
+        <path class="spectral-cover" d="M268 34Q-156 97 268 160"/>
+        <g class="spectral-points"><circle cx="207" cy="43.83" r="4"/><circle cx="207" cy="150.17" r="4"/></g>
+        <text x="231" y="63" class="sheet-label">y</text><text x="231" y="138" class="sheet-label">−y</text>
+        <text x="114" y="102" class="sheet-label">y² = x</text>
+      </svg>
+      <svg viewBox="0 0 300 178" role="img" aria-labelledby="spectral-cubic-title">
+        <title id="spectral-cubic-title">In degree three the zero section crosses the double cover at the origin. Reflection fixes the third point of a general fibre.</title>
+        <text x="150" y="21">Degree three</text>
+        <path class="spectral-fibre" d="M207 34V160"/>
+        <path class="spectral-cover" d="M268 34Q-156 97 268 160"/>
+        <g class="spectral-points"><circle cx="207" cy="43.83" r="4"/><circle cx="207" cy="150.17" r="4"/></g>
+        <path class="spectral-zero" d="M22 97H276"/>
+        <circle cx="207" cy="97" r="4" fill="var(--accent)"/>
+        <circle cx="56" cy="97" r="10" fill="none" stroke="var(--ink)"/>
+        <text x="134" y="87" class="sheet-label">y = 0</text>
+        <text x="231" y="63" class="sheet-label">y</text><text x="231" y="138" class="sheet-label">−y</text>
+      </svg>
+    </div>
+    <figcaption>Real slices near a simple zero, with local coordinate <i>x</i> = −<i>a</i>. The dotted line marks one fibre. The circle marks the crossing of the zero section and the double cover in degree three.</figcaption>
+  </figure>
+  <p>The <a href="/papers/spectral-cubic-crossing-formula/">crossing formula</a> separates the contribution of these intersections. Divide the virtual Hilbert-scheme series by the smooth symmetric-product Hodge series and take the logarithm. Its first three coefficients are pushforwards from the universal zero divisor of <i>a</i>. For a general line bundle of degree three in genus four, this determines the principal parts of the numerical stable-pair index at <i>t</i> = −1 in Euler characteristics −18 through −15.</p>
+  <details><summary>Where the double pole occurs</summary>
+    <p>Expand at the involution in powers of 1 − <i>t</i><sup>−2</sup>, and write <i>q</i> for the length variable. In the Hilbert-scheme quotient, the coefficient of (1 − <i>t</i><sup>−2</sup>)²<i>q</i>³ has leading term 24/(κ − 1)² at κ = 1. This pole in κ comes from the component where a vertical double meets a third point on the zero section.</p>
+  </details>
+  <aside class="guide-aside">
+    <h3>Does the symmetry extend to compact threefolds?</h3>
+    <p>The same circle that records the shifted Euler characteristic defines the positive-genus factors of the <a href="/papers/geometric-universal-curve-product/">compact product formula</a>. Does circle exchange characterize these balanced factors? Can one refine the compact formula so that it retains the symmetry? Both questions remain open.</p>
+    <p class="small">The <a href="/research/physics/#topological-strings">physics guide</a> asks when a connected index describes a normalizable particle.</p>
+  </aside>
 </section>
 
 <section class="section-block focus" id="conifold-specialization">

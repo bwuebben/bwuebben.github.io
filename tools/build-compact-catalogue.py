@@ -11,7 +11,7 @@ import runpy
 import subprocess
 import sys
 
-from catalogue_subjects import catalogue_subjects
+from catalogue_subjects import SERIES_GUIDES, catalogue_subjects
 
 ROOT = Path(__file__).resolve().parents[1]
 E = html.escape
@@ -26,7 +26,7 @@ programs = editorial['programs']
 entries = {m[1]: m[0] for m in re.finditer(r'<li id="([^"]+)">\s*<span class="entry-title">.*?</li>', source, re.S)}
 assert set(entries) == {p['catalogue_anchor'] for p in papers.values()}
 
-subjects = catalogue_subjects(programs, editorial['GROUPS'])
+subjects = catalogue_subjects(programs, editorial['GROUPS'], editorial['CIRCLE_MATH'])
 home_program = {slug: p['slug'] for p in programs for slug in p['slugs']}
 legacy_fields = {'calabi-yau': 'Calabi–Yau geometry', 'geometry': 'Geometry & moduli', 'physics': 'Theoretical physics'}
 metadata = {'fields': [], 'papers': [], 'legacyFields': legacy_fields}
@@ -44,7 +44,10 @@ for subject in subjects:
     for group_name, anchor, group_slugs in subject.groups:
         if group_name:
             anchor_attr = f' id="{anchor}"' if anchor else ''
-            parts.append(f'<h3 class="series-heading"{anchor_attr}>{E(group_name)}</h3>')
+            heading = E(group_name)
+            if anchor in SERIES_GUIDES:
+                heading = f'<a href="../research/{E(SERIES_GUIDES[anchor])}">{heading} <span aria-hidden="true">↗</span></a>'
+            parts.append(f'<h3 class="series-heading"{anchor_attr}>{heading}</h3>')
         parts.append('<ul class="entries">')
         for slug in group_slugs:
             p = papers[slug]
