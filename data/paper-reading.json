@@ -870,5 +870,45 @@
       "paper": "derived-indecomposables-planar-curves",
       "reason": "What replaces the integral sheaf decomposition when the curve is reduced and the coefficients are derived forms?"
     }
+  ],
+  "length-exterior-degree-plane-curves": [
+    {
+      "paper": "derived-indecomposables-planar-curves",
+      "reason": "How does multiplication extend over a collision of points?"
+    },
+    {
+      "paper": "proper-subcurves-plane-curve",
+      "reason": "How much of a curve can be recovered from the complexes on its subcurves?"
+    }
+  ],
+  "circle-exchange-before-index": [
+    {
+      "paper": "all-orders-circle-exchange",
+      "reason": "What survives in every curve degree after passing to the index?"
+    },
+    {
+      "paper": "length-exterior-degree-plane-curves",
+      "reason": "How can two projections of a single complex exchange other gradings?"
+    }
+  ],
+  "one-mark-specialization": [
+    {
+      "paper": "antidiagonal-universal-curve-counting",
+      "reason": "Which local factors give integral exponents in the universal product?"
+    },
+    {
+      "paper": "integral-hilbert-chow-multiple-curves",
+      "reason": "Where do the partitions of a multiple curve enter the geometry?"
+    }
+  ],
+  "integral-relations-nodal-curves": [
+    {
+      "paper": "proper-subcurves-plane-curve",
+      "reason": "What can be lost by restricting to every proper union of components?"
+    },
+    {
+      "paper": "geometric-universal-curve-product",
+      "reason": "How does a compact curve count separate into elementary contributions?"
+    }
   ]
 }

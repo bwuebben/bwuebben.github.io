@@ -1,6 +1,30 @@
 [
   {
     "date": "2026-12-13",
+    "title": "Interchanging length and exterior degree on Hilbert schemes of plane curves",
+    "url": "/papers/length-exterior-degree-plane-curves/",
+    "description": "A single incidence complex interchanges the length of a subscheme of a plane curve and the exterior degree of a derived differential form. For curves of degree D the two projections respect multiplication through degree D + 1 in each variable."
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Circle exchange before taking the stable-pair index",
+    "url": "/papers/circle-exchange-before-index/",
+    "description": "In curve degree one, the two stable-pair complexes for circle exchange arise by projection from one complex. The cohomological shift depends on the volume weight. In genus and curve degree two, a marked example shows that forgetting a determinant erases two nonzero extension classes."
+  },
+  {
+    "date": "2026-12-13",
+    "title": "A one-mark criterion for specialization in local curve counting",
+    "url": "/papers/one-mark-specialization/",
+    "description": "A rational pairing on the cohomology of one moving point detects whether specialization kills all contributions supported on the nodal boundary. For the specified smooth configurations with integral unipotent monodromy, the criterion recovers the balanced local curve series."
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces",
+    "url": "/papers/integral-relations-nodal-curves/",
+    "description": "An integral splitting on a transverse slice can fail when monodromy permutes the components of a nodal curve. In a compact stable-pair example the obstruction at the node count is measured by a squared factorial. Counting identical factors without order changes which relations survive."
+  },
+  {
+    "date": "2026-12-13",
     "title": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
     "url": "/papers/derived-indecomposables-planar-curves/",
     "description": "For a reduced locally planar curve, the product of derived forms extends across collisions. In exterior degree one the resulting singularity complex splits in all sufficiently large lengths precisely at quasihomogeneous singularities."

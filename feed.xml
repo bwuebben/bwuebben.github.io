@@ -6,6 +6,34 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Interchanging length and exterior degree on Hilbert schemes of plane curves</title>
+      <link>https://bwuebben.github.io/papers/length-exterior-degree-plane-curves/</link>
+      <guid>https://bwuebben.github.io/papers/length-exterior-degree-plane-curves/#update-2026-12-13</guid>
+      <description>A single incidence complex interchanges the length of a subscheme of a plane curve and the exterior degree of a derived differential form. For curves of degree D the two projections respect multiplication through degree D + 1 in each variable.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Circle exchange before taking the stable-pair index</title>
+      <link>https://bwuebben.github.io/papers/circle-exchange-before-index/</link>
+      <guid>https://bwuebben.github.io/papers/circle-exchange-before-index/#update-2026-12-13</guid>
+      <description>In curve degree one, the two stable-pair complexes for circle exchange arise by projection from one complex. The cohomological shift depends on the volume weight. In genus and curve degree two, a marked example shows that forgetting a determinant erases two nonzero extension classes.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A one-mark criterion for specialization in local curve counting</title>
+      <link>https://bwuebben.github.io/papers/one-mark-specialization/</link>
+      <guid>https://bwuebben.github.io/papers/one-mark-specialization/#update-2026-12-13</guid>
+      <description>A rational pairing on the cohomology of one moving point detects whether specialization kills all contributions supported on the nodal boundary. For the specified smooth configurations with integral unipotent monodromy, the criterion recovers the balanced local curve series.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces</title>
+      <link>https://bwuebben.github.io/papers/integral-relations-nodal-curves/</link>
+      <guid>https://bwuebben.github.io/papers/integral-relations-nodal-curves/#update-2026-12-13</guid>
+      <description>An integral splitting on a transverse slice can fail when monodromy permutes the components of a nodal curve. In a compact stable-pair example the obstruction at the node count is measured by a squared factorial. Counting identical factors without order changes which relations survive.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Derived indecomposables for Hilbert schemes of points on locally planar curves</title>
       <link>https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/</link>
       <guid>https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/#update-2026-12-13</guid>

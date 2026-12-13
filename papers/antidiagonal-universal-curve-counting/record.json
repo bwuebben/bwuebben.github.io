@@ -32,6 +32,10 @@
   ],
   "related": [
     {
+      "label": "A one-mark criterion for specialization in local curve counting",
+      "url": "https://bwuebben.github.io/papers/one-mark-specialization/"
+    },
+    {
       "label": "Circle exchange for stable pairs on balanced local curves",
       "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
     },

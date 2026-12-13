@@ -33,6 +33,10 @@
   ],
   "related": [
     {
+      "label": "A one-mark criterion for specialization in local curve counting",
+      "url": "https://bwuebben.github.io/papers/one-mark-specialization/"
+    },
+    {
       "label": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
       "url": "https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/"
     },

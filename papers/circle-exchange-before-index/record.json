@@ -1,0 +1,61 @@
+{
+  "slug": "circle-exchange-before-index",
+  "catalogue_title": "Circle exchange before taking the stable-pair index",
+  "catalogue_anchor": "circle-exchange-before-index",
+  "title": "Circle exchange before taking the stable-pair index",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-13",
+  "revision_date": null,
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25159313",
+    "url": "https://doi.org/10.5281/zenodo.25159313",
+    "deposited_at": "2026-12-13T16:44:15.617038+00:00",
+    "version_doi": "10.5281/zenodo.25159314"
+  },
+  "citation_doi": "10.5281/zenodo.25159313",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_vii/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact calculations",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_vii"
+    }
+  ],
+  "related": [
+    {
+      "label": "Circle exchange for stable pairs on balanced local curves",
+      "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+    },
+    {
+      "label": "Interchanging length and exterior degree on Hilbert schemes of plane curves",
+      "url": "https://bwuebben.github.io/papers/length-exterior-degree-plane-curves/"
+    },
+    {
+      "label": "Universal curve counting programme",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+    }
+  ],
+  "verified_on": "2026-12-13",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7/paper_vii/main.tex",
+  "abstract_html": "<p>We realize refined circle exchange in curve degree one by two projections of a common complex on a product of symmetric powers. Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth projective complex curve of genus <math aria-label=\"g &gt; 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x0003E;</mo><mn>0</mn></mrow></math> and vary <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi></mrow></math> in <math aria-label=\"Pic to the power g−1 C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">c</mi></mrow><mrow><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mi>C</mi></mrow></math>. In curve degree <math aria-label=\"d\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>d</mi></mrow></math> we compare stable pairs on <math aria-label=\"L ⊕ K subscript C L to the power −1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi><mo>&#x02295;</mo><msub><mi>K</mi><mi>C</mi></msub><msup><mi>L</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math> of Euler characteristic <math aria-label=\"j\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>j</mi></mrow></math> at circle weight <math aria-label=\"k\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>k</mi></mrow></math> with pairs on <math aria-label=\"C × 𝔸²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi><mo>&#x000D7;</mo><msup><mi>&#x1D538;</mi><mn>2</mn></msup></mrow></math> of Euler characteristic <math aria-label=\"k − d(g − 1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>k</mi><mo>&#x02212;</mo><mi>d</mi><mo stretchy=\"false\">&#x00028;</mo><mi>g</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> at circle weight <math aria-label=\"j\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>j</mi></mrow></math>. We take determinant twists of the derived structure sheaves with support where the first coordinate acts nilpotently.</p><p>After projection to the Picard variety, with counting signs lifted by <math aria-label=\"[j]\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">[</mo><mi>j</mi><mo stretchy=\"false\">]</mo></mrow></math> and <math aria-label=\"[k]\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">[</mo><mi>k</mi><mo stretchy=\"false\">]</mo></mrow></math>, the unique additive shift in <math aria-label=\"(d,j,k,w)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>d</mi><mo>&#x0002C;</mo><mi>j</mi><mo>&#x0002C;</mo><mi>k</mi><mo>&#x0002C;</mo><mi>w</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math> taking the first complex to the second for all degree-one coefficients is <math aria-label=\"2(w − j + k)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mo stretchy=\"false\">&#x00028;</mo><mi>w</mi><mo>&#x02212;</mo><mi>j</mi><mo>&#x0002B;</mo><mi>k</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. Here <math aria-label=\"w\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>w</mi></mrow></math> is the weight of the torus scaling the two normal determinants inversely. The same shift gives an isomorphism for <math aria-label=\"g = d = 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x0003D;</mo><mi>d</mi><mo>&#x0003D;</mo><mn>2</mn></mrow></math> and <math aria-label=\"(j,k) = (−2,1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>j</mi><mo>&#x0002C;</mo><mi>k</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mo>&#x02212;</mo><mn>2</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. Two nonzero extension classes in the first reduction vanish on forgetting the determinant of the rank-two direct image on <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>.</p>",
+  "pdf": {
+    "sha256": "a8e38d402c7bffa0d91197edf513fd1a59e7b2c53691c90341a5dc7763b20725",
+    "size_bytes": 411849,
+    "pages": 24,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7/paper_vii/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_vii/main.pdf",
+    "source_commit": "f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "paper_vii/main.pdf"
+  }
+}

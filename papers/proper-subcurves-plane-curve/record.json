@@ -33,6 +33,14 @@
   ],
   "related": [
     {
+      "label": "Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces",
+      "url": "https://bwuebben.github.io/papers/integral-relations-nodal-curves/"
+    },
+    {
+      "label": "Interchanging length and exterior degree on Hilbert schemes of plane curves",
+      "url": "https://bwuebben.github.io/papers/length-exterior-degree-plane-curves/"
+    },
+    {
       "label": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
       "url": "https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/"
     },

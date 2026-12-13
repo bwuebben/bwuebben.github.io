@@ -31,6 +31,10 @@
   ],
   "related": [
     {
+      "label": "Circle exchange before taking the stable-pair index",
+      "url": "https://bwuebben.github.io/papers/circle-exchange-before-index/"
+    },
+    {
       "label": "A geometric product formula for universal curve counting on Calabi–Yau threefolds",
       "url": "https://bwuebben.github.io/papers/geometric-universal-curve-product/"
     },

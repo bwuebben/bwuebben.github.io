@@ -1590,6 +1590,10 @@
       ],
       "related": [
         {
+          "label": "A one-mark criterion for specialization in local curve counting",
+          "url": "https://bwuebben.github.io/papers/one-mark-specialization/"
+        },
+        {
           "label": "Circle exchange for stable pairs on balanced local curves",
           "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
         },
@@ -1679,6 +1683,10 @@
         }
       ],
       "related": [
+        {
+          "label": "Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces",
+          "url": "https://bwuebben.github.io/papers/integral-relations-nodal-curves/"
+        },
         {
           "label": "Circle exchange for stable pairs on balanced local curves",
           "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
@@ -6217,6 +6225,10 @@
       ],
       "related": [
         {
+          "label": "Circle exchange before taking the stable-pair index",
+          "url": "https://bwuebben.github.io/papers/circle-exchange-before-index/"
+        },
+        {
           "label": "A geometric product formula for universal curve counting on Calabi–Yau threefolds",
           "url": "https://bwuebben.github.io/papers/geometric-universal-curve-product/"
         },
@@ -6451,6 +6463,10 @@
       ],
       "related": [
         {
+          "label": "Interchanging length and exterior degree on Hilbert schemes of plane curves",
+          "url": "https://bwuebben.github.io/papers/length-exterior-degree-plane-curves/"
+        },
+        {
           "label": "What the proper subcurves of a plane curve do not determine",
           "url": "https://bwuebben.github.io/papers/proper-subcurves-plane-curve/"
         },
@@ -6511,6 +6527,14 @@
         }
       ],
       "related": [
+        {
+          "label": "Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces",
+          "url": "https://bwuebben.github.io/papers/integral-relations-nodal-curves/"
+        },
+        {
+          "label": "Interchanging length and exterior degree on Hilbert schemes of plane curves",
+          "url": "https://bwuebben.github.io/papers/length-exterior-degree-plane-curves/"
+        },
         {
           "label": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
           "url": "https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/"
@@ -6573,6 +6597,10 @@
       ],
       "related": [
         {
+          "label": "A one-mark criterion for specialization in local curve counting",
+          "url": "https://bwuebben.github.io/papers/one-mark-specialization/"
+        },
+        {
           "label": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
           "url": "https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/"
         },
@@ -6597,6 +6625,262 @@
         "source_commit": "a10f1864cfdbee63fe8721144e9ef4031c36349c",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "paper_v/main.pdf"
+      }
+    },
+    {
+      "slug": "length-exterior-degree-plane-curves",
+      "catalogue_title": "Interchanging length and exterior degree on Hilbert schemes of plane curves",
+      "catalogue_anchor": "length-exterior-degree-plane-curves",
+      "title": "Interchanging length and exterior degree on Hilbert schemes of plane curves",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-13",
+      "revision_date": null,
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25159303",
+        "url": "https://doi.org/10.5281/zenodo.25159303",
+        "deposited_at": "2026-12-13T16:42:51.313584+00:00",
+        "version_doi": "10.5281/zenodo.25159304"
+      },
+      "citation_doi": "10.5281/zenodo.25159303",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_vi/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact calculations",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_vi"
+        }
+      ],
+      "related": [
+        {
+          "label": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
+          "url": "https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/"
+        },
+        {
+          "label": "What the proper subcurves of a plane curve do not determine",
+          "url": "https://bwuebben.github.io/papers/proper-subcurves-plane-curve/"
+        },
+        {
+          "label": "Circle exchange before taking the stable-pair index",
+          "url": "https://bwuebben.github.io/papers/circle-exchange-before-index/"
+        },
+        {
+          "label": "Universal curve counting programme",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+        }
+      ],
+      "verified_on": "2026-12-13",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7/paper_vi/main.tex",
+      "abstract_html": "<p>We realize an interchange of length and exterior degree on Hilbert schemes of plane curves by two projections of a single complex. Over the complete linear system of complex plane curves of degree <math aria-label=\"D &gt; 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>D</mi><mo>&#x0003E;</mo><mn>0</mn></mrow></math>, we construct this complex from the incidence ideal of two finite subschemes of arbitrary lengths. Its direct image on either Hilbert scheme is a shifted derived exterior power of the absolute cotangent complex, twisted by the norm of the canonical bundle of the plane. The exterior degree is the other length.</p><p>On pairs of symmetric powers the direct images carry a commutative convolution product preserved by interchange, for output lengths at most <math aria-label=\"D + 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>D</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math>. In positive bidegrees its derived indecomposables project, up to norms and even shifts, to those of the derived exterior powers of the relative cotangent complexes in opposite bidegrees. Except in bidegree <math aria-label=\"(1,1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> their joint support consists only of pairs of cycles concentrated at the same singular point. This comparison specializes to individual plane curves, including nonreduced curves.</p>",
+      "pdf": {
+        "sha256": "18e4c3ec1d4d90beb94ae4b3756e45b131a19c942239d6209b29935671145e44",
+        "size_bytes": 370058,
+        "pages": 19,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7/paper_vi/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_vi/main.pdf",
+        "source_commit": "f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "paper_vi/main.pdf"
+      }
+    },
+    {
+      "slug": "circle-exchange-before-index",
+      "catalogue_title": "Circle exchange before taking the stable-pair index",
+      "catalogue_anchor": "circle-exchange-before-index",
+      "title": "Circle exchange before taking the stable-pair index",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-13",
+      "revision_date": null,
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25159313",
+        "url": "https://doi.org/10.5281/zenodo.25159313",
+        "deposited_at": "2026-12-13T16:44:15.617038+00:00",
+        "version_doi": "10.5281/zenodo.25159314"
+      },
+      "citation_doi": "10.5281/zenodo.25159313",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_vii/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact calculations",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_vii"
+        }
+      ],
+      "related": [
+        {
+          "label": "Circle exchange for stable pairs on balanced local curves",
+          "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+        },
+        {
+          "label": "Interchanging length and exterior degree on Hilbert schemes of plane curves",
+          "url": "https://bwuebben.github.io/papers/length-exterior-degree-plane-curves/"
+        },
+        {
+          "label": "Universal curve counting programme",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+        }
+      ],
+      "verified_on": "2026-12-13",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7/paper_vii/main.tex",
+      "abstract_html": "<p>We realize refined circle exchange in curve degree one by two projections of a common complex on a product of symmetric powers. Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth projective complex curve of genus <math aria-label=\"g &gt; 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x0003E;</mo><mn>0</mn></mrow></math> and vary <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi></mrow></math> in <math aria-label=\"Pic to the power g−1 C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">c</mi></mrow><mrow><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mi>C</mi></mrow></math>. In curve degree <math aria-label=\"d\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>d</mi></mrow></math> we compare stable pairs on <math aria-label=\"L ⊕ K subscript C L to the power −1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi><mo>&#x02295;</mo><msub><mi>K</mi><mi>C</mi></msub><msup><mi>L</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math> of Euler characteristic <math aria-label=\"j\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>j</mi></mrow></math> at circle weight <math aria-label=\"k\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>k</mi></mrow></math> with pairs on <math aria-label=\"C × 𝔸²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi><mo>&#x000D7;</mo><msup><mi>&#x1D538;</mi><mn>2</mn></msup></mrow></math> of Euler characteristic <math aria-label=\"k − d(g − 1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>k</mi><mo>&#x02212;</mo><mi>d</mi><mo stretchy=\"false\">&#x00028;</mo><mi>g</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> at circle weight <math aria-label=\"j\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>j</mi></mrow></math>. We take determinant twists of the derived structure sheaves with support where the first coordinate acts nilpotently.</p><p>After projection to the Picard variety, with counting signs lifted by <math aria-label=\"[j]\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">[</mo><mi>j</mi><mo stretchy=\"false\">]</mo></mrow></math> and <math aria-label=\"[k]\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">[</mo><mi>k</mi><mo stretchy=\"false\">]</mo></mrow></math>, the unique additive shift in <math aria-label=\"(d,j,k,w)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>d</mi><mo>&#x0002C;</mo><mi>j</mi><mo>&#x0002C;</mo><mi>k</mi><mo>&#x0002C;</mo><mi>w</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math> taking the first complex to the second for all degree-one coefficients is <math aria-label=\"2(w − j + k)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mo stretchy=\"false\">&#x00028;</mo><mi>w</mi><mo>&#x02212;</mo><mi>j</mi><mo>&#x0002B;</mo><mi>k</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. Here <math aria-label=\"w\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>w</mi></mrow></math> is the weight of the torus scaling the two normal determinants inversely. The same shift gives an isomorphism for <math aria-label=\"g = d = 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x0003D;</mo><mi>d</mi><mo>&#x0003D;</mo><mn>2</mn></mrow></math> and <math aria-label=\"(j,k) = (−2,1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>j</mi><mo>&#x0002C;</mo><mi>k</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mo>&#x02212;</mo><mn>2</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. Two nonzero extension classes in the first reduction vanish on forgetting the determinant of the rank-two direct image on <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>.</p>",
+      "pdf": {
+        "sha256": "a8e38d402c7bffa0d91197edf513fd1a59e7b2c53691c90341a5dc7763b20725",
+        "size_bytes": 411849,
+        "pages": 24,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7/paper_vii/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_vii/main.pdf",
+        "source_commit": "f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "paper_vii/main.pdf"
+      }
+    },
+    {
+      "slug": "one-mark-specialization",
+      "catalogue_title": "A one-mark criterion for specialization in local curve counting",
+      "catalogue_anchor": "one-mark-specialization",
+      "title": "A one-mark criterion for specialization in local curve counting",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-13",
+      "revision_date": null,
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25159334",
+        "url": "https://doi.org/10.5281/zenodo.25159334",
+        "deposited_at": "2026-12-13T16:45:16.339343+00:00",
+        "version_doi": "10.5281/zenodo.25159335"
+      },
+      "citation_doi": "10.5281/zenodo.25159334",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_viii/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact calculations",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_viii"
+        }
+      ],
+      "related": [
+        {
+          "label": "Antidiagonal local curves and integral exponents in universal curve counting",
+          "url": "https://bwuebben.github.io/papers/antidiagonal-universal-curve-counting/"
+        },
+        {
+          "label": "Integral Hilbert–Chow decomposition for multiple curves",
+          "url": "https://bwuebben.github.io/papers/integral-hilbert-chow-multiple-curves/"
+        },
+        {
+          "label": "Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces",
+          "url": "https://bwuebben.github.io/papers/integral-relations-nodal-curves/"
+        },
+        {
+          "label": "Universal curve counting programme",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+        }
+      ],
+      "verified_on": "2026-12-13",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7/paper_viii/main.tex",
+      "abstract_html": "<p>Let <math aria-label=\"π\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C0;</mi></mrow></math> be a smoothing of an integral nodal projective complex curve over a small polydisc with independent node parameters. For the coordinate stratification let <math aria-label=\"F\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>F</mi></mrow></math> be an exact strong symmetric monoidal functor from a full thick tensor subcategory of integral constructible complexes containing the unit and <math aria-label=\"Rπ subscript ∗ ℤ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x1D411;</mi><msub><mi>&#x003C0;</mi><mo>&#x0002A;</mo></msub><mi>&#x02124;</mi></mrow></math> to perfect integral complexes. We prove that <math aria-label=\"F\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>F</mi></mrow></math> annihilates all boundary-supported objects precisely when the trace pairing on <math aria-label=\"H¹(F(Rπ subscript ∗ ℤ) ⊗ ℚ)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>H</mi><mn>1</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D411;</mi><msub><mi>&#x003C0;</mi><mo>&#x0002A;</mo></msub><mi>&#x02124;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x02297;</mo><mi>&#x0211A;</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math> is nondegenerate. For complexes with unipotent integral monodromy off the boundary, this rational test on one moving point recovers the graded cohomology of a smooth stalk, including torsion.</p><p>For stable pairs on a split local Calabi–Yau curve with equal normal degrees, we compute the signed antidiagonal contribution over each divisor of the section's cokernel. On the smooth locus we take the derived direct images of constant integral sheaves on double nested Hilbert schemes, shifted for these signs, once per monomial ideal. The criterion recovers the balanced series of Bryan and Pandharipande and of Monavari for every extension in the domain.</p>",
+      "pdf": {
+        "sha256": "0e6797ba2fe4490e2fa69977e4ed703ab669f65e7c992cd076a5aa13916068cf",
+        "size_bytes": 376543,
+        "pages": 18,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7/paper_viii/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_viii/main.pdf",
+        "source_commit": "f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "paper_viii/main.pdf"
+      }
+    },
+    {
+      "slug": "integral-relations-nodal-curves",
+      "catalogue_title": "Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces",
+      "catalogue_anchor": "integral-relations-nodal-curves",
+      "title": "Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-13",
+      "revision_date": null,
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25159338",
+        "url": "https://doi.org/10.5281/zenodo.25159338",
+        "deposited_at": "2026-12-13T16:45:43.718314+00:00",
+        "version_doi": "10.5281/zenodo.25159339"
+      },
+      "citation_doi": "10.5281/zenodo.25159338",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_ix/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact calculations",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_ix"
+        }
+      ],
+      "related": [
+        {
+          "label": "What the proper subcurves of a plane curve do not determine",
+          "url": "https://bwuebben.github.io/papers/proper-subcurves-plane-curve/"
+        },
+        {
+          "label": "A geometric product formula for universal curve counting on Calabi–Yau threefolds",
+          "url": "https://bwuebben.github.io/papers/geometric-universal-curve-product/"
+        },
+        {
+          "label": "A one-mark criterion for specialization in local curve counting",
+          "url": "https://bwuebben.github.io/papers/one-mark-specialization/"
+        },
+        {
+          "label": "Universal curve counting programme",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+        }
+      ],
+      "verified_on": "2026-12-13",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7/paper_ix/main.tex",
+      "abstract_html": "<p>For a connected projective nodal curve over <math aria-label=\"ℂ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x02102;</mi></mrow></math> with smooth components and <math aria-label=\"δ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003B4;</mi></mrow></math> nodes, consider the relative Hilbert scheme of <math aria-label=\"k\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>k</mi></mrow></math> points in a transverse smoothing. The integral map from cohomology supported on the central fibre to ordinary fibre cohomology in degree <math aria-label=\"2δ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>&#x003B4;</mi></mrow></math> factors as the dual of multiplication by the graph polynomial followed by a split injection.</p><p>We construct an elliptic Calabi–Yau threefold with quadric section. Consider transverse unions of <math aria-label=\"n ≥ 3\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math> unlabelled smooth irreducible curves of equal strictly positive bidegree on the section. For arbitrary <math aria-label=\"k\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>k</mi></mrow></math> take the kernel of this map on permutation-invariant cycles. Divide out by products of invariant cycles summed over ordered proper partitions of the components, requiring a kernel class on some block. The quotient has order <math aria-label=\"p\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi></mrow></math> for prime powers <math aria-label=\"n = p to the power a ∣ k\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi><mo>&#x0003D;</mo><msup><mi>p</mi><mi>a</mi></msup><mo>&#x02223;</mo><mi>k</mi></mrow></math> and vanishes otherwise. Counting identical factors without order leaves exactly <math aria-label=\"n = p ∣ k\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi><mo>&#x0003D;</mo><mi>p</mi><mo>&#x02223;</mo><mi>k</mi></mrow></math>.</p><p>On a reduced nodal open where this stratum is closed, the relative Hilbert scheme at length <math aria-label=\"δ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003B4;</mi></mrow></math> parametrizes stable pairs. For stratum inclusion <math aria-label=\"i\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>i</mi></mrow></math> and projection <math aria-label=\"ρ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C1;</mi></mrow></math>, compositions <math aria-label=\"i subscript ∗ ℤ → Rρ subscript ∗ ℤ → i subscript ∗ ℤ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>i</mi><mo>&#x0002A;</mo></msub><mi>&#x02124;</mi><mo>&#x02192;</mo><mi>&#x1D411;</mi><msub><mi>&#x003C1;</mi><mo>&#x0002A;</mo></msub><mi>&#x02124;</mi><mo>&#x02192;</mo><msub><mi>i</mi><mo>&#x0002A;</mo></msub><mi>&#x02124;</mi></mrow></math> form <math aria-label=\"(n!)²ℤ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>n</mi><mo>&#x00021;</mo><msup><mo stretchy=\"false\">&#x00029;</mo><mn>2</mn></msup><mi>&#x02124;</mi></mrow></math>, with constant sheaves shifted by source dimension.</p>",
+      "pdf": {
+        "sha256": "776e9b91a0b9d1c2dc2283374d31658a83b2df5ffe8af760291712d8461c0ceb",
+        "size_bytes": 360677,
+        "pages": 17,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7/paper_ix/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_ix/main.pdf",
+        "source_commit": "f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "paper_ix/main.pdf"
       }
     }
   ]

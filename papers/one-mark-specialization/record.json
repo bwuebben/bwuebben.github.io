@@ -1,0 +1,65 @@
+{
+  "slug": "one-mark-specialization",
+  "catalogue_title": "A one-mark criterion for specialization in local curve counting",
+  "catalogue_anchor": "one-mark-specialization",
+  "title": "A one-mark criterion for specialization in local curve counting",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-13",
+  "revision_date": null,
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25159334",
+    "url": "https://doi.org/10.5281/zenodo.25159334",
+    "deposited_at": "2026-12-13T16:45:16.339343+00:00",
+    "version_doi": "10.5281/zenodo.25159335"
+  },
+  "citation_doi": "10.5281/zenodo.25159334",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_viii/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact calculations",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_viii"
+    }
+  ],
+  "related": [
+    {
+      "label": "Antidiagonal local curves and integral exponents in universal curve counting",
+      "url": "https://bwuebben.github.io/papers/antidiagonal-universal-curve-counting/"
+    },
+    {
+      "label": "Integral Hilbert–Chow decomposition for multiple curves",
+      "url": "https://bwuebben.github.io/papers/integral-hilbert-chow-multiple-curves/"
+    },
+    {
+      "label": "Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces",
+      "url": "https://bwuebben.github.io/papers/integral-relations-nodal-curves/"
+    },
+    {
+      "label": "Universal curve counting programme",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+    }
+  ],
+  "verified_on": "2026-12-13",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7/paper_viii/main.tex",
+  "abstract_html": "<p>Let <math aria-label=\"π\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C0;</mi></mrow></math> be a smoothing of an integral nodal projective complex curve over a small polydisc with independent node parameters. For the coordinate stratification let <math aria-label=\"F\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>F</mi></mrow></math> be an exact strong symmetric monoidal functor from a full thick tensor subcategory of integral constructible complexes containing the unit and <math aria-label=\"Rπ subscript ∗ ℤ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x1D411;</mi><msub><mi>&#x003C0;</mi><mo>&#x0002A;</mo></msub><mi>&#x02124;</mi></mrow></math> to perfect integral complexes. We prove that <math aria-label=\"F\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>F</mi></mrow></math> annihilates all boundary-supported objects precisely when the trace pairing on <math aria-label=\"H¹(F(Rπ subscript ∗ ℤ) ⊗ ℚ)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>H</mi><mn>1</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D411;</mi><msub><mi>&#x003C0;</mi><mo>&#x0002A;</mo></msub><mi>&#x02124;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x02297;</mo><mi>&#x0211A;</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math> is nondegenerate. For complexes with unipotent integral monodromy off the boundary, this rational test on one moving point recovers the graded cohomology of a smooth stalk, including torsion.</p><p>For stable pairs on a split local Calabi–Yau curve with equal normal degrees, we compute the signed antidiagonal contribution over each divisor of the section's cokernel. On the smooth locus we take the derived direct images of constant integral sheaves on double nested Hilbert schemes, shifted for these signs, once per monomial ideal. The criterion recovers the balanced series of Bryan and Pandharipande and of Monavari for every extension in the domain.</p>",
+  "pdf": {
+    "sha256": "0e6797ba2fe4490e2fa69977e4ed703ab669f65e7c992cd076a5aa13916068cf",
+    "size_bytes": 376543,
+    "pages": 18,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7/paper_viii/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_viii/main.pdf",
+    "source_commit": "f3dafa81fba2c6a77a54e10113f5001f2cc4b4f7",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "paper_viii/main.pdf"
+  }
+}
