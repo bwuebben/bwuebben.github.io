@@ -47,6 +47,10 @@
     {
       "label": "Universal curve counting programme",
       "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+    },
+    {
+      "label": "Stable pairs over a triple curve and an obstruction to integral splitting",
+      "url": "https://bwuebben.github.io/papers/stable-pairs-triple-curve/"
     }
   ],
   "verified_on": "2026-12-13",

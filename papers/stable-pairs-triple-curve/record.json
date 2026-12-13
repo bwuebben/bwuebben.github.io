@@ -1,0 +1,61 @@
+{
+  "slug": "stable-pairs-triple-curve",
+  "catalogue_title": "Stable pairs over a triple curve and an obstruction to integral splitting",
+  "catalogue_anchor": "stable-pairs-triple-curve",
+  "title": "Stable pairs over a triple curve and an obstruction to integral splitting",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-13",
+  "revision_date": null,
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25163757",
+    "url": "https://doi.org/10.5281/zenodo.25163757",
+    "deposited_at": "2026-12-13T18:47:25.459357+00:00",
+    "version_doi": "10.5281/zenodo.25163758"
+  },
+  "citation_doi": "10.5281/zenodo.25163757",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_x/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact calculations",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_x"
+    }
+  ],
+  "related": [
+    {
+      "label": "Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces",
+      "url": "https://bwuebben.github.io/papers/integral-relations-nodal-curves/"
+    },
+    {
+      "label": "A one-mark criterion for specialization in local curve counting",
+      "url": "https://bwuebben.github.io/papers/one-mark-specialization/"
+    },
+    {
+      "label": "Universal curve counting programme",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+    }
+  ],
+  "verified_on": "2026-12-13",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/7ad638a4a89be265266449e37cba4772324c28e7/paper_x/main.tex",
+  "abstract_html": "<p>We obtain the constant function <math aria-label=\"−2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>−</mo><mn>2</mn></mrow></math> on a smooth connected curve <math aria-label=\"D\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>D</mi></mrow></math> by Euler integration over an exceptional locus of stable pairs over <math aria-label=\"3D\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>3</mn><mi>D</mi></mrow></math>. The curve has bidegree <math aria-label=\"(2,g+1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mi>g</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></math>, <math aria-label=\"g≥2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>2</mn></mrow></math>, on the quadric section <math aria-label=\"S\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>S</mi></mrow></math> of a general Weierstrass Calabi–Yau threefold. The sheaf Euler characteristic is <math aria-label=\"1−5(g−1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>−</mo><mn>5</mn><mo>(</mo><mi>g</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></math>. Before restriction to the fibre we take shifted vanishing cycles of the stable-pair perverse sheaf with orientation transported from <math aria-label=\"Tot K_S\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>Tot</mi><mspace width=\"0.2em\"/><msub><mi>K</mi><mi>S</mi></msub></mrow></math>. To second order the function on <math aria-label=\"|3D|\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>|</mo><mn>3</mn><mi>D</mi><mo>|</mo></mrow></math> pairs the logarithm of the divisor equation with a lift of the extension class of a general surjection <math aria-label=\"A ⊕ ω_D A⁻¹ → N_{D/S}\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>A</mi><mo>⊕</mo><msub><mi>ω</mi><mi>D</mi></msub><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>→</mo><msub><mi>N</mi><mrow><mi>D</mi><mo>/</mo><mi>S</mi></mrow></msub></mrow></math> for general <math aria-label=\"A ∈ Pic^{g−1} D\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>A</mi><mo>∈</mo><msup><mi>Pic</mi><mrow><mi>g</mi><mo>−</mo><mn>1</mn></mrow></msup><mi>D</mi></mrow></math>. </p><p>The exceptional locus consists of pairs whose projected section fails to generate generically or whose projected sheaf admits a nonzero <math aria-label=\"K_S\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>K</mi><mi>S</mi></msub></mrow></math>-valued endomorphism. The map to <math aria-label=\"D\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>D</mi></mrow></math> records the added point or simple pole. One-point enlargements contribute on a finite discriminant. Elsewhere the contribution comes from moving poles. </p><p>On a surface germ, cubic monodromy gives a localization boundary of order three. Thus the iterated vanishing cycles on the fibre have no integral direct summand supported on the exceptional locus realizing their full restriction there.</p>",
+  "pdf": {
+    "sha256": "cdcd93c71c5504e04369af84173abc8a5ea2051cb4d2e47f62ffe7fa0046343f",
+    "size_bytes": 448706,
+    "pages": 31,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/7ad638a4a89be265266449e37cba4772324c28e7/paper_x/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_x/main.pdf",
+    "source_commit": "7ad638a4a89be265266449e37cba4772324c28e7",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "paper_x/main.pdf"
+  }
+}

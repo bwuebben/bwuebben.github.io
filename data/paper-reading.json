@@ -910,5 +910,15 @@
       "paper": "geometric-universal-curve-product",
       "reason": "How does a compact curve count separate into elementary contributions?"
     }
+  ],
+  "stable-pairs-triple-curve": [
+    {
+      "paper": "integral-relations-nodal-curves",
+      "reason": "What obstructs integral splitting when components of a nodal curve are interchangeable?"
+    },
+    {
+      "paper": "one-mark-specialization",
+      "reason": "When does the pairing at one moving point determine how curve counts specialize?"
+    }
   ]
 }

@@ -130,7 +130,7 @@ explorers=[
 # The original two-circle calculation has its primary entry in Physics.
 CIRCLE_MATH=["refined-circle-exchange-local-curves","quadratic-cubic-circle-exchange","all-orders-circle-exchange","circle-exchange-before-index","spectral-cover-poles","spectral-cubic-crossing-formula"]
 
-HILBERT_CURVES=["derived-indecomposables-planar-curves", "proper-subcurves-plane-curve", "integral-hilbert-chow-multiple-curves", "length-exterior-degree-plane-curves", "integral-relations-nodal-curves"]
+HILBERT_CURVES=["derived-indecomposables-planar-curves", "proper-subcurves-plane-curve", "integral-hilbert-chow-multiple-curves", "length-exterior-degree-plane-curves", "integral-relations-nodal-curves", "stable-pairs-triple-curve"]
 
 programs=[
  dict(slug="markets", name="Markets & inference", image="portfolio", question="What can a successful model actually tell us?", intro="A return is observable. Its explanation is not, and a model that earns has not thereby explained anything. These papers carry the distinction into portfolio construction, into the testing of ideas that now cost nothing to produce, and into the design of a firm that has to decide what to believe.", start="beyond-de-prado-and-cotton", start_text="Start with a portfolio you can change", explorer="/beyond-hrp-lab/", themes=[("Construction","How should a hierarchy of assets respond to an expected-return forecast?"),("Validation","What happens to discovery when generating hypotheses becomes cheap?"),("Organization","How does a firm turn analysis into beliefs, decisions, and learning?")], scope="The portfolio lab is an illustration, not a backtest. The three papers are of three kinds, an allocation method, a study of validation with pre-registered experiments, and an organizational argument, and each should be judged by the standards of its kind.", slugs=[p["slug"] for p in papers[:3]]),
@@ -193,6 +193,7 @@ roles={
  "length-exterior-degree-plane-curves":"A single incidence complex interchanges the length of a subscheme of a plane curve and the exterior degree of a derived differential form. For curves of degree D the two projections respect multiplication through degree D + 1 in each variable.",
  "circle-exchange-before-index":"In curve degree one, the two stable-pair complexes for circle exchange arise by projection from one complex. The cohomological shift depends on the volume weight. In genus and curve degree two, a marked example shows that forgetting a determinant erases two nonzero extension classes.",
  "one-mark-specialization":"A rational pairing on the cohomology of one moving point detects whether specialization kills all contributions supported on the nodal boundary. For the specified smooth configurations with integral unipotent monodromy, the criterion recovers the balanced local curve series.",
+ "stable-pairs-triple-curve":"One-point enlargements and divisors with a moving pole give complementary Euler integrals over a triple curve. A boundary of order three obstructs an integral splitting.",
  "integral-relations-nodal-curves":"An integral splitting on a transverse slice can fail when monodromy permutes the components of a nodal curve. In a compact stable-pair example the obstruction at the node count is measured by a squared factorial. Counting identical factors without order changes which relations survive.",
  "spectral-cubic-crossing-formula":"After division by the smooth Hodge series, the first three logarithmic coefficients come from the crossings of a spectral cubic. In genus four the application at the involution covers Euler characteristics −18 through −15.",
  "spectral-cover-poles":"For a general balanced splitting in genus at least two, smooth covers give the coefficient of the highest possible pole at roots of unity whose order divides the curve degree. This coefficient can vanish.",
@@ -322,7 +323,7 @@ SUBGUIDES={
    image="conifold",hero_fragment="universal-curve-weights",stylesheet="assets/universal-curve-counting.css",
    stem="universal-curve-counting-guide",section="universal-curve-counting",
    companion_slugs={"circle-exchange-local-curves"},
-   paper_anchors={"circle-exchange-before-index":"circle-complexes","one-mark-specialization":"one-mark","integral-relations-nodal-curves":"nodal-relations","length-exterior-degree-plane-curves":"two-lengths",
+   paper_anchors={"circle-exchange-before-index":"circle-complexes","one-mark-specialization":"one-mark","integral-relations-nodal-curves":"nodal-relations","stable-pairs-triple-curve":"triple-curve","length-exterior-degree-plane-curves":"two-lengths",
                   "spectral-cover-poles":"spectral-covers",
                   "spectral-cubic-crossing-formula":"spectral-cubics"},
    overview="For smoothability, mirror relations and the geometry of the transition, see the",

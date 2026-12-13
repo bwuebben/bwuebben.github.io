@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-13",
+    "title": "Stable pairs over a triple curve and an obstruction to integral splitting",
+    "url": "/papers/stable-pairs-triple-curve/",
+    "description": "For stable pairs over a triple curve, an Euler integral can agree with the expected curve count even when the corresponding complex cannot split off. In a compact elliptic Calabi–Yau example, one-point enlargements and divisors with a moving pole give a combined weight of −2 over every point of the reduced curve. A localization boundary of order three obstructs an integral summand carrying the full restriction to this locus."
+  },
+  {
+    "date": "2026-12-13",
     "title": "Interchanging length and exterior degree on Hilbert schemes of plane curves",
     "url": "/papers/length-exterior-degree-plane-curves/",
     "description": "A single incidence complex interchanges the length of a subscheme of a plane curve and the exterior degree of a derived differential form. For curves of degree D the two projections respect multiplication through degree D + 1 in each variable."
