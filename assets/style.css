@@ -715,37 +715,3 @@ footer {
   /* a long display formula must scroll in its own box, never the page */
   .pmath { overflow-x: auto; }
 }
-
-/* Optional readership statistics. Keep the reading area and links unobstructed. */
-.analytics-notice, .analytics-settings {
-  max-width: 73rem;
-  margin: 0 auto;
-  color: var(--ink-soft);
-  font: .83rem/1.5 var(--sans);
-}
-.analytics-notice:not([hidden]) {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: .6rem 1rem;
-  padding: .8rem 1rem;
-  background: var(--bg-panel);
-  border-bottom: 1px solid var(--rule);
-}
-.analytics-notice div { display: flex; gap: .6rem; }
-.analytics-notice button {
-  font: inherit;
-  color: var(--accent);
-  background: var(--bg);
-  border: 1px solid var(--accent);
-  border-radius: 2px;
-  padding: .48rem .85rem;
-  cursor: pointer;
-}
-.analytics-notice button:hover { background: var(--accent); color: var(--bg); }
-.analytics-notice button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.analytics-notice a, .analytics-settings a { text-decoration: underline; text-underline-offset: .2em; }
-.analytics-settings { padding: 1rem 1.25rem 2rem; text-align: center; }
-#analytics-choice { margin-bottom: 2.5rem; }
-@media print { .analytics-notice, .analytics-settings { display: none !important; } }

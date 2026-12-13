@@ -55,13 +55,9 @@ def main():
     config = json.loads((ROOT / "site.json").read_text())
     template = (ROOT / "templates/navigation.html").read_text().rstrip()
     favicon = (ROOT / "templates/favicon.html").read_text().strip()
-    measurement_id = config.get("google_analytics_id", "")
-    if measurement_id and not re.fullmatch(r"G-[A-Z0-9]+", measurement_id):
-        raise ValueError("Expected a public GA4 web stream measurement ID")
     styles = ["assets/theme.css", "assets/style.css"]
-    analytics = "assets/analytics.js"
     versions = {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:12]
-                for name in [*styles, analytics]}
+                for name in styles}
     # theme.css declares --bg twice: the light value first, the dark one inside
     # the prefers-color-scheme block. Browsers tint their chrome to match.
     backgrounds = re.findall(r"--bg:\s*(#[0-9a-fA-F]{6})", (ROOT / "assets/theme.css").read_text())
@@ -134,10 +130,6 @@ def main():
         stylesheet_links = "\n".join(
             f'<link rel="stylesheet" href="{local_url("/" + name)}?v={versions[name]}">'
             for name in styles) + "\n" + theme_metas
-        if measurement_id:
-            stylesheet_links += (
-                f'\n<script defer src="{local_url("/" + analytics)}?v={versions[analytics]}"'
-                f' data-measurement-id="{measurement_id}"></script>')
         output = NAV.sub(lambda _: f"<!-- site:navigation -->\n{navigation}\n<!-- /site:navigation -->", output)
         output = STYLES.sub(lambda _: f"<!-- site:styles -->\n{stylesheet_links}\n<!-- /site:styles -->", output)
         explorer_assets = {

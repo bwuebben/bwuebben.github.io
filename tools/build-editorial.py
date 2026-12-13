@@ -687,7 +687,7 @@ def main():
     from stability_atlas import build_atlas
     build_atlas(page)
     build_about()
-    page("privacy/index.html", "Privacy and cookies", "How this site measures visits and clicks on research papers, and how to change your choice.",
+    page("privacy/index.html", "Privacy", "How this site handles visits and what happens when you follow links to other sites.",
          (ROOT / "content/privacy.html").read_text())
     build_writing_updates()
     subprocess.run(["python3",str(ROOT/"tools/update-site.py")],check=True)
