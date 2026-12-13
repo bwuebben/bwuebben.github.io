@@ -8,6 +8,10 @@
   const lifetime = 180 * 86400;
   const settings = document.getElementById('analytics-choice');
   const disabled = 'ga-disable-' + id;
+  const pageInfo = {
+    page_location: location.origin + location.pathname,
+    page_referrer: document.referrer ? new URL(document.referrer).origin : ''
+  };
   let started = false;
 
   function choice() {
@@ -21,7 +25,9 @@
   function stop() {
     window[disabled] = true;
     for (const name of ['_ga', '_ga_' + id.slice(2)]) {
-      document.cookie = name + '=; Path=/; Max-Age=0; SameSite=Lax; Secure';
+      const expired = name + '=; Path=/; Max-Age=0; SameSite=Lax; Secure';
+      document.cookie = expired;
+      document.cookie = expired + '; Domain=' + location.hostname;
     }
   }
 
@@ -53,7 +59,7 @@
     const title = link.closest('.entries > li')?.querySelector('.entry-title a');
     const source = title ? new URL(title.href).pathname : location.pathname;
     const slug = source.match(/^\/papers\/([\w-]+)\/(?:index\.html)?$/)?.[1];
-    const data = {link_domain: url.hostname, link_url: url.origin + path + query};
+    const data = {...pageInfo, link_domain: url.hostname, link_url: url.origin + path + query};
     if (slug && slug !== 'mathematics-ranking') data.paper_id = slug;
     gtag('event', name, data);
   }
@@ -68,13 +74,14 @@
       analytics_storage: 'granted', ad_storage: 'denied',
       ad_user_data: 'denied', ad_personalization: 'denied'
     });
-    gtag('js', new Date());
-    gtag('config', id, {
+    const options = {
+      ...pageInfo,
       allow_google_signals: false, allow_ad_personalization_signals: false,
-      cookie_domain: 'none', cookie_expires: lifetime, cookie_update: false,
-      page_location: location.origin + location.pathname,
-      page_referrer: document.referrer ? new URL(document.referrer).origin : ''
-    });
+      cookie_domain: location.hostname, cookie_expires: lifetime, cookie_update: false,
+    };
+    gtag('set', options);
+    gtag('js', new Date());
+    gtag('config', id, options);
     const script = document.createElement('script');
     script.async = true;
     script.referrerPolicy = 'origin';

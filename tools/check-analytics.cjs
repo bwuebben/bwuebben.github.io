@@ -73,6 +73,11 @@ async function main() {
     assert.equal(config[0][2].page_referrer,origin);
     assert.equal(config[0][2].allow_google_signals,false);
     assert.equal(config[0][2].allow_ad_personalization_signals,false);
+    const sequence = await commands();
+    assert.deepEqual(sequence.slice(0,4).map(c=>c[0]),['consent','set','js','config']);
+    assert.deepEqual(sequence[1][1],config[0][2]);
+    assert.equal(sequence[1][1].cookie_expires,180*86400);
+    assert.equal(sequence.filter(c=>c[1]==='page_view').length,0);
     const clickLinks = () => page.evaluate(() => {
       document.addEventListener('click', e => e.preventDefault());
       for (const a of document.querySelectorAll('main a[href]')) a.click();
@@ -93,7 +98,10 @@ async function main() {
     }
     const settings = await context.newPage();
     await settings.goto(origin + '/privacy/');
-    await context.addCookies(['_ga', '_ga_'+stream.slice(2)].map(name=>({url:origin, name, value:'test'})));
+    await context.addCookies(['_ga', '_ga_'+stream.slice(2)].flatMap(name=>[
+      {url:origin, name, value:'host'},
+      {domain:'.bwuebben.github.io', path:'/', name, value:'domain', secure:true}
+    ]));
     await settings.getByRole('button',{name:'Decline'}).click();
     await page.waitForFunction(id=>window['ga-disable-'+id],stream);
     assert.deepEqual((await context.cookies()).filter(c=>c.name.startsWith('_ga')),[]);
