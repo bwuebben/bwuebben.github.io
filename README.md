@@ -94,6 +94,7 @@ node tools/check-essay-models.cjs
 node tools/check-cobordism-explorer.cjs
 node tools/check-at-the-wall.cjs
 node tools/check-when-walls-collide.cjs
+node tools/check-numerical-count.cjs
 node tools/check-scale-explorers.cjs
 for f in tools/essay-checks/*.cjs; do node "$f"; done
 for f in assets/essays/*.js; do node --check "$f"; done
@@ -119,6 +120,7 @@ cobordism-explorer/     interactive Atiyah–Floer cobordism explorer
 beyond-hrp-lab/         interactive signal-aware portfolio laboratory
 at-the-wall/            stability chambers, small spectra, metric response and flow
 when-walls-collide/     exact wall crossing, annular holonomy and period comparison
+numerical-count/        the theta divisor, triple classes and spectral covers
 gallery/                Geometry beyond sight: three sets of images of Calabi–Yau geometry
 not-enough.html         Not Enough, an essay with interactive figures (self-contained:
                          its drum eigenmodes are embedded as data)
@@ -210,8 +212,7 @@ are kept there. Layout, navigation, responsive rules, and page styles live in
 
 **Navigation:** edit the links in `site.json` or their outer markup in
 `templates/navigation.html`. The top level contains Home, Research Programs, Explorers, Writing, Papers, Gallery, Updates, and About.
-Explorers contains Pillow Case, Conifold Transitions, Atiyah–Floer Cobordism, Beyond HRP, At the Wall and When Walls Collide; add future explorers
-to that group's `children` list.
+Add new explorers to the Explorers group in `site.json` and the visual companions in `tools/build-editorial.py`.
 Writing's `children` list contains the writing index, Not Enough, Institutional knowledge, Physical limits, the eight essays from Black holes & markets to Nothing condenses alone, and Gradient of Mind. An item with a `children` list becomes a group, rendered as a native HTML
 disclosure: click or tap the label, or focus it and press Enter or Space, to
 open or close its submenu. Then run after configuration changes:
@@ -756,6 +757,16 @@ The conifold Hodge, nonflat bundle, integral reconstruction and point-defect res
 Paper 33 adds the continuous potential at the Uhlenbeck boundary, its primitive K3 metric consequences and a sixth reading path. It ranks sixth and has thematic connections to Papers 20 and 32; neither connection is a theorem dependency. The explanation retains the comparison with Feehan and the conditional status of the full ADHM cone-metric identification. The atlas snapshot date and paper totals are generated from its data.
 
 Paper 34, dated 14 November 2026, adds L² Hodge theory and the intersection-cohomology LLV algebra on twice-primitive locally free K3 moduli. The 34-paper atlas places it second, records its two theorem inputs (Papers 15 and 20), and includes a metric-to-Hodge reading path. The complete dimension-eighteen representation remains conditional on the explicit Hodge-structure hypothesis. There are 56 documented dependencies and eight separate thematic links; manuscript metadata and the exact PDF are in `data/papers.json`.
+
+## What a numerical count forgets
+
+[The curve-counting explorer](numerical-count/) compares the rank of a
+family with its local determinant, computes local triple denominators for
+two circle actions and tests the symmetries of spectral covers. Its
+[notes](numerical-count/README.md) identify the source formulas and their
+scope. Run `node tools/check-numerical-count.cjs` to verify the model.
+The relevant paper pages link to individual experiments through
+`research_contexts()` in `tools/update-papers.py`.
 
 ## Concentration and particle-mass explorers
 

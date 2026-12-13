@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a numerical count forgets — Bernd Johannes Wuebben</title>
+<meta name="author" content="Bernd Johannes Wuebben">
+<meta name="description" content="Move a line bundle through the theta divisor, change the weights on a local curve and rotate the sheets of a spectral cover. Three interactive experiments in curve counting.">
+<link rel="canonical" href="https://bwuebben.github.io/numerical-count/">
+<meta property="og:title" content="What a numerical count forgets">
+<meta property="og:description" content="A new section appears. The count stays zero. Three experiments in the geometry of curve counting.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bwuebben.github.io/numerical-count/">
+<meta property="og:image" content="https://bwuebben.github.io/assets/social-card.jpg">
+<!-- site:styles -->
+<link rel="stylesheet" href="../assets/theme.css?v=ea3dc6e4506f">
+<link rel="stylesheet" href="../assets/style.css?v=dd7654020bda">
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)">
+<!-- /site:styles -->
+<link rel="stylesheet" href="style.css?v=f97a272721b0">
+<script defer src="model.js?v=ac92dcb126ac"></script>
+<script defer src="app.js?v=27287b80770a"></script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>∑</text></svg>">
+</head>
+<body>
+<!-- site:navigation -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="../">Home</a></li>
+      <li>
+        <details class="nav-group has-sections">
+          <summary>Research Programs</summary>
+          <ul class="nav-submenu">
+            <li><a href="../research/">Overview</a></li>
+            <li class="nav-submenu-heading" role="presentation">Topic guides</li>
+            <li><a href="../research/markets/">Markets &amp; inference</a></li>
+            <li><a href="../research/topology/">Knots, four-manifolds &amp; Floer theory</a></li>
+            <li><a href="../research/calabi-yau/">Calabi–Yau transitions</a></li>
+            <li><a href="../research/geometry/">Geometry &amp; moduli</a></li>
+            <li><a href="../research/physics/">Geometry, gravity &amp; information</a></li>
+            <li><a href="../research/ai-institutions/">AI, institutions &amp; power</a></li>
+            <li class="nav-submenu-heading" role="presentation">Focused guides</li>
+            <li><a href="../research/topology/atiyah-floer/">Atiyah–Floer theory</a></li>
+            <li><a href="../research/geometry/quantitative-moduli/">Stability &amp; Degeneration</a></li>
+            <li><a href="../research/geometry/categorical-kahler-geometry/">Categorical Kähler Geometry</a></li>
+            <li><a href="../research/calabi-yau/smoothability/">Calabi–Yau smoothability</a></li>
+            <li><a href="../research/calabi-yau/universal-curve-counting/">Universal curve counting</a></li>
+            <li class="nav-submenu-heading" role="presentation">Atlas</li>
+            <li><a href="../research/geometry/quantitative-moduli/atlas/">Degeneration</a></li>
+          </ul>
+        </details>
+      </li>
+      <li>
+        <details class="nav-group is-current">
+          <summary>Explorers</summary>
+          <ul class="nav-submenu">
+            <li><a href="../explorers/">Visual companions</a></li>
+            <li><a href="../pillowcase-explorer/">Pillowcase</a></li>
+            <li><a href="../conifold-lab/">Conifold Transitions</a></li>
+            <li><a href="../cobordism-explorer/">Atiyah–Floer Cobordism</a></li>
+            <li><a href="../beyond-hrp-lab/">Beyond HRP</a></li>
+            <li><a href="../at-the-wall/">At the Wall</a></li>
+            <li><a href="../when-walls-collide/">When Walls Collide</a></li>
+            <li><a href="../singularity-microscope/">The Singularity Microscope</a></li>
+            <li><a href="../geometry-particles/">When Geometry Makes Particles Light</a></li>
+            <li><a href="./" aria-current="page">What a Numerical Count Forgets</a></li>
+          </ul>
+        </details>
+      </li>
+      <li>
+        <details class="nav-group">
+          <summary>Writing</summary>
+          <ul class="nav-submenu">
+            <li><a href="../writing/">Essays &amp; poem</a></li>
+            <li><a href="../not-enough.html">Not Enough</a></li>
+            <li><a href="../writing/institutional-knowledge/">Institutional knowledge</a></li>
+            <li><a href="../writing/physical-limits/">Physical limits</a></li>
+            <li><a href="../writing/one-law/">Black holes &amp; markets</a></li>
+            <li><a href="../writing/one-year-per-year/">One year per year</a></li>
+            <li><a href="../writing/nobody-did-it/">Nobody did it</a></li>
+            <li><a href="../writing/broken-things/">Broken things</a></li>
+            <li><a href="../writing/who-vouches/">Who vouches</a></li>
+            <li><a href="../writing/two-failures/">Two ways to fail</a></li>
+            <li><a href="../writing/balance-point/">Balance point</a></li>
+            <li><a href="../writing/nothing-condenses-alone/">Nothing condenses alone</a></li>
+            <li><a href="../math-and-ai/">Mathematics &amp; AI</a></li>
+            <li><a href="../poem.html">Gradient of Mind</a></li>
+          </ul>
+        </details>
+      </li>
+      <li><a href="../papers/">Papers</a></li>
+      <li><a href="../gallery/">Gallery</a></li>
+      <li><a href="../updates/">Updates</a></li>
+      <li><a href="../about/">About</a></li>
+    </ul>
+  </nav>
+</header>
+<!-- /site:navigation -->
+<main class="count" id="main" tabindex="-1">
+  <header class="opening">
+    <p class="eyebrow"><a href="../explorers/">Explorers</a> <span>/</span> <a href="../research/calabi-yau/universal-curve-counting/">Universal curve counting</a></p>
+    <h1>What a numerical count forgets</h1>
+    <p>A new section appears. The count stays zero. Can we recover the point where it happened?</p>
+  </header>
+  <nav class="chapters" aria-label="Experiments">
+    <a href="#family"><span>01</span> The hidden point</a>
+    <a href="#weights"><span>02</span> Two circle actions</a>
+    <a href="#sheets"><span>03</span> The fixed sheet</a>
+  </nav>
+  <noscript><p>Enable JavaScript for the moving diagrams. The explanations, worked examples and links below are available without it.</p></noscript>
+
+  <section class="experiment first" id="family" aria-labelledby="family-title">
+    <div class="intro">
+      <h2 id="family-title"><span>01</span> Where does zero change?</h2>
+      <p>Each point of this torus represents a degree-zero line bundle on an elliptic curve. Only the trivial bundle at Θ admits a nonzero holomorphic section. Slide <i>L</i> through it.</p>
+    </div>
+    <div class="plate family-plate interactive">
+      <div class="drawing">
+        <div class="figure-head"><span>Line bundles · Pic⁰(<i>C</i>)</span><button type="button" class="quiet" id="forget" aria-pressed="false">Show only the count</button></div>
+        <svg class="torus" id="torus" viewBox="0 0 560 335" role="img" aria-labelledby="torus-title torus-desc">
+          <title id="torus-title">Line bundles on the elliptic curve</title>
+          <desc id="torus-desc">A path on a torus passes through the unique degree-zero line bundle with a section.</desc>
+          <g id="surface"></g><g id="trail"></g>
+          <g id="rank-only" hidden>
+            <path class="axis" d="M48 70V249M48 164H512"/>
+            <path d="M48 164H512" class="count-line"/>
+            <text x="33" y="171" text-anchor="end">0</text>
+            <text x="280" y="116" text-anchor="middle">Numerical index</text>
+            <text x="280" y="220" text-anchor="middle">Every position gives zero.</text>
+            <circle id="rank-dot" cy="164" r="8" class="movable"/>
+          </g>
+        </svg>
+        <div class="slide">
+          <label for="position">Position along the path <output id="z-value" for="position"></output></label>
+          <input type="range" min="-20" max="20" value="-12" step="1" id="position">
+          <div class="ticks"><span>−0.20</span><span>0</span><span>+0.20</span></div>
+        </div>
+      </div>
+      <div class="reading">
+        <h3>Numerical index</h3>
+        <div class="equation" aria-hidden="true"><div><b id="sections">0</b><small>Sections</small></div><span>−</span><div><b id="obstructions">0</b><small>Obstructions</small></div><span>=</span><div><b>0</b><small>Index</small></div></div>
+        <p class="explain" id="jump" role="status"></p>
+        <div id="local">
+          <div class="figure-head"><span>Local determinant</span><span id="det-value"></span></div>
+          <svg class="graph" viewBox="0 0 300 79" role="img" aria-label="The magnitude of the local determinant reaches zero only at the middle of the path.">
+            <path d="M8 68H292M150 5V68" class="axis"/>
+            <path d="M8 8L150 68 292 8" class="det-line"/>
+            <path id="det-rule" class="guide-line"/><circle r="5.5" class="movable" id="det-dot"/>
+          </svg>
+        </div>
+        <button type="button" id="theta" class="primary">Land on Θ</button>
+      </div>
+    </div>
+    <div class="after">
+      <p>A line bundle puts a complex line over each point of the curve. A holomorphic section chooses a vector in each line, varying holomorphically along the curve. At Θ, the section space and the obstruction space both gain one dimension. Their difference cannot tell us where to look. The determinant of the local differential vanishes precisely there.</p>
+      <details><summary>Why the determinant sees Θ</summary>
+        <p>Take <i>C</i> = ℂ/(ℤ + <i>i</i>ℤ) and identify its degree-zero Picard variety with <i>C</i>. The torus is a drawing of this parameter space. The path is a real interval in a coordinate <i>z</i> centred at the trivial bundle. Its position on the drawing is schematic.</p>
+        <p>A nonzero section of a degree-zero bundle would have no zeros, hence trivialize the bundle. Riemann–Roch gives <i>h</i>⁰(<i>L</i>) − <i>h</i>¹(<i>L</i>) = 0. Near Θ we can represent the family, after removing invertible summands, by a single map ℂ → ℂ given by multiplication by <i>z</i>. Its kernel and cokernel jump together. The graph plots |<i>z</i>| in this local trivialization.</p>
+        <p>In any positive genus, let <i>L</i> vary in Pic<sup>g−1</sup>(<i>C</i>). The derived pushforward <i>A</i> of the universal line bundle has rank zero and determinant line 𝒪(−Θ). The determinant of the differential is a section of the dual line 𝒪(Θ). Its zero divisor records where sections occur.</p>
+        <p>In the degree-one circle-exchange formula the linear term of the exterior-power quotient is (1 − κ<sup>−1</sup>)<i>A</i>, with κ the product of the two fibre characters. Its rank vanishes on every fibre. The full stable-pair index has other terms. <a href="../papers/all-orders-circle-exchange/paper.pdf#page=3">Degree-one calculation, p. 3 ↗</a></p>
+      </details>
+    </div>
+  </section>
+
+  <section class="experiment" id="weights" aria-labelledby="weights-title">
+    <div class="intro">
+      <h2 id="weights-title"><span>02</span> Where does the fraction enter?</h2>
+      <p>Now put two complex lines over each point of a curve. Rotate them together, or reverse the second rotation. The choice changes the local factors used to express the same curve counts. Try it on the class of three copies of the curve.</p>
+    </div>
+    <div class="plate interactive">
+      <div class="drawing">
+        <div class="switches" role="group" aria-label="Circle action">
+          <button type="button" data-action="opposite" aria-pressed="false">Opposite weights</button>
+          <button type="button" data-action="equal" aria-pressed="true">Equal weights</button>
+        </div>
+        <svg id="orbits" viewBox="0 0 540 234" role="img" aria-labelledby="orbit-title">
+          <title id="orbit-title">Circle action on the two normal lines</title>
+          <g id="orbit-lines"></g><g id="orbit-rays"></g>
+        </svg>
+        <div class="slide">
+          <label for="turn">Rotation <output for="turn" id="turn-label"></output></label>
+          <input id="turn" type="range" min="0" max="360" step="1" value="58">
+          <div class="ticks"><span>0°</span><span>180°</span><span>360°</span></div>
+        </div>
+      </div>
+      <div class="reading">
+        <h3>Denominator of the local triple</h3>
+        <div class="big" id="denominator">9</div>
+        <p id="power" class="explain" role="status"></p>
+        <div class="slide">
+          <label for="genus">Genus of the curve <output id="genus-label" for="genus"></output></label>
+          <input id="genus" type="range" min="2" max="17" step="1" value="5">
+          <div class="ticks"><span>2</span><span>17</span></div>
+        </div>
+        <div class="presets"><button type="button" data-genus="4">Genus 4</button><button type="button" data-genus="5">Genus 5</button><button type="button" data-genus="10">Genus 10</button></div>
+      </div>
+    </div>
+    <div class="spectrum interactive">
+      <div class="figure-head"><span>Power of 3 in the denominator</span><span>Choose a genus</span></div>
+      <div id="bars" role="group" aria-label="Denominator by genus"></div>
+      <p>Each step in height multiplies the denominator by three. A mark on the baseline means the class is integral.</p>
+    </div>
+    <div class="after">
+      <p>With equal weights the genus-four class is integral. In genus five its denominator is nine. The angle shows how the action works. The denominator depends on the action and genus, and stays fixed as the angle moves.</p>
+      <details><summary>The exact local formula</summary>
+        <p>Take two normal line bundles of degree <i>g</i> − 1 with product the canonical bundle. The local triple is the class of three times the zero section. Its denominator is the least positive integer that takes it into the integral cycle algebra. The opposite-weight generators are integral.</p>
+        <p>For equal weights and <i>g</i> ≥ 2 the denominator is 3<sup>s</sup>. In odd genus <i>g</i> = 2<i>k</i> + 1, <i>s</i> = <i>k</i>. In even genus <i>g</i> = 2<i>k</i> + 2, <i>s</i> = max(0, <i>k</i> − 2 − <i>v</i>₃(2<i>k</i> + 1)), where <i>v</i>₃ counts factors of three. In genus four a geometric normalization uses weight three, but the numerator is also divisible by three.</p>
+      </details>
+    </div>
+    <section id="fraction" class="calculation" aria-labelledby="fraction-title">
+      <div>
+        <h3 id="fraction-title">Can an integer cancel the fraction?</h3>
+        <p>On one particular compact Calabi–Yau threefold, the primitive genus-three count is −14. The genus-ten scalar exponent at triple the class differs from an integer by a known correction. Try the two neighbouring counts to see why −14 matters.</p>
+      </div>
+      <div class="interactive">
+        <h4>Primitive count</h4>
+        <div class="switches" role="group" aria-label="Primitive count">
+          <button type="button" data-count="-15" aria-pressed="false">−15</button>
+          <button type="button" data-count="-14" aria-pressed="true">−14</button>
+          <button type="button" data-count="-13" aria-pressed="false">−13</button>
+        </div>
+        <div role="status"><p id="shift"></p><p id="residue"></p></div>
+      </div>
+      <details><summary>How the compact calculation works</summary>
+        <p>For a primitive class α, write <i>c</i> for the integer elementary exponents and <i>e</i> for the scalar exponents. The comparison in the example gives</p>
+        <p class="formula"><i>e</i><sub>3α,10</sub> = <i>c</i><sub>3α,10</sub> − (4720/3)<i>c</i><sub>α,3</sub>.</p>
+        <p>The stable-pair moduli space in the primitive calculation is projective 13-space, with Euler characteristic 14 and negative virtual sign. Thus <i>c</i><sub>α,3</sub> = −14 and the correction is 66,080/3 = 22,026 + ⅔. We know the fractional part without knowing <i>c</i><sub>3α,10</sub>. The neighbouring values are arithmetic tests only.</p>
+        <p>The genus ten here labels a compact product exponent. The slider above concerns the genus of a local curve.</p>
+      </details>
+    </section>
+  </section>
+
+  <section class="experiment" id="sheets" aria-labelledby="sheets-title">
+    <div class="intro">
+      <h2 id="sheets-title"><span>03</span> Which sheet stays put?</h2>
+      <p>Even a numerical index can retain traces of symmetry. The sheets of a spectral cover give points in a complex plane. Turn the points until they land on the original rings. A half-turn exchanges a pair. What happens to a third point?</p>
+    </div>
+    <div class="plate interactive">
+      <div class="drawing">
+        <div class="switches" role="group" aria-label="Local spectral cover">
+          <button type="button" data-cover="double" aria-pressed="true">Double</button>
+          <button type="button" data-cover="cyclic" aria-pressed="false">Cyclic cubic</button>
+          <button type="button" data-cover="crossing" aria-pressed="false">Crossing cubic</button>
+        </div>
+        <svg id="fibre" viewBox="0 0 520 310" role="img" aria-labelledby="fibre-title">
+          <title id="fibre-title">The points in one complex fibre before and after rotation</title>
+          <path class="axis" d="M78 155H442M260 15V295"/>
+          <text x="447" y="161">Re</text><text x="323" y="26">Im</text>
+          <g id="points"></g>
+        </svg>
+        <div class="legend"><span>○ &nbsp;Original position</span><span>● &nbsp;After rotation</span></div>
+        <div class="slide">
+          <label for="angle">Fibre rotation <output id="angle-label" for="angle"></output></label>
+          <input id="angle" type="range" min="0" max="360" step="1" value="180">
+        </div>
+        <div class="presets"><button type="button" data-angle="0">0°</button><button type="button" data-angle="120">120°</button><button type="button" data-angle="180">180°</button><button type="button" data-angle="240">240°</button></div>
+      </div>
+      <div class="reading">
+        <h3>Real slice of the cover</h3>
+        <div class="formula" id="cover-formula"></div>
+        <svg viewBox="0 0 320 157" id="slice" role="img" aria-labelledby="slice-title">
+          <title id="slice-title">The real curve and the selected vertical slice</title>
+          <path class="axis" d="M8 78.5H304M116 5V152"/>
+          <text x="308" y="83">x</text><text x="99" y="16">y</text>
+          <g id="slice-curves"></g>
+        </svg>
+        <div class="slide">
+          <label for="base-point">Base point <i>x</i> <output id="base-label" for="base-point"></output></label>
+          <input id="base-point" type="range" min="0" max="100" step="1" value="64">
+          <div class="ticks"><span>0 · meet</span><span>1 · apart</span></div>
+        </div>
+        <div role="status"><p id="permutation"></p><p class="explain" id="result"></p></div>
+        <button type="button" class="primary" id="challenge">Try a cyclic cubic</button>
+      </div>
+    </div>
+    <div class="after">
+      <p>A half-turn forces an invariant spectral cubic to split into the zero section and a double cover. Its equation is <i>y</i>(<i>y</i>² + <i>a</i>) = 0. Near a simple zero of <i>a</i>, take <i>x</i> = −<i>a</i>. Moving <i>x</i> to zero brings the components together. All three points coincide in that fibre. The real slice still distinguishes the crossing from a smooth cubic.</p>
+      <details><summary>What can the poles detect?</summary>
+        <p>In the numerical stable-pair index, hold the product κ of the fibre characters fixed and vary one character <i>t</i>. At a root of unity of order dividing the degree, the highest possible polar coefficient is governed by a deck transformation on a smooth spectral cover. It can vanish in a particular Euler grading. This calculation uses a general balanced splitting in genus at least two.</p>
+        <p>A third-turn preserves <i>y</i>³ = <i>x</i>. The involution <i>y</i> ↦ −<i>y</i> instead preserves <i>y</i>(<i>y</i>² − <i>x</i>) = 0. In the notation of the crossing formula, <i>x</i> = −<i>a</i> is a local coordinate at a simple zero. The smooth-cover formula does not apply to this reducible cubic. The picture tests the symmetry of a fibre, not the value of a pole.</p>
+      </details>
+    </div>
+
+    <section id="correction" class="calculation" aria-labelledby="correction-title">
+      <div>
+        <h3 id="correction-title">A term that changes the sign</h3>
+        <p>Now vary the cubic over a whole family. Zeros of <i>a</i> can coalesce. At a triple zero, the value and first two derivatives vanish. Try leaving the second derivative condition out of the length-one calculation.</p>
+      </div>
+      <div class="interactive">
+        <div class="switches" role="group" aria-label="Product of fibre characters">
+          <button type="button" data-kappa="1/3" aria-pressed="true">κ = 1/3</button>
+          <button type="button" data-kappa="2/5" aria-pressed="false">κ = 2/5</button>
+        </div>
+        <label class="check"><input type="checkbox" id="include-jet" checked> Include the second-jet term</label>
+        <div role="status"><p id="coefficient"></p><p id="jet-description"></p></div>
+      </div>
+      <details><summary>Which coefficient is this?</summary>
+        <p>Take a general line bundle of degree three in genus four. The sections of its tensor square form a three-dimensional space <i>H</i>⁰(<i>C</i>, <i>L</i>²), giving a projective plane of divisors. Divide the virtual Hilbert-scheme series by the smooth symmetric-product Hodge series. In the coefficient of length one, take the involution character and read the quadratic coefficient in <i>u</i> = 1 − <i>t</i><sup>−2</sup>. The paper calls this variable <i>x</i>. It is independent of the base coordinate in the drawing.</p>
+        <p class="formula">3κ(59κ² − 14κ + 35) / (4(1 + κ)³)</p>
+        <p>The second-jet contribution in the specified decomposition is 36<i>V</i>₃ = 21κ/(1 + κ). Removing it is a test of the formula. The resulting number is not an invariant of another cover. The full crossing result goes through length three. Its application to the stable-pair principal parts at <i>t</i> = −1 covers Euler characteristics −18 through −15.</p>
+      </details>
+    </section>
+  </section>
+
+  <section class="papers" id="papers" aria-labelledby="papers-title">
+    <h2 id="papers-title">The papers behind the experiments</h2>
+    <div class="reading-list">
+      <div><h3>01 &nbsp; The family</h3><a href="https://arxiv.org/abs/2612.13019">Circle exchange for stable pairs on balanced local curves · arXiv:2612.13019 ↗</a></div>
+      <div><h3>02 &nbsp; The local factors</h3>
+        <a href="../papers/universal-integrality-counterexample/">A counterexample to integral product exponents in universal curve counting</a>
+        <a href="../papers/geometric-universal-curve-product/">A geometric product formula for universal curve counting on Calabi–Yau threefolds</a>
+        <a href="../papers/integral-generators-threefold-curves/">Integral generators for curve counting on threefolds</a>
+        <a href="../papers/triple-curves-unbounded-denominators/">Triple curves and unbounded denominators in threefold curve counting</a>
+      </div>
+      <div><h3>03 &nbsp; The sheets</h3>
+        <a href="../papers/spectral-cover-poles/">Spectral covers and poles of the stable-pair index on balanced local curves</a>
+        <a href="../papers/spectral-cubic-crossing-formula/">A crossing formula for the refined index of spectral cubics through length three</a>
+      </div>
+    </div>
+    <p><a href="../research/calabi-yau/universal-curve-counting/">Universal curve counting guide ↗</a> &nbsp;·&nbsp; <a href="../research/physics/#topological-strings">Topological strings ↗</a> &nbsp;·&nbsp; <a href="../explorers/">All explorers ↗</a></p>
+  </section>
+</main>
+</body>
+</html>

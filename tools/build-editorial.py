@@ -123,7 +123,8 @@ explorers=[
  ("when-walls-collide","colliding-walls","06 · Enumerative geometry","Take two paths. Find the missing wall.","Cross two walls in a different order. Repair the disagreement, follow a frame around an annulus, and discover the distinction that periods miss.","Four experiments · Paths, holonomy, and a hidden discrepancy"),
  ("singularity-microscope","singularity-microscope","07 · Geometric analysis","Something is shrinking to a point. Keep looking.","Turn the magnification up, recover a concentrating curvature profile, and discover how singular limits find a place in a completed space.","Three experiments · Scale, charge, and completion"),
  ("geometry-particles","geometry-particles","08 · Geometry & physics","When geometry makes particles light.","Change two bundle deformations, separate three masses, and explore how a light vector changes the description of an interaction.","Three experiments · Masses, scattering, and cancellation"),
- ("research/geometry/quantitative-moduli/atlas","stability-wall","09 · Research atlas","Read the series. See the connections.","Explore what each result establishes, the ideas it depends on, and its place in an editorial importance ranking.","Paper explanations · Dependency graph · Reading paths")
+ ("numerical-count","numerical-count","09 · Curve counting","What a numerical count forgets.","Move a line bundle through a point where a section appears. Change a circle action, then rotate a spectral cover to discover which sheet stays fixed.","Three experiments · Families, fractions and spectral curves"),
+ ("research/geometry/quantitative-moduli/atlas","stability-wall","10 · Research atlas","Read the series. See the connections.","Explore what each result establishes, the ideas it depends on, and its place in an editorial importance ranking.","Paper explanations · Dependency graph · Reading paths")
 ]
 
 # The original two-circle calculation has its primary entry in Physics.

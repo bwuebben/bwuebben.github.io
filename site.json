@@ -102,6 +102,10 @@
         {
           "label": "When Geometry Makes Particles Light",
           "href": "/geometry-particles/"
+        },
+        {
+          "label": "What a Numerical Count Forgets",
+          "href": "/numerical-count/"
         }
       ]
     },

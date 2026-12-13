@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <title>A half-turn on the sheets of a spectral cubic</title>
+  <defs>
+    <radialGradient id="wash"><stop stop-color="#274a4b"/><stop offset="1" stop-color="#171f27"/></radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#e0e5cf" opacity=".16"/></pattern>
+    <g id="orbit" fill="none" stroke="currentColor">
+      <path d="M-167 0A167 167 0 0 1 167 0" stroke-width="3"/>
+      <path d="M158 -26L166 -9L174 -27" stroke-width="3"/>
+      <path d="M-167 0H0" stroke-width="1.6" stroke-dasharray="4 6"/>
+      <circle cx="-167" r="20" stroke-width="1.3"/><circle cx="-167" r="10" fill="currentColor"/>
+    </g>
+  </defs>
+  <path fill="url(#wash)" d="M0 0H800V500H0z"/><path fill="url(#dots)" d="M0 0H800V500H0z"/>
+  <g transform="translate(400 250)">
+    <path stroke="#8cb3b6" opacity=".5" d="M-320 0H320M0 -220V220"/>
+    <g transform="rotate(-24)">
+      <g fill="none" stroke="#8cb3b6" opacity=".42"><circle r="69"/><circle r="118"/><circle r="208"/><path d="M-290 0H290M0 -211V211"/></g>
+      <use href="#orbit" color="#8addcd"/><use href="#orbit" color="#e29a91" transform="rotate(180)"/>
+      <g stroke="#f6d38d"><circle r="20" fill="none"/><circle r="10" fill="#f6d38d"/></g>
+    </g>
+    <g font-family="Georgia,serif" font-size="27" fill="#f3e9dc" text-anchor="middle">
+      <text x="-193" y="93">A</text><text x="193" y="-79">B</text><text x="-23" y="-32">C</text>
+    </g>
+  </g>
+</svg>

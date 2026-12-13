@@ -130,6 +130,15 @@ def research_contexts():
     atlas = json.loads((ROOT / 'data/stability-degeneration-atlas.json').read_text())
     for item in atlas['papers']:
         contexts[item['slug']]['atlas_id'] = item['id']
+    for anchor, title, slugs in [
+        ('family', 'The hidden point', ['all-orders-circle-exchange']),
+        ('weights', 'Two circle actions', ['geometric-universal-curve-product',
+            'integral-generators-threefold-curves', 'triple-curves-unbounded-denominators']),
+        ('fraction', 'The compact fraction', ['universal-integrality-counterexample']),
+        ('sheets', 'The fixed sheet', ['spectral-cover-poles', 'spectral-cubic-crossing-formula']),
+    ]:
+        for slug in slugs:
+            contexts[slug]['count_experiment'] = (anchor, title)
     return contexts
 
 
@@ -142,6 +151,9 @@ def context_line(c):
         number = c['atlas_id']
         link += (f' · <a href="../../research/geometry/quantitative-moduli/atlas/#paper-guide-{number:02}">'
                  f'Paper {number} in the Stability &amp; Degeneration atlas</a>')
+    if 'count_experiment' in c:
+        anchor, title = c['count_experiment']
+        link += f' · <a href="../../numerical-count/#{anchor}">{esc(title)} (interactive)</a>'
     return f'    <p class="paper-context">In the research guides: {link}' + (f'<span class="paper-context-detail">{detail}</span>' if detail else '') + '</p>'
 
 

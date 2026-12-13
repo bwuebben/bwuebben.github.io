@@ -133,6 +133,7 @@ def main():
         output = NAV.sub(lambda _: f"<!-- site:navigation -->\n{navigation}\n<!-- /site:navigation -->", output)
         output = STYLES.sub(lambda _: f"<!-- site:styles -->\n{stylesheet_links}\n<!-- /site:styles -->", output)
         explorer_assets = {
+            "numerical-count/index.html": ("style.css", "model.js", "app.js"),
             "at-the-wall/index.html": ("style.css", "model.js", "app.js"),
             "singularity-microscope/index.html": ("../assets/scale-explorers.css", "model.js", "app.js"),
             "geometry-particles/index.html": ("../assets/scale-explorers.css", "model.js", "app.js"),
