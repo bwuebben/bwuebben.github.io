@@ -6390,6 +6390,10 @@
       ],
       "related": [
         {
+          "label": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
+          "url": "https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/"
+        },
+        {
           "label": "Spectral covers and poles of the stable-pair index on balanced local curves",
           "url": "https://bwuebben.github.io/papers/spectral-cover-poles/"
         },
@@ -6410,6 +6414,189 @@
         "source_commit": "7cd5b00b912762aff726bc9e3470a0d745a51763",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "spectral_curve_crossing_formula/main.pdf"
+      }
+    },
+    {
+      "slug": "derived-indecomposables-planar-curves",
+      "catalogue_title": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
+      "catalogue_anchor": "derived-indecomposables-planar-curves",
+      "title": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-12",
+      "revision_date": "2026-12-13",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25156831",
+        "url": "https://doi.org/10.5281/zenodo.25156831",
+        "deposited_at": "2026-12-13T14:18:03.119650+00:00",
+        "version_doi": "10.5281/zenodo.25156832"
+      },
+      "citation_doi": "10.5281/zenodo.25156831",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_iii/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact calculations",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_iii"
+        }
+      ],
+      "related": [
+        {
+          "label": "What the proper subcurves of a plane curve do not determine",
+          "url": "https://bwuebben.github.io/papers/proper-subcurves-plane-curve/"
+        },
+        {
+          "label": "Integral Hilbert–Chow decomposition for multiple curves",
+          "url": "https://bwuebben.github.io/papers/integral-hilbert-chow-multiple-curves/"
+        },
+        {
+          "label": "Universal curve counting programme",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+        }
+      ],
+      "verified_on": "2026-12-13",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/a10f1864cfdbee63fe8721144e9ef4031c36349c/paper_iii/main.tex",
+      "abstract_html": "<p>For a flat proper family of geometrically reduced locally planar curves over a smooth quasi-projective complex base, we construct a commutative algebra under convolution on the Hilbert–Chow direct images of the shifted derived exterior powers of the relative cotangent complexes. On cycles of distinct points the product sums wedge products over ordered subdivisions. The filtration by products is finite in each length and has associated graded the symmetric algebra on the derived indecomposables. In lengths at least two the derived indecomposables are supported on the small diagonal of the singular locus and in exterior degree one are diagonal pushforwards of twists of the Jacobian Koszul complex. At a singular point of a fixed curve this complex on the symmetric power splits into its cohomology sheaves in all sufficiently large lengths precisely for quasihomogeneous germs. In every length at least two it fails to be a direct summand of the corresponding Hilbert–Chow direct image. For projective families, after removing functions and dualizing forms in length one, we compute the classes on the singular scheme in integral coherent <math aria-label=\"K\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>K</mi></mrow></math>-theory. Interchanging positive length and exterior degree preserves them up to a determinant twist.</p>",
+      "pdf": {
+        "sha256": "d93d75afce2ef54ffa5c8644f670d5f269f1bf9ec530e1775b01943128fcb242",
+        "size_bytes": 575799,
+        "pages": 54,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/a10f1864cfdbee63fe8721144e9ef4031c36349c/paper_iii/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_iii/main.pdf",
+        "source_commit": "a10f1864cfdbee63fe8721144e9ef4031c36349c",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "paper_iii/main.pdf"
+      }
+    },
+    {
+      "slug": "proper-subcurves-plane-curve",
+      "catalogue_title": "What the proper subcurves of a plane curve do not determine",
+      "catalogue_anchor": "proper-subcurves-plane-curve",
+      "title": "What the proper subcurves of a plane curve do not determine",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-12",
+      "revision_date": "2026-12-13",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25156877",
+        "url": "https://doi.org/10.5281/zenodo.25156877",
+        "deposited_at": "2026-12-13T14:19:30.506074+00:00",
+        "version_doi": "10.5281/zenodo.25156878"
+      },
+      "citation_doi": "10.5281/zenodo.25156877",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_iv/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact calculations",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_iv"
+        }
+      ],
+      "related": [
+        {
+          "label": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
+          "url": "https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/"
+        },
+        {
+          "label": "Integral Hilbert–Chow decomposition for multiple curves",
+          "url": "https://bwuebben.github.io/papers/integral-hilbert-chow-multiple-curves/"
+        },
+        {
+          "label": "Universal curve counting programme",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+        }
+      ],
+      "verified_on": "2026-12-13",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/edc6e8f75a64912eb751722d7e82a70a584601a4/paper_iv/main.tex",
+      "abstract_html": "<p>For every <math aria-label=\"k ≥ 3\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>k</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math> we construct deformations of <math aria-label=\"k\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>k</mi></mrow></math> smooth complex plane branches with any prescribed positive drop in Tjurina number. Near the zero section the diagram of proper subunions is independent of the parameter up to isomorphism, including all inclusions and finite projections to the germ of the line. The corresponding diagram of algebras of derived forms pushed forward by the Hilbert–Chow maps is independent of the parameter up to equivalence. We adjoin the full union and take the total fibre of the restriction cube on derived indecomposables. In length <math aria-label=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> and exterior degree one its degree <math aria-label=\"− 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></math> cohomology at the multiple point is a module over the local ring of the symmetric power. For a reduced plane germ with at least two factors <math aria-label=\"gᵢ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>g</mi><mi>i</mi></msub></mrow></math> through the origin, the endomorphism algebra of this module is the Tjurina algebra modulo the powers <math aria-label=\"gᵢ to the power n plus one\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>g</mi><mi>i</mi><mrow><mi>n</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msubsup></mrow></math>. By the Mather–Yau theorem it determines the unlabelled analytic germ for large <math aria-label=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math>. In our examples the algebra first detects the deformation at length <math aria-label=\"2k − 4\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>k</mi><mo>&#x02212;</mo><mn>4</mn></mrow></math> and its dimension first changes at <math aria-label=\"2k − 3\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>k</mi><mo>&#x02212;</mo><mn>3</mn></mrow></math>. On each fixed germ the restriction diagram of derived <math aria-label=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math>th exterior powers of the cotangent complexes of the subunions first splits as a sum of diagrams supported at individual vertices at <math aria-label=\"n = 2k − 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi><mo>&#x0003D;</mo><mn>2</mn><mi>k</mi><mo>&#x02212;</mo><mn>2</mn></mrow></math>.</p>",
+      "pdf": {
+        "sha256": "20ae63034c0cb30bb73327f1d6e92157970c0258d3c0db74ad2db8693afc275f",
+        "size_bytes": 512579,
+        "pages": 38,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/edc6e8f75a64912eb751722d7e82a70a584601a4/paper_iv/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_iv/main.pdf",
+        "source_commit": "edc6e8f75a64912eb751722d7e82a70a584601a4",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "paper_iv/main.pdf"
+      }
+    },
+    {
+      "slug": "integral-hilbert-chow-multiple-curves",
+      "catalogue_title": "Integral Hilbert–Chow decomposition for multiple curves",
+      "catalogue_anchor": "integral-hilbert-chow-multiple-curves",
+      "title": "Integral Hilbert–Chow decomposition for multiple curves",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-13",
+      "revision_date": "2026-12-13",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25156841",
+        "url": "https://doi.org/10.5281/zenodo.25156841",
+        "deposited_at": "2026-12-13T14:18:05.091223+00:00",
+        "version_doi": "10.5281/zenodo.25156842"
+      },
+      "citation_doi": "10.5281/zenodo.25156841",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_v/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact calculations",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_v"
+        }
+      ],
+      "related": [
+        {
+          "label": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
+          "url": "https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/"
+        },
+        {
+          "label": "What the proper subcurves of a plane curve do not determine",
+          "url": "https://bwuebben.github.io/papers/proper-subcurves-plane-curve/"
+        },
+        {
+          "label": "Universal curve counting programme",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+        }
+      ],
+      "verified_on": "2026-12-13",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/a10f1864cfdbee63fe8721144e9ef4031c36349c/paper_v/main.tex",
+      "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth curve on a smooth complex surface and let <math aria-label=\"mC\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mi>C</mi></mrow></math> be its <math aria-label=\"m\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math>-fold thickening. We decompose the Hilbert–Chow direct image of the constant integral sheaf on the Hilbert scheme of points of <math aria-label=\"mC\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mi>C</mi></mrow></math>. The summands are shifted finite direct images from products of symmetric powers of <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>, indexed by partitions with parts at most <math aria-label=\"m\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math>. Complex orientations normalize the canonical splitting of the filtration by the rank of the curve ideal on the tautological algebra. It commutes with restriction to smaller thickenings, disjoint union and base change in smooth families. For a transverse smoothing of a proper integral curve whose only singularity is an ordinary node, we apply this decomposition to the monodromy <math aria-label=\"T\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>T</mi></mrow></math> on the integral cohomology of the Hilbert schemes of points on the <math aria-label=\"m\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math>-fold thickenings of the nearby smooth fibres in a family of smooth surfaces over the punctured disk. We determine the elementary divisors of every positive power of <math aria-label=\"T − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>T</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math>. For a prime power <math aria-label=\"q &gt; 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>q</mi><mo>&#x0003E;</mo><mn>1</mn></mrow></math>, the coinvariants in length <math aria-label=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> contain an element of order <math aria-label=\"q\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>q</mi></mrow></math> precisely when <math aria-label=\"m ≥ 2q − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02265;</mo><mn>2</mn><mi>q</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math> and <math aria-label=\"n ≥ q(2q − 1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi><mo>&#x02265;</mo><mi>q</mi><mo stretchy=\"false\">&#x00028;</mo><mn>2</mn><mi>q</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>.</p>",
+      "pdf": {
+        "sha256": "ea7ecf86c5425d385f5848c1b09a0c51b5d67f6ae28be12e96202942d17211cd",
+        "size_bytes": 321232,
+        "pages": 12,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/a10f1864cfdbee63fe8721144e9ef4031c36349c/paper_v/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_v/main.pdf",
+        "source_commit": "a10f1864cfdbee63fe8721144e9ef4031c36349c",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "paper_v/main.pdf"
       }
     }
   ]

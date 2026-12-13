@@ -848,5 +848,27 @@
       "paper": "all-orders-circle-exchange",
       "reason": "Return to the family of balanced splittings to see where the two gradings of the index come from."
     }
+  ],
+  "derived-indecomposables-planar-curves": [
+    {
+      "paper": "proper-subcurves-plane-curve",
+      "reason": "Which features of a singularity disappear if one retains only the proper unions of its branches?"
+    },
+    {
+      "paper": "spectral-cubic-crossing-formula",
+      "reason": "What do the local terms look like in an explicit crossing calculation?"
+    }
+  ],
+  "proper-subcurves-plane-curve": [
+    {
+      "paper": "derived-indecomposables-planar-curves",
+      "reason": "How are the complexes on the vertices of the restriction cube constructed?"
+    }
+  ],
+  "integral-hilbert-chow-multiple-curves": [
+    {
+      "paper": "derived-indecomposables-planar-curves",
+      "reason": "What replaces the integral sheaf decomposition when the curve is reduced and the coefficients are derived forms?"
+    }
   ]
 }

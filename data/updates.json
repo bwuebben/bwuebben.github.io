@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
+    "url": "/papers/derived-indecomposables-planar-curves/",
+    "description": "For a reduced locally planar curve, the product of derived forms extends across collisions. In exterior degree one the resulting singularity complex splits in all sufficiently large lengths precisely at quasihomogeneous singularities."
+  },
+  {
+    "date": "2026-12-13",
+    "title": "What the proper subcurves of a plane curve do not determine",
+    "url": "/papers/proper-subcurves-plane-curve/",
+    "description": "A union of smooth plane branches can change analytic type while all its proper subunions, their inclusions and their projections stay fixed up to isomorphism near the zero section. The full restriction diagram recovers the analytic type at sufficiently large length."
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Integral Hilbert–Chow decomposition for multiple curves",
+    "url": "/papers/integral-hilbert-chow-multiple-curves/",
+    "description": "The integral cohomology of Hilbert schemes of points on a thickened smooth curve separates according to partitions. In a smoothing of a node, the partition sizes determine which prime powers occur as orders of monodromy coinvariants."
+  },
+  {
     "date": "2026-12-12",
     "title": "Circle exchange and universal curve counting",
     "url": "/papers/all-orders-circle-exchange/",

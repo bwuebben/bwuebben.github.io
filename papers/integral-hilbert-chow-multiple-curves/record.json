@@ -1,0 +1,61 @@
+{
+  "slug": "integral-hilbert-chow-multiple-curves",
+  "catalogue_title": "Integral Hilbert–Chow decomposition for multiple curves",
+  "catalogue_anchor": "integral-hilbert-chow-multiple-curves",
+  "title": "Integral Hilbert–Chow decomposition for multiple curves",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-13",
+  "revision_date": "2026-12-13",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25156841",
+    "url": "https://doi.org/10.5281/zenodo.25156841",
+    "deposited_at": "2026-12-13T14:18:05.091223+00:00",
+    "version_doi": "10.5281/zenodo.25156842"
+  },
+  "citation_doi": "10.5281/zenodo.25156841",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_v/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact calculations",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_v"
+    }
+  ],
+  "related": [
+    {
+      "label": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
+      "url": "https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/"
+    },
+    {
+      "label": "What the proper subcurves of a plane curve do not determine",
+      "url": "https://bwuebben.github.io/papers/proper-subcurves-plane-curve/"
+    },
+    {
+      "label": "Universal curve counting programme",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+    }
+  ],
+  "verified_on": "2026-12-13",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/a10f1864cfdbee63fe8721144e9ef4031c36349c/paper_v/main.tex",
+  "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth curve on a smooth complex surface and let <math aria-label=\"mC\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mi>C</mi></mrow></math> be its <math aria-label=\"m\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math>-fold thickening. We decompose the Hilbert–Chow direct image of the constant integral sheaf on the Hilbert scheme of points of <math aria-label=\"mC\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mi>C</mi></mrow></math>. The summands are shifted finite direct images from products of symmetric powers of <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>, indexed by partitions with parts at most <math aria-label=\"m\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math>. Complex orientations normalize the canonical splitting of the filtration by the rank of the curve ideal on the tautological algebra. It commutes with restriction to smaller thickenings, disjoint union and base change in smooth families. For a transverse smoothing of a proper integral curve whose only singularity is an ordinary node, we apply this decomposition to the monodromy <math aria-label=\"T\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>T</mi></mrow></math> on the integral cohomology of the Hilbert schemes of points on the <math aria-label=\"m\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math>-fold thickenings of the nearby smooth fibres in a family of smooth surfaces over the punctured disk. We determine the elementary divisors of every positive power of <math aria-label=\"T − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>T</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math>. For a prime power <math aria-label=\"q &gt; 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>q</mi><mo>&#x0003E;</mo><mn>1</mn></mrow></math>, the coinvariants in length <math aria-label=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> contain an element of order <math aria-label=\"q\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>q</mi></mrow></math> precisely when <math aria-label=\"m ≥ 2q − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02265;</mo><mn>2</mn><mi>q</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math> and <math aria-label=\"n ≥ q(2q − 1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi><mo>&#x02265;</mo><mi>q</mi><mo stretchy=\"false\">&#x00028;</mo><mn>2</mn><mi>q</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>.</p>",
+  "pdf": {
+    "sha256": "ea7ecf86c5425d385f5848c1b09a0c51b5d67f6ae28be12e96202942d17211cd",
+    "size_bytes": 321232,
+    "pages": 12,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/a10f1864cfdbee63fe8721144e9ef4031c36349c/paper_v/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_v/main.pdf",
+    "source_commit": "a10f1864cfdbee63fe8721144e9ef4031c36349c",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "paper_v/main.pdf"
+  }
+}

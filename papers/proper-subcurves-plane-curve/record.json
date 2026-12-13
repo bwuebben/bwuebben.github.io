@@ -1,0 +1,61 @@
+{
+  "slug": "proper-subcurves-plane-curve",
+  "catalogue_title": "What the proper subcurves of a plane curve do not determine",
+  "catalogue_anchor": "proper-subcurves-plane-curve",
+  "title": "What the proper subcurves of a plane curve do not determine",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-12",
+  "revision_date": "2026-12-13",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25156877",
+    "url": "https://doi.org/10.5281/zenodo.25156877",
+    "deposited_at": "2026-12-13T14:19:30.506074+00:00",
+    "version_doi": "10.5281/zenodo.25156878"
+  },
+  "citation_doi": "10.5281/zenodo.25156877",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_iv/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact calculations",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_iv"
+    }
+  ],
+  "related": [
+    {
+      "label": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
+      "url": "https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/"
+    },
+    {
+      "label": "Integral Hilbert–Chow decomposition for multiple curves",
+      "url": "https://bwuebben.github.io/papers/integral-hilbert-chow-multiple-curves/"
+    },
+    {
+      "label": "Universal curve counting programme",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+    }
+  ],
+  "verified_on": "2026-12-13",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/edc6e8f75a64912eb751722d7e82a70a584601a4/paper_iv/main.tex",
+  "abstract_html": "<p>For every <math aria-label=\"k ≥ 3\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>k</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math> we construct deformations of <math aria-label=\"k\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>k</mi></mrow></math> smooth complex plane branches with any prescribed positive drop in Tjurina number. Near the zero section the diagram of proper subunions is independent of the parameter up to isomorphism, including all inclusions and finite projections to the germ of the line. The corresponding diagram of algebras of derived forms pushed forward by the Hilbert–Chow maps is independent of the parameter up to equivalence. We adjoin the full union and take the total fibre of the restriction cube on derived indecomposables. In length <math aria-label=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> and exterior degree one its degree <math aria-label=\"− 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></math> cohomology at the multiple point is a module over the local ring of the symmetric power. For a reduced plane germ with at least two factors <math aria-label=\"gᵢ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>g</mi><mi>i</mi></msub></mrow></math> through the origin, the endomorphism algebra of this module is the Tjurina algebra modulo the powers <math aria-label=\"gᵢ to the power n plus one\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>g</mi><mi>i</mi><mrow><mi>n</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msubsup></mrow></math>. By the Mather–Yau theorem it determines the unlabelled analytic germ for large <math aria-label=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math>. In our examples the algebra first detects the deformation at length <math aria-label=\"2k − 4\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>k</mi><mo>&#x02212;</mo><mn>4</mn></mrow></math> and its dimension first changes at <math aria-label=\"2k − 3\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>k</mi><mo>&#x02212;</mo><mn>3</mn></mrow></math>. On each fixed germ the restriction diagram of derived <math aria-label=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math>th exterior powers of the cotangent complexes of the subunions first splits as a sum of diagrams supported at individual vertices at <math aria-label=\"n = 2k − 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi><mo>&#x0003D;</mo><mn>2</mn><mi>k</mi><mo>&#x02212;</mo><mn>2</mn></mrow></math>.</p>",
+  "pdf": {
+    "sha256": "20ae63034c0cb30bb73327f1d6e92157970c0258d3c0db74ad2db8693afc275f",
+    "size_bytes": 512579,
+    "pages": 38,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/edc6e8f75a64912eb751722d7e82a70a584601a4/paper_iv/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_iv/main.pdf",
+    "source_commit": "edc6e8f75a64912eb751722d7e82a70a584601a4",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "paper_iv/main.pdf"
+  }
+}

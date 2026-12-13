@@ -6,6 +6,27 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Derived indecomposables for Hilbert schemes of points on locally planar curves</title>
+      <link>https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/</link>
+      <guid>https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/#update-2026-12-13</guid>
+      <description>For a reduced locally planar curve, the product of derived forms extends across collisions. In exterior degree one the resulting singularity complex splits in all sufficiently large lengths precisely at quasihomogeneous singularities.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What the proper subcurves of a plane curve do not determine</title>
+      <link>https://bwuebben.github.io/papers/proper-subcurves-plane-curve/</link>
+      <guid>https://bwuebben.github.io/papers/proper-subcurves-plane-curve/#update-2026-12-13</guid>
+      <description>A union of smooth plane branches can change analytic type while all its proper subunions, their inclusions and their projections stay fixed up to isomorphism near the zero section. The full restriction diagram recovers the analytic type at sufficiently large length.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Integral Hilbert–Chow decomposition for multiple curves</title>
+      <link>https://bwuebben.github.io/papers/integral-hilbert-chow-multiple-curves/</link>
+      <guid>https://bwuebben.github.io/papers/integral-hilbert-chow-multiple-curves/#update-2026-12-13</guid>
+      <description>The integral cohomology of Hilbert schemes of points on a thickened smooth curve separates according to partitions. In a smoothing of a node, the partition sizes determine which prime powers occur as orders of monodromy coinvariants.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Circle exchange and universal curve counting</title>
       <link>https://bwuebben.github.io/papers/all-orders-circle-exchange/</link>
       <guid>https://bwuebben.github.io/papers/all-orders-circle-exchange/#update-2026-12-12</guid>

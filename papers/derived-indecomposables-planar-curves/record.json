@@ -1,0 +1,61 @@
+{
+  "slug": "derived-indecomposables-planar-curves",
+  "catalogue_title": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
+  "catalogue_anchor": "derived-indecomposables-planar-curves",
+  "title": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-12",
+  "revision_date": "2026-12-13",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25156831",
+    "url": "https://doi.org/10.5281/zenodo.25156831",
+    "deposited_at": "2026-12-13T14:18:03.119650+00:00",
+    "version_doi": "10.5281/zenodo.25156832"
+  },
+  "citation_doi": "10.5281/zenodo.25156831",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_iii/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact calculations",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_iii"
+    }
+  ],
+  "related": [
+    {
+      "label": "What the proper subcurves of a plane curve do not determine",
+      "url": "https://bwuebben.github.io/papers/proper-subcurves-plane-curve/"
+    },
+    {
+      "label": "Integral Hilbert–Chow decomposition for multiple curves",
+      "url": "https://bwuebben.github.io/papers/integral-hilbert-chow-multiple-curves/"
+    },
+    {
+      "label": "Universal curve counting programme",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+    }
+  ],
+  "verified_on": "2026-12-13",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/a10f1864cfdbee63fe8721144e9ef4031c36349c/paper_iii/main.tex",
+  "abstract_html": "<p>For a flat proper family of geometrically reduced locally planar curves over a smooth quasi-projective complex base, we construct a commutative algebra under convolution on the Hilbert–Chow direct images of the shifted derived exterior powers of the relative cotangent complexes. On cycles of distinct points the product sums wedge products over ordered subdivisions. The filtration by products is finite in each length and has associated graded the symmetric algebra on the derived indecomposables. In lengths at least two the derived indecomposables are supported on the small diagonal of the singular locus and in exterior degree one are diagonal pushforwards of twists of the Jacobian Koszul complex. At a singular point of a fixed curve this complex on the symmetric power splits into its cohomology sheaves in all sufficiently large lengths precisely for quasihomogeneous germs. In every length at least two it fails to be a direct summand of the corresponding Hilbert–Chow direct image. For projective families, after removing functions and dualizing forms in length one, we compute the classes on the singular scheme in integral coherent <math aria-label=\"K\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>K</mi></mrow></math>-theory. Interchanging positive length and exterior degree preserves them up to a determinant twist.</p>",
+  "pdf": {
+    "sha256": "d93d75afce2ef54ffa5c8644f670d5f269f1bf9ec530e1775b01943128fcb242",
+    "size_bytes": 575799,
+    "pages": 54,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/a10f1864cfdbee63fe8721144e9ef4031c36349c/paper_iii/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_iii/main.pdf",
+    "source_commit": "a10f1864cfdbee63fe8721144e9ef4031c36349c",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "paper_iii/main.pdf"
+  }
+}

@@ -33,6 +33,10 @@
   ],
   "related": [
     {
+      "label": "Derived indecomposables for Hilbert schemes of points on locally planar curves",
+      "url": "https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/"
+    },
+    {
       "label": "Spectral covers and poles of the stable-pair index on balanced local curves",
       "url": "https://bwuebben.github.io/papers/spectral-cover-poles/"
     },
