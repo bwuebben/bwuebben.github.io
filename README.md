@@ -106,6 +106,26 @@ node tools/check-stability-atlas.cjs
 git diff --check
 ```
 
+## Optional site analytics
+
+The shared build reads the public GA4 web measurement ID from `site.json`.
+An empty `google_analytics_id` omits the script. Run `python3 tools/update-site.py`
+after editing the ID, `assets/analytics.js` or the shared styles. The local
+script is restricted to the production origin. The choice is voluntary.
+Only opting in loads the Google tag. The [privacy page](content/privacy.html)
+holds the controls to change that choice. It never loads the tag.
+
+Keep enhanced measurement off in the web stream. The tag sends one page
+view on configuration, with the query and fragment removed. The five link
+events are `paper_pdf_click`, `github_pdf_click`, `arxiv_click`, `ssrn_click`
+and `zenodo_click`. For a paper page or catalogue entry, `paper_id` is the
+paper's stable slug. These measure clicks only. Someone following a direct
+link to a PDF skips the web page entirely.
+
+Run `node tools/check-analytics.cjs` with Playwright after the site checks.
+The test serves local files in an isolated browser and intercepts all external
+requests. Set `BROWSER_CHANNEL=chrome` to use an installed copy of Chrome.
+
 ## Layout
 
 ```
