@@ -1,7 +1,57 @@
-.edition .focus > p,
-#circle-exchange > details,
-#circle-exchange > .guide-aside {
-  max-width: 74ch;
+.program-hero h1 { max-width: 13ch; font-size: clamp(2.9rem, 5.3vw, 4.65rem); }
+.program-hero .intro { color: var(--ink); }
+.program-hero .entry-links { gap: 1.5rem; }
+.edition .focus {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.05fr);
+  gap: clamp(2rem, 6vw, 5.5rem);
+  border-top: 1px solid var(--rule);
+  padding-top: 2.4rem;
+  margin: 0 0 3.5rem;
+}
+.edition .page-contents { margin-bottom: 0; border-bottom: 0; padding-bottom: 1.4rem; }
+.edition .focus h2 { font-size: clamp(1.95rem, 3vw, 2.65rem); }
+.edition .focus .kicker { color: var(--accent); }
+.edition .focus > div { max-width: 71ch; }
+.edition .focus h3 { margin: 1.75rem 0 .7rem; }
+.edition .focus-lede { font-size: 1.28rem; line-height: 1.52; }
+.edition .focus details {
+  border-block: 1px solid var(--rule);
+  padding: .32rem 0;
+  scroll-margin-top: 1.5rem;
+}
+.edition .focus details + details { border-top: 0; }
+.edition .focus details[open] { padding-bottom: .75rem; }
+.edition .focus details p { font-size: 1.02rem; }
+.edition .focus details summary { font-size: .93rem; }
+.edition .focus details summary:hover { text-decoration: underline; text-underline-offset: .22em; }
+.edition .focus .experiment-link { margin: 1.5rem 0 .5rem; }
+.edition .turn { font: italic 1.4rem/1.5 var(--serif); margin: 1.8rem 0 .5rem; }
+.count-line {
+  margin: 1.75rem 0;
+  text-align: center;
+  background: var(--bg-panel);
+  padding: 1.5rem 1rem;
+  border-block: 1px solid var(--rule);
+}
+.count-line div { font: clamp(1.08rem, 4.15vw, 2.1rem)/1.4 var(--serif); font-variant-numeric: lining-nums; }
+.count-line em { font-size: 1.25em; font-style: normal; }
+.count-line figcaption { font: .94rem/1.55 var(--serif); color: var(--ink-soft); margin-top: .6rem; }
+.edition .guide-aside { margin-bottom: 0; }
+.edition .focus :is(h3,p)[id] { scroll-margin-top: 1.5rem; }
+@media (max-width: 850px) {
+  .edition .focus { grid-template-columns: minmax(0,1fr); gap: .3rem; margin-bottom: 2.5rem; }
+  .edition .focus .kicker { margin-bottom: .7rem; }
+  .edition .focus-lede { font-size: 1.18rem; }
+  .edition .focus > div { max-width: 100%; }
+  .program-hero .entry-links { gap: .9rem; }
+  .program-hero .intro { font-size: 1.13rem; }
+  .edition .focus .prose-columns { grid-template-columns: minmax(0,1fr); gap: .7rem; }
+}
+@media (max-width: 560px) {
+  .program-papers > li { grid-template-columns: minmax(0,1fr); gap: .55rem; }
+  .program-papers .paper-number { font-size: 1.15rem; }
+  .program-papers details { overflow-wrap: anywhere; overflow-x: auto; }
 }
 .curve-weights {
   margin: 0;
@@ -20,10 +70,11 @@
   padding-top: .9rem;
   border-top: 1px solid var(--rule);
   color: var(--ink-soft);
-  font: .87rem/1.6 var(--serif);
+  font: .97rem/1.55 var(--serif);
 }
 .curve-identity {
-  max-width: 61ch;
+  max-width: 100%;
+  overflow-x: auto;
   margin: 1.4rem 0;
   font-size: 1.3rem;
 }
