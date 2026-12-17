@@ -32,6 +32,10 @@
   ],
   "related": [
     {
+      "label": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+      "url": "https://bwuebben.github.io/papers/isolated-curves-normal-degrees/"
+    },
+    {
       "label": "A one-mark criterion for specialization in local curve counting",
       "url": "https://bwuebben.github.io/papers/one-mark-specialization/"
     },

@@ -162,6 +162,71 @@
   </div>
 </section>
 
+<section class="section-block focus" id="normal-geometry">
+  <header><p class="kicker">06 &nbsp; The two degrees</p>
+    <h2>Can a curve tell two and two from four and zero?</h2></header>
+  <div>
+    <p class="focus-lede">I want to go back to a choice we made almost in passing. We reversed a rotation. We also gave the two lines the same degree. What would go wrong if we moved two units of degree from one line to the other?</p>
+    <p>Take a curve of genus three. Its canonical bundle has degree four. We can write it as the product of two lines of degrees 2 and 2, or of degrees 4 and 0. Either way, opposite rotations preserve the volume form.</p>
+    <p>Try to move the curve a little in the normal directions. The linear equation for this motion can couple the two lines so that the only solution is zero. Try again on a double cover, on a triple cover, on any branched cover you like. Still zero. Both pairs of degrees pass every one of these tests. Even the signs of the equations on the original curve agree.</p>
+    <h3 id="nearby-images">Watch the curve on the way there</h3>
+    <p>Start with a holomorphic curve in a threefold with trivial canonical bundle. Suppose its normal bundle has no nonzero holomorphic sections. By Riemann–Roch it has no first cohomology either. We call such a bundle <em>acyclic</em>. Change the almost complex structure around the curve, keeping it fixed along the curve itself, until we arrive at a positive coupling of the two lines. In this equation each line feeds into the other by complex conjugation and a positive metric. Follow the <em>images</em>. A map that simply goes round the same curve twice still gives us one image.</p>
+    <p>With degrees 2 and 2 the curve can stay alone. With 4 and 0, <a href="/papers/isolated-curves-normal-degrees/">other images must come arbitrarily close</a> somewhere along the way. We need only look at maps of degree at most two and genus at most eight. The final equation gives no infinitesimal warning of what had to happen earlier.</p>
+    <p>Here is the calculation behind that distinction. Let the six branch values of a double cover move. The part of the normal equation that changes sign when we exchange sheets has an obstruction space. Those spaces fit together into a bundle at each end of the deformation. At the start its signed Euler number is zero. Try changing the degrees at the other end.</p>
+    <fieldset class="degree-test">
+      <legend>Choose the two normal degrees in genus three</legend>
+      <input type="radio" id="degrees-22" name="degrees" checked><label for="degrees-22">2 and 2</label>
+      <input type="radio" id="degrees-31" name="degrees"><label for="degrees-31">3 and 1</label>
+      <input type="radio" id="degrees-40" name="degrees"><label for="degrees-40">4 and 0</label>
+      <div class="degree-outcome" aria-live="polite" aria-atomic="true">
+        <div class="pair-22"><div class="degree-bars" aria-hidden="true"><i></i><i></i><b></b><b></b></div>
+          <p>Euler number &nbsp; <strong>0 → 0</strong></p>
+          <p>This test allows isolation. We can achieve it by starting with a split bundle of two acyclic lines and turning on the coupling.</p></div>
+        <div class="pair-31"><div class="degree-bars" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+          <p>Euler number &nbsp; <strong>0 → −2</strong></p>
+          <p>Moving just one unit already forces another image to approach the curve during the deformation.</p></div>
+        <div class="pair-40"><div class="degree-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <p>Euler number &nbsp; <strong>0 → −24</strong></p>
+          <p>The discrepancy is twelve times as large as for 3 and 1. It forces loss of isolation. The number 24 does not count distinct nearby curves.</p></div>
+      </div>
+    </fieldset>
+    <details><summary>Why six branch values? Where does −24 come from?</summary>
+      <p>By Riemann–Hurwitz these doubles have genus eight. With six branch values, acyclicity on the base guarantees injectivity for the initial family. At the positive end write the degrees as 2 + <i>a</i> and 2 − <i>a</i>. The signed Euler number is minus the coefficient of <i>z</i>⁶ in ((1 + <i>z</i>)/(1 − <i>z</i>))<sup><i>a</i></sup>, without dividing by the order of the deck group. For <i>a</i> = 2 the coefficient is 7 + 2 × 6 + 5.</p>
+      <p>While the image stays locally uniformly isolated at positive parameters in the indicated range, a degree on a neighbourhood of the covers cannot change. Kernels may appear along the way. A difference between the endpoint numbers forces other images to approach at an interior parameter. In genus <i>g</i> ≥ 2 the argument uses degrees one and two through genus 3<i>g</i> − 1.</p>
+    </details>
+    <h3 id="moving-covers">What happens when the branch values meet?</h3>
+    <p>We can also keep every equation injective on every cover and ask how much room there is to move among such equations. Now let just <em>two</em> branch values move. The topology of the obstruction spaces separates infinitely many <a href="/papers/homology-super-rigid-operators/">components of the space of equations</a>, one for each possible difference of the degrees in these models.</p>
+    <p>In genus four, twist one line by a flat line and the other by its inverse. For degrees 4 and 2 this gives at least eight independent loops in rational homology. The term that detects them lives exactly where the branch values collide. For two copies of the same square root of the canonical bundle, the corresponding loops vanish in rational homology. Yet the tori made from them still give at least 27 independent two-dimensional classes and 42 four-dimensional ones.</p>
+    <h3 id="area-gap">Can we measure the difference in area?</h3>
+    <p>On a hyperbolic curve of genus three we can even arrange that the potential in the second variation of area is exactly the same for 2 and 2 as for 4 and 0. In both examples it is 223/64 times the identity. The missing information is in the connection, which tells us how to compare normal vectors at neighbouring points.</p>
+    <p>Require the <em>whole</em> second variation to be unchanged when we rotate a normal field through a right angle. With canonical determinant and positive potential, integrate half the difference of the two eigenvalues of the potential over the curve. The <a href="/papers/normal-degrees-area/">sharp lower bounds</a> for our three choices of degrees are 0, 2π and 4π. Each is attained on a compact target.</p>
+    <p>Look back at the family with two moving branch values. Its normalized Pontryagin number, a topological invariant of the obstruction bundle, takes the values 0, 1 and 4. Take the square root and multiply by 2π. We have just recovered the three minima. In each component this formula gives the minimum over all representatives with canonical determinant and complex-linear area Hessian.</p>
+    <p class="turn">If we insist that the curve stay alone on the way to the positive model, we have our equal degrees. Have we earned the right to rotate two lines?</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="splitting">
+  <header><p class="kicker">07 &nbsp; Splitting</p>
+    <h2>Where is the second line?</h2></header>
+  <div>
+    <p class="focus-lede">On a smooth quintic threefold there is a genus-two curve with just one normal line of degree one. Take the quotient by that line. It has degree one too. Try to lift the quotient back into the bundle as a second holomorphic line. It cannot be done.</p>
+    <p>This curve can stay isolated through the deformation in the range we just tested, even with the determinant fixed. The <a href="/papers/isolated-curves-normal-degrees/">quintic example</a> shows exactly where the argument stops. It gives a line and a quotient of equal degree. To rotate them independently in the original holomorphic bundle we still need a splitting.</p>
+    <h3 id="area-recovery">Assemble the curve from small pieces</h3>
+    <p>Cut the curve into patches. Over each patch draw one nearby graph solving either the original holomorphic equation or a perturbed one. Keep the graphs in a fixed compact part of a small tube. As we make the pieces finer, ask only that the oriented edges cancel in the limit when integrated against smooth one-forms. Must the sum of the areas converge to the area of the original curve?</p>
+    <p>A nonsplit bundle can pass this test. Now make a second experiment. Rotate the output of the perturbation locally and repeat. For a semistable rank-two bundle with canonical determinant, the existence of a perturbation passing <a href="/papers/area-recovery-normal-bundles/">both tests</a>, with the prescribed rotation and invertibility at one point, is equivalent to holomorphic splitting.</p>
+    <p>There is a way back to counting. For an acyclic bundle, look at stable pairs supported on twice the curve, with sheaf Euler characteristic −3(<i>g</i> − 1). The compactly supported Euler characteristic of this space is two exactly when the bundle splits.</p>
+    <h3 id="least-variation">How easily can a cover move?</h3>
+    <p>Take an acyclic square root of the canonical bundle. Compare two copies side by side with a nonsplit extension of the line by itself. In the first case the lines of maximal degree form a projective line. In the second there is a single doubled point. Their Euler characteristics are two and one. Can we detect that doubled point by measuring area?</p>
+    <p>Let <i>t</i> measure a smooth deformation away from the original complex structure. Ask for the strongest lower bound we can maintain on <em>every</em> branched cover at once. For the split bundle we can <a href="/papers/least-second-variation-covers/">achieve order <i>t</i>²</a>. For the nonsplit extension the best possible order is <i>t</i>⁴. A measurement of area distinguishes two ways of putting exactly the same lines together.</p>
+    <details><summary>Which deformations and which covers?</summary>
+      <p>The estimate on all covers starts with an acyclic normal bundle of canonical determinant in a compact Kähler threefold. The compatible deformations fix the almost complex structure along the curve, preserve holomorphic adjunction and keep the area Hessian complex linear. The Rayleigh quotient uses the pullback area measure.</p>
+      <p>Its infimum over all covers is comparable to the square of the minimum least singular value of the antilinear term. Covers of degree at most 45 suffice for the upper bound. Outside the split and nonsplit theta self-extension cases, at each sufficiently small positive parameter some cover of degree at most eight has a kernel.</p>
+    </details>
+    <p class="turn">Two thirds sent me looking for the right rotation. Following that rotation led to a curve on a quintic with only one of the two lines I wanted to rotate.</p>
+    <p>We now know geometric conditions that force balance and others that force splitting. What would make nature impose them? The <a href="#circle-exchange">exchange of the two circles</a> explains how the rotation enters the topological string. Whether the physics itself picks out this geometry is the question I most want to answer.</p>
+  </div>
+</section>
+
 <section class="section-block focus" id="conifold-specialization">
   <header><p class="kicker">Further reading &nbsp; / &nbsp; Transitions</p>
     <h2>When several curve classes become one</h2></header>

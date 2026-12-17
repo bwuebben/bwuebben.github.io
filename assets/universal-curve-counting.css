@@ -115,3 +115,49 @@
   .spectral-panels svg { max-width: 19rem; margin: auto; }
   .spectral-panels svg + svg { border: 0; border-top: 1px solid var(--rule); padding-top: 1rem; }
 }
+
+/* Genus three. The four marks show the degree of the canonical bundle. */
+.degree-test {
+  min-width: 0;
+  margin: 2.15rem 0 1.5rem;
+  padding: 1rem 0 0;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .55rem;
+}
+.degree-test legend { padding: 0 .75rem 0 0; font: italic 1.1rem/1.4 var(--serif); }
+.degree-test input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.degree-test label {
+  padding: .65rem .1rem;
+  border: 1px solid var(--rule);
+  text-align: center;
+  font: 1.05rem/1.4 var(--serif);
+  cursor: pointer;
+}
+.degree-test label:hover { border-color: var(--accent); }
+.degree-test input:checked + label { background: var(--ink); color: var(--bg); }
+.degree-test input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 2px; }
+.degree-outcome {
+  grid-column: 1 / -1;
+  padding: 1.25rem clamp(1rem, 4vw, 1.75rem);
+  background: var(--bg-panel);
+}
+.degree-bars { display: flex; gap: .35rem; }
+.degree-bars > * { flex: 1; height: .52rem; background: var(--accent); }
+.degree-bars b { background: var(--ink-soft); }
+.degree-outcome > div { display: none; }
+#degrees-22:checked ~ .degree-outcome .pair-22,
+#degrees-31:checked ~ .degree-outcome .pair-31,
+#degrees-40:checked ~ .degree-outcome .pair-40 { display: block; }
+.edition .degree-outcome p { margin: .7rem 0 0; font-size: 1.02rem; line-height: 1.5; }
+.degree-outcome strong { font: 1.5rem var(--serif); white-space: nowrap; color: var(--accent); }
+@media print {
+  .degree-test label, .degree-test input { display: none; }
+  .degree-outcome > div { display: block; break-inside: avoid; }
+  .degree-outcome > div::before { display: block; margin: .7rem 0; font-weight: bold; }
+  .pair-22::before { content: "2 and 2"; }
+  .pair-31::before { content: "3 and 1"; }
+  .pair-40::before { content: "4 and 0"; }
+}

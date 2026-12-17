@@ -1,0 +1,65 @@
+{
+  "slug": "normal-degrees-area",
+  "catalogue_title": "A sharp bound on normal degrees from the second variation of area",
+  "catalogue_anchor": "normal-degrees-area",
+  "title": "A sharp bound on normal degrees from the second variation of area",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-16",
+  "revision_date": "2026-12-17",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25322596",
+    "url": "https://doi.org/10.5281/zenodo.25322596",
+    "deposited_at": "2026-12-17T09:47:13.703588+00:00",
+    "version_doi": "10.5281/zenodo.25322597"
+  },
+  "citation_doi": "10.5281/zenodo.25322596",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xiii/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact calculations",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_xiii"
+    }
+  ],
+  "related": [
+    {
+      "label": "The homology of the space of super-rigid Cauchy–Riemann operators",
+      "url": "https://bwuebben.github.io/papers/homology-super-rigid-operators/"
+    },
+    {
+      "label": "The least second variation of area on branched covers",
+      "url": "https://bwuebben.github.io/papers/least-second-variation-covers/"
+    },
+    {
+      "label": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+      "url": "https://bwuebben.github.io/papers/isolated-curves-normal-degrees/"
+    },
+    {
+      "label": "The hunt for the integers",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#area-gap"
+    }
+  ],
+  "verified_on": "2026-12-17",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xiii/abstract.tex",
+  "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a closed embedded pseudoholomorphic curve of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>2</mn></mrow></math> in a compact symplectic six-manifold with compatible almost complex structure. Suppose the complex-linear part of the normal equation defines a bundle with canonical determinant. Write the area Hessian as a connection Laplacian plus a potential. If the Hessian is complex linear and the smaller eigenvalue of the potential satisfies <math aria-label=\"∫_C λ₁ &gt; −2π(g − 1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mo>∫</mo><mi>C</mi></msub><msub><mi>λ</mi><mn>1</mn></msub><mo>&gt;</mo><mo>−</mo><mn>2</mn><mi>π</mi><mo>(</mo><mi>g</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></math>, the bundle splits holomorphically into lines <math aria-label=\"L, M\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi><mo>,</mo><mi>M</mi></mrow></math> and the normal equation is injective on every cover. For the larger eigenvalue <math aria-label=\"λ₂\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>λ</mi><mn>2</mn></msub></mrow></math> we obtain <math aria-label=\"½ ∫_C (λ₂ − λ₁) ≥ π |deg L − deg M|\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mo>∫</mo><mi>C</mi></msub><mo>(</mo><msub><mi>λ</mi><mn>2</mn></msub><mo>−</mo><msub><mi>λ</mi><mn>1</mn></msub><mo>)</mo><mo>≥</mo><mi>π</mi><mo>|</mo><mi mathvariant=\"normal\">deg</mi><mspace width=\"0.17em\"/><mi>L</mi><mo>−</mo><mi mathvariant=\"normal\">deg</mi><mspace width=\"0.17em\"/><mi>M</mi><mo>|</mo></mrow></math>. Every pair with canonical product attains equality on a compact target. When only the potential is complex linear, we give a sharp correction involving the connection. Within a path component of super-rigid operators, the minimum of the integrated eigenvalue half-difference over representatives with canonical determinant and complex-linear Hessian, when they exist, is <math aria-label=\"2π√ν\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>π</mi><msqrt><mi>ν</mi></msqrt></mrow></math> for a normalized Pontryagin number <math aria-label=\"ν\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>ν</mi></mrow></math> of a family of double covers.</p>",
+  "pdf": {
+    "sha256": "77359170e20439f603240765d8bacbc3ce934720512da10c95ff33c18bb38e5b",
+    "size_bytes": 359260,
+    "pages": 15,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xiii/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xiii/main.pdf",
+    "source_commit": "6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "paper_xiii/main.pdf"
+  }
+}

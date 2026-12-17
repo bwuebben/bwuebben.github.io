@@ -6,6 +6,41 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Area recovery, stable pairs, and the splitting of normal bundles</title>
+      <link>https://bwuebben.github.io/papers/area-recovery-normal-bundles/</link>
+      <guid>https://bwuebben.github.io/papers/area-recovery-normal-bundles/#update-2026-12-17</guid>
+      <description>Can one recover the area of a curve from graphs whose edges cancel only in the limit? For semistable rank-two bundles with canonical determinant, testing a perturbation before and after a prescribed local rotation characterizes splitting. For acyclic bundles a second criterion uses the Euler characteristic of a stable-pair space on twice the curve.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The homology of the space of super-rigid Cauchy–Riemann operators</title>
+      <link>https://bwuebben.github.io/papers/homology-super-rigid-operators/</link>
+      <guid>https://bwuebben.github.io/papers/homology-super-rigid-operators/#update-2026-12-17</guid>
+      <description>Letting the two branch values of a double cover collide reveals loops of normal equations invisible to tests on smooth covers alone. Coupling two lines of canonical product gives infinitely many components of the space of operators injective on every cover. In genus four an unbalanced component has at least eight independent rational one-cycles and 48 three-cycles.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A sharp bound on normal degrees from the second variation of area</title>
+      <link>https://bwuebben.github.io/papers/normal-degrees-area/</link>
+      <guid>https://bwuebben.github.io/papers/normal-degrees-area/#update-2026-12-17</guid>
+      <description>Two curves can have the same scalar potential in the second variation of area and different normal degrees. When the full Hessian is complex linear, a lower bound on the integrated smaller eigenvalue forces splitting for canonical determinant. The integrated half-gap between the eigenvalues then bounds the difference of degrees sharply.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Isolated pseudoholomorphic curves and the degrees of their normal lines</title>
+      <link>https://bwuebben.github.io/papers/isolated-curves-normal-degrees/</link>
+      <guid>https://bwuebben.github.io/papers/isolated-curves-normal-degrees/#update-2026-12-17</guid>
+      <description>Can a curve tell two normal lines of degrees two and two from a pair of degrees four and zero? Both final equations can be injective on every cover. Along a deformation from an acyclic holomorphic normal bundle to a positively coupled model, isolation in degrees one and two through genus 3g − 1 forces equal degrees. On a smooth quintic the original bundle can still be nonsplit.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The least second variation of area on branched covers</title>
+      <link>https://bwuebben.github.io/papers/least-second-variation-covers/</link>
+      <guid>https://bwuebben.github.io/papers/least-second-variation-covers/#update-2026-12-17</guid>
+      <description>The way two identical lines fit together changes the best lower bound for the second variation of area on all branched covers. Under compatible deformations preserving holomorphic adjunction and complex linearity of the Hessian, the optimal order is quadratic for a split acyclic bundle of canonical determinant and quartic for a nonsplit self-extension of an acyclic square root of the canonical bundle.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Stable pairs over a triple curve and an obstruction to integral splitting</title>
       <link>https://bwuebben.github.io/papers/stable-pairs-triple-curve/</link>
       <guid>https://bwuebben.github.io/papers/stable-pairs-triple-curve/#update-2026-12-13</guid>

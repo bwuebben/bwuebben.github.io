@@ -1,0 +1,69 @@
+{
+  "slug": "isolated-curves-normal-degrees",
+  "catalogue_title": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+  "catalogue_anchor": "isolated-curves-normal-degrees",
+  "title": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-16",
+  "revision_date": "2026-12-17",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25322709",
+    "url": "https://doi.org/10.5281/zenodo.25322709",
+    "deposited_at": "2026-12-17T09:47:15.824578+00:00",
+    "version_doi": "10.5281/zenodo.25322710"
+  },
+  "citation_doi": "10.5281/zenodo.25322709",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xiv/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact calculations",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_xiv"
+    }
+  ],
+  "related": [
+    {
+      "label": "Antidiagonal local curves and integral exponents in universal curve counting",
+      "url": "https://bwuebben.github.io/papers/antidiagonal-universal-curve-counting/"
+    },
+    {
+      "label": "A sharp bound on normal degrees from the second variation of area",
+      "url": "https://bwuebben.github.io/papers/normal-degrees-area/"
+    },
+    {
+      "label": "The homology of the space of super-rigid Cauchy–Riemann operators",
+      "url": "https://bwuebben.github.io/papers/homology-super-rigid-operators/"
+    },
+    {
+      "label": "Area recovery, stable pairs, and the splitting of normal bundles",
+      "url": "https://bwuebben.github.io/papers/area-recovery-normal-bundles/"
+    },
+    {
+      "label": "The hunt for the integers",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#nearby-images"
+    }
+  ],
+  "verified_on": "2026-12-17",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xiv/abstract.tex",
+  "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a closed embedded pseudoholomorphic curve of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>2</mn></mrow></math> in an almost complex six-manifold with acyclic Dolbeault normal operator. Deform the almost complex structure, fixing it along <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>. Suppose the final normal equation couples two lines whose tensor product is <math aria-label=\"K_C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>K</mi><mi>C</mi></msub></mrow></math> by an antilinear term <math aria-label=\"R\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>R</mi></mrow></math> satisfying <math aria-label=\"Q(w,Rv) = h(w,v)ω\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>Q</mi><mo>(</mo><mi>w</mi><mo>,</mo><mi>R</mi><mi>v</mi><mo>)</mo><mo>=</mo><mi>h</mi><mo>(</mo><mi>w</mi><mo>,</mo><mi>v</mi><mo>)</mo><mi>ω</mi></mrow></math>, where <math aria-label=\"Q\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>Q</mi></mrow></math> is the symmetric product pairing, <math aria-label=\"h\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>h</mi></mrow></math> an orthogonal sum of Hermitian metrics and <math aria-label=\"ω\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>ω</mi></mrow></math> a positive area form. If <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> remains the only nearby image in degrees one and two through source genus <math aria-label=\"3g − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>3</mn><mi>g</mi><mo>−</mo><mn>1</mn></mrow></math>, locally uniformly at positive parameters, then both lines have degree <math aria-label=\"g − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>−</mo><mn>1</mn></mrow></math> and the initial normal bundle is an extension of acyclic lines of that degree. The proof uses a degree argument over branched double covers and allows arbitrary intermediate kernels. On the space of operators injective on <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> and all smooth doubles, prescribing the determinant operator of the complex-linear part induces a weak homotopy equivalence. Even with fixed determinant, the initial extension need not split. We construct such an example on a smooth quintic threefold.</p>",
+  "pdf": {
+    "sha256": "3b85e207441181ee7c4c3aaa7928974318ef85aa0e6c752e466e7ad671acf9b6",
+    "size_bytes": 389703,
+    "pages": 24,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xiv/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xiv/main.pdf",
+    "source_commit": "6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "paper_xiv/main.pdf"
+  }
+}

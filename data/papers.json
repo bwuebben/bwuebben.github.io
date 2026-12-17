@@ -1590,6 +1590,10 @@
       ],
       "related": [
         {
+          "label": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+          "url": "https://bwuebben.github.io/papers/isolated-curves-normal-degrees/"
+        },
+        {
           "label": "A one-mark criterion for specialization in local curve counting",
           "url": "https://bwuebben.github.io/papers/one-mark-specialization/"
         },
@@ -1683,6 +1687,10 @@
         }
       ],
       "related": [
+        {
+          "label": "The homology of the space of super-rigid Cauchy–Riemann operators",
+          "url": "https://bwuebben.github.io/papers/homology-super-rigid-operators/"
+        },
         {
           "label": "Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces",
           "url": "https://bwuebben.github.io/papers/integral-relations-nodal-curves/"
@@ -6225,6 +6233,10 @@
       ],
       "related": [
         {
+          "label": "The least second variation of area on branched covers",
+          "url": "https://bwuebben.github.io/papers/least-second-variation-covers/"
+        },
+        {
           "label": "Circle exchange before taking the stable-pair index",
           "url": "https://bwuebben.github.io/papers/circle-exchange-before-index/"
         },
@@ -6926,6 +6938,10 @@
       ],
       "related": [
         {
+          "label": "Area recovery, stable pairs, and the splitting of normal bundles",
+          "url": "https://bwuebben.github.io/papers/area-recovery-normal-bundles/"
+        },
+        {
           "label": "Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces",
           "url": "https://bwuebben.github.io/papers/integral-relations-nodal-curves/"
         },
@@ -6950,6 +6966,335 @@
         "source_commit": "7ad638a4a89be265266449e37cba4772324c28e7",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "paper_x/main.pdf"
+      }
+    },
+    {
+      "slug": "area-recovery-normal-bundles",
+      "catalogue_title": "Area recovery, stable pairs, and the splitting of normal bundles",
+      "catalogue_anchor": "area-recovery-normal-bundles",
+      "title": "Area recovery, stable pairs, and the splitting of normal bundles",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-16",
+      "revision_date": "2026-12-17",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25322552",
+        "url": "https://doi.org/10.5281/zenodo.25322552",
+        "deposited_at": "2026-12-17T09:47:14.974029+00:00",
+        "version_doi": "10.5281/zenodo.25322553"
+      },
+      "citation_doi": "10.5281/zenodo.25322552",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xi/main.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_xi"
+        }
+      ],
+      "related": [
+        {
+          "label": "Stable pairs over a triple curve and an obstruction to integral splitting",
+          "url": "https://bwuebben.github.io/papers/stable-pairs-triple-curve/"
+        },
+        {
+          "label": "The least second variation of area on branched covers",
+          "url": "https://bwuebben.github.io/papers/least-second-variation-covers/"
+        },
+        {
+          "label": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+          "url": "https://bwuebben.github.io/papers/isolated-curves-normal-degrees/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#area-recovery"
+        }
+      ],
+      "verified_on": "2026-12-17",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xi/abstract.tex",
+      "abstract_html": "<p>We characterize holomorphic splitting for a semistable rank-two bundle with canonical determinant on a smooth projective complex curve of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>2</mn></mrow></math>. On each patch of a subdivision take a graph solving the Dolbeault equation or an antilinear perturbation of it. Keep the graphs in a common compact subset of a small Kähler tube. We ask whether weak cancellation of their boundaries as the mesh tends to zero forces their total area to tend to that of the zero section. The bundle splits if and only if some perturbation, invertible at a prescribed point, has this property both before and after a specified local special unitary rotation of its output. A nonsplit self-extension of an acyclic theta characteristic can pass the first test. For acyclic bundles we also give an algebraic criterion. The stable-pair locus of cycle twice the zero section and sheaf Euler characteristic <math aria-label=\"−3(g − 1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>−</mo><mn>3</mn><mo>(</mo><mi>g</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></math> has compactly supported Euler characteristic two if and only if the bundle splits.</p>",
+      "pdf": {
+        "sha256": "b1afca60b3289b45a46ba40a2e9be8d1f3cff3e63acf5b6f04209379386485df",
+        "size_bytes": 419184,
+        "pages": 28,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xi/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xi/main.pdf",
+        "source_commit": "6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "paper_xi/main.pdf"
+      }
+    },
+    {
+      "slug": "homology-super-rigid-operators",
+      "catalogue_title": "The homology of the space of super-rigid Cauchy–Riemann operators",
+      "catalogue_anchor": "homology-super-rigid-operators",
+      "title": "The homology of the space of super-rigid Cauchy–Riemann operators",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-16",
+      "revision_date": "2026-12-17",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25322587",
+        "url": "https://doi.org/10.5281/zenodo.25322587",
+        "deposited_at": "2026-12-17T09:47:31.356713+00:00",
+        "version_doi": "10.5281/zenodo.25322588"
+      },
+      "citation_doi": "10.5281/zenodo.25322587",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xii/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact calculations",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_xii"
+        }
+      ],
+      "related": [
+        {
+          "label": "A geometric product formula for universal curve counting on Calabi–Yau threefolds",
+          "url": "https://bwuebben.github.io/papers/geometric-universal-curve-product/"
+        },
+        {
+          "label": "A sharp bound on normal degrees from the second variation of area",
+          "url": "https://bwuebben.github.io/papers/normal-degrees-area/"
+        },
+        {
+          "label": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+          "url": "https://bwuebben.github.io/papers/isolated-curves-normal-degrees/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#moving-covers"
+        }
+      ],
+      "verified_on": "2026-12-17",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xii/abstract.tex",
+      "abstract_html": "<p>Let <math aria-label=\"N\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>N</mi></mrow></math> be a fixed complex rank-two bundle of degree <math aria-label=\"2g − 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>g</mi><mo>−</mo><mn>2</mn></mrow></math> on a closed Riemann surface of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>2</mn></mrow></math>. Consider real Cauchy–Riemann operators on <math aria-label=\"N\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>N</mi></mrow></math> that are injective on every branched or unbranched cover. For each integer <math aria-label=\"a ≥ 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow></math> we construct such operators by coupling two lines of degrees <math aria-label=\"g − 1 ± a\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>−</mo><mn>1</mn><mo>±</mo><mi>a</mi></mrow></math> whose tensor product is the canonical bundle. Distinct values of <math aria-label=\"a\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi></mrow></math> give distinct path components. For <math aria-label=\"a &gt; 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow></math>, reciprocal flat twists fixing the induced Dolbeault operator on the determinant yield at least <math aria-label=\"binom(2g, k) − binom(2g, k − 2)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mrow><mo>(</mo><mfrac linethickness=\"0\"><mrow><mn>2</mn><mi>g</mi></mrow><mrow><mi>k</mi></mrow></mfrac><mo>)</mo></mrow><mo>−</mo><mrow><mo>(</mo><mfrac linethickness=\"0\"><mrow><mn>2</mn><mi>g</mi></mrow><mrow><mi>k</mi><mo>−</mo><mn>2</mn></mrow></mfrac><mo>)</mo></mrow></mrow></math> independent rational homology classes in each degree <math aria-label=\"1 ≤ k ≤ g\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>≤</mo><mi>k</mi><mo>≤</mo><mi>g</mi></mrow></math>, with <math aria-label=\"binom(2g, −1) = 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mrow><mo>(</mo><mfrac linethickness=\"0\"><mrow><mn>2</mn><mi>g</mi></mrow><mrow><mo>−</mo><mn>1</mn></mrow></mfrac><mo>)</mo></mrow><mo>=</mo><mn>0</mn></mrow></math>. For <math aria-label=\"a = 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow></math> the same bound holds in even degrees, while the odd-dimensional tori constructed here vanish rationally. We use the first Pontryagin class of a bundle formed from the cokernels on double covers. Smooth covers suffice for every even bound. The term detecting loops is supported on the diagonal of the ordered branch values.</p>",
+      "pdf": {
+        "sha256": "378a2bd2df310c8fa04d063071234cd65b7c3de3d04163220f24b4ef567ffb77",
+        "size_bytes": 363652,
+        "pages": 15,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xii/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xii/main.pdf",
+        "source_commit": "6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "paper_xii/main.pdf"
+      }
+    },
+    {
+      "slug": "normal-degrees-area",
+      "catalogue_title": "A sharp bound on normal degrees from the second variation of area",
+      "catalogue_anchor": "normal-degrees-area",
+      "title": "A sharp bound on normal degrees from the second variation of area",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-16",
+      "revision_date": "2026-12-17",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25322596",
+        "url": "https://doi.org/10.5281/zenodo.25322596",
+        "deposited_at": "2026-12-17T09:47:13.703588+00:00",
+        "version_doi": "10.5281/zenodo.25322597"
+      },
+      "citation_doi": "10.5281/zenodo.25322596",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xiii/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact calculations",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_xiii"
+        }
+      ],
+      "related": [
+        {
+          "label": "The homology of the space of super-rigid Cauchy–Riemann operators",
+          "url": "https://bwuebben.github.io/papers/homology-super-rigid-operators/"
+        },
+        {
+          "label": "The least second variation of area on branched covers",
+          "url": "https://bwuebben.github.io/papers/least-second-variation-covers/"
+        },
+        {
+          "label": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+          "url": "https://bwuebben.github.io/papers/isolated-curves-normal-degrees/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#area-gap"
+        }
+      ],
+      "verified_on": "2026-12-17",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xiii/abstract.tex",
+      "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a closed embedded pseudoholomorphic curve of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>2</mn></mrow></math> in a compact symplectic six-manifold with compatible almost complex structure. Suppose the complex-linear part of the normal equation defines a bundle with canonical determinant. Write the area Hessian as a connection Laplacian plus a potential. If the Hessian is complex linear and the smaller eigenvalue of the potential satisfies <math aria-label=\"∫_C λ₁ &gt; −2π(g − 1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mo>∫</mo><mi>C</mi></msub><msub><mi>λ</mi><mn>1</mn></msub><mo>&gt;</mo><mo>−</mo><mn>2</mn><mi>π</mi><mo>(</mo><mi>g</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></math>, the bundle splits holomorphically into lines <math aria-label=\"L, M\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi><mo>,</mo><mi>M</mi></mrow></math> and the normal equation is injective on every cover. For the larger eigenvalue <math aria-label=\"λ₂\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>λ</mi><mn>2</mn></msub></mrow></math> we obtain <math aria-label=\"½ ∫_C (λ₂ − λ₁) ≥ π |deg L − deg M|\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mo>∫</mo><mi>C</mi></msub><mo>(</mo><msub><mi>λ</mi><mn>2</mn></msub><mo>−</mo><msub><mi>λ</mi><mn>1</mn></msub><mo>)</mo><mo>≥</mo><mi>π</mi><mo>|</mo><mi mathvariant=\"normal\">deg</mi><mspace width=\"0.17em\"/><mi>L</mi><mo>−</mo><mi mathvariant=\"normal\">deg</mi><mspace width=\"0.17em\"/><mi>M</mi><mo>|</mo></mrow></math>. Every pair with canonical product attains equality on a compact target. When only the potential is complex linear, we give a sharp correction involving the connection. Within a path component of super-rigid operators, the minimum of the integrated eigenvalue half-difference over representatives with canonical determinant and complex-linear Hessian, when they exist, is <math aria-label=\"2π√ν\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>π</mi><msqrt><mi>ν</mi></msqrt></mrow></math> for a normalized Pontryagin number <math aria-label=\"ν\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>ν</mi></mrow></math> of a family of double covers.</p>",
+      "pdf": {
+        "sha256": "77359170e20439f603240765d8bacbc3ce934720512da10c95ff33c18bb38e5b",
+        "size_bytes": 359260,
+        "pages": 15,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xiii/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xiii/main.pdf",
+        "source_commit": "6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "paper_xiii/main.pdf"
+      }
+    },
+    {
+      "slug": "isolated-curves-normal-degrees",
+      "catalogue_title": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+      "catalogue_anchor": "isolated-curves-normal-degrees",
+      "title": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-16",
+      "revision_date": "2026-12-17",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25322709",
+        "url": "https://doi.org/10.5281/zenodo.25322709",
+        "deposited_at": "2026-12-17T09:47:15.824578+00:00",
+        "version_doi": "10.5281/zenodo.25322710"
+      },
+      "citation_doi": "10.5281/zenodo.25322709",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xiv/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact calculations",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_xiv"
+        }
+      ],
+      "related": [
+        {
+          "label": "Antidiagonal local curves and integral exponents in universal curve counting",
+          "url": "https://bwuebben.github.io/papers/antidiagonal-universal-curve-counting/"
+        },
+        {
+          "label": "A sharp bound on normal degrees from the second variation of area",
+          "url": "https://bwuebben.github.io/papers/normal-degrees-area/"
+        },
+        {
+          "label": "The homology of the space of super-rigid Cauchy–Riemann operators",
+          "url": "https://bwuebben.github.io/papers/homology-super-rigid-operators/"
+        },
+        {
+          "label": "Area recovery, stable pairs, and the splitting of normal bundles",
+          "url": "https://bwuebben.github.io/papers/area-recovery-normal-bundles/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#nearby-images"
+        }
+      ],
+      "verified_on": "2026-12-17",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xiv/abstract.tex",
+      "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a closed embedded pseudoholomorphic curve of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>2</mn></mrow></math> in an almost complex six-manifold with acyclic Dolbeault normal operator. Deform the almost complex structure, fixing it along <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>. Suppose the final normal equation couples two lines whose tensor product is <math aria-label=\"K_C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>K</mi><mi>C</mi></msub></mrow></math> by an antilinear term <math aria-label=\"R\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>R</mi></mrow></math> satisfying <math aria-label=\"Q(w,Rv) = h(w,v)ω\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>Q</mi><mo>(</mo><mi>w</mi><mo>,</mo><mi>R</mi><mi>v</mi><mo>)</mo><mo>=</mo><mi>h</mi><mo>(</mo><mi>w</mi><mo>,</mo><mi>v</mi><mo>)</mo><mi>ω</mi></mrow></math>, where <math aria-label=\"Q\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>Q</mi></mrow></math> is the symmetric product pairing, <math aria-label=\"h\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>h</mi></mrow></math> an orthogonal sum of Hermitian metrics and <math aria-label=\"ω\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>ω</mi></mrow></math> a positive area form. If <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> remains the only nearby image in degrees one and two through source genus <math aria-label=\"3g − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>3</mn><mi>g</mi><mo>−</mo><mn>1</mn></mrow></math>, locally uniformly at positive parameters, then both lines have degree <math aria-label=\"g − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>−</mo><mn>1</mn></mrow></math> and the initial normal bundle is an extension of acyclic lines of that degree. The proof uses a degree argument over branched double covers and allows arbitrary intermediate kernels. On the space of operators injective on <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> and all smooth doubles, prescribing the determinant operator of the complex-linear part induces a weak homotopy equivalence. Even with fixed determinant, the initial extension need not split. We construct such an example on a smooth quintic threefold.</p>",
+      "pdf": {
+        "sha256": "3b85e207441181ee7c4c3aaa7928974318ef85aa0e6c752e466e7ad671acf9b6",
+        "size_bytes": 389703,
+        "pages": 24,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xiv/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xiv/main.pdf",
+        "source_commit": "6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "paper_xiv/main.pdf"
+      }
+    },
+    {
+      "slug": "least-second-variation-covers",
+      "catalogue_title": "The least second variation of area on branched covers",
+      "catalogue_anchor": "least-second-variation-covers",
+      "title": "The least second variation of area on branched covers",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-16",
+      "revision_date": "2026-12-17",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25322598",
+        "url": "https://doi.org/10.5281/zenodo.25322598",
+        "deposited_at": "2026-12-17T09:47:15.777959+00:00",
+        "version_doi": "10.5281/zenodo.25322599"
+      },
+      "citation_doi": "10.5281/zenodo.25322598",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xv/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact calculations",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_xv"
+        }
+      ],
+      "related": [
+        {
+          "label": "Circle exchange for stable pairs on balanced local curves",
+          "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+        },
+        {
+          "label": "A sharp bound on normal degrees from the second variation of area",
+          "url": "https://bwuebben.github.io/papers/normal-degrees-area/"
+        },
+        {
+          "label": "Area recovery, stable pairs, and the splitting of normal bundles",
+          "url": "https://bwuebben.github.io/papers/area-recovery-normal-bundles/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#least-variation"
+        }
+      ],
+      "verified_on": "2026-12-17",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xv/abstract.tex",
+      "abstract_html": "<p>We determine the optimal order of a lower bound for the normal second variation of area on all branched covers of a curve. Let the curve have genus at least two and acyclic normal bundle of canonical determinant in a compact Kähler threefold. Consider smooth compatible deformations fixing the almost complex structure along the curve, preserving holomorphic adjunction and making the area Hessian complex linear. Let <math aria-label=\"m\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math> be the minimum over the curve of the least singular value of the antilinear part of the normal equation. With respect to the pullback area measure, the infimum of the Rayleigh quotient over all covers is comparable to <math aria-label=\"m²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>m</mi><mn>2</mn></msup></mrow></math>. Covers of degree at most <math aria-label=\"45\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>45</mn></mrow></math> suffice for the upper bound. A quadratic lower bound in the deformation parameter is attainable precisely for split bundles. For nonsplit self-extensions of theta characteristics the optimal order is quartic. In every other case, for each sufficiently small positive parameter there is a cover of degree at most eight on which the normal operator has nonzero kernel.</p>",
+      "pdf": {
+        "sha256": "49e638543587c7beaf013a4f97232fe15204abd91cabd4d45afa9c7dcf8f0e8d",
+        "size_bytes": 333495,
+        "pages": 15,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xv/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xv/main.pdf",
+        "source_commit": "6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "paper_xv/main.pdf"
       }
     }
   ]

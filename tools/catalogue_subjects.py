@@ -37,7 +37,7 @@ def catalogue_subjects(programs, guide_groups, circle_math):
                 'calabi-yau/smoothability/', [(None, None, series['six-paper-guide'])],
                 ('field-calabi-yau', 'calabi-yau-smoothability')),
         Subject('curve-counting', 'Universal curve counting & topological strings',
-                'Integral curve counts, conifold transitions, circle exchange and spectral curves.',
+                'Integral curve counts, conifold transitions, circle exchange, spectral curves and the geometry of normal bundles.',
                 'calabi-yau/universal-curve-counting/', [
                     ('Universal curve counting', 'universal-curve-counting', curve_counts),
                     ('Circle exchange & topological strings', 'topological-strings',

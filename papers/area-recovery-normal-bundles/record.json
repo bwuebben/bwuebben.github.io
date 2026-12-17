@@ -1,0 +1,65 @@
+{
+  "slug": "area-recovery-normal-bundles",
+  "catalogue_title": "Area recovery, stable pairs, and the splitting of normal bundles",
+  "catalogue_anchor": "area-recovery-normal-bundles",
+  "title": "Area recovery, stable pairs, and the splitting of normal bundles",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-16",
+  "revision_date": "2026-12-17",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25322552",
+    "url": "https://doi.org/10.5281/zenodo.25322552",
+    "deposited_at": "2026-12-17T09:47:14.974029+00:00",
+    "version_doi": "10.5281/zenodo.25322553"
+  },
+  "citation_doi": "10.5281/zenodo.25322552",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xi/main.pdf"
+    },
+    {
+      "label": "LaTeX source",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_xi"
+    }
+  ],
+  "related": [
+    {
+      "label": "Stable pairs over a triple curve and an obstruction to integral splitting",
+      "url": "https://bwuebben.github.io/papers/stable-pairs-triple-curve/"
+    },
+    {
+      "label": "The least second variation of area on branched covers",
+      "url": "https://bwuebben.github.io/papers/least-second-variation-covers/"
+    },
+    {
+      "label": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+      "url": "https://bwuebben.github.io/papers/isolated-curves-normal-degrees/"
+    },
+    {
+      "label": "The hunt for the integers",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#area-recovery"
+    }
+  ],
+  "verified_on": "2026-12-17",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xi/abstract.tex",
+  "abstract_html": "<p>We characterize holomorphic splitting for a semistable rank-two bundle with canonical determinant on a smooth projective complex curve of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>2</mn></mrow></math>. On each patch of a subdivision take a graph solving the Dolbeault equation or an antilinear perturbation of it. Keep the graphs in a common compact subset of a small Kähler tube. We ask whether weak cancellation of their boundaries as the mesh tends to zero forces their total area to tend to that of the zero section. The bundle splits if and only if some perturbation, invertible at a prescribed point, has this property both before and after a specified local special unitary rotation of its output. A nonsplit self-extension of an acyclic theta characteristic can pass the first test. For acyclic bundles we also give an algebraic criterion. The stable-pair locus of cycle twice the zero section and sheaf Euler characteristic <math aria-label=\"−3(g − 1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>−</mo><mn>3</mn><mo>(</mo><mi>g</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></math> has compactly supported Euler characteristic two if and only if the bundle splits.</p>",
+  "pdf": {
+    "sha256": "b1afca60b3289b45a46ba40a2e9be8d1f3cff3e63acf5b6f04209379386485df",
+    "size_bytes": 419184,
+    "pages": 28,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xi/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xi/main.pdf",
+    "source_commit": "6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "paper_xi/main.pdf"
+  }
+}

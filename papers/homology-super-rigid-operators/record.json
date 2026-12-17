@@ -1,0 +1,65 @@
+{
+  "slug": "homology-super-rigid-operators",
+  "catalogue_title": "The homology of the space of super-rigid Cauchy–Riemann operators",
+  "catalogue_anchor": "homology-super-rigid-operators",
+  "title": "The homology of the space of super-rigid Cauchy–Riemann operators",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-16",
+  "revision_date": "2026-12-17",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25322587",
+    "url": "https://doi.org/10.5281/zenodo.25322587",
+    "deposited_at": "2026-12-17T09:47:31.356713+00:00",
+    "version_doi": "10.5281/zenodo.25322588"
+  },
+  "citation_doi": "10.5281/zenodo.25322587",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xii/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact calculations",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/paper_xii"
+    }
+  ],
+  "related": [
+    {
+      "label": "A geometric product formula for universal curve counting on Calabi–Yau threefolds",
+      "url": "https://bwuebben.github.io/papers/geometric-universal-curve-product/"
+    },
+    {
+      "label": "A sharp bound on normal degrees from the second variation of area",
+      "url": "https://bwuebben.github.io/papers/normal-degrees-area/"
+    },
+    {
+      "label": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+      "url": "https://bwuebben.github.io/papers/isolated-curves-normal-degrees/"
+    },
+    {
+      "label": "The hunt for the integers",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#moving-covers"
+    }
+  ],
+  "verified_on": "2026-12-17",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xii/abstract.tex",
+  "abstract_html": "<p>Let <math aria-label=\"N\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>N</mi></mrow></math> be a fixed complex rank-two bundle of degree <math aria-label=\"2g − 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>g</mi><mo>−</mo><mn>2</mn></mrow></math> on a closed Riemann surface of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>2</mn></mrow></math>. Consider real Cauchy–Riemann operators on <math aria-label=\"N\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>N</mi></mrow></math> that are injective on every branched or unbranched cover. For each integer <math aria-label=\"a ≥ 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow></math> we construct such operators by coupling two lines of degrees <math aria-label=\"g − 1 ± a\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>−</mo><mn>1</mn><mo>±</mo><mi>a</mi></mrow></math> whose tensor product is the canonical bundle. Distinct values of <math aria-label=\"a\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi></mrow></math> give distinct path components. For <math aria-label=\"a &gt; 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow></math>, reciprocal flat twists fixing the induced Dolbeault operator on the determinant yield at least <math aria-label=\"binom(2g, k) − binom(2g, k − 2)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mrow><mo>(</mo><mfrac linethickness=\"0\"><mrow><mn>2</mn><mi>g</mi></mrow><mrow><mi>k</mi></mrow></mfrac><mo>)</mo></mrow><mo>−</mo><mrow><mo>(</mo><mfrac linethickness=\"0\"><mrow><mn>2</mn><mi>g</mi></mrow><mrow><mi>k</mi><mo>−</mo><mn>2</mn></mrow></mfrac><mo>)</mo></mrow></mrow></math> independent rational homology classes in each degree <math aria-label=\"1 ≤ k ≤ g\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>≤</mo><mi>k</mi><mo>≤</mo><mi>g</mi></mrow></math>, with <math aria-label=\"binom(2g, −1) = 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mrow><mo>(</mo><mfrac linethickness=\"0\"><mrow><mn>2</mn><mi>g</mi></mrow><mrow><mo>−</mo><mn>1</mn></mrow></mfrac><mo>)</mo></mrow><mo>=</mo><mn>0</mn></mrow></math>. For <math aria-label=\"a = 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow></math> the same bound holds in even degrees, while the odd-dimensional tori constructed here vanish rationally. We use the first Pontryagin class of a bundle formed from the cokernels on double covers. Smooth covers suffice for every even bound. The term detecting loops is supported on the diagonal of the ordered branch values.</p>",
+  "pdf": {
+    "sha256": "378a2bd2df310c8fa04d063071234cd65b7c3de3d04163220f24b4ef567ffb77",
+    "size_bytes": 363652,
+    "pages": 15,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b/paper_xii/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/paper_xii/main.pdf",
+    "source_commit": "6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "paper_xii/main.pdf"
+  }
+}
