@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-17",
   "papers": [
     {
       "slug": "af-cobordism-i",
@@ -36,6 +36,10 @@
     {
       "slug": "l2-hodge-llv",
       "significance": "For a family of sheaf moduli spaces on Picard-rank-one K3 surfaces, the hyperkähler operators preserve square-integrable harmonic forms across positive-dimensional singular strata. This recovers the full Looijenga–Lunts–Verbitsky algebra on intersection cohomology in a family with no symplectic resolution. The complete representation in dimension eighteen requires a further hypothesis."
+    },
+    {
+      "slug": "homology-super-rigid-operators",
+      "significance": "How much can a normal equation vary if it has only the zero solution on every cover of a curve? Even on a fixed bundle, the space of such equations can have infinitely many path components. In genus four, letting the two branch values of a double cover meet reveals eight independent loops in the rational homology of a single component."
     },
     {
       "slug": "circle-exchange-before-index",
