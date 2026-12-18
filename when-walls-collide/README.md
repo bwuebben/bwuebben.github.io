@@ -19,8 +19,9 @@ site's local HTTP server. The entire computation runs in the browser.
    points retain their relative source placement, and the drawn core separates
    `{Atilde,B0}` from `{B1,Ctilde}`.
 4. Compare `V(8,4)` with `V(0,12)`. Their relevant period classes coincide.
-   The external normal form repairs the full potential. Its intrinsic
-   boundary construction remains open; the control does not construct it.
+   The control applies the maximal normal form. Theorem 7.7 of Paper 3
+   obtains it at a marked facet along specified paths. Computing the incoming
+   coefficients from the annulus alone remains open.
 
 The companion threshold grid distinguishes primary wall crossing from
 descendent wall crossing. Statements use the Fermat theories and symmetric
@@ -29,7 +30,7 @@ canonical boundary conditions of the threshold paper.
 ## Source map and bounds
 
 The source is the released
-[open-fjrw-scattering repository](https://github.com/bwuebben/open-fjrw-scattering/tree/754425f).
+[open-fjrw-scattering repository](https://github.com/bwuebben/open-fjrw-scattering/tree/bfa08b4a0b5df018e700b796ad24c707b020cc34).
 
 - Paper 1: central-charge threshold and minimum insertion counts.
 - Paper 2: finite-truncation, slope-ordered boundary factorization. Boundary

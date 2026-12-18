@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "Where wall crossing begins in open FJRW theory",
+    "url": "/research/geometry/#fjrw-scattering",
+    "description": "For two-variable Fermat polynomials, primary disk counts are independent of symmetric canonical boundary conditions exactly below central charge one. In that range the primary potentials can be computed explicitly. Above one, the first degree admitting two critical graphs gives a sharp obstruction to separating the jumps in slope order by a single normal-form homotopy. For the quartic, wall transport on functions is consistent on an affine annulus, but the Jacobi bracket from a fixed chart fails to descend even on finite covers."
+  },
+  {
     "date": "2026-12-17",
     "title": "Area recovery, stable pairs, and the splitting of normal bundles",
     "url": "/papers/area-recovery-normal-bundles/",

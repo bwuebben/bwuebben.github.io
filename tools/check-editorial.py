@@ -45,6 +45,10 @@ AUTHORIZED_CATALOGUE_UPDATES.add("compact-higgs-finite-planck")
 REVISED_METADATA["compact-higgs-finite-planck"] = {"abstract_source", "pdf", "publication_date", "revision_date", "verified_on", "archive", "archive_history", "citation_doi"}
 AUTHORIZED_CATALOGUE_UPDATES.add("compact-higgs-global-constraints")
 REVISED_METADATA["compact-higgs-global-constraints"] = {"citation_doi", "abstract_html", "abstract_source", "pdf", "revision_date", "verified_on", "archive", "archive_history"}
+# The December revisions retain the original dates and the three Zenodo series.
+for _slug in ("fjrw-central-charge-threshold", "fjrw-slope-ordered-factorization", "fjrw-annular-scattering"):
+ AUTHORIZED_CATALOGUE_UPDATES.add(_slug)
+ REVISED_METADATA[_slug] = {"abstract_html", "abstract_source", "pdf", "revision_date", "verified_on", "archive", "archive_history", "citation_doi"}
 class Page(HTMLParser):
  def __init__(self,text):
   super().__init__();self.links=[];self.ids=[];self.h1=0;self.feed(text)

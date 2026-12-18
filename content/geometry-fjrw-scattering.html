@@ -1,7 +1,7 @@
-<section class="section-block focus" id="fjrw-scattering" data-question="When can the wall crossing of an open Landau–Ginzburg model be drawn as scattering on an integral-affine surface?" data-remains="The corrective normal form, built from the annulus itself.">
+<section class="section-block focus" id="fjrw-scattering" data-question="When can the wall crossing of an open Landau–Ginzburg model be drawn as scattering on an integral-affine surface?" data-remains="Determining the incoming disk counts from the annulus and extending the comparison to paths crossing other cuts and walls.">
   <p class="kicker">Open FJRW theory <span class="status developing">Developing programme</span></p>
   <h2>From formal wall crossing to geometric scattering.</h2>
-  <p class="focus-lede">Open FJRW theory counts disks for the Landau–Ginzburg model x<sup>r</sup>&#8202;+&#8202;y<sup>s</sup>, and Gross, Kelly and Tessler showed that its invariants depend on how the boundary is fixed. Change the boundary conditions and the counts jump. Three papers ask where the jumps begin, how they are organized, and whether the organization is geometry: a scattering structure on an integral-affine surface, of the kind Gross and Siebert use to build mirrors.</p>
+  <p class="focus-lede">In the open FJRW theory of Gross, Kelly and Tessler, changing the boundary conditions can change a disk count. For x<sup>r</sup> + y<sup>s</sup>, which insertions first detect the change? Can the jumps be separated in a prescribed order? In the quartic case a comparison with scattering on an affine annulus gives a way to test what geometry alone determines.</p>
   <div class="geometry-mini-visual">
     <svg viewBox="0 0 520 280" role="img" aria-labelledby="geometry-path-title geometry-path-desc"><title id="geometry-path-title">Two routes, different coefficients</title><desc id="geometry-path-desc">In the exact quartic example, an upper path gives coefficients 2 and 10, while a lower path gives 8 and 4. A mixed-wall correction makes the two operations agree.</desc><path class="geometry-flow-model" d="M45 140Q140 10 250 65T475 140"/><path class="geometry-flow-actual" d="M45 140Q140 270 250 215T475 140"/><path class="geometry-rule" d="M195 30 300 250M300 30 195 250"/><circle cx="45" cy="140" r="6" fill="currentColor"/><circle cx="475" cy="140" r="6" fill="currentColor"/><text class="geometry-svg-label" x="44" y="168">START</text><text class="geometry-svg-label" x="433" y="168">FINISH</text><text class="geometry-svg-word" x="321" y="55">(2, 10)</text><text class="geometry-svg-word" x="321" y="251">(8, 4)</text><text class="geometry-svg-label" x="206" y="145">TWO WALLS</text></svg>
     <div><p class="kicker">One exact quartic example</p><h3>The route changes the answer.</h3><p>Cross two walls in different orders. Two mixed coefficients of the potential become (2, 10) along one path and (8, 4) along the other. A new ray with coefficient −3/4 makes the two operations agree.</p><p>That solves local consistency. It does not yet make the annulus reproduce the enumerative theory: the full potential still detects information that its period class misses.</p><p class="geometry-source"><a href="/when-walls-collide/">Follow the paths in When Walls Collide ↗</a></p></div>
@@ -9,19 +9,19 @@
   <div class="focus-grid">
     <div>
       <h3>What is proved</h3>
-      <p><strong>Where it begins.</strong> The primary invariants ignore the boundary conditions exactly when ĉ&#8202;=&#8202;2&#8202;−&#8202;2/r&#8202;−&#8202;2/s is below 1, which picks out the simple singularities A, D₄, E₆ and E₈. This proves a prediction Gross, Kelly and Tessler left open.</p>
-      <p><strong>How it factors.</strong> Every change of boundary conditions factors uniquely, in each finite truncation, into automorphisms on rays ordered by slope. Homotopies of boundary conditions realize the product one ray at a time.</p>
-      <p><strong>Where it lives.</strong> For x⁴&#8202;+&#8202;y⁴, at ĉ&#8202;=&#8202;1, the third paper builds an integral-affine annulus with hyperbolic core holonomy of trace 18, and a wall structure on it consistent at its two joints.</p>
+      <p><strong>Where it begins.</strong> Primary counts are independent of symmetric canonical boundary conditions exactly when ĉ = 2 − 2/r − 2/s is below one. In this range the primary potentials are explicit for the Fermat singularities of types A, D₄, E₆ and E₈.</p>
+      <p><strong>How it factors.</strong> The transition between extremal systems factors uniquely in increasing slope order. Above central charge one, the first primary degree with two critical graphs is the first where a single homotopy assigning one time per label subset cannot separate all jumps in that order. Even without the order constraint, some choice of twists at that degree forces two nonzero counts except for (3,7) and (4,5), up to exchange.</p>
+      <p><strong>Where it lives.</strong> For x⁴ + y⁴ the affine annulus has a core loop of trace 18. Wall transport on functions is consistent at both joints. A Jacobi bracket can be transported from a chosen root, but it fails to descend even on finite covers.</p>
     </div>
     <div>
-      <h3>The missing construction</h3>
-      <p>The annulus does not yet reproduce the theory. Its walls agree with Gross–Kelly–Tessler wall crossing for one marking and disagree for two: on the first mixed ray the annulus gives −3/4 where the theory requires 1/4. Periods cannot see the difference.</p>
-      <p>A normal form, imposed from outside, repairs it. The open problem is to construct that normal form from the annulus itself, as an operation at a boundary circle. The paper observes that any solution must be global.</p>
+      <h3>What the boundary determines</h3>
+      <p>On the first mixed ray the annulus gives −3/4 and the transition of Gross, Kelly and Tessler gives 1/4. Their relative periods agree. At a marked boundary facet, requiring the deformation to have smaller pole order than the undeformed potential selects a unique representative in the allowed orbit.</p>
+      <p>This recovers the maximal normal form along paths that wind around one branch point and reach the facet without crossing walls. It carries (8, 4) to (0, 12). With the incoming value left free, the result is (0, m). Why should the annulus itself select m = 12?</p>
     </div>
     <div>
       <h3>Why it matters</h3>
       <p>Gross–Siebert scattering builds mirrors out of integral-affine geometry. If the wall crossing of an open Landau–Ginzburg theory supplied such a base, invariants that now depend on a choice of boundary conditions would acquire an intrinsic geometric home.</p>
-      <p>The second paper notes that theta functions could then recast the open mirror theorem as intrinsic mirror symmetry, and that this would need data not yet constructed. For the quartic the answer is partial, and the papers say so.</p>
+      <p>The boundary comparison distinguishes two tasks. One is to select a representative of an orbit of potentials. The other is to compute the incoming disk counts without using the chamber equations. Extending the comparison across other cuts and walls remains open.</p>
     </div>
   </div>
   <p class="small"><a href="/when-walls-collide/">When Walls Collide ↗</a> follows one exact quartic example: two paths disagree, a correction repairs the joint, and the full potential detects a discrepancy that its period class misses.</p>
@@ -31,5 +31,5 @@
     <li><a href="/papers/fjrw-slope-ordered-factorization/">Slope-ordered factorization</a></li>
     <li><a href="/papers/fjrw-annular-scattering/">Annular scattering</a></li>
   </ol>
-  <p class="small">The threshold paper is fifteen pages and self-contained given Gross–Kelly–Tessler. Readers who know scattering diagrams can start with the factorization; Gross–Siebert readers can go directly to the introduction of the annulus paper. The shared vocabulary with the stability programme above is a coincidence of words. Here a slope is the ratio of two boundary-marking counts on a ray, not degree divided by rank, and no result in either programme uses the other.</p>
+  <p class="small">Start with the central-charge criterion for the first jumps and §8 for the explicit potentials. Readers who know scattering diagrams can start with the factorization; Gross–Siebert readers can go directly to the introduction of the annulus paper. The shared vocabulary with the stability programme above is a coincidence of words. Here a slope is the ratio of two boundary-marking counts on a ray, not degree divided by rank, and no result in either programme uses the other.</p>
 </section>

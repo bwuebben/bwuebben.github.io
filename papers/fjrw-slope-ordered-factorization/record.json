@@ -12,12 +12,12 @@
   "label": "Wall crossing and scattering in open FJRW theory",
   "status": "Preprint",
   "publication_date": "2026-08-24",
-  "revision_date": "2026-10-11",
+  "revision_date": "2026-12-18",
   "archive": {
     "name": "Zenodo",
     "doi": "10.5281/zenodo.23643214",
     "url": "https://doi.org/10.5281/zenodo.23643214",
-    "version_doi": "10.5281/zenodo.23643215"
+    "version_doi": "10.5281/zenodo.25385814"
   },
   "citation_doi": "10.5281/zenodo.23643214",
   "resources": [
@@ -30,18 +30,34 @@
       "url": "https://github.com/bwuebben/open-fjrw-scattering/tree/main/slope-ordered-factorization"
     }
   ],
-  "related": [],
-  "verified_on": "2026-10-25",
-  "abstract_html": "<p>For the genus-zero open FJRW invariants of Gross, Kelly and Tessler attached to a two-variable Fermat polynomial, we prove that the wall-crossing transformation between the two extremal systems of invariants factors uniquely, in every finite truncation, into automorphisms supported on rays in the quadrant of boundary-marking numbers, ordered by slope. In these two systems, within each set of invariants mixed by wall-crossing, all vanish except the one with the fewest, respectively most, boundary markings of the first type. Each critical graph contributes a generator on the ray of its boundary-marking numbers, the only ray whose monomials that generator fixes. The proof combines the Kontsevich–Soibelman ordered-product lemma, run with a filtration in place of a grading, with the simply transitive action of the wall-crossing group enlarged by a torus direction. The factorization is realized ray by ray by concatenated homotopies of boundary conditions, though in general not by a single homotopy from the extension lemma of Gross, Kelly and Tessler. Finally, in each truncation the potentials between consecutive rays are transported from one set of initial coefficients, analogous to theta-function coefficients, which can be nonzero on terms with several internal markings.</p>",
-  "abstract_source": "https://zenodo.org/records/23643215",
+  "related": [
+    {
+      "label": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+      "url": "https://bwuebben.github.io/papers/fjrw-central-charge-threshold/"
+    },
+    {
+      "label": "Annular scattering in quartic open FJRW theory",
+      "url": "https://bwuebben.github.io/papers/fjrw-annular-scattering/"
+    }
+  ],
+  "verified_on": "2026-12-18",
+  "abstract_html": "<p>For a two-variable Fermat polynomial, we factor the transition between the two extremal systems of genus-zero open FJRW invariants of Gross, Kelly and Tessler uniquely in increasing order of the slope of the boundary-marking counts. For fixed nonempty internal data the systems retain only the least or the greatest number of boundary markings of the first type. On every finite divisor-closed set of deformation monomials we realize the factors by concatenating homotopies of canonical boundary conditions. For central charge greater than one let <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> be the least number of maximal-twist primary insertions admitting two critical graphs. This is the first primary degree at which a single homotopy assigning one time to each label subset cannot have all jumps on single rays in increasing slope order. Even in arbitrary order, some fixed assignment of twists to exactly <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> labels forces a two-ray jump, except for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>7</mn><mo>)</mo></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>(</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math> up to exchange. We also reconstruct the intermediate potentials by transport and show that the quintic requires initial coefficients beyond the one-marking terms.</p>",
+  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bfa08b4a0b5df018e700b796ad24c707b020cc34/slope-ordered-factorization/main.tex",
   "pdf": {
-    "sha256": "70464378cd4c4a81956d7f900efae2c3d6903efc987891eb97d1e58f33a40a47",
-    "size_bytes": 591708,
-    "pages": 37,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/537bae45c44adfee1ba0cdcd31bd468bafb3297d/slope-ordered-factorization/slope-ordered-factorization.pdf",
+    "sha256": "546a87205e7e04e987412060cb93784a24b11e7e33881517262c6c21c33f7079",
+    "size_bytes": 629319,
+    "pages": 42,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bfa08b4a0b5df018e700b796ad24c707b020cc34/slope-ordered-factorization/slope-ordered-factorization.pdf",
     "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/slope-ordered-factorization/slope-ordered-factorization.pdf",
-    "source_commit": "537bae45c44adfee1ba0cdcd31bd468bafb3297d",
+    "source_commit": "bfa08b4a0b5df018e700b796ad24c707b020cc34",
     "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
     "source_path": "slope-ordered-factorization/slope-ordered-factorization.pdf"
-  }
+  },
+  "archive_history": [
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.23643215",
+      "url": "https://zenodo.org/records/23643215"
+    }
+  ]
 }

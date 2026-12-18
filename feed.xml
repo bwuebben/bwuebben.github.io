@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Where wall crossing begins in open FJRW theory</title>
+      <link>https://bwuebben.github.io/research/geometry/#fjrw-scattering</link>
+      <guid>https://bwuebben.github.io/research/geometry/#fjrw-scattering#update-2026-12-18</guid>
+      <description>For two-variable Fermat polynomials, primary disk counts are independent of symmetric canonical boundary conditions exactly below central charge one. In that range the primary potentials can be computed explicitly. Above one, the first degree admitting two critical graphs gives a sharp obstruction to separating the jumps in slope order by a single normal-form homotopy. For the quartic, wall transport on functions is consistent on an affine annulus, but the Jacobi bracket from a fixed chart fails to descend even on finite covers.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Area recovery, stable pairs, and the splitting of normal bundles</title>
       <link>https://bwuebben.github.io/papers/area-recovery-normal-bundles/</link>
       <guid>https://bwuebben.github.io/papers/area-recovery-normal-bundles/#update-2026-12-17</guid>
