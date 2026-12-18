@@ -9,6 +9,7 @@ import posixpath
 import re
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 NAV = re.compile(r"<!-- site:navigation -->.*?<!-- /site:navigation -->", re.S)
@@ -48,6 +49,21 @@ def shared_favicon(source, favicon):
     return HEAD.sub(head, source, count=1)
 
 
+def paper_destinations():
+    """Match external reading links to the catalogue, excluding unrelated citations."""
+    targets = {}
+    for paper in json.loads((ROOT / "data/papers.json").read_text())["papers"]:
+        slug = paper["slug"]
+        for record in [paper.get("archive"), *paper.get("archive_history", [])]:
+            if record and record["name"] in {"arXiv", "SSRN", "Zenodo"}:
+                targets[record["url"]] = [record["name"].lower() + "_click", slug]
+        for resource in paper["resources"]:
+            target = urlsplit(resource["url"])
+            if target.hostname == "github.com" and target.path.lower().endswith(".pdf"):
+                targets[resource["url"]] = ["github_pdf_click", slug]
+    return targets
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Report stale pages without writing.")
@@ -60,6 +76,7 @@ def main():
         raise ValueError("Expected a public GA4 web stream measurement ID")
     styles = ["assets/theme.css", "assets/style.css"]
     analytics = "assets/analytics.js"
+    destinations = paper_destinations() if measurement_id else {}
     versions = {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:12]
                 for name in [*styles, analytics]}
     # theme.css declares --bg twice: the light value first, the dark one inside
@@ -135,9 +152,15 @@ def main():
             f'<link rel="stylesheet" href="{local_url("/" + name)}?v={versions[name]}">'
             for name in styles) + "\n" + theme_metas
         if measurement_id:
+            # Ignore the old lookup when rebuilding. Only include links on this page.
+            content = STYLES.sub("", source)
+            links = {url: info for url, info in destinations.items()
+                     if url in content or html.escape(url) in content}
+            lookup = html.escape(json.dumps(links, separators=(",", ":")))
+            paper_links = f' data-paper-links="{lookup}"' if links else ""
             stylesheet_links += (
                 f'\n<script defer src="{local_url("/" + analytics)}?v={versions[analytics]}"'
-                f' data-measurement-id="{measurement_id}"></script>')
+                f' data-measurement-id="{measurement_id}"{paper_links}></script>')
         output = NAV.sub(lambda _: f"<!-- site:navigation -->\n{navigation}\n<!-- /site:navigation -->", output)
         output = STYLES.sub(lambda _: f"<!-- site:styles -->\n{stylesheet_links}\n<!-- /site:styles -->", output)
         explorer_assets = {

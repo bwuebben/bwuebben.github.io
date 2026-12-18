@@ -118,7 +118,14 @@ Local previews send no Analytics traffic.
 Keep enhanced measurement and advertising features off for this stream.
 The shared script sends the page path without query or fragment and only the
 origin of the referring page. Each configuration sends one page view. Direct
-PDF requests do not execute this script. There are no custom click events.
+PDF requests do not execute this script.
+
+The five events are `paper_pdf_click`, `github_pdf_click`, `arxiv_click`,
+`ssrn_click` and `zenodo_click`. Each reports the catalogue slug as
+`paper_id`. They measure clicks, including middle clicks, without waiting
+for a file to load. The build matches external destinations against
+`data/papers.json`. A local PDF supplies the slug from its own path.
+Keep the automatic download and outbound click events off to avoid duplicates.
 
 After changing the public measurement ID in `site.json` or the script, run
 `python3 tools/update-site.py` and the usual checks. An empty

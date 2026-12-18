@@ -1,4 +1,4 @@
-// Only the public site reports page views. Previews and local copies stay offline.
+// Only the public site reports page views and paper link clicks.
 (() => {
   'use strict';
   const id = document.currentScript.dataset.measurementId;
@@ -30,6 +30,22 @@
   gtag('set', options);
   gtag('js', new Date());
   gtag('config', id, options);
+
+  // Look up the destination, since a guide or catalogue can link to many papers.
+  // The event carries only the catalogue slug, never the target URL or link text.
+  const papers = JSON.parse(document.currentScript.dataset.paperLinks || '{}');
+  function paperClick(event) {
+    if (window['ga-disable-' + id] || event.button !== (event.type === 'auxclick' ? 1 : 0)) return;
+    const link = event.target.closest?.('a[href]');
+    if (!link) return;
+    const url = new URL(link.getAttribute('href'), document.baseURI);
+    url.hash = '';
+    const pdf = url.origin === location.origin && url.pathname.match(/^\/papers\/([\w-]+)\/paper\.pdf$/);
+    const paper = pdf ? ['paper_pdf_click', pdf[1]] : papers[url.href];
+    if (paper) gtag('event', paper[0], {paper_id: paper[1]});
+  }
+  document.addEventListener('click', paperClick, true);
+  document.addEventListener('auxclick', paperClick, true);
 
   const tag = document.createElement('script');
   tag.async = true;
