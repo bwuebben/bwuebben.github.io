@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-18",
+    "title": "Ordered homotopies and relative periods in open FJRW theory",
+    "url": "/papers/fjrw-annular-scattering/",
+    "description": "A homotopy of canonical boundary conditions realizes open FJRW wall crossings in any prescribed ray order, with only finitely many changes on each graph. Assigning a single time to each subset of labels can force simultaneous jumps on distinct rays. For two first-descendent twists of the quartic, open recursion determines a relative class whose holomorphic representative recovers both extremal potentials. Its cubic pole bound can fail in other coordinates."
+  },
+  {
+    "date": "2026-12-18",
     "title": "Where wall crossing begins in open FJRW theory",
     "url": "/research/geometry/#fjrw-scattering",
     "description": "For two-variable Fermat polynomials, primary disk counts are independent of symmetric canonical boundary conditions exactly below central charge one. In that range the primary potentials can be computed explicitly. Above one, the first degree admitting two critical graphs gives a sharp obstruction to separating the jumps in slope order by a single normal-form homotopy. For the quartic, wall transport on functions is consistent on an affine annulus, but the Jacobi bracket from a fixed chart fails to descend even on finite covers."

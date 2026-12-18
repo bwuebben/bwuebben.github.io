@@ -20,8 +20,10 @@ site's local HTTP server. The entire computation runs in the browser.
    `{Atilde,B0}` from `{B1,Ctilde}`.
 4. Compare `V(8,4)` with `V(0,12)`. Their relevant period classes coincide.
    The control applies the maximal normal form. Theorem 7.7 of Paper 3
-   obtains it at a marked facet along specified paths. Computing the incoming
-   coefficients from the annulus alone remains open.
+   obtains it at a marked facet along specified paths. Theorem 8.7 compares
+   orders along rooted paths. Theorem 8.8 uses open recursion to recover
+   a normalized density. Constructing the relative class from the annulus
+   alone remains open.
 
 The companion threshold grid distinguishes primary wall crossing from
 descendent wall crossing. Statements use the Fermat theories and symmetric

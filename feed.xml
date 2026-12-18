@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Ordered homotopies and relative periods in open FJRW theory</title>
+      <link>https://bwuebben.github.io/papers/fjrw-annular-scattering/</link>
+      <guid>https://bwuebben.github.io/papers/fjrw-annular-scattering/#update-2026-12-18</guid>
+      <description>A homotopy of canonical boundary conditions realizes open FJRW wall crossings in any prescribed ray order, with only finitely many changes on each graph. Assigning a single time to each subset of labels can force simultaneous jumps on distinct rays. For two first-descendent twists of the quartic, open recursion determines a relative class whose holomorphic representative recovers both extremal potentials. Its cubic pole bound can fail in other coordinates.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Where wall crossing begins in open FJRW theory</title>
       <link>https://bwuebben.github.io/research/geometry/#fjrw-scattering</link>
       <guid>https://bwuebben.github.io/research/geometry/#fjrw-scattering#update-2026-12-18</guid>
