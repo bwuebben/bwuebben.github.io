@@ -102,9 +102,30 @@ node --check assets/essay-experiments.js
 node --check assets/geometry-overview-model.js
 node --check assets/geometry-overview.js
 node --check assets/catalogue-browser.js
+node --check assets/analytics.js
 node tools/check-stability-atlas.cjs
 git diff --check
 ```
+
+## Site analytics
+
+The public site uses Google Analytics 4 for visitor estimates, page views,
+countries and referring sites. The [privacy notice](content/privacy.html)
+describes the first-party cookies. Include a link to /privacy/ when adding a
+standalone page. The shared script runs only on https://bwuebben.github.io.
+Local previews send no Analytics traffic.
+
+Keep enhanced measurement and advertising features off for this stream.
+The shared script sends the page path without query or fragment and only the
+origin of the referring page. Each configuration sends one page view. Direct
+PDF requests do not execute this script. There are no custom click events.
+
+After changing the public measurement ID in `site.json` or the script, run
+`python3 tools/update-site.py` and the usual checks. An empty
+`google_analytics_id` omits the script. Keep the privacy notice in sync.
+Run `node tools/check-analytics.cjs` with Playwright installed to check the
+site with all network requests intercepted. Set `BROWSER_CHANNEL=chrome` to
+use an installed copy of Chrome.
 
 ## Layout
 

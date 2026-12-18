@@ -111,7 +111,7 @@ body = f'''<main id="main" class="wrap paper-browser" tabindex="-1">
 <label class="visually-hidden" for="catalogue-sort">Sort papers</label><select id="catalogue-sort"><option value="programme">By subject</option><option value="original">Original publication date</option><option value="archive">By archive</option><option value="newest">Newest version</option><option value="title">Title A–Z</option></select></div></div></div>
 <div id="catalogue-results">{''.join(sections)}{archive_sections}</div>
 <div id="catalogue-empty" hidden><h2>No papers found.</h2><p>Try a broader term or search across all subjects.</p><button type="button" id="reset-catalogue">Reset search and subjects</button></div>
-</div></div><footer class="catalogue-footer"><span>Bernd Johannes Wuebben</span><a href="../research/">Research programmes ↗</a><a href="../about/">About &amp; contact</a></footer>
+</div></div><footer class="catalogue-footer"><span>Bernd Johannes Wuebben</span><a href="../research/">Research programmes ↗</a><a href="../about/">About &amp; contact</a><a href="../privacy/">Privacy</a></footer>
 </main>'''
 source = re.sub(r'<main\b.*?</main>', lambda _: body, source, count=1, flags=re.S)
 source = re.sub(r'\n<link rel="stylesheet" href="../assets/catalogue-browser\.css[^\"]*">', '', source)

@@ -99,7 +99,7 @@ def page(path, title, desc, body, extra="", image="drums", cls="", social_image=
     route="/"+path.removesuffix("index.html")
     browser_title=title if title=="Bernd Johannes Wuebben" else title+" — Bernd Johannes Wuebben"
     social_image=social_image or (f"/assets/share/{image}.png" if path.startswith("writing/") and path!="writing/index.html" else "/assets/social-card.jpg")
-    footer='''<footer class="edition-footer"><span>Bernd Johannes Wuebben<br>Finance · Mathematics · Theoretical Physics</span><nav aria-label="Footer"><a href="/about/">About &amp; contact</a><a href="/updates/">Updates</a><a href="/feed.xml">RSS</a><a href="https://scholar.google.com/citations?user=uCkoy4IAAAAJ">Google Scholar ↗</a></nav></footer>'''
+    footer='''<footer class="edition-footer"><span>Bernd Johannes Wuebben<br>Finance · Mathematics · Theoretical Physics</span><nav aria-label="Footer"><a href="/about/">About &amp; contact</a><a href="/updates/">Updates</a><a href="/feed.xml">RSS</a><a href="/privacy/">Privacy</a><a href="https://scholar.google.com/citations?user=uCkoy4IAAAAJ">Google Scholar ↗</a></nav></footer>'''
     write(path,f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(browser_title)}</title><meta name="description" content="{E(desc,quote=True)}">
@@ -700,7 +700,7 @@ def main():
     from stability_atlas import build_atlas
     build_atlas(page)
     build_about()
-    page("privacy/index.html", "Privacy", "How this site handles visits and what happens when you follow links to other sites.",
+    page("privacy/index.html", "Privacy", "How this site uses Google Analytics, how to opt out and what happens when you follow external links.",
          (ROOT / "content/privacy.html").read_text())
     build_writing_updates()
     subprocess.run(["python3",str(ROOT/"tools/update-site.py")],check=True)

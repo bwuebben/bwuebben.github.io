@@ -538,6 +538,15 @@ ul.entries > li:last-child { border-bottom: none; }
 
 /* --- footer ----------------------------------------------------- */
 
+.site-privacy {
+  margin: 0;
+  padding: 1.25rem;
+  text-align: center;
+  font: 0.8rem/1.5 var(--sans);
+}
+
+@media print { .site-privacy { display: none; } }
+
 footer {
   margin-top: 4rem;
   padding-top: 1.4rem;
