@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-18",
+    "title": "Critical times and residue equations on graded spin disks",
+    "url": "/papers/fjrw-graded-spin-disks/",
+    "description": "Cutting a homotopy at each critical time computes signed counts of zeros of Witten multisections from counts with fewer insertions. A local interchange explains why the first mixed coefficient changes by −3/4 while the ordered extremal transition gives 1/4. On normalized boundary strata, the gluing signs can be summed over each individual residue solution. Realization throughout a single degeneration with the extremal ends fixed remains open."
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Counting configurations of poles by Hamiltonian wall-crossing",
+    "url": "/papers/fjrw-simultaneous-residues/",
+    "description": "The number of configurations realizing two prescribed lists of residues determines the coefficients obtained by ordering two Hamiltonian flows. The differentials have simple poles at each other’s double zeros. For lists of lengths a and b, general data occur precisely when a ≤ 2b + 1 and b ≤ 2a + 1. The determinants in the brackets count lifts of degenerating marked curves."
+  },
+  {
+    "date": "2026-12-18",
     "title": "Ordered homotopies and relative periods in open FJRW theory",
     "url": "/papers/fjrw-annular-scattering/",
     "description": "A homotopy of canonical boundary conditions realizes open FJRW wall crossings in any prescribed ray order, with only finitely many changes on each graph. Assigning a single time to each subset of labels can force simultaneous jumps on distinct rays. For two first-descendent twists of the quartic, open recursion determines a relative class whose holomorphic representative recovers both extremal potentials. Its cubic pole bound can fail in other coordinates."

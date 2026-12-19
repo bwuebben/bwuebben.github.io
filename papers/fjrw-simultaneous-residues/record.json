@@ -1,0 +1,64 @@
+{
+  "slug": "fjrw-simultaneous-residues",
+  "catalogue_title": "Simultaneous residues of rational differentials and Hamiltonian wall-crossing",
+  "catalogue_anchor": "fjrw-simultaneous-residues",
+  "title": "Simultaneous residues of rational differentials and Hamiltonian wall-crossing",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Wall crossing and scattering in open FJRW theory",
+  "status": "Preprint",
+  "publication_date": "2026-12-18",
+  "revision_date": "2026-12-18",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25403221",
+    "url": "https://doi.org/10.5281/zenodo.25403221",
+    "version_doi": "10.5281/zenodo.25403222"
+  },
+  "citation_doi": "10.5281/zenodo.25403221",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf"
+    },
+    {
+      "label": "source",
+      "url": "https://github.com/bwuebben/open-fjrw-scattering/tree/main/fjrw-simultaneous-residues"
+    }
+  ],
+  "related": [
+    {
+      "label": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+      "url": "https://bwuebben.github.io/papers/fjrw-central-charge-threshold/"
+    },
+    {
+      "label": "Slope-ordered factorization of wall-crossing in two-variable open FJRW theory",
+      "url": "https://bwuebben.github.io/papers/fjrw-slope-ordered-factorization/"
+    },
+    {
+      "label": "Annular scattering in quartic open FJRW theory",
+      "url": "https://bwuebben.github.io/papers/fjrw-annular-scattering/"
+    },
+    {
+      "label": "Witten bundles, residue equations and wall-crossing on graded spin disks",
+      "url": "https://bwuebben.github.io/papers/fjrw-graded-spin-disks/"
+    }
+  ],
+  "verified_on": "2026-12-18",
+  "abstract_html": "<p>We compute the generic degree <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>d</mi><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi></mrow></msub></mrow></math> of the map taking two monic polynomials <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0002C;</mo><mi>Q</mi></mrow></math> of degrees <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi><mo>&#x0003E;</mo><mn>0</mn></mrow></math> with distinct labelled roots, modulo affine changes of variable, to the two projective lists of finite residues of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>Q</mi><mn>2</mn></msup><mspace width=\"0.167em\" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>P</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>P</mi><mn>2</mn></msup><mspace width=\"0.167em\" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>Q</mi></mrow></math>. The map is dominant precisely when <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x02264;</mo><mn>2</mn><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>b</mi><mo>&#x02264;</mo><mn>2</mn><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math>. With <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>&#x003B9;</mi><mrow><msub><mi>X</mi><mi>H</mi></msub></mrow></msub><mo stretchy=\"false\">&#x00028;</mo><mi>d</mi><mi>x</mi><mo>&#x02227;</mo><mi>d</mi><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mi>d</mi><mi>H</mi></mrow></math>, form the product of the flows of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><msub><mi>T</mi><mn>1</mn></msub><msup><mi>x</mi><mn>2</mn></msup><mi>y</mi><mo>&#x0002F;</mo><mn>2</mn></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><msub><mi>T</mi><mn>2</mn></msub><mi>x</mi><msup><mi>y</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mn>2</mn></mrow></math> in that order, the rightmost acting first. Refactor it so that the flows act in increasing order of exponent slope. In the logarithm of the factor of slope <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> the Hamiltonian coefficient of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>T</mi><mn>1</mn><mi>a</mi></msubsup><msubsup><mi>T</mi><mn>2</mn><mi>b</mi></msubsup><msup><mi>x</mi><mrow><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msup><msup><mi>y</mi><mrow><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msup></mrow></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mn>3</mn><msub><mi>d</mi><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi></mrow></msub><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><msup><mn>2</mn><mrow><mi>a</mi><mo>&#x0002B;</mo><mi>b</mi></mrow></msup><mi>a</mi><mo>&#x00021;</mo><mi>b</mi><mo>&#x00021;</mo><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. The determinants in the successive brackets count lifts of degenerating marked curves.</p><p>For a rational differential with one zero, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math> simple poles and one pole of order <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math>, let two simple residues diverge with fixed sum and the others remain fixed. If no nonempty subsum of the merged finite list vanishes, a fraction <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> of the solutions modulo dilation extend unramified to double poles. The remaining sheets form cycles of length <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>2</mn></mrow></math> around the degeneration.</p>",
+  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/4105dcbed0da26b97fd924caacf80f04b5b585b5/fjrw-simultaneous-residues/main.tex",
+  "pdf": {
+    "sha256": "ef1ff4cb252548dba626466f95cea663e4b421dfbfaace3749870c588dc6f8b3",
+    "size_bytes": 511947,
+    "pages": 32,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/4105dcbed0da26b97fd924caacf80f04b5b585b5/fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf",
+    "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf",
+    "source_commit": "4105dcbed0da26b97fd924caacf80f04b5b585b5",
+    "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
+    "source_path": "fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf"
+  }
+}

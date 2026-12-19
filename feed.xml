@@ -6,6 +6,20 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Critical times and residue equations on graded spin disks</title>
+      <link>https://bwuebben.github.io/papers/fjrw-graded-spin-disks/</link>
+      <guid>https://bwuebben.github.io/papers/fjrw-graded-spin-disks/#update-2026-12-18</guid>
+      <description>Cutting a homotopy at each critical time computes signed counts of zeros of Witten multisections from counts with fewer insertions. A local interchange explains why the first mixed coefficient changes by −3/4 while the ordered extremal transition gives 1/4. On normalized boundary strata, the gluing signs can be summed over each individual residue solution. Realization throughout a single degeneration with the extremal ends fixed remains open.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Counting configurations of poles by Hamiltonian wall-crossing</title>
+      <link>https://bwuebben.github.io/papers/fjrw-simultaneous-residues/</link>
+      <guid>https://bwuebben.github.io/papers/fjrw-simultaneous-residues/#update-2026-12-18</guid>
+      <description>The number of configurations realizing two prescribed lists of residues determines the coefficients obtained by ordering two Hamiltonian flows. The differentials have simple poles at each other’s double zeros. For lists of lengths a and b, general data occur precisely when a ≤ 2b + 1 and b ≤ 2a + 1. The determinants in the brackets count lifts of degenerating marked curves.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Ordered homotopies and relative periods in open FJRW theory</title>
       <link>https://bwuebben.github.io/papers/fjrw-annular-scattering/</link>
       <guid>https://bwuebben.github.io/papers/fjrw-annular-scattering/#update-2026-12-18</guid>

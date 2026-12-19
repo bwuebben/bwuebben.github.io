@@ -1,0 +1,64 @@
+{
+  "slug": "fjrw-graded-spin-disks",
+  "catalogue_title": "Witten bundles, residue equations and wall-crossing on graded spin disks",
+  "catalogue_anchor": "fjrw-graded-spin-disks",
+  "title": "Witten bundles, residue equations and wall-crossing on graded spin disks",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Wall crossing and scattering in open FJRW theory",
+  "status": "Preprint",
+  "publication_date": "2026-12-18",
+  "revision_date": "2026-12-18",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25403261",
+    "url": "https://doi.org/10.5281/zenodo.25403261",
+    "version_doi": "10.5281/zenodo.25403262"
+  },
+  "citation_doi": "10.5281/zenodo.25403261",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf"
+    },
+    {
+      "label": "source",
+      "url": "https://github.com/bwuebben/open-fjrw-scattering/tree/main/fjrw-graded-spin-disks"
+    }
+  ],
+  "related": [
+    {
+      "label": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+      "url": "https://bwuebben.github.io/papers/fjrw-central-charge-threshold/"
+    },
+    {
+      "label": "Slope-ordered factorization of wall-crossing in two-variable open FJRW theory",
+      "url": "https://bwuebben.github.io/papers/fjrw-slope-ordered-factorization/"
+    },
+    {
+      "label": "Annular scattering in quartic open FJRW theory",
+      "url": "https://bwuebben.github.io/papers/fjrw-annular-scattering/"
+    },
+    {
+      "label": "Simultaneous residues of rational differentials and Hamiltonian wall-crossing",
+      "url": "https://bwuebben.github.io/papers/fjrw-simultaneous-residues/"
+    }
+  ],
+  "verified_on": "2026-12-18",
+  "abstract_html": "<p>For <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mi>r</mi></msup><mo>&#x0002B;</mo><msup><mi>y</mi><mi>s</mi></msup></mrow></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi><mo>&#x0002C;</mo><mi>s</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math>, we compute signed counts of zeros of descendent Witten multisections on graded spin disks of excess rank one in ordered homotopies between the open FJRW potentials supported at the least and greatest allowed <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi></mrow></math>-exponents. Cutting the homotopies on disks of excess rank zero at each critical time and applying the chamber identity of Gross, Kelly and Tessler gives a recursion on proper subsets of the insertion labels. We construct a local interchange of two critical times on disjoint label sets with nonparallel vectors of boundary marking counts. Each pair of vanishing branch germs contributes one new branch for each pair of complementary boundary markings.</p><p>For <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> first descendents of twists <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>0</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, both present, we relate these gluings to a pair of rational differentials <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>F</mi><mo>&#x0002C;</mo><mi>G</mi></mrow></math> determined by the interior spin divisors, a boundary pole and two scalar frames. The residue equations for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>G</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mi>F</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>F</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mi>G</mi></mrow></math> at fixed nonzero targets admit a realization by pairs of cotangent branches on smooth disks. These branches obstruct gluing at a general splitting separating two marks of the same type. Boundedness at the mark on the side carrying the pole forces both branches at the other mark to tend to zero.</p><p>On the normalized boundary we instead compare individual gluings with solutions of the residue equations. For generic Puiseux orders and leading constants, we assign the gluings on each degeneration tree to solutions with two marks fixed at <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn></mrow></math> and both scalar frames retained. The assignment depends on choices, but the spatial orientation signs sum to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mo>&#x02212;</mo><mn>1</mn><msup><mo stretchy=\"false\">&#x00029;</mo><mrow><mi>n</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math> over each solution.</p>",
+  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/0642eb7744f139304849411be0208e802961ce40/fjrw-graded-spin-disks/main.tex",
+  "pdf": {
+    "sha256": "30051d8a1b2033866be25503c49cd6f7959fb3251a791827da2fc4d827c1ae59",
+    "size_bytes": 538413,
+    "pages": 40,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/0642eb7744f139304849411be0208e802961ce40/fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf",
+    "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf",
+    "source_commit": "0642eb7744f139304849411be0208e802961ce40",
+    "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
+    "source_path": "fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf"
+  }
+}
