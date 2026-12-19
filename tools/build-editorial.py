@@ -136,7 +136,7 @@ NORMAL_GEOMETRY=["isolated-curves-normal-degrees", "homology-super-rigid-operato
 FJRW_GROUPS=[
     ("Boundary conditions and ordered homotopies","threshold",["fjrw-central-charge-threshold","fjrw-slope-ordered-factorization"]),
     ("The quartic annulus","annulus",["fjrw-annular-scattering"]),
-    ("Residue equations and graded spin disks","residues",["fjrw-simultaneous-residues","fjrw-graded-spin-disks"]),
+    ("Residue equations and graded spin disks","residues",["fjrw-simultaneous-residues","fjrw-graded-spin-disks","fjrw-signed-residues"]),
 ]
 FJRW_PAPERS=[slug for _,_,group in FJRW_GROUPS for slug in group]
 
@@ -240,6 +240,7 @@ roles={
  "fjrw-slope-ordered-factorization":"One homotopy realizes any prescribed order of the rays. Requiring one time per label subset can force simultaneous jumps.",
  "fjrw-annular-scattering":"Why consistency on the quartic annulus gives −¾ and how open recursion recovers the two extremal potentials.",
  "fjrw-simultaneous-residues":"The number of configurations with two prescribed residue lists determines the coefficients produced by reordering two Hamiltonian flows.",
+ "fjrw-signed-residues":"Follow the three solutions around a loop. The two rooted disk spaces detect opposite intersection numbers even when each solution returns.",
  "fjrw-graded-spin-disks":"Cutting a homotopy computes the critical counts. On the normalized boundary, gluing signs can be summed over each residue solution.",
  "small-dolbeault-stability-walls":"From stability chambers to the equilibrium spectrum: every small Hermitian–Einstein eigenvalue is determined to uniform relative error by ranks and slope gaps, even at arbitrarily separated scales.",
  "small-dolbeault-eigenvalues":"Small spectral modes along Hermitian Yang–Mills flow, described by evolving weighted graph Laplacians in specified bundle classes.",
@@ -397,7 +398,7 @@ SUBGUIDES={
         entry_links=[("#mixed-coefficient","Follow the calculation"),("#threshold","Start with the theory"),("#manuscripts","Find a paper")],
         image="colliding-walls",hero_fragment="open-fjrw-disks",stylesheet="assets/open-fjrw.css",
         stem="open-fjrw-guide",section="fjrw-scattering",groups=FJRW_GROUPS,
-        paper_anchors={"fjrw-slope-ordered-factorization":"ray-order","fjrw-graded-spin-disks":"spin-disks"},
+        paper_anchors={"fjrw-slope-ordered-factorization":"ray-order","fjrw-graded-spin-disks":"spin-disks","fjrw-signed-residues":"fixed-ends"},
         overview="For stability walls, quiver representations and other questions about moduli spaces, see the")],
  "topology":[dict(slug="atiyah-floer",name="Atiyah–Floer theory: from isomorphisms to functoriality",short="Atiyah–Floer theory",
    question="When two theories share their invariants, do they share their maps?",

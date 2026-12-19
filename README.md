@@ -639,7 +639,7 @@ Paper III joins the signed comparison to the usual framed instanton maps).
 ## Open FJRW theory
 
 The [focused guide](research/geometry/open-fjrw/) follows the quartic example
-through five papers. The overview keeps the existing
+through the signed residue correspondence. The overview keeps the existing
 [`#fjrw-scattering` anchor](research/geometry/#fjrw-scattering).
 Edit `content/open-fjrw-guide.html` for the argument and
 `content/open-fjrw-disks.html` for the five gluings. The diagram uses native
@@ -650,9 +650,8 @@ critical cylinder.
 `FJRW_GROUPS` in `tools/build-editorial.py` supplies the manuscript sequence
 to both guides and the catalogue. Keep the paper links in
 `when-walls-collide/index.html` and the reading suggestions in
-`data/paper-reading.json` aligned with that sequence. The established ordered
-homotopy and the local comparison over individual residue solutions leave open
-a realization through a single degeneration with the extremal ends fixed.
+`data/paper-reading.json` aligned with that sequence. The fixed-ends section gives the winding criterion for two marked points.
+A geometric choice of the section throughout a degeneration remains open.
 
 ## Stability and Geometric Degeneration
 

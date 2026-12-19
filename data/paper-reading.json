@@ -283,12 +283,12 @@
   ],
   "fjrw-graded-spin-disks": [
     {
-      "paper": "fjrw-simultaneous-residues",
-      "reason": "Calculate the number of labelled configurations for two general lists of residues."
+      "paper": "fjrw-signed-residues",
+      "reason": "See when the three solutions can be followed in a family with fixed endpoints."
     },
     {
-      "paper": "fjrw-slope-ordered-factorization",
-      "reason": "See how one homotopy realizes a prescribed order of the rays even when their slopes are dense."
+      "paper": "fjrw-simultaneous-residues",
+      "reason": "Calculate the number of labelled configurations for two general lists of residues."
     }
   ],
   "small-dolbeault-eigenvalues": [
@@ -953,6 +953,16 @@
     {
       "paper": "geometric-universal-curve-product",
       "reason": "See where the two choices of circle weights enter the product formula for a doubled curve."
+    }
+  ],
+  "fjrw-signed-residues": [
+    {
+      "paper": "fjrw-graded-spin-disks",
+      "reason": "Trace the five signed gluings back to the interchange of the two critical times."
+    },
+    {
+      "paper": "fjrw-simultaneous-residues",
+      "reason": "Recover the residue equations and the role of the two scalar factors."
     }
   ]
 }
