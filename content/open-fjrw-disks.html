@@ -1,0 +1,45 @@
+<figure class="disk-pair">
+  <fieldset>
+    <legend>Show gluings from X to Y</legend>
+    <label><input type="radio" name="gluing" value="all" checked> All five</label>
+    <label><input type="radio" name="gluing" value="hv"> H to V</label>
+    <label><input type="radio" name="gluing" value="vh"> V to H</label>
+  </fieldset>
+  <svg viewBox="0 0 432 238" role="img" aria-labelledby="disk-title disk-desc">
+    <title id="disk-title">The five possible gluings of two graded spin disks</title>
+    <desc id="disk-desc">Disk X has two round H marks and one square V mark. Disk Y has one H and two V marks. There are four ways to pair H on X with V on Y and one way to pair V on X with H on Y. Each line represents a separate choice.</desc>
+    <defs>
+      <circle id="mark-h" r="13" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/>
+      <rect id="mark-v" x="-12" y="-12" width="24" height="24" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/>
+    </defs>
+    <g fill="var(--bg)" stroke="var(--ink-soft)" stroke-width="1.5">
+      <circle cx="92" cy="132" r="72"/>
+      <circle cx="340" cy="132" r="72"/>
+    </g>
+    <g text-anchor="middle" fill="var(--ink)">
+      <g font-size="32" font-style="italic">
+        <text x="92" y="136">X</text><text x="340" y="136">Y</text>
+      </g>
+      <g font-size="17" fill="var(--ink-soft)">
+        <text x="92" y="161">(2, 1)</text><text x="340" y="161">(1, 2)</text>
+      </g>
+      <g class="join-hv">
+        <path d="M154.35 96 Q216 74 277.65 96 L154.35 168 Q216 190 277.65 168 Z" fill="none" stroke="var(--accent)" stroke-width="2.4"/>
+        <use href="#mark-h" x="154.35" y="96"/><use href="#mark-h" x="154.35" y="168"/>
+        <use href="#mark-v" x="277.65" y="96"/><use href="#mark-v" x="277.65" y="168"/>
+        <g class="mark-label">
+          <text x="154.35" y="101.5">H</text><text x="154.35" y="173.5">H</text>
+          <text x="277.65" y="101.5">V</text><text x="277.65" y="173.5">V</text>
+        </g>
+        <text x="216" y="216" font-size="23" fill="var(--accent)">4 × (−¼)</text>
+      </g>
+      <g class="join-vh">
+        <path d="M92 60 Q216 4 340 60" fill="none" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="6 4"/>
+        <use href="#mark-v" x="92" y="60"/><use href="#mark-h" x="340" y="60"/>
+        <g class="mark-label"><text x="92" y="65.5">V</text><text x="340" y="65.5">H</text></g>
+        <text x="216" y="62" font-size="23" fill="var(--green)">+¼</text>
+      </g>
+    </g>
+  </svg>
+  <figcaption>Each line is one possible gluing. The two disks each have weight ½. Their product gives the weight ¼, with signs shown in the Hamiltonian convention.</figcaption>
+</figure>

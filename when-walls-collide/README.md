@@ -1,6 +1,8 @@
 # When Walls Collide
 
-A static companion to the three open FJRW papers. Open `index.html` through the
+A static companion to the quartic example in the [Open FJRW theory guide](../research/geometry/open-fjrw/).
+The experiments follow Papers 1–3. Papers 4 and 5 explain the change of order by
+counting residue solutions and gluing graded spin disks. Open `index.html` through the
 site's local HTTP server. The entire computation runs in the browser.
 
 ## Four experiments

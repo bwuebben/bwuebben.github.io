@@ -25,7 +25,7 @@ subject guides, `/explorers/`, `/gallery/`, `/writing/` and its interactive essa
 
 The Research Programs menu starts with Overview, followed by the six topic guides
 and the focused programme guides, grouped under Topic guides, Focused guides and Atlas. The Atlas subsection links Degeneration to its interactive paper atlas.
-The focused guides are Atiyah–Floer theory, Stability & Degeneration, Categorical Kähler Geometry, Calabi–Yau smoothability and Universal curve counting. Equivariant Quantum Geometry has its own section and manuscript group in Geometry & moduli. In `site.json`,
+The focused guides are Atiyah–Floer theory, Stability & Degeneration, Categorical Kähler Geometry, Open FJRW theory, Calabi–Yau smoothability and Universal curve counting. Equivariant Quantum Geometry has its own section and manuscript group in Geometry & moduli. In `site.json`,
 an optional `heading` on a menu link inserts a section label before that link.
 
 Every public HTML page uses the same ∑ browser-tab icon, defined once in
@@ -497,7 +497,7 @@ the entry; Paper 2 is a separate preprint, not a replacement for Paper 1.
 The Calabi–Yau smoothability and open FJRW papers each have their own
 subsection, with one entry per paper linking to its PDF and source directory in
 the [six-paper repository](https://github.com/bwuebben/calabi-yau-smoothability)
-and the [three-paper repository](https://github.com/bwuebben/open-fjrw-scattering).
+and the [open FJRW repository](https://github.com/bwuebben/open-fjrw-scattering).
 Once a paper is on arXiv, its title links to the arXiv abstract instead and the
 note adds the arXiv identifier (Calabi–Yau Paper 1 is arXiv:2609.28499).
 The Calabi–Yau subsection note states that database-wide counts use the verified
@@ -635,6 +635,24 @@ has two programmes,
 "Knots and the pillowcase" (`content/topology-knots.html`, developing) and
 "Atiyah–Floer functoriality" (`content/topology-atiyah-floer.html`, integrated:
 Paper III joins the signed comparison to the usual framed instanton maps).
+
+## Open FJRW theory
+
+The [focused guide](research/geometry/open-fjrw/) follows the quartic example
+through five papers. The overview keeps the existing
+[`#fjrw-scattering` anchor](research/geometry/#fjrw-scattering).
+Edit `content/open-fjrw-guide.html` for the argument and
+`content/open-fjrw-disks.html` for the five gluings. The diagram uses native
+radio buttons and `assets/open-fjrw.css`. Its signs refer to the change in the
+Hamiltonian coefficient. Paper 5 explains the sign conversion from the
+critical cylinder.
+
+`FJRW_GROUPS` in `tools/build-editorial.py` supplies the manuscript sequence
+to both guides and the catalogue. Keep the paper links in
+`when-walls-collide/index.html` and the reading suggestions in
+`data/paper-reading.json` aligned with that sequence. The established ordered
+homotopy and the local comparison over individual residue solutions leave open
+a realization through a single degeneration with the extremal ends fixed.
 
 ## Stability and Geometric Degeneration
 

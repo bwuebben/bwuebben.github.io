@@ -1,0 +1,89 @@
+/* The two disks and their complementary boundary markings. */
+.disk-pair {
+  margin: 0;
+  padding: clamp(1rem, 2.5vw, 1.8rem);
+  border-block: 1px solid var(--rule);
+  background: var(--bg-panel);
+  min-width: 0;
+}
+.disk-pair fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .2rem 1.25rem;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  border: 0;
+  font: .85rem/1.5 var(--sans);
+}
+.disk-pair legend {
+  margin: auto;
+  text-align: center;
+  color: var(--ink-soft);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  font-size: .68rem;
+}
+.disk-pair label { display: flex; align-items: center; gap: .4rem; min-height: 2.5rem; cursor: pointer; }
+.disk-pair input { margin: 0; accent-color: var(--accent); }
+.disk-pair input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.disk-pair svg { display: block; width: 100%; }
+.disk-pair .mark-label { font: 500 15px var(--sans); }
+.disk-pair:has([value="hv"]:checked) .join-vh,
+.disk-pair:has([value="vh"]:checked) .join-hv { opacity: .12; }
+.disk-pair figcaption { padding-top: .9rem; border-top: 1px solid var(--rule); color: var(--ink-soft); font-size: 1rem; line-height: 1.5; }
+
+/* Keep the question beside the argument on wider screens. */
+.program-hero .intro { color: var(--ink); }
+.program-hero .entry-links { gap: 1rem 1.35rem; }
+.edition .page-contents { margin-bottom: 0; border-bottom: 0; padding-bottom: 1.4rem; }
+.edition .focus {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,2.05fr);
+  gap: clamp(2rem, 6vw, 5.5rem);
+  border-top: 1px solid var(--rule);
+  padding-top: 2.4rem;
+  margin-bottom: 3rem;
+}
+.edition .focus h2 { font-size: clamp(1.95rem, 3vw, 2.65rem); }
+.edition .focus .kicker { color: var(--accent); }
+.edition .focus > div { max-width: 70ch; }
+.edition .focus-lede { font-size: 1.25rem; line-height: 1.52; }
+.edition .focus details { border-block: 1px solid var(--rule); margin: 1.5rem 0; }
+.edition .focus details p { font-size: 1.05rem; }
+.edition .focus math[display="block"] { margin: 1.4rem 0; font-size: 1.22rem; }
+.edition .focus summary { font-size: .92rem; padding: .75rem 0; }
+.edition .focus summary:hover { text-decoration: underline; text-underline-offset: .2em; }
+.mixed-sum {
+  background: var(--bg-panel);
+  padding: 1.5rem .5rem;
+  border-block: 1px solid var(--rule);
+  text-align: center;
+  margin: 1.6rem 0;
+}
+.mixed-sum div { font-size: clamp(1.4rem, 5vw, 2.25rem); line-height: 1.3; }
+.mixed-sum em { font-style: normal; }
+.mixed-sum figcaption { margin-top: .7rem; color: var(--ink-soft); font-size: 1rem; }
+.program-papers details { overflow-wrap: anywhere; overflow-x: auto; }
+@media (max-width: 850px) {
+  .edition .focus, .program-hero { grid-template-columns: minmax(0,1fr); }
+  .program-hero { gap: .5rem; }
+  /* The full contents list follows the diagram in the single-column layout. */
+  .program-hero .entry-links { display: none; }
+  .edition .focus { gap: .25rem; margin-bottom: 2rem; }
+  .edition .focus .kicker { margin-bottom: .6rem; }
+  .edition .focus-lede, .program-hero .intro { font-size: 1.15rem; }
+  .disk-pair { width: min(100%, 32rem); justify-self: center; }
+}
+@media (max-width: 560px) {
+  .program-papers > li { grid-template-columns: minmax(0,1fr); gap: .55rem; }
+  .program-papers .paper-number { font-size: 1.15rem; }
+  .disk-pair fieldset { column-gap: .65rem; font-size: .8rem; }
+  .disk-pair svg { max-width: none; width: calc(100% + 2rem); margin-inline: -1rem; }
+  .disk-pair .mark-label { font-size: 17px; }
+}
+@media print {
+  .disk-pair fieldset { display: none; }
+  .disk-pair svg :is(.join-vh,.join-hv) { opacity: 1 !important; }
+}

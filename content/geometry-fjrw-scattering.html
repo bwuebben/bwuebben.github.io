@@ -1,39 +1,12 @@
-<section class="section-block focus" id="fjrw-scattering" data-question="When can the wall crossing of an open Landau–Ginzburg model be drawn as scattering on an integral-affine surface?" data-remains="Whether one degenerating homotopy with the extremal ends fixed realizes the residue equations and accounts for the persisting zeros.">
+<section class="section-block focus" id="fjrw-scattering" data-question="How do gluings of marked disks explain the coefficients of a scattering diagram?" data-remains="Can one homotopy realize the residue equations throughout a degeneration with the extremal ends fixed, including the zeros that persist when two critical times cross?">
   <p class="kicker">Open FJRW theory <span class="status developing">Developing programme</span></p>
-  <h2>From formal wall crossing to geometric scattering.</h2>
-  <p class="focus-lede">In the open FJRW theory of Gross, Kelly and Tessler, changing the boundary conditions can change a disk count. For x<sup>r</sup> + y<sup>s</sup>, which insertions first detect the change? Can the jumps be separated in a prescribed order? In the quartic case a comparison with scattering on an affine annulus gives a way to test what geometry alone determines.</p>
+  <h2>Wall crossing in open FJRW theory.</h2>
+  <p class="focus-lede">Change the boundary conditions on a marked disk and its count can jump. What happens if two jumps exchange places? The <a href="/research/geometry/open-fjrw/">Open FJRW theory guide</a> follows the answer from a pair of paths on an annulus to five ways of joining two disks.</p>
   <div class="geometry-mini-visual">
     <svg viewBox="0 0 520 280" role="img" aria-labelledby="geometry-path-title geometry-path-desc"><title id="geometry-path-title">Two routes, different coefficients</title><desc id="geometry-path-desc">In the exact quartic example, an upper path gives coefficients 2 and 10, while a lower path gives 8 and 4. A mixed-wall correction makes the two operations agree.</desc><path class="geometry-flow-model" d="M45 140Q140 10 250 65T475 140"/><path class="geometry-flow-actual" d="M45 140Q140 270 250 215T475 140"/><path class="geometry-rule" d="M195 30 300 250M300 30 195 250"/><circle cx="45" cy="140" r="6" fill="currentColor"/><circle cx="475" cy="140" r="6" fill="currentColor"/><text class="geometry-svg-label" x="44" y="168">START</text><text class="geometry-svg-label" x="433" y="168">FINISH</text><text class="geometry-svg-word" x="321" y="55">(2, 10)</text><text class="geometry-svg-word" x="321" y="251">(8, 4)</text><text class="geometry-svg-label" x="206" y="145">TWO WALLS</text></svg>
-    <div><p class="kicker">One exact quartic example</p><h3>The route changes the answer.</h3><p>Cross two walls in different orders. Two mixed coefficients of the potential become (2, 10) along one path and (8, 4) along the other. A new ray with coefficient −3/4 makes the two operations agree.</p><p>That solves local consistency. It does not yet make the annulus reproduce the enumerative theory: the full potential still detects information that its period class misses.</p><p class="geometry-source"><a href="/when-walls-collide/">Follow the paths in When Walls Collide ↗</a></p></div>
+    <div><p class="kicker">One exact quartic example</p><h3>The route changes the answer.</h3><p>Cross two walls in opposite orders. Two coefficients of the potential become (2, 10) along one path and (8, 4) along the other. A new ray with coefficient −¾ makes the paths agree.</p><p>The transition between the extremal disk counts needs ¼ on that ray. It already carries a contribution of 1 before the exchange.</p><p class="geometry-source"><a href="/when-walls-collide/">Follow the paths in When Walls Collide ↗</a></p></div>
   </div>
-  <div class="focus-grid">
-    <div>
-      <h3>What is proved</h3>
-      <p><strong>Where it begins.</strong> Primary counts are independent of symmetric canonical boundary conditions exactly when ĉ = 2 − 2/r − 2/s is below one. In this range the primary potentials are explicit for the Fermat singularities of types A, D₄, E₆ and E₈.</p>
-      <p><strong>How it factors.</strong> A homotopy realizes the ordered factors on disjoint intervals, with only finitely many changes on each graph. A subset of labels may contribute at different times. Requiring a single time per subset creates a sharp obstruction above central charge one. On sufficiently many labels of maximal twist every ordering forces a simultaneous jump on two rays.</p>
-      <p><strong>Where it lives.</strong> For x⁴ + y⁴ the affine annulus has a core loop of trace 18. Wall transport on functions is consistent at both joints. A Jacobi bracket can be transported from a chosen root, but it fails to descend even on finite covers.</p>
-    </div>
-    <div>
-      <h3>What the boundary determines</h3>
-      <p>Joint consistency gives −3/4 on the first mixed ray and the open transition gives 1/4. Their relative periods agree. In the two first-descendent twists (1,0) and (0,1), open recursion determines a relative class on the smooth quartic fibers marked at the axes.</p>
-      <p>The unique holomorphic representative gives a cubic generating function. Other coordinates for the same potential can give a pole of order six. Along each rooted path the orders at a marked facet select one of the two extrema.</p>
-      <p>Ordering the two elementary flows counts configurations of poles of a pair of rational differentials. On graded spin disks, interchanging the two times creates five branches. Four contribute with one sign and one with the opposite sign. Together they change the mixed coefficient by −3/4. The existing contribution of 1 gives the open coefficient 1/4.</p>
-    </div>
-    <div>
-      <h3>Why it matters</h3>
-      <p>Gross–Siebert scattering builds mirrors out of integral-affine geometry. If the wall crossing of an open Landau–Ginzburg theory supplied such a base, invariants that now depend on a choice of boundary conditions would acquire an intrinsic geometric home.</p>
-      <p>A determinant now computes the reduced coefficients for arbitrary two-variable Fermat pairs. In the quartic example, one question is whether the annulus itself determines the relative class, without the open recursion or a choice of lift.</p>
-      <p>On a normalized boundary stratum, the signed gluings can be matched to individual residue solutions. The choice of matching is auxiliary. Can one degenerating homotopy realize the equations with the extremal ends fixed, including the zeros that persist as the critical times cross?</p>
-    </div>
-  </div>
-  <p class="small"><a href="/when-walls-collide/">When Walls Collide ↗</a> follows one exact quartic example: two paths disagree, a correction repairs the joint, and the full potential detects a discrepancy that its period class misses.</p>
-  <ol class="route" aria-label="Reading route">
-    <li><span class="route-label">Read in order</span></li>
-    <li><a href="/papers/fjrw-central-charge-threshold/">The central-charge threshold</a></li>
-    <li><a href="/papers/fjrw-slope-ordered-factorization/">Slope-ordered factorization</a></li>
-    <li><a href="/papers/fjrw-annular-scattering/">Annular scattering</a></li>
-    <li><a href="/papers/fjrw-simultaneous-residues/">Simultaneous residues</a></li>
-    <li><a href="/papers/fjrw-graded-spin-disks/">Graded spin disks</a></li>
-  </ol>
-  <p class="small">Start with the central-charge criterion for the first jumps and §8 for the explicit potentials. Readers who know scattering diagrams can start with the factorization. Here the slope is the ratio of two boundary-marking counts on a ray. For the difference between −3/4 and 1/4, read the quartic example in the annulus paper, then compare the two-point residue problem with the five boundary gluings in the introduction to the spin disk paper.</p>
+  <p>For <i>x</i><sup>r</sup> + <i>y</i><sup>s</sup> with full diagonal symmetry, the genus-zero primary counts of Gross, Kelly and Tessler are independent of symmetric canonical boundary conditions exactly below <a href="/research/geometry/open-fjrw/#threshold">central charge one</a>. A single first descendent can detect a change for every pair of exponents. One homotopy realizes the jumps in any prescribed ray order for compatible symmetric endpoints, provided we allow the same subset of labels to contribute at different times.</p>
+  <p>For the quartic, the annulus and the open theory give the same relative periods in the example above. The full potentials distinguish the two answers. The <a href="/research/geometry/open-fjrw/#residues">residue equations</a> recover the change of −¾, and cutting a homotopy of graded spin disks recovers both coefficients. The signed gluings can be matched to individual residue solutions on the normalized boundary. <a href="/research/geometry/open-fjrw/#fixed-ends">Can this be done throughout a degeneration with the ends fixed?</a></p>
+  <p class="geometry-source"><a href="/research/geometry/open-fjrw/#manuscripts">Read the five papers in order ↗</a></p>
 </section>

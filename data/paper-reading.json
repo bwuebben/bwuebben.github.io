@@ -258,13 +258,37 @@
   "fjrw-slope-ordered-factorization": [
     {
       "paper": "fjrw-annular-scattering",
-      "reason": "See how the ordered factors fit together on an affine annulus for the quartic example."
+      "reason": "Compare a consistent wall structure on the quartic annulus with the ordered transition between the two extremal potentials."
+    },
+    {
+      "paper": "fjrw-graded-spin-disks",
+      "reason": "Cut an ordered homotopy at a critical time to calculate the contribution of a single jump."
     }
   ],
   "fjrw-annular-scattering": [
     {
-      "paper": "fjrw-central-charge-threshold",
-      "reason": "Return to the central charge threshold to see why the choice of boundary condition matters here."
+      "paper": "fjrw-simultaneous-residues",
+      "reason": "Recover the mixed coefficient −¾ by prescribing the residues of two rational differentials."
+    },
+    {
+      "paper": "fjrw-graded-spin-disks",
+      "reason": "See why exchanging two critical times changes the coefficient by −¾ while the extremal transition gives ¼."
+    }
+  ],
+  "fjrw-simultaneous-residues": [
+    {
+      "paper": "fjrw-graded-spin-disks",
+      "reason": "Follow the five gluings of two marked disks to the three residue solutions obtained by retaining both scales."
+    }
+  ],
+  "fjrw-graded-spin-disks": [
+    {
+      "paper": "fjrw-simultaneous-residues",
+      "reason": "Calculate the number of labelled configurations for two general lists of residues."
+    },
+    {
+      "paper": "fjrw-slope-ordered-factorization",
+      "reason": "See how one homotopy realizes a prescribed order of the rays even when their slopes are dense."
     }
   ],
   "small-dolbeault-eigenvalues": [

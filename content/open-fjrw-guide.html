@@ -1,0 +1,135 @@
+<section class="section-block focus" id="mixed-coefficient">
+  <header>
+    <p class="kicker">The quartic example</p>
+    <h2>Where the extra one comes from</h2>
+  </header>
+  <div>
+    <p class="focus-lede">The picture shows only the solutions created when two events exchange places. The solutions that were already there survive the exchange.</p>
+    <p>In open Fan–Jarvis–Ruan–Witten (FJRW) theory, a choice of boundary conditions gives signed counts of marked disks. A <em>potential</em> collects the counts as coefficients. As the boundary conditions vary, a count can jump. Each jump acts on the potential by a change of variables.</p>
+    <p>Take the polynomial <i>x</i>⁴ + <i>y</i>⁴ and put one labelled point inside each of the two disks above. Each label gives a jump of its own. The first term involving <em>both</em> labels measures their interaction. We will follow its coefficient in the logarithm of the mixed wall transformation.</p>
+    <p>There are two natural endpoints. For each set of insertions, one potential keeps only the least allowed exponent of <i>x</i>, the other only the greatest. In the transition between them the mixed coefficient is already 1 when Y acts first. Exchange the two times so that X acts first. Each of the four H-to-V gluings contributes −¼ and the one V-to-H gluing contributes +¼.</p>
+    <figure class="mixed-sum">
+      <div>1 <em>− ¾</em> = ¼</div>
+      <figcaption>The change is −¾. The coefficient after the exchange is ¼.</figcaption>
+    </figure>
+    <p>Two calculations meet here. <a href="#residues">Prescribing residues</a> explains the change. <a href="#spin-disks">Cutting the disk homotopy</a> determines the initial value as well. To see why the distinction matters, try to make two paths agree in <a href="/when-walls-collide/">When Walls Collide ↗</a>.</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="threshold">
+  <header>
+    <p class="kicker">Paper 1 · Central charge</p>
+    <h2>When do disk counts change?</h2>
+  </header>
+  <div>
+    <p class="focus-lede">In the genus-zero theory of <a href="https://arxiv.org/abs/2203.02435">Gross, Kelly and Tessler</a>, the disk counts deform a polynomial. Period integrals of that deformation recover invariants of closed curves. The periods stay constant even when individual disk counts jump.</p>
+    <p>Take <i>x</i><sup>r</sup> + <i>y</i><sup>s</sup> with <i>r</i>, <i>s</i> ≥ 2 and the full diagonal symmetry group. The central charge is ĉ = 2 − 2/<i>r</i> − 2/<i>s</i>. A primary insertion marks an interior point with a twist. A first descendent also contributes a copy of the cotangent line at the point.</p>
+    <p><strong>Below one</strong> all primary counts are independent of symmetric canonical boundary conditions. These are exactly the simple Fermat cases of types A, D₄, E₆ and E₈. <a href="/papers/fjrw-central-charge-threshold/">Paper 1, §8</a> gives their primary potentials explicitly.</p>
+    <p><strong>At or above one</strong> the first dependence occurs with two interior marks if both exponents are at least four, and with three otherwise. The quartic sits exactly at one. A single first descendent can detect dependence for every pair of exponents, even below the threshold.</p>
+    <details>
+      <summary>Which transformations connect all the counts?</summary>
+      <p>With finitely many labels, include the admissible multiples of the anti-diagonal torus field <i>x</i>∂<sub><i>x</i></sub> − <i>y</i>∂<sub><i>y</i></sub>. These terms come from critical disks with one boundary mark of each type. The enlarged wall-crossing group acts simply transitively. For any two realizable symmetric systems, including descendents, exactly one group element takes the first to the second.</p>
+    </details>
+    <p>The example in this guide uses two first descendents, of twists (1, 0) and (0, 1). Each can produce a jump on its own. Putting them together lets us ask what happens when those jumps exchange places.</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="ray-order">
+  <header>
+    <p class="kicker">Paper 2 · Factorization</p>
+    <h2>Putting the jumps in order</h2>
+  </header>
+  <div>
+    <p class="focus-lede">Count the boundary marks of the two types H and V on a critical disk. The pair of counts gives a direction in the plane. Our disks give X = (2, 1) and Y = (1, 2), of slopes ½ and 2.</p>
+    <p>H and V record which of the two spin gradings alternates at the mark. Gluing consumes one mark of each type. The joined disk has two of each, giving slope 1. In increasing slope order its contribution therefore falls between X and Y. More generally, grouping wall transformations by these rays gives a unique ordered factorization.</p>
+    <details>
+      <summary>How the five gluings enter a Hamiltonian bracket</summary>
+      <p>Write <i>D</i><sub><i>u</i></sub> for the Hamiltonian vector field of the monomial with exponent pair <i>u</i>, using contraction with <i>dx</i> ∧ <i>dy</i> equal to the differential of the monomial. Then [<i>D</i><sub>X</sub>, <i>D</i><sub>Y</sub>] = −det(X, Y) <i>D</i><sub>(2, 2)</sub>.</p>
+      <p>The determinant is 2 × 2 − 1 × 1. Its two products count exactly the choices of complementary marks in the diagram. The two single-label logarithmic coefficients are both −½. Multiplying their product by −3 gives −¾.</p>
+    </details>
+    <p>Can the boundary conditions themselves follow this order? <a href="/papers/fjrw-slope-ordered-factorization/">Paper 2, Theorem 8.1</a> constructs one continuous deformation, or <em>homotopy</em>, for any prescribed order of the rays and compatible symmetric endpoints. Each ray has its own time interval. Even when the slopes are dense, the homotopy is smooth on each disk graph and varies there on only finitely many intervals.</p>
+    <p>The freedom to return to the same subset of labels matters. If each subset gets just one time, then above central charge one the first primary degree admitting two critical graphs on the same labels already obstructs increasing slope order for the extremal transition. With sufficiently many labels of maximal twist, every order of the subset times forces a simultaneous jump on two rays.</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="annulus">
+  <header>
+    <p class="kicker">Paper 3 · Scattering</p>
+    <h2>Two paths on an annulus</h2>
+  </header>
+  <div>
+    <p class="focus-lede">The rays so far live in a plane of marking counts. To draw walls that a path can cross, we need a surface. For the quartic, a double cover of the affine disk of Carl, Pumperla and Siebert gives an annulus.</p>
+    <p>Follow the coefficients of <i>xy</i>⁵ and <i>x</i>⁵<i>y</i> in the two-label part of the potential. Crossing the two original walls in opposite orders gives (2, 10) and (8, 4). A mixed wall with coefficient <i>c</i> changes the first pair to (2 − 8<i>c</i>, 10 + 8<i>c</i>).</p>
+    <p>Set <i>c</i> = −¾ and the paths agree at (8, 4). Set <i>c</i> = ¼ and the first path reaches (0, 12), the endpoint required by the extremal open transition.</p>
+    <p>Both pairs sum to 12. In this example the relevant period depends on that sum, so the period test misses the discrepancy. <a href="/when-walls-collide/#periods">Compare the coefficients and their period class ↗</a></p>
+    <p>Where does the 12 come from? For the two twists above, open recursion determines a relative de Rham class on each smooth quartic fibre marked where it meets the axes. Its unique representative holomorphic on the compactification gives a cubic generating function. From it one recovers both extremal potentials to all orders in those twists.</p>
+    <details>
+      <summary>What the annulus and the choice of coordinates determine</summary>
+      <p>Transport of functions is consistent at both smooth joints. Around the core the lattice transformation has trace 18. A Jacobi bracket transported from one lift fails to descend even on a finite cover.</p>
+      <p>In the normalized coordinates the cubic has a smaller radial pole than the quartic. Other coordinates for the same potential can violate this bound. At a different divisor, the orders of the two transported coordinates select which extremum survives along each rooted path to the marked facet.</p>
+      <p><a href="/papers/fjrw-annular-scattering/">Paper 3, §§8–9</a> gives the relative-period argument and a determinant formula for reduced coefficients of general two-variable Fermat pairs.</p>
+    </details>
+    <p>Can the annulus itself supply the relative class, without starting from open recursion or choosing a lift? The local consistency calculation leaves this question open.</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="residues">
+  <header>
+    <p class="kicker">Paper 4 · Simultaneous residues</p>
+    <h2>Three solutions on a sphere</h2>
+  </header>
+  <div>
+    <p class="focus-lede">There is a way to find the −¾ without drawing either disk. Mark two sets of points on a sphere and choose a point at infinity. Look for two rational differentials. Each has simple poles at one set of marks and double zeros at the other.</p>
+    <p>The residue at a simple pole is the coefficient of <i>dz</i>/(<i>z</i> − <i>p</i>) near the pole <i>p</i>. Prescribe the two lists of residues, each up to its own common scale. How many configurations of labelled points, up to translation and dilation, give both lists at once?</p>
+    <p>With one mark of each type, put the points at 0 and 1. That leaves exactly one configuration. To see the three solutions, keep track of two nonzero complex scales. Write <i>F</i> = <i>C</i>₁ <i>z dz</i> and <i>G</i> = <i>C</i>₂ (<i>z</i> − 1) <i>dz</i>. The differentials whose residues we prescribe are <i>G</i>²/<i>F</i> and <i>F</i>²/<i>G</i>.</p>
+    <p>Ask for residue 1 at each pole. At 0 we get <i>C</i>₂² = <i>C</i>₁. At 1 we get <i>C</i>₁² = <i>C</i>₂. Substitution gives <i>C</i>₁³ = 1. Each cube root of unity determines a different pair of scales.</p>
+    <p>One configuration has become three solutions. Each contributes −¼ to the logarithmic coefficient from reordering the two elementary Hamiltonian flows. Here is the same −¾ that the five gluings gave us.</p>
+    <details>
+      <summary>The residue formula for arbitrary numbers of marks</summary>
+      <p>Let <i>P</i> and <i>Q</i> be the monic polynomials with the two sets of distinct labelled roots, of sizes <i>a</i> and <i>b</i>, both positive. The differentials are <i>Q</i>² <i>dz</i>/<i>P</i> and <i>P</i>² <i>dz</i>/<i>Q</i>. General projective residue lists occur exactly when <i>a</i> ≤ 2<i>b</i> + 1 and <i>b</i> ≤ 2<i>a</i> + 1.</p>
+      <p>Write <i>d</i><sub><i>a,b</i></sub> for the generic number of configurations. After reordering the elementary flows from Y-first to X-first, the Hamiltonian in the logarithm of the factor of slope (<i>b</i> + 1)/(<i>a</i> + 1) contains the term</p>
+      <math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>−</mo><mfrac>
+          <mrow><mn>3</mn><msub><mi>d</mi><mrow><mi>a</mi><mo>,</mo><mi>b</mi></mrow></msub></mrow>
+          <mrow><msup><mn>2</mn><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow></msup><mi>a</mi><mo>!</mo><mi>b</mi><mo>!</mo></mrow>
+        </mfrac>
+        <msubsup><mi>T</mi><mn>1</mn><mi>a</mi></msubsup><msubsup><mi>T</mi><mn>2</mn><mi>b</mi></msubsup>
+        <msup><mi>x</mi><mrow><mi>a</mi><mo>+</mo><mn>1</mn></mrow></msup><msup><mi>y</mi><mrow><mi>b</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>.</mo>
+      </math>
+      <p>Here <i>T</i>₁ and <i>T</i>₂ record the two types of insertions. The factor three comes from retaining the scales. The factorials enter when we forget the individual labels within each type. <a href="/papers/fjrw-simultaneous-residues/">Paper 4, Theorem 2.1</a></p>
+    </details>
+  </div>
+</section>
+
+<section class="section-block focus" id="spin-disks">
+  <header>
+    <p class="kicker">Paper 5 · Graded spin disks</p>
+    <h2>Which gluing goes where?</h2>
+  </header>
+  <div>
+    <p class="focus-lede">The five gluings and the three residue solutions give the same total. Can we account for each of the three solutions separately?</p>
+    <p>First we need the counts on the disks. For <i>r</i>, <i>s</i> ≥ 3, take a homotopy between the two extremal potentials. A critical disk has a Witten bundle of rank one more than the dimension of its moduli space. The extra parameter of time allows isolated zeros to occur. The section can have several branches, each with its own weight.</p>
+    <p><a href="/papers/fjrw-graded-spin-disks/">Paper 5</a> cuts the homotopy at the critical time. Applying the chamber identity on either side expresses the count in terms of smaller sets of labels. In the quartic example the two single-label coefficients at the cut are both −4 when Y acts first and both −2 when X acts first. Dividing their product by 16 gives 1 and ¼ respectively. This is an independent way to find the extra one.</p>
+    <p>To locate the zeros, double the disk to a sphere. The two spin divisors specify the two sets of points. After choosing a boundary pole and two frames, determinants of multiplication on the divisors give the differentials <i>F</i> and <i>G</i> above. At a node, retaining the two marks used for gluing lets us follow each choice in the opening picture.</p>
+    <p>In one matching, three gluings go to one solution and one gluing goes to each of the other two. The group of three contains two negative signs and one positive sign. Each solution therefore carries the same net contribution of −¼ to the change.</p>
+    <details>
+      <summary>What is independent of the matching?</summary>
+      <p>On the normalization of a boundary stratum the two sides of every node are still distinguished. For an admissible degeneration tree, generic orders and leading constants, and <i>n</i> first descendents of the two twists with both types present, the spatial orientation signs sum to (−1)<sup><i>n</i>−1</sup> over each individual residue solution. The assignment of gluings to solutions uses auxiliary choices.</p>
+      <p>With two labels, the five new branches can be placed at the three configurations over a sufficiently small ball of general residue targets. The signs in the opening diagram use the Hamiltonian convention. In the critical cylinder the corresponding signed weights have the opposite signs.</p>
+    </details>
+  </div>
+</section>
+
+<section class="section-block focus" id="fixed-ends">
+  <header>
+    <p class="kicker">Open question</p>
+    <h2>Can the ends stay fixed?</h2>
+  </header>
+  <div>
+    <p class="focus-lede">Can one homotopy realize the residue equations throughout a degeneration, keep both extremal ends fixed and account for the zeros that persist when the critical times cross?</p>
+    <p>Ordering the jumps is possible. The harder requirement is to prescribe where the zeros lie. On a single critical graph a family of homotopies realizes the residue solutions on smooth disks. Over a small ball of targets the ends can stay fixed.</p>
+    <p>A loop of targets reveals the obstruction. Rotating one scale makes a difference of marked positions wind around zero on every sheet. With fixed ends and locally uniform compact support for the interior variation, the total signed winding must vanish. The prescribed zeros alone cannot do this over the full regular target set. Additional zeros could change the winding.</p>
+    <p>There is also a difficulty at a split disk. When two marks of the same type separate, keeping the cotangent branches bounded on the side carrying the pole can force the branches at the other mark to collapse to zero. A global construction has to explain both the split and the persisting zeros.</p>
+    <p class="small"><a href="https://github.com/bwuebben/open-fjrw-scattering">Manuscript sources and exact checks ↗</a></p>
+  </div>
+</section>

@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-18",
+    "title": "Five ways to join two disks",
+    "url": "/research/geometry/open-fjrw/",
+    "description": "Five ways of joining two marked disks explain why exchanging two walls in quartic open FJRW theory changes a coefficient by −¾. Four gluings contribute with one sign and the fifth with the opposite sign. The guide follows the same calculation through the five preprints, from the first jumps in disk counts to the three solutions of a residue problem."
+  },
+  {
+    "date": "2026-12-18",
     "title": "Critical times and residue equations on graded spin disks",
     "url": "/papers/fjrw-graded-spin-disks/",
     "description": "Cutting a homotopy at each critical time computes signed counts of zeros of Witten multisections from counts with fewer insertions. A local interchange explains why the first mixed coefficient changes by −3/4 while the ordered extremal transition gives 1/4. On normalized boundary strata, the gluing signs can be summed over each individual residue solution. Realization throughout a single degeneration with the extremal ends fixed remains open."

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wall crossing in open FJRW theory — Bernd Johannes Wuebben</title><meta name="description" content="A guide to wall crossing in open FJRW theory, from the central-charge threshold to annular scattering, simultaneous residues and graded spin disks.">
+<meta name="author" content="Bernd Johannes Wuebben"><link rel="canonical" href="https://bwuebben.github.io/research/geometry/open-fjrw/">
+<meta property="og:title" content="Wall crossing in open FJRW theory"><meta property="og:description" content="A guide to wall crossing in open FJRW theory, from the central-charge threshold to annular scattering, simultaneous residues and graded spin disks.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://bwuebben.github.io/research/geometry/open-fjrw/">
+<meta property="og:image" content="https://bwuebben.github.io/assets/social-card.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Bernd Wuebben — Updates" href="/feed.xml">
+<!-- site:styles -->
+<link rel="stylesheet" href="../../../assets/theme.css?v=ea3dc6e4506f">
+<link rel="stylesheet" href="../../../assets/style.css?v=36bde3973d6b">
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)">
+<script defer src="../../../assets/analytics.js?v=3ebf269ec1c7" data-measurement-id="G-03YWPDZM7Z"></script>
+<!-- /site:styles -->
+<link rel="stylesheet" href="/assets/editorial.css?v=4229d44b70ab">
+<link rel="stylesheet" href="/assets/open-fjrw.css?v=9bd4c54579b8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>∑</text></svg>">
+</head><body class="editorial ">
+<!-- site:navigation -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="../../../">Home</a></li>
+      <li>
+        <details class="nav-group is-current has-sections">
+          <summary>Research Programs</summary>
+          <ul class="nav-submenu">
+            <li><a href="../../">Overview</a></li>
+            <li class="nav-submenu-heading" role="presentation">Topic guides</li>
+            <li><a href="../../markets/">Markets &amp; inference</a></li>
+            <li><a href="../../topology/">Knots, four-manifolds &amp; Floer theory</a></li>
+            <li><a href="../../calabi-yau/">Calabi–Yau transitions</a></li>
+            <li><a href="../">Geometry &amp; moduli</a></li>
+            <li><a href="../../physics/">Geometry, gravity &amp; information</a></li>
+            <li><a href="../../ai-institutions/">AI, institutions &amp; power</a></li>
+            <li class="nav-submenu-heading" role="presentation">Focused guides</li>
+            <li><a href="../../topology/atiyah-floer/">Atiyah–Floer theory</a></li>
+            <li><a href="../quantitative-moduli/">Stability &amp; Degeneration</a></li>
+            <li><a href="../categorical-kahler-geometry/">Categorical Kähler Geometry</a></li>
+            <li><a href="./" aria-current="page">Open FJRW theory</a></li>
+            <li><a href="../../calabi-yau/smoothability/">Calabi–Yau smoothability</a></li>
+            <li><a href="../../calabi-yau/universal-curve-counting/">Universal curve counting</a></li>
+            <li class="nav-submenu-heading" role="presentation">Atlas</li>
+            <li><a href="../quantitative-moduli/atlas/">Degeneration</a></li>
+          </ul>
+        </details>
+      </li>
+      <li>
+        <details class="nav-group">
+          <summary>Explorers</summary>
+          <ul class="nav-submenu">
+            <li><a href="../../../explorers/">Visual companions</a></li>
+            <li><a href="../../../pillowcase-explorer/">Pillowcase</a></li>
+            <li><a href="../../../conifold-lab/">Conifold Transitions</a></li>
+            <li><a href="../../../cobordism-explorer/">Atiyah–Floer Cobordism</a></li>
+            <li><a href="../../../beyond-hrp-lab/">Beyond HRP</a></li>
+            <li><a href="../../../at-the-wall/">At the Wall</a></li>
+            <li><a href="../../../when-walls-collide/">When Walls Collide</a></li>
+            <li><a href="../../../singularity-microscope/">The Singularity Microscope</a></li>
+            <li><a href="../../../geometry-particles/">When Geometry Makes Particles Light</a></li>
+            <li><a href="../../../numerical-count/">What a Numerical Count Forgets</a></li>
+          </ul>
+        </details>
+      </li>
+      <li>
+        <details class="nav-group">
+          <summary>Writing</summary>
+          <ul class="nav-submenu">
+            <li><a href="../../../writing/">Essays &amp; poem</a></li>
+            <li><a href="../../../not-enough.html">Not Enough</a></li>
+            <li><a href="../../../writing/institutional-knowledge/">Institutional knowledge</a></li>
+            <li><a href="../../../writing/physical-limits/">Physical limits</a></li>
+            <li><a href="../../../writing/one-law/">Black holes &amp; markets</a></li>
+            <li><a href="../../../writing/one-year-per-year/">One year per year</a></li>
+            <li><a href="../../../writing/nobody-did-it/">Nobody did it</a></li>
+            <li><a href="../../../writing/broken-things/">Broken things</a></li>
+            <li><a href="../../../writing/who-vouches/">Who vouches</a></li>
+            <li><a href="../../../writing/two-failures/">Two ways to fail</a></li>
+            <li><a href="../../../writing/balance-point/">Balance point</a></li>
+            <li><a href="../../../writing/nothing-condenses-alone/">Nothing condenses alone</a></li>
+            <li><a href="../../../math-and-ai/">Mathematics &amp; AI</a></li>
+            <li><a href="../../../poem.html">Gradient of Mind</a></li>
+          </ul>
+        </details>
+      </li>
+      <li><a href="../../../papers/">Papers</a></li>
+      <li><a href="../../../gallery/">Gallery</a></li>
+      <li><a href="../../../updates/">Updates</a></li>
+      <li><a href="../../../about/">About</a></li>
+    </ul>
+  </nav>
+</header>
+<!-- /site:navigation -->
+<main id="main" class="edition" tabindex="-1"><header class="program-hero"><div><p class="kicker"><a href="/research/">Research</a> / <a href="/research/geometry/">Geometry &amp; moduli</a> / Open FJRW theory</p><h1>Five ways to join two disks</h1><p class="intro">Pick a marked point on the rim of each disk. You can join the disks there if the marks have opposite types. In the picture there are five choices. Four carry one sign and the fifth carries the other.</p><p class="intro">In the open FJRW theory of x⁴ + y⁴, these five choices explain a change of −¾ when two walls trade places. The disk counts call for a coefficient of ¼. Where does the extra one come from?</p><div class="entry-links"><a class="quiet-link" href="#mixed-coefficient">Follow the calculation<span class="arrow" aria-hidden="true">↗</span></a><a class="quiet-link" href="#threshold">Start with the theory<span class="arrow" aria-hidden="true">↗</span></a><a class="quiet-link" href="#manuscripts">Find a paper<span class="arrow" aria-hidden="true">↗</span></a></div></div><figure class="disk-pair">
+  <fieldset>
+    <legend>Show gluings from X to Y</legend>
+    <label><input type="radio" name="gluing" value="all" checked> All five</label>
+    <label><input type="radio" name="gluing" value="hv"> H to V</label>
+    <label><input type="radio" name="gluing" value="vh"> V to H</label>
+  </fieldset>
+  <svg viewBox="0 0 432 238" role="img" aria-labelledby="disk-title disk-desc">
+    <title id="disk-title">The five possible gluings of two graded spin disks</title>
+    <desc id="disk-desc">Disk X has two round H marks and one square V mark. Disk Y has one H and two V marks. There are four ways to pair H on X with V on Y and one way to pair V on X with H on Y. Each line represents a separate choice.</desc>
+    <defs>
+      <circle id="mark-h" r="13" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/>
+      <rect id="mark-v" x="-12" y="-12" width="24" height="24" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/>
+    </defs>
+    <g fill="var(--bg)" stroke="var(--ink-soft)" stroke-width="1.5">
+      <circle cx="92" cy="132" r="72"/>
+      <circle cx="340" cy="132" r="72"/>
+    </g>
+    <g text-anchor="middle" fill="var(--ink)">
+      <g font-size="32" font-style="italic">
+        <text x="92" y="136">X</text><text x="340" y="136">Y</text>
+      </g>
+      <g font-size="17" fill="var(--ink-soft)">
+        <text x="92" y="161">(2, 1)</text><text x="340" y="161">(1, 2)</text>
+      </g>
+      <g class="join-hv">
+        <path d="M154.35 96 Q216 74 277.65 96 L154.35 168 Q216 190 277.65 168 Z" fill="none" stroke="var(--accent)" stroke-width="2.4"/>
+        <use href="#mark-h" x="154.35" y="96"/><use href="#mark-h" x="154.35" y="168"/>
+        <use href="#mark-v" x="277.65" y="96"/><use href="#mark-v" x="277.65" y="168"/>
+        <g class="mark-label">
+          <text x="154.35" y="101.5">H</text><text x="154.35" y="173.5">H</text>
+          <text x="277.65" y="101.5">V</text><text x="277.65" y="173.5">V</text>
+        </g>
+        <text x="216" y="216" font-size="23" fill="var(--accent)">4 × (−¼)</text>
+      </g>
+      <g class="join-vh">
+        <path d="M92 60 Q216 4 340 60" fill="none" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="6 4"/>
+        <use href="#mark-v" x="92" y="60"/><use href="#mark-h" x="340" y="60"/>
+        <g class="mark-label"><text x="92" y="65.5">V</text><text x="340" y="65.5">H</text></g>
+        <text x="216" y="62" font-size="23" fill="var(--green)">+¼</text>
+      </g>
+    </g>
+  </svg>
+  <figcaption>Each line is one possible gluing. The two disks each have weight ½. Their product gives the weight ¼, with signs shown in the Hamiltonian convention.</figcaption>
+</figure>
+</header><nav class="page-contents" aria-label="On this page"><p class="kicker">On this page</p><ol><li><a href="#mixed-coefficient">Where the extra one comes from</a></li><li><a href="#threshold">When do disk counts change?</a></li><li><a href="#ray-order">Putting the jumps in order</a></li><li><a href="#annulus">Two paths on an annulus</a></li><li><a href="#residues">Three solutions on a sphere</a></li><li><a href="#spin-disks">Which gluing goes where?</a></li><li><a href="#fixed-ends">Can the ends stay fixed?</a></li><li><a href="#manuscripts">The manuscripts</a></li></ol></nav><section class="section-block focus" id="mixed-coefficient">
+  <header>
+    <p class="kicker">The quartic example</p>
+    <h2>Where the extra one comes from</h2>
+  </header>
+  <div>
+    <p class="focus-lede">The picture shows only the solutions created when two events exchange places. The solutions that were already there survive the exchange.</p>
+    <p>In open Fan–Jarvis–Ruan–Witten (FJRW) theory, a choice of boundary conditions gives signed counts of marked disks. A <em>potential</em> collects the counts as coefficients. As the boundary conditions vary, a count can jump. Each jump acts on the potential by a change of variables.</p>
+    <p>Take the polynomial <i>x</i>⁴ + <i>y</i>⁴ and put one labelled point inside each of the two disks above. Each label gives a jump of its own. The first term involving <em>both</em> labels measures their interaction. We will follow its coefficient in the logarithm of the mixed wall transformation.</p>
+    <p>There are two natural endpoints. For each set of insertions, one potential keeps only the least allowed exponent of <i>x</i>, the other only the greatest. In the transition between them the mixed coefficient is already 1 when Y acts first. Exchange the two times so that X acts first. Each of the four H-to-V gluings contributes −¼ and the one V-to-H gluing contributes +¼.</p>
+    <figure class="mixed-sum">
+      <div>1 <em>− ¾</em> = ¼</div>
+      <figcaption>The change is −¾. The coefficient after the exchange is ¼.</figcaption>
+    </figure>
+    <p>Two calculations meet here. <a href="#residues">Prescribing residues</a> explains the change. <a href="#spin-disks">Cutting the disk homotopy</a> determines the initial value as well. To see why the distinction matters, try to make two paths agree in <a href="/when-walls-collide/">When Walls Collide ↗</a>.</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="threshold">
+  <header>
+    <p class="kicker">Paper 1 · Central charge</p>
+    <h2>When do disk counts change?</h2>
+  </header>
+  <div>
+    <p class="focus-lede">In the genus-zero theory of <a href="https://arxiv.org/abs/2203.02435">Gross, Kelly and Tessler</a>, the disk counts deform a polynomial. Period integrals of that deformation recover invariants of closed curves. The periods stay constant even when individual disk counts jump.</p>
+    <p>Take <i>x</i><sup>r</sup> + <i>y</i><sup>s</sup> with <i>r</i>, <i>s</i> ≥ 2 and the full diagonal symmetry group. The central charge is ĉ = 2 − 2/<i>r</i> − 2/<i>s</i>. A primary insertion marks an interior point with a twist. A first descendent also contributes a copy of the cotangent line at the point.</p>
+    <p><strong>Below one</strong> all primary counts are independent of symmetric canonical boundary conditions. These are exactly the simple Fermat cases of types A, D₄, E₆ and E₈. <a href="/papers/fjrw-central-charge-threshold/">Paper 1, §8</a> gives their primary potentials explicitly.</p>
+    <p><strong>At or above one</strong> the first dependence occurs with two interior marks if both exponents are at least four, and with three otherwise. The quartic sits exactly at one. A single first descendent can detect dependence for every pair of exponents, even below the threshold.</p>
+    <details>
+      <summary>Which transformations connect all the counts?</summary>
+      <p>With finitely many labels, include the admissible multiples of the anti-diagonal torus field <i>x</i>∂<sub><i>x</i></sub> − <i>y</i>∂<sub><i>y</i></sub>. These terms come from critical disks with one boundary mark of each type. The enlarged wall-crossing group acts simply transitively. For any two realizable symmetric systems, including descendents, exactly one group element takes the first to the second.</p>
+    </details>
+    <p>The example in this guide uses two first descendents, of twists (1, 0) and (0, 1). Each can produce a jump on its own. Putting them together lets us ask what happens when those jumps exchange places.</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="ray-order">
+  <header>
+    <p class="kicker">Paper 2 · Factorization</p>
+    <h2>Putting the jumps in order</h2>
+  </header>
+  <div>
+    <p class="focus-lede">Count the boundary marks of the two types H and V on a critical disk. The pair of counts gives a direction in the plane. Our disks give X = (2, 1) and Y = (1, 2), of slopes ½ and 2.</p>
+    <p>H and V record which of the two spin gradings alternates at the mark. Gluing consumes one mark of each type. The joined disk has two of each, giving slope 1. In increasing slope order its contribution therefore falls between X and Y. More generally, grouping wall transformations by these rays gives a unique ordered factorization.</p>
+    <details>
+      <summary>How the five gluings enter a Hamiltonian bracket</summary>
+      <p>Write <i>D</i><sub><i>u</i></sub> for the Hamiltonian vector field of the monomial with exponent pair <i>u</i>, using contraction with <i>dx</i> ∧ <i>dy</i> equal to the differential of the monomial. Then [<i>D</i><sub>X</sub>, <i>D</i><sub>Y</sub>] = −det(X, Y) <i>D</i><sub>(2, 2)</sub>.</p>
+      <p>The determinant is 2 × 2 − 1 × 1. Its two products count exactly the choices of complementary marks in the diagram. The two single-label logarithmic coefficients are both −½. Multiplying their product by −3 gives −¾.</p>
+    </details>
+    <p>Can the boundary conditions themselves follow this order? <a href="/papers/fjrw-slope-ordered-factorization/">Paper 2, Theorem 8.1</a> constructs one continuous deformation, or <em>homotopy</em>, for any prescribed order of the rays and compatible symmetric endpoints. Each ray has its own time interval. Even when the slopes are dense, the homotopy is smooth on each disk graph and varies there on only finitely many intervals.</p>
+    <p>The freedom to return to the same subset of labels matters. If each subset gets just one time, then above central charge one the first primary degree admitting two critical graphs on the same labels already obstructs increasing slope order for the extremal transition. With sufficiently many labels of maximal twist, every order of the subset times forces a simultaneous jump on two rays.</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="annulus">
+  <header>
+    <p class="kicker">Paper 3 · Scattering</p>
+    <h2>Two paths on an annulus</h2>
+  </header>
+  <div>
+    <p class="focus-lede">The rays so far live in a plane of marking counts. To draw walls that a path can cross, we need a surface. For the quartic, a double cover of the affine disk of Carl, Pumperla and Siebert gives an annulus.</p>
+    <p>Follow the coefficients of <i>xy</i>⁵ and <i>x</i>⁵<i>y</i> in the two-label part of the potential. Crossing the two original walls in opposite orders gives (2, 10) and (8, 4). A mixed wall with coefficient <i>c</i> changes the first pair to (2 − 8<i>c</i>, 10 + 8<i>c</i>).</p>
+    <p>Set <i>c</i> = −¾ and the paths agree at (8, 4). Set <i>c</i> = ¼ and the first path reaches (0, 12), the endpoint required by the extremal open transition.</p>
+    <p>Both pairs sum to 12. In this example the relevant period depends on that sum, so the period test misses the discrepancy. <a href="/when-walls-collide/#periods">Compare the coefficients and their period class ↗</a></p>
+    <p>Where does the 12 come from? For the two twists above, open recursion determines a relative de Rham class on each smooth quartic fibre marked where it meets the axes. Its unique representative holomorphic on the compactification gives a cubic generating function. From it one recovers both extremal potentials to all orders in those twists.</p>
+    <details>
+      <summary>What the annulus and the choice of coordinates determine</summary>
+      <p>Transport of functions is consistent at both smooth joints. Around the core the lattice transformation has trace 18. A Jacobi bracket transported from one lift fails to descend even on a finite cover.</p>
+      <p>In the normalized coordinates the cubic has a smaller radial pole than the quartic. Other coordinates for the same potential can violate this bound. At a different divisor, the orders of the two transported coordinates select which extremum survives along each rooted path to the marked facet.</p>
+      <p><a href="/papers/fjrw-annular-scattering/">Paper 3, §§8–9</a> gives the relative-period argument and a determinant formula for reduced coefficients of general two-variable Fermat pairs.</p>
+    </details>
+    <p>Can the annulus itself supply the relative class, without starting from open recursion or choosing a lift? The local consistency calculation leaves this question open.</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="residues">
+  <header>
+    <p class="kicker">Paper 4 · Simultaneous residues</p>
+    <h2>Three solutions on a sphere</h2>
+  </header>
+  <div>
+    <p class="focus-lede">There is a way to find the −¾ without drawing either disk. Mark two sets of points on a sphere and choose a point at infinity. Look for two rational differentials. Each has simple poles at one set of marks and double zeros at the other.</p>
+    <p>The residue at a simple pole is the coefficient of <i>dz</i>/(<i>z</i> − <i>p</i>) near the pole <i>p</i>. Prescribe the two lists of residues, each up to its own common scale. How many configurations of labelled points, up to translation and dilation, give both lists at once?</p>
+    <p>With one mark of each type, put the points at 0 and 1. That leaves exactly one configuration. To see the three solutions, keep track of two nonzero complex scales. Write <i>F</i> = <i>C</i>₁ <i>z dz</i> and <i>G</i> = <i>C</i>₂ (<i>z</i> − 1) <i>dz</i>. The differentials whose residues we prescribe are <i>G</i>²/<i>F</i> and <i>F</i>²/<i>G</i>.</p>
+    <p>Ask for residue 1 at each pole. At 0 we get <i>C</i>₂² = <i>C</i>₁. At 1 we get <i>C</i>₁² = <i>C</i>₂. Substitution gives <i>C</i>₁³ = 1. Each cube root of unity determines a different pair of scales.</p>
+    <p>One configuration has become three solutions. Each contributes −¼ to the logarithmic coefficient from reordering the two elementary Hamiltonian flows. Here is the same −¾ that the five gluings gave us.</p>
+    <details>
+      <summary>The residue formula for arbitrary numbers of marks</summary>
+      <p>Let <i>P</i> and <i>Q</i> be the monic polynomials with the two sets of distinct labelled roots, of sizes <i>a</i> and <i>b</i>, both positive. The differentials are <i>Q</i>² <i>dz</i>/<i>P</i> and <i>P</i>² <i>dz</i>/<i>Q</i>. General projective residue lists occur exactly when <i>a</i> ≤ 2<i>b</i> + 1 and <i>b</i> ≤ 2<i>a</i> + 1.</p>
+      <p>Write <i>d</i><sub><i>a,b</i></sub> for the generic number of configurations. After reordering the elementary flows from Y-first to X-first, the Hamiltonian in the logarithm of the factor of slope (<i>b</i> + 1)/(<i>a</i> + 1) contains the term</p>
+      <math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>−</mo><mfrac>
+          <mrow><mn>3</mn><msub><mi>d</mi><mrow><mi>a</mi><mo>,</mo><mi>b</mi></mrow></msub></mrow>
+          <mrow><msup><mn>2</mn><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow></msup><mi>a</mi><mo>!</mo><mi>b</mi><mo>!</mo></mrow>
+        </mfrac>
+        <msubsup><mi>T</mi><mn>1</mn><mi>a</mi></msubsup><msubsup><mi>T</mi><mn>2</mn><mi>b</mi></msubsup>
+        <msup><mi>x</mi><mrow><mi>a</mi><mo>+</mo><mn>1</mn></mrow></msup><msup><mi>y</mi><mrow><mi>b</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>.</mo>
+      </math>
+      <p>Here <i>T</i>₁ and <i>T</i>₂ record the two types of insertions. The factor three comes from retaining the scales. The factorials enter when we forget the individual labels within each type. <a href="/papers/fjrw-simultaneous-residues/">Paper 4, Theorem 2.1</a></p>
+    </details>
+  </div>
+</section>
+
+<section class="section-block focus" id="spin-disks">
+  <header>
+    <p class="kicker">Paper 5 · Graded spin disks</p>
+    <h2>Which gluing goes where?</h2>
+  </header>
+  <div>
+    <p class="focus-lede">The five gluings and the three residue solutions give the same total. Can we account for each of the three solutions separately?</p>
+    <p>First we need the counts on the disks. For <i>r</i>, <i>s</i> ≥ 3, take a homotopy between the two extremal potentials. A critical disk has a Witten bundle of rank one more than the dimension of its moduli space. The extra parameter of time allows isolated zeros to occur. The section can have several branches, each with its own weight.</p>
+    <p><a href="/papers/fjrw-graded-spin-disks/">Paper 5</a> cuts the homotopy at the critical time. Applying the chamber identity on either side expresses the count in terms of smaller sets of labels. In the quartic example the two single-label coefficients at the cut are both −4 when Y acts first and both −2 when X acts first. Dividing their product by 16 gives 1 and ¼ respectively. This is an independent way to find the extra one.</p>
+    <p>To locate the zeros, double the disk to a sphere. The two spin divisors specify the two sets of points. After choosing a boundary pole and two frames, determinants of multiplication on the divisors give the differentials <i>F</i> and <i>G</i> above. At a node, retaining the two marks used for gluing lets us follow each choice in the opening picture.</p>
+    <p>In one matching, three gluings go to one solution and one gluing goes to each of the other two. The group of three contains two negative signs and one positive sign. Each solution therefore carries the same net contribution of −¼ to the change.</p>
+    <details>
+      <summary>What is independent of the matching?</summary>
+      <p>On the normalization of a boundary stratum the two sides of every node are still distinguished. For an admissible degeneration tree, generic orders and leading constants, and <i>n</i> first descendents of the two twists with both types present, the spatial orientation signs sum to (−1)<sup><i>n</i>−1</sup> over each individual residue solution. The assignment of gluings to solutions uses auxiliary choices.</p>
+      <p>With two labels, the five new branches can be placed at the three configurations over a sufficiently small ball of general residue targets. The signs in the opening diagram use the Hamiltonian convention. In the critical cylinder the corresponding signed weights have the opposite signs.</p>
+    </details>
+  </div>
+</section>
+
+<section class="section-block focus" id="fixed-ends">
+  <header>
+    <p class="kicker">Open question</p>
+    <h2>Can the ends stay fixed?</h2>
+  </header>
+  <div>
+    <p class="focus-lede">Can one homotopy realize the residue equations throughout a degeneration, keep both extremal ends fixed and account for the zeros that persist when the critical times cross?</p>
+    <p>Ordering the jumps is possible. The harder requirement is to prescribe where the zeros lie. On a single critical graph a family of homotopies realizes the residue solutions on smooth disks. Over a small ball of targets the ends can stay fixed.</p>
+    <p>A loop of targets reveals the obstruction. Rotating one scale makes a difference of marked positions wind around zero on every sheet. With fixed ends and locally uniform compact support for the interior variation, the total signed winding must vanish. The prescribed zeros alone cannot do this over the full regular target set. Additional zeros could change the winding.</p>
+    <p>There is also a difficulty at a split disk. When two marks of the same type separate, keeping the cotangent branches bounded on the side carrying the pole can force the branches at the other mark to collapse to zero. A global construction has to explain both the split and the persisting zeros.</p>
+    <p class="small"><a href="https://github.com/bwuebben/open-fjrw-scattering">Manuscript sources and exact checks ↗</a></p>
+  </div>
+</section>
+<section class="section-block" id="manuscripts"><p class="kicker">5 manuscripts · Reading order</p><h2>The manuscripts.</h2><p class="paper-group">Boundary conditions and ordered homotopies · 2 manuscripts<a href="#threshold">The section ↑</a></p><ol class="program-papers" start="1"><li><span class="paper-number">01</span><div><h3><a href="/papers/fjrw-central-charge-threshold/">The central-charge threshold for wall-crossing in two-variable open FJRW theory</a></h3><p class="small">The central-charge threshold and the explicit primary potentials of the simple Fermat singularities.</p><p class="small">Preprint · 2026 · <a href="/papers/fjrw-central-charge-threshold/">Abstract, PDF &amp; citation ↗</a></p><details><summary>Read the abstract</summary><p>For a two-variable Fermat polynomial with maximal diagonal symmetry group, the genus-zero primary open FJRW invariants of Gross, Kelly and Tessler are independent of symmetric canonical boundary conditions if and only if the central charge is less than one. Maher established the analogous criterion for the primary wall-crossing group of open Saito potentials. Our result proves the Gross–Kelly–Tessler prediction for the simple singularities of types <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>D</mi><mn>4</mn></msub></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>E</mi><mn>6</mn></msub></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>E</mi><mn>8</mn></msub></mrow></math> in this family. We prove that the wall-crossing group acts simply transitively on the realizable symmetric systems, including descendents, for each finite label set once one adjoins the multiples of the anti-diagonal torus field indexed by critical graphs with one boundary marking of each type. Moments on the positive quadrant prove preservation of the relations characterizing realizable systems for all residues of the twist sums, including those invisible to the usual periods. At or above the threshold, dependence first occurs with two interior markings if both exponents are at least four and with three otherwise. One marking of descendent degree one suffices for every pair of exponents. Below the threshold we compute the primary potentials in all four Fermat families.</p></details></div></li><li><span class="paper-number">02</span><div><h3><a href="/papers/fjrw-slope-ordered-factorization/">Slope-ordered factorization of wall-crossing in two-variable open FJRW theory</a></h3><p class="small">One homotopy realizes any prescribed order of the rays. Requiring one time per label subset can force simultaneous jumps.</p><p class="small">Preprint · 2026 · <a href="/papers/fjrw-slope-ordered-factorization/">Abstract, PDF &amp; citation ↗</a></p><details><summary>Read the abstract</summary><p>We realize ordered factorizations of wall-crossing by homotopies of canonical boundary conditions in the genus-zero open FJRW theory of Gross, Kelly and Tessler for two-variable Fermat polynomials. Each critical graph determines a ray spanned by its two boundary-marking counts. For any two systems of invariants symmetric under relabeling of equal twists and compatible under restriction to finite label sets, we realize the factors on disjoint time intervals in any prescribed order of the rays. The homotopy is smooth on each graph and varies there on only finitely many intervals, even when the slopes are dense.</p><p>For fixed internal markings the two extremal systems retain only the least or the greatest first boundary count. Suppose their transition must assign a single time to each subset of labels. Above central charge one, let <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>n</mi></mrow></math> be the least number of primary insertions admitting two critical graphs on the same labels. The first obstruction to separating the jumps in increasing slope order occurs in degree <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>n</mi></mrow></math>. On sufficiently many labels of maximal twist, every order of the subset times forces a jump on two rays on some <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>n</mi></mrow></math>-element subset.</p></details></div></li></ol><p class="paper-group">The quartic annulus · 1 manuscript<a href="#annulus">The section ↑</a></p><ol class="program-papers" start="3"><li><span class="paper-number">03</span><div><h3><a href="/papers/fjrw-annular-scattering/">Annular scattering in quartic open FJRW theory</a></h3><p class="small">Why consistency on the quartic annulus gives −¾ and how open recursion recovers the two extremal potentials.</p><p class="small">Preprint · 2026 · <a href="/papers/fjrw-annular-scattering/">Abstract, PDF &amp; citation ↗</a></p><details><summary>Read the abstract</summary><p>For the open FJRW theory of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><msup><mi>y</mi><mn>4</mn></msup></mrow></math> we construct an integral-affine annulus with wall transport consistent at its two smooth joints. After matching the Fermat exponents with the coordinate rays of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>ℙ</mi><mo>(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math>, we obtain the annulus as the minimal cover of the base of Carl, Pumperla and Siebert preserving the lattice generated by the fan and the two first-descendent wall exponents of twists <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo>)</mo></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>. The Jacobi bracket transported from one lift fails to descend to any finite cover. The first mixed wall logarithm has coefficient <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>−</mo><mn>3</mn><mo>/</mo><mn>4</mn></mrow></math>. In the same Hamiltonian convention the mixed ray factor of the slope-ordered transition between extremal open potentials has logarithmic coefficient <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>1</mn><mo>/</mo><mn>4</mn></mrow></math>.</p><p>For these twists the open recursion relations of Gross, Kelly and Tessler determine a relative de Rham class on each smooth Fermat fiber marked at the axes. Its unique representative holomorphic on the compactification has a density that gives a cubic generating function with smaller radial pole than the quartic. The bound can fail in other coordinates for the same potential. We recover both extrema to all orders in the two twists and give a determinant for the reduced coefficients of arbitrary two-variable Fermat pairs, including primary and descendent insertions.</p></details></div></li></ol><p class="paper-group">Residue equations and graded spin disks · 2 manuscripts<a href="#residues">The section ↑</a></p><ol class="program-papers" start="4"><li><span class="paper-number">04</span><div><h3><a href="/papers/fjrw-simultaneous-residues/">Simultaneous residues of rational differentials and Hamiltonian wall-crossing</a></h3><p class="small">The number of configurations with two prescribed residue lists determines the coefficients produced by reordering two Hamiltonian flows.</p><p class="small">Preprint · 2026 · <a href="/papers/fjrw-simultaneous-residues/">Abstract, PDF &amp; citation ↗</a></p><details><summary>Read the abstract</summary><p>We compute the generic degree <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>d</mi><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi></mrow></msub></mrow></math> of the map taking two monic polynomials <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>P</mi><mo>&#x0002C;</mo><mi>Q</mi></mrow></math> of degrees <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi><mo>&#x0003E;</mo><mn>0</mn></mrow></math> with distinct labelled roots, modulo affine changes of variable, to the two projective lists of finite residues of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mi>Q</mi><mn>2</mn></msup><mspace width="0.167em" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>P</mi></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mi>P</mi><mn>2</mn></msup><mspace width="0.167em" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>Q</mi></mrow></math>. The map is dominant precisely when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>&#x02264;</mo><mn>2</mn><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>b</mi><mo>&#x02264;</mo><mn>2</mn><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math>. With <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>&#x003B9;</mi><mrow><msub><mi>X</mi><mi>H</mi></msub></mrow></msub><mo stretchy="false">&#x00028;</mo><mi>d</mi><mi>x</mi><mo>&#x02227;</mo><mi>d</mi><mi>y</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>d</mi><mi>H</mi></mrow></math>, form the product of the flows of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>&#x02212;</mo><msub><mi>T</mi><mn>1</mn></msub><msup><mi>x</mi><mn>2</mn></msup><mi>y</mi><mo>&#x0002F;</mo><mn>2</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>&#x02212;</mo><msub><mi>T</mi><mn>2</mn></msub><mi>x</mi><msup><mi>y</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mn>2</mn></mrow></math> in that order, the rightmost acting first. Refactor it so that the flows act in increasing order of exponent slope. In the logarithm of the factor of slope <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false">&#x00028;</mo><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo></mrow></math> the Hamiltonian coefficient of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msubsup><mi>T</mi><mn>1</mn><mi>a</mi></msubsup><msubsup><mi>T</mi><mn>2</mn><mi>b</mi></msubsup><msup><mi>x</mi><mrow><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msup><msup><mi>y</mi><mrow><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msup></mrow></math> is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>&#x02212;</mo><mn>3</mn><msub><mi>d</mi><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi></mrow></msub><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><msup><mn>2</mn><mrow><mi>a</mi><mo>&#x0002B;</mo><mi>b</mi></mrow></msup><mi>a</mi><mo>&#x00021;</mo><mi>b</mi><mo>&#x00021;</mo><mo stretchy="false">&#x00029;</mo></mrow></math>. The determinants in the successive brackets count lifts of degenerating marked curves.</p><p>For a rational differential with one zero, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>n</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math> simple poles and one pole of order <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>m</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math>, let two simple residues diverge with fixed sum and the others remain fixed. If no nonempty subsum of the merged finite list vanishes, a fraction <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>1</mn><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo></mrow></math> of the solutions modulo dilation extend unramified to double poles. The remaining sheets form cycles of length <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>2</mn></mrow></math> around the degeneration.</p></details></div></li><li><span class="paper-number">05</span><div><h3><a href="/papers/fjrw-graded-spin-disks/">Witten bundles, residue equations and wall-crossing on graded spin disks</a></h3><p class="small">Cutting a homotopy computes the critical counts. On the normalized boundary, gluing signs can be summed over each residue solution.</p><p class="small">Preprint · 2026 · <a href="/papers/fjrw-graded-spin-disks/">Abstract, PDF &amp; citation ↗</a></p><details><summary>Read the abstract</summary><p>For <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mi>x</mi><mi>r</mi></msup><mo>&#x0002B;</mo><msup><mi>y</mi><mi>s</mi></msup></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>r</mi><mo>&#x0002C;</mo><mi>s</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math>, we compute signed counts of zeros of descendent Witten multisections on graded spin disks of excess rank one in ordered homotopies between the open FJRW potentials supported at the least and greatest allowed <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>x</mi></mrow></math>-exponents. Cutting the homotopies on disks of excess rank zero at each critical time and applying the chamber identity of Gross, Kelly and Tessler gives a recursion on proper subsets of the insertion labels. We construct a local interchange of two critical times on disjoint label sets with nonparallel vectors of boundary marking counts. Each pair of vanishing branch germs contributes one new branch for each pair of complementary boundary markings.</p><p>For <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>n</mi></mrow></math> first descendents of twists <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>0</mn><mo stretchy="false">&#x00029;</mo></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo></mrow></math>, both present, we relate these gluings to a pair of rational differentials <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>F</mi><mo>&#x0002C;</mo><mi>G</mi></mrow></math> determined by the interior spin divisors, a boundary pole and two scalar frames. The residue equations for <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mi>G</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mi>F</mi></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mi>F</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mi>G</mi></mrow></math> at fixed nonzero targets admit a realization by pairs of cotangent branches on smooth disks. These branches obstruct gluing at a general splitting separating two marks of the same type. Boundedness at the mark on the side carrying the pole forces both branches at the other mark to tend to zero.</p><p>On the normalized boundary we instead compare individual gluings with solutions of the residue equations. For generic Puiseux orders and leading constants, we assign the gluings on each degeneration tree to solutions with two marks fixed at <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn></mrow></math> and both scalar frames retained. The assignment depends on choices, but the spatial orientation signs sum to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false">&#x00028;</mo><mo>&#x02212;</mo><mn>1</mn><msup><mo stretchy="false">&#x00029;</mo><mrow><mi>n</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math> over each solution.</p></details></div></li></ol><p class="small">For stability walls, quiver representations and other questions about moduli spaces, see the <a href="/research/geometry/">Geometry &amp; moduli</a> guide.</p></section><footer class="edition-footer"><span>Bernd Johannes Wuebben<br>Finance · Mathematics · Theoretical Physics</span><nav aria-label="Footer"><a href="/about/">About &amp; contact</a><a href="/updates/">Updates</a><a href="/feed.xml">RSS</a><a href="/privacy/">Privacy</a><a href="https://scholar.google.com/citations?user=uCkoy4IAAAAJ">Google Scholar ↗</a></nav></footer></main></body></html>

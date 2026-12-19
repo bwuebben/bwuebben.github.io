@@ -87,8 +87,8 @@ def catalogue_subjects(programs, guide_groups, circle_math):
                     series['categorical-kahler-geometry'] + ['mass-increase-acyclic-cancellation'])],
                 ('categorical-kahler-geometry',)),
         Subject('open-fjrw', 'Open FJRW theory & wall crossing',
-                'Central charge, wall-crossing factorizations and scattering in open Fan–Jarvis–Ruan–Witten theory.',
-                'geometry/#fjrw-scattering', [(None, None, series['fjrw-scattering'])], ('open-fjrw',)),
+                'Wall crossing in open Fan–Jarvis–Ruan–Witten theory, annular scattering, simultaneous residues and graded spin disks.',
+                'geometry/open-fjrw/', [(None, None, series['fjrw-scattering'])], ('open-fjrw',)),
         Subject('string-compactifications', 'String compactifications & gauge enhancement',
                 'Higgs transitions in compact M-theory vacua and light gauge fields in heterotic K3 compactifications.',
                 'physics/#compact-higgs', [
