@@ -1,0 +1,57 @@
+{
+  "slug": "branch-zero-cycles",
+  "catalogue_title": "The signature of the space of double covers and the trace of the deck involution",
+  "catalogue_anchor": "branch-zero-cycles",
+  "title": "The signature of the space of double covers and the trace of the deck involution",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-19",
+  "revision_date": "2026-12-19",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25426761",
+    "url": "https://doi.org/10.5281/zenodo.25426761",
+    "deposited_at": "2026-12-19T18:49:40.796625+00:00",
+    "version_doi": "10.5281/zenodo.25426762"
+  },
+  "citation_doi": "10.5281/zenodo.25426761",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/branch_zero_cycles/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact checks",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/branch_zero_cycles"
+    }
+  ],
+  "related": [
+    {
+      "label": "Virtual classes of double covers of a genus-two curve on quintic threefolds",
+      "url": "https://bwuebben.github.io/papers/quintic-double-covers/"
+    },
+    {
+      "label": "The hunt for the integers",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#branch-zero-cycles"
+    }
+  ],
+  "verified_on": "2026-12-19",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/26f9b09a00d1c26ba193f548abb99508bd24d003/branch_zero_cycles/main.tex",
+  "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth complex projective curve of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>2</mn></mrow></math>. We compute the normalized signature zero-cycle of the space of effective divisors of degree <math aria-label=\"2r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>r</mi></mrow></math> on <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> equipped with a square root of the associated line bundle. In rational Chow it is <math aria-label=\"(−1/4)^r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mrow><mo>(</mo><mo>−</mo><mn>1</mn><mo>/</mo><mn>4</mn><mo>)</mo></mrow><mi>r</mi></msup></mrow></math> times the sum of all root fibers over doubles of degree-<math aria-label=\"r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi></mrow></math> subdivisors of any effective theta characteristic, counted with multiplicity. For a rank-two bundle of determinant <math aria-label=\"K_C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>K</mi><mi>C</mi></msub></mrow></math>, we form the anti-invariant cohomology of its pullback to the double cover. The same cycle is the top Riemann–Roch class for the normalized trace of the deck involution on the resulting virtual Koszul expression twisted by a square root of the virtual canonical line. We compute a Pontryagin logarithm on symmetric powers and show that only the canonical divisor contributes to its zero-cycle part. For even multiplicative classes of the tangent and normal complexes without insertions, equality of degrees in every even order thus implies equality of the zero-cycles in rational Chow. A degree-zero line bundle twist can break this implication.</p>",
+  "pdf": {
+    "sha256": "459861824999b5d3cac7b7484401a041947763c5167362952684569f2fd2c0e5",
+    "size_bytes": 311163,
+    "pages": 9,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/26f9b09a00d1c26ba193f548abb99508bd24d003/branch_zero_cycles/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/branch_zero_cycles/main.pdf",
+    "source_commit": "26f9b09a00d1c26ba193f548abb99508bd24d003",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "branch_zero_cycles/main.pdf"
+  }
+}

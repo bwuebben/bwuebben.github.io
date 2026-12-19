@@ -1,0 +1,61 @@
+{
+  "slug": "framed-vertex-exchange",
+  "catalogue_title": "Formal vertex exchange in arbitrary framing rank",
+  "catalogue_anchor": "framed-vertex-exchange",
+  "title": "Formal vertex exchange in arbitrary framing rank",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-18",
+  "revision_date": "2026-12-19",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25426748",
+    "url": "https://doi.org/10.5281/zenodo.25426748",
+    "deposited_at": "2026-12-19T18:49:35.648917+00:00",
+    "version_doi": "10.5281/zenodo.25426749"
+  },
+  "citation_doi": "10.5281/zenodo.25426748",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/framed_vertex_exchange/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact checks",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/framed_vertex_exchange"
+    }
+  ],
+  "related": [
+    {
+      "label": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+      "url": "https://bwuebben.github.io/papers/hilbert-vertex-mirror/"
+    },
+    {
+      "label": "Circle exchange for stable pairs on balanced local curves",
+      "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+    },
+    {
+      "label": "The hunt for the integers",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#framed-vertex-exchange"
+    }
+  ],
+  "verified_on": "2026-12-19",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/26f9b09a00d1c26ba193f548abb99508bd24d003/framed_vertex_exchange/main.tex",
+  "abstract_html": "<p>We prove that the <math aria-label=\"r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi></mrow></math>-quotient correspondence for partitions with empty <math aria-label=\"r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi></mrow></math>-core identifies two weighted sums over weakly increasing fillings. One is the normalized formal vertex of a framed instanton fixed point, the other the cyclic quiver vertex with one framing and equal dimensions at all vertices. The total height variable on one side becomes an equivariant variable on the other, and the framing ratios enter the individual color degrees. This formal instance of three-dimensional mirror symmetry holds at each fixed point in arbitrary framing rank and instanton number. The proof assigns a space of symmetric functions to each diagram and a further space shared by all diagrams. Macdonald branching and the Cauchy identity give two readings of the same sequence of operators. Each step acts on one diagram and the shared space. Preserving the labels on the other diagrams leads to a periodic recurrence that determines a change of basis on all <math aria-label=\"r + 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi><mo>+</mo><mn>1</mn></mrow></math> spaces. We solve the recurrence separately for each ratio of the degrees added to the two active factors. Only finitely many such ratios are needed for each coefficient.</p>",
+  "pdf": {
+    "sha256": "d23dc863dd8e6ff6c22c70c1dc18fe2d9e5a1c0e0477b3b3e38a1547d055a342",
+    "size_bytes": 381796,
+    "pages": 15,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/26f9b09a00d1c26ba193f548abb99508bd24d003/framed_vertex_exchange/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/framed_vertex_exchange/main.pdf",
+    "source_commit": "26f9b09a00d1c26ba193f548abb99508bd24d003",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "framed_vertex_exchange/main.pdf"
+  }
+}

@@ -6735,6 +6735,14 @@
       ],
       "related": [
         {
+          "label": "Formal vertex exchange in arbitrary framing rank",
+          "url": "https://bwuebben.github.io/papers/framed-vertex-exchange/"
+        },
+        {
+          "label": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+          "url": "https://bwuebben.github.io/papers/hilbert-vertex-mirror/"
+        },
+        {
           "label": "The least second variation of area on branched covers",
           "url": "https://bwuebben.github.io/papers/least-second-variation-covers/"
         },
@@ -6819,6 +6827,128 @@
         }
       ],
       "status_note": "The PDF on this site includes the introduction revised on 12 December 2026. The first arXiv version corresponds to the 6 December text. The theorems and proofs are unchanged."
+    },
+    {
+      "slug": "framed-vertex-exchange",
+      "catalogue_title": "Formal vertex exchange in arbitrary framing rank",
+      "catalogue_anchor": "framed-vertex-exchange",
+      "title": "Formal vertex exchange in arbitrary framing rank",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-18",
+      "revision_date": "2026-12-19",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25426748",
+        "url": "https://doi.org/10.5281/zenodo.25426748",
+        "deposited_at": "2026-12-19T18:49:35.648917+00:00",
+        "version_doi": "10.5281/zenodo.25426749"
+      },
+      "citation_doi": "10.5281/zenodo.25426748",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/framed_vertex_exchange/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/framed_vertex_exchange"
+        }
+      ],
+      "related": [
+        {
+          "label": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+          "url": "https://bwuebben.github.io/papers/hilbert-vertex-mirror/"
+        },
+        {
+          "label": "Circle exchange for stable pairs on balanced local curves",
+          "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#framed-vertex-exchange"
+        }
+      ],
+      "verified_on": "2026-12-19",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/26f9b09a00d1c26ba193f548abb99508bd24d003/framed_vertex_exchange/main.tex",
+      "abstract_html": "<p>We prove that the <math aria-label=\"r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi></mrow></math>-quotient correspondence for partitions with empty <math aria-label=\"r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi></mrow></math>-core identifies two weighted sums over weakly increasing fillings. One is the normalized formal vertex of a framed instanton fixed point, the other the cyclic quiver vertex with one framing and equal dimensions at all vertices. The total height variable on one side becomes an equivariant variable on the other, and the framing ratios enter the individual color degrees. This formal instance of three-dimensional mirror symmetry holds at each fixed point in arbitrary framing rank and instanton number. The proof assigns a space of symmetric functions to each diagram and a further space shared by all diagrams. Macdonald branching and the Cauchy identity give two readings of the same sequence of operators. Each step acts on one diagram and the shared space. Preserving the labels on the other diagrams leads to a periodic recurrence that determines a change of basis on all <math aria-label=\"r + 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi><mo>+</mo><mn>1</mn></mrow></math> spaces. We solve the recurrence separately for each ratio of the degrees added to the two active factors. Only finitely many such ratios are needed for each coefficient.</p>",
+      "pdf": {
+        "sha256": "d23dc863dd8e6ff6c22c70c1dc18fe2d9e5a1c0e0477b3b3e38a1547d055a342",
+        "size_bytes": 381796,
+        "pages": 15,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/26f9b09a00d1c26ba193f548abb99508bd24d003/framed_vertex_exchange/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/framed_vertex_exchange/main.pdf",
+        "source_commit": "26f9b09a00d1c26ba193f548abb99508bd24d003",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "framed_vertex_exchange/main.pdf"
+      }
+    },
+    {
+      "slug": "hilbert-vertex-mirror",
+      "catalogue_title": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+      "catalogue_anchor": "hilbert-vertex-mirror",
+      "title": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-19",
+      "revision_date": "2026-12-19",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25426756",
+        "url": "https://doi.org/10.5281/zenodo.25426756",
+        "deposited_at": "2026-12-19T18:49:38.266346+00:00",
+        "version_doi": "10.5281/zenodo.25426757"
+      },
+      "citation_doi": "10.5281/zenodo.25426756",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/hilbert_vertex_mirror/main.pdf"
+        },
+        {
+          "label": "LaTeX source and numerical checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/hilbert_vertex_mirror"
+        }
+      ],
+      "related": [
+        {
+          "label": "Formal vertex exchange in arbitrary framing rank",
+          "url": "https://bwuebben.github.io/papers/framed-vertex-exchange/"
+        },
+        {
+          "label": "Circle exchange for stable pairs on balanced local curves",
+          "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#hilbert-vertex-mirror"
+        }
+      ],
+      "verified_on": "2026-12-19",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/26f9b09a00d1c26ba193f548abb99508bd24d003/hilbert_vertex_mirror/main.tex",
+      "abstract_html": "<p>We prove the three-dimensional mirror identity for the bare quasimap vertices of the Hilbert scheme of points in the plane. The mirror map exchanges the degree and equivariant variables and sends the symplectic parameter <math aria-label=\"ℏ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>ℏ</mi></mrow></math> to <math aria-label=\"q/ℏ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>q</mi><mo>/</mo><mi>ℏ</mi></mrow></math>. It acts on the normalized vector of vertices by a triangular matrix of elliptic stable envelopes. The known formal exchange identity holds at each partition separately, whereas the meromorphic functions already mix two partitions for the Hilbert scheme of two points. We identify the pole-subtracted vertex of Aganagic and Okounkov with the mirror vertex by recovering its Laurent coefficients. Finite-order Taylor estimates for the two series control one coefficient at a time on shrinking circles in the equivariant variable. The available radius in the degree variable decreases with the Taylor order. Analytic continuation in that variable then gives the identity on a common punctured bidisk.</p>",
+      "pdf": {
+        "sha256": "e09ba32a0753de4781c407d214df88402b19408c4c7fe3ef454d49590fc7ea97",
+        "size_bytes": 304674,
+        "pages": 8,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/26f9b09a00d1c26ba193f548abb99508bd24d003/hilbert_vertex_mirror/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/hilbert_vertex_mirror/main.pdf",
+        "source_commit": "26f9b09a00d1c26ba193f548abb99508bd24d003",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "hilbert_vertex_mirror/main.pdf"
+      }
     },
     {
       "slug": "spectral-cover-poles",
@@ -7780,6 +7910,10 @@
       ],
       "related": [
         {
+          "label": "The signature of the space of double covers and the trace of the deck involution",
+          "url": "https://bwuebben.github.io/papers/branch-zero-cycles/"
+        },
+        {
           "label": "Behrend functions and vanishing cycles for one curve on four quintic threefolds",
           "url": "https://bwuebben.github.io/papers/behrend-four-quintics/"
         },
@@ -7865,6 +7999,63 @@
         "source_commit": "e444123e19dcf62d91a089d89da063db69f77bad",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "double_curve_vanishing_cycles/main.pdf"
+      }
+    },
+    {
+      "slug": "branch-zero-cycles",
+      "catalogue_title": "The signature of the space of double covers and the trace of the deck involution",
+      "catalogue_anchor": "branch-zero-cycles",
+      "title": "The signature of the space of double covers and the trace of the deck involution",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-19",
+      "revision_date": "2026-12-19",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25426761",
+        "url": "https://doi.org/10.5281/zenodo.25426761",
+        "deposited_at": "2026-12-19T18:49:40.796625+00:00",
+        "version_doi": "10.5281/zenodo.25426762"
+      },
+      "citation_doi": "10.5281/zenodo.25426761",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/branch_zero_cycles/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/branch_zero_cycles"
+        }
+      ],
+      "related": [
+        {
+          "label": "Virtual classes of double covers of a genus-two curve on quintic threefolds",
+          "url": "https://bwuebben.github.io/papers/quintic-double-covers/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#branch-zero-cycles"
+        }
+      ],
+      "verified_on": "2026-12-19",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/26f9b09a00d1c26ba193f548abb99508bd24d003/branch_zero_cycles/main.tex",
+      "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth complex projective curve of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>2</mn></mrow></math>. We compute the normalized signature zero-cycle of the space of effective divisors of degree <math aria-label=\"2r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>r</mi></mrow></math> on <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> equipped with a square root of the associated line bundle. In rational Chow it is <math aria-label=\"(−1/4)^r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mrow><mo>(</mo><mo>−</mo><mn>1</mn><mo>/</mo><mn>4</mn><mo>)</mo></mrow><mi>r</mi></msup></mrow></math> times the sum of all root fibers over doubles of degree-<math aria-label=\"r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi></mrow></math> subdivisors of any effective theta characteristic, counted with multiplicity. For a rank-two bundle of determinant <math aria-label=\"K_C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>K</mi><mi>C</mi></msub></mrow></math>, we form the anti-invariant cohomology of its pullback to the double cover. The same cycle is the top Riemann–Roch class for the normalized trace of the deck involution on the resulting virtual Koszul expression twisted by a square root of the virtual canonical line. We compute a Pontryagin logarithm on symmetric powers and show that only the canonical divisor contributes to its zero-cycle part. For even multiplicative classes of the tangent and normal complexes without insertions, equality of degrees in every even order thus implies equality of the zero-cycles in rational Chow. A degree-zero line bundle twist can break this implication.</p>",
+      "pdf": {
+        "sha256": "459861824999b5d3cac7b7484401a041947763c5167362952684569f2fd2c0e5",
+        "size_bytes": 311163,
+        "pages": 9,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/26f9b09a00d1c26ba193f548abb99508bd24d003/branch_zero_cycles/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/branch_zero_cycles/main.pdf",
+        "source_commit": "26f9b09a00d1c26ba193f548abb99508bd24d003",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "branch_zero_cycles/main.pdf"
       }
     },
     {

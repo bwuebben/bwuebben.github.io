@@ -1,0 +1,61 @@
+{
+  "slug": "hilbert-vertex-mirror",
+  "catalogue_title": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+  "catalogue_anchor": "hilbert-vertex-mirror",
+  "title": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-19",
+  "revision_date": "2026-12-19",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25426756",
+    "url": "https://doi.org/10.5281/zenodo.25426756",
+    "deposited_at": "2026-12-19T18:49:38.266346+00:00",
+    "version_doi": "10.5281/zenodo.25426757"
+  },
+  "citation_doi": "10.5281/zenodo.25426756",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/hilbert_vertex_mirror/main.pdf"
+    },
+    {
+      "label": "LaTeX source and numerical checks",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/hilbert_vertex_mirror"
+    }
+  ],
+  "related": [
+    {
+      "label": "Formal vertex exchange in arbitrary framing rank",
+      "url": "https://bwuebben.github.io/papers/framed-vertex-exchange/"
+    },
+    {
+      "label": "Circle exchange for stable pairs on balanced local curves",
+      "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+    },
+    {
+      "label": "The hunt for the integers",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#hilbert-vertex-mirror"
+    }
+  ],
+  "verified_on": "2026-12-19",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/26f9b09a00d1c26ba193f548abb99508bd24d003/hilbert_vertex_mirror/main.tex",
+  "abstract_html": "<p>We prove the three-dimensional mirror identity for the bare quasimap vertices of the Hilbert scheme of points in the plane. The mirror map exchanges the degree and equivariant variables and sends the symplectic parameter <math aria-label=\"ℏ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>ℏ</mi></mrow></math> to <math aria-label=\"q/ℏ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>q</mi><mo>/</mo><mi>ℏ</mi></mrow></math>. It acts on the normalized vector of vertices by a triangular matrix of elliptic stable envelopes. The known formal exchange identity holds at each partition separately, whereas the meromorphic functions already mix two partitions for the Hilbert scheme of two points. We identify the pole-subtracted vertex of Aganagic and Okounkov with the mirror vertex by recovering its Laurent coefficients. Finite-order Taylor estimates for the two series control one coefficient at a time on shrinking circles in the equivariant variable. The available radius in the degree variable decreases with the Taylor order. Analytic continuation in that variable then gives the identity on a common punctured bidisk.</p>",
+  "pdf": {
+    "sha256": "e09ba32a0753de4781c407d214df88402b19408c4c7fe3ef454d49590fc7ea97",
+    "size_bytes": 304674,
+    "pages": 8,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/26f9b09a00d1c26ba193f548abb99508bd24d003/hilbert_vertex_mirror/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/hilbert_vertex_mirror/main.pdf",
+    "source_commit": "26f9b09a00d1c26ba193f548abb99508bd24d003",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "hilbert_vertex_mirror/main.pdf"
+  }
+}

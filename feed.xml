@@ -6,6 +6,27 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Formal vertex exchange in arbitrary framing rank</title>
+      <link>https://bwuebben.github.io/papers/framed-vertex-exchange/</link>
+      <guid>https://bwuebben.github.io/papers/framed-vertex-exchange/#update-2026-12-19</guid>
+      <description>Two ways of filling a pair of boxes match just one filling of a square once the geometric weights are included. The normalized formal vertices of a framed instanton space and a cyclic quiver variety agree at corresponding fixed points in every framing rank.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane</title>
+      <link>https://bwuebben.github.io/papers/hilbert-vertex-mirror/</link>
+      <guid>https://bwuebben.github.io/papers/hilbert-vertex-mirror/#update-2026-12-19</guid>
+      <description>Two series can agree coefficient by coefficient and still have different poles. For the Hilbert scheme of points in the plane, the mirror identity for meromorphic vertex functions mixes partitions through a triangular matrix of elliptic stable envelopes. The mixing begins with two points.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The signature of the space of double covers and the trace of the deck involution</title>
+      <link>https://bwuebben.github.io/papers/branch-zero-cycles/</link>
+      <guid>https://bwuebben.github.io/papers/branch-zero-cycles/#update-2026-12-19</guid>
+      <description>On a genus-two curve, bring both branch points to a single Weierstrass point. Sixteen singular double covers, each with weight −¼, represent both the normalized signature and a normalized trace of the deck involution. The equality holds in rational Chow in every even branch order for curves of genus at least two.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Theta bases for hyperbolic monodromy on a sextic scattering surface</title>
       <link>https://bwuebben.github.io/papers/fjrw-theta-bases/</link>
       <guid>https://bwuebben.github.io/papers/fjrw-theta-bases/#update-2026-12-19</guid>

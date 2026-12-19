@@ -1,6 +1,24 @@
 [
   {
     "date": "2026-12-19",
+    "title": "Formal vertex exchange in arbitrary framing rank",
+    "url": "/papers/framed-vertex-exchange/",
+    "description": "Two ways of filling a pair of boxes match just one filling of a square once the geometric weights are included. The normalized formal vertices of a framed instanton space and a cyclic quiver variety agree at corresponding fixed points in every framing rank."
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+    "url": "/papers/hilbert-vertex-mirror/",
+    "description": "Two series can agree coefficient by coefficient and still have different poles. For the Hilbert scheme of points in the plane, the mirror identity for meromorphic vertex functions mixes partitions through a triangular matrix of elliptic stable envelopes. The mixing begins with two points."
+  },
+  {
+    "date": "2026-12-19",
+    "title": "The signature of the space of double covers and the trace of the deck involution",
+    "url": "/papers/branch-zero-cycles/",
+    "description": "On a genus-two curve, bring both branch points to a single Weierstrass point. Sixteen singular double covers, each with weight −¼, represent both the normalized signature and a normalized trace of the deck involution. The equality holds in rational Chow in every even branch order for curves of genus at least two."
+  },
+  {
+    "date": "2026-12-19",
     "title": "Theta bases for hyperbolic monodromy on a sextic scattering surface",
     "url": "/papers/fjrw-theta-bases/",
     "description": "A full basis of orbit sums survives the wall corrections on 495 of the 499 connected spanning graphs with one circuit of positive hyperbolic trace. On the six-sheeted sextic surface, ordered positive linear forms give a formal conjugacy preserving multiplication. A nonzero constant coefficient obstructs the four exceptions in every sector. Among the 171 negative-trace domains, 95 admit a full basis on the double cover, 41 fail on every finite cover and 35 remain open."

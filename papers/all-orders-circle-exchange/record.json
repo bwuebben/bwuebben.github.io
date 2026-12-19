@@ -31,6 +31,14 @@
   ],
   "related": [
     {
+      "label": "Formal vertex exchange in arbitrary framing rank",
+      "url": "https://bwuebben.github.io/papers/framed-vertex-exchange/"
+    },
+    {
+      "label": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+      "url": "https://bwuebben.github.io/papers/hilbert-vertex-mirror/"
+    },
+    {
       "label": "The least second variation of area on branched covers",
       "url": "https://bwuebben.github.io/papers/least-second-variation-covers/"
     },
