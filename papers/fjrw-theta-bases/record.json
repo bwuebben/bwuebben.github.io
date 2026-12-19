@@ -1,0 +1,76 @@
+{
+  "slug": "fjrw-theta-bases",
+  "catalogue_title": "Theta bases for hyperbolic monodromy on a sextic scattering surface",
+  "catalogue_anchor": "fjrw-theta-bases",
+  "title": "Theta bases for hyperbolic monodromy on a sextic scattering surface",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Wall crossing and scattering in open FJRW theory",
+  "status": "Preprint",
+  "publication_date": "2026-12-19",
+  "revision_date": "2026-12-19",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25423372",
+    "url": "https://doi.org/10.5281/zenodo.25423372",
+    "version_doi": "10.5281/zenodo.25423373"
+  },
+  "citation_doi": "10.5281/zenodo.25423372",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-theta-bases/fjrw-theta-bases.pdf"
+    },
+    {
+      "label": "source",
+      "url": "https://github.com/bwuebben/open-fjrw-scattering/tree/main/fjrw-theta-bases"
+    }
+  ],
+  "related": [
+    {
+      "label": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+      "url": "https://bwuebben.github.io/papers/fjrw-central-charge-threshold/"
+    },
+    {
+      "label": "Slope-ordered factorization of wall-crossing in two-variable open FJRW theory",
+      "url": "https://bwuebben.github.io/papers/fjrw-slope-ordered-factorization/"
+    },
+    {
+      "label": "Annular scattering in quartic open FJRW theory",
+      "url": "https://bwuebben.github.io/papers/fjrw-annular-scattering/"
+    },
+    {
+      "label": "Simultaneous residues of rational differentials and Hamiltonian wall-crossing",
+      "url": "https://bwuebben.github.io/papers/fjrw-simultaneous-residues/"
+    },
+    {
+      "label": "Witten bundles, residue equations and wall-crossing on graded spin disks",
+      "url": "https://bwuebben.github.io/papers/fjrw-graded-spin-disks/"
+    },
+    {
+      "label": "Signed residue correspondences and wall-crossing on graded spin disks",
+      "url": "https://bwuebben.github.io/papers/fjrw-signed-residues/"
+    },
+    {
+      "label": "Integral periods of simultaneous residues on pointed lines and graded spin disks",
+      "url": "https://bwuebben.github.io/papers/fjrw-residue-periods/"
+    }
+  ],
+  "verified_on": "2026-12-19",
+  "abstract_html": "<p>We give a sufficient condition for a formal deformation of a positive hyperbolic monomial substitution in two variables to be conjugate to its monomial part. We allow Laurent supports bounded below in both eigenvector coordinates at each parameter degree. The condition orders linear forms positive on the exponent shifts of successive wall factors. Splitting the successive errors between the two ends of the infinite cyclic cover gives a continuous conjugacy and lifts the entire basis of orbit sums with its multiplication. A separate obstruction at the constant coefficient can prevent a full lift at first order, even after passage to finite covers. For the six-sheeted sextic scattering surface we classify the connected spanning subgraphs of the twelve monomial seams with one circuit. Of the 499 with positive hyperbolic trace, 495 admit a full lift in some sector and four fail in every sector. The other 171 have negative trace and admit only scalar invariants on the base among series with locally finite convolution powers.</p>",
+  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/b22022e20cff1dbc8c6a13d592b9307a8ba61216/fjrw-theta-bases/main.tex",
+  "pdf": {
+    "sha256": "68a12c6b7a369fc5fd251036062afa47bff0954d7a50a8447058eb8ff8b10c90",
+    "size_bytes": 310970,
+    "pages": 12,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/b22022e20cff1dbc8c6a13d592b9307a8ba61216/fjrw-theta-bases/fjrw-theta-bases.pdf",
+    "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-theta-bases/fjrw-theta-bases.pdf",
+    "source_commit": "b22022e20cff1dbc8c6a13d592b9307a8ba61216",
+    "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
+    "source_path": "fjrw-theta-bases/fjrw-theta-bases.pdf"
+  }
+}

@@ -277,8 +277,12 @@
   ],
   "fjrw-simultaneous-residues": [
     {
-      "paper": "fjrw-graded-spin-disks",
-      "reason": "Follow the five gluings of two marked disks to the three residue solutions obtained by retaining both scales."
+      "paper": "fjrw-theta-bases",
+      "reason": "Ask which circuits retain every orbit sum and its product under wall corrections."
+    },
+    {
+      "paper": "fjrw-residue-periods",
+      "reason": "Compute the integral degrees of cycles over all the residue phases."
     }
   ],
   "fjrw-graded-spin-disks": [
@@ -957,12 +961,32 @@
   ],
   "fjrw-signed-residues": [
     {
-      "paper": "fjrw-graded-spin-disks",
-      "reason": "Trace the five signed gluings back to the interchange of the two critical times."
+      "paper": "fjrw-residue-periods",
+      "reason": "Change the placement of the two marks while keeping the signed weights fixed."
     },
     {
+      "paper": "fjrw-graded-spin-disks",
+      "reason": "Trace the five signed gluings back to the interchange of the two critical times."
+    }
+  ],
+  "fjrw-residue-periods": [
+    {
       "paper": "fjrw-simultaneous-residues",
-      "reason": "Recover the residue equations and the role of the two scalar factors."
+      "reason": "Compare the chamber sum for the generic degree with the gcd over all trees."
+    },
+    {
+      "paper": "fjrw-signed-residues",
+      "reason": "See why the angle between the marks gives opposite signed intersections on two rooted disk spaces."
+    }
+  ],
+  "fjrw-theta-bases": [
+    {
+      "paper": "fjrw-simultaneous-residues",
+      "reason": "Start with the sextic annulus whose return is already monomial."
+    },
+    {
+      "paper": "fjrw-annular-scattering",
+      "reason": "Compare the quartic annulus and the ordered wall operators at a joint."
     }
   ]
 }

@@ -136,7 +136,8 @@ NORMAL_GEOMETRY=["isolated-curves-normal-degrees", "homology-super-rigid-operato
 FJRW_GROUPS=[
     ("Boundary conditions and ordered homotopies","threshold",["fjrw-central-charge-threshold","fjrw-slope-ordered-factorization"]),
     ("The quartic annulus","annulus",["fjrw-annular-scattering"]),
-    ("Residue equations and graded spin disks","residues",["fjrw-simultaneous-residues","fjrw-graded-spin-disks","fjrw-signed-residues"]),
+    ("Residue equations and graded spin disks","residues",["fjrw-simultaneous-residues","fjrw-graded-spin-disks","fjrw-signed-residues","fjrw-residue-periods"]),
+    ("Theta bases on the sextic surface","theta-bases",["fjrw-theta-bases"]),
 ]
 FJRW_PAPERS=[slug for _,_,group in FJRW_GROUPS for slug in group]
 
@@ -241,6 +242,8 @@ roles={
  "fjrw-slope-ordered-factorization":"One homotopy realizes any prescribed order of the rays. Requiring one time per label subset can force simultaneous jumps.",
  "fjrw-annular-scattering":"Why consistency on the quartic annulus gives −¾ and how open recursion recovers the two extremal potentials.",
  "fjrw-simultaneous-residues":"The number of configurations with two prescribed residue lists determines the coefficients produced by reordering two Hamiltonian flows.",
+ "fjrw-theta-bases":"Follow an orbit sum around a circuit of the sextic surface. A single constant coefficient can prevent the whole basis from returning.",
+ "fjrw-residue-periods":"Compare 144 generic solutions with the least positive degree of a cycle over their five phases. The latter is 36.",
  "fjrw-signed-residues":"Follow the three solutions around a loop. The two rooted disk spaces detect opposite intersection numbers even when each solution returns.",
  "fjrw-graded-spin-disks":"Cutting a homotopy computes the critical counts. On the normalized boundary, gluing signs can be summed over each residue solution.",
  "small-dolbeault-stability-walls":"From stability chambers to the equilibrium spectrum: every small Hermitian–Einstein eigenvalue is determined to uniform relative error by ranks and slope gaps, even at arbitrarily separated scales.",
@@ -394,13 +397,13 @@ SUBGUIDES={
                 ("Harmonic paths · Paper 12 in the degeneration atlas","harmonic-paths",["harmonic-paths-and-honeycombs"])]),
    dict(slug="open-fjrw",name="Wall crossing in open FJRW theory",short="Open FJRW theory",
         question="Five ways to join two disks",
-        intro="A guide to wall crossing in open FJRW theory, from the central-charge threshold to annular scattering, simultaneous residues and graded spin disks.",
+        intro="A guide to wall crossing in open FJRW theory, from the central-charge threshold to annular scattering, simultaneous residues, graded spin disks and theta bases on the sextic surface.",
         intro_paragraphs=["Pick a marked point on the rim of each disk. You can join the disks there if the marks have opposite types. In the picture there are five choices. Four carry one sign and the fifth carries the other.",
                           "In the open FJRW theory of x⁴ + y⁴, these five choices explain a change of −¾ when two walls trade places. The disk counts call for a coefficient of ¼. Where does the extra one come from?"],
         entry_links=[("#mixed-coefficient","Follow the calculation"),("#threshold","Start with the theory"),("#manuscripts","Find a paper")],
         image="colliding-walls",hero_fragment="open-fjrw-disks",stylesheet="assets/open-fjrw.css",
         stem="open-fjrw-guide",section="fjrw-scattering",groups=FJRW_GROUPS,
-        paper_anchors={"fjrw-slope-ordered-factorization":"ray-order","fjrw-graded-spin-disks":"spin-disks","fjrw-signed-residues":"fixed-ends"},
+        paper_anchors={"fjrw-slope-ordered-factorization":"ray-order","fjrw-graded-spin-disks":"spin-disks","fjrw-signed-residues":"fixed-ends","fjrw-residue-periods":"integral-periods","fjrw-theta-bases":"theta-bases"},
         overview="For stability walls, quiver representations and other questions about moduli spaces, see the")],
  "topology":[dict(slug="atiyah-floer",name="Atiyah–Floer theory: from isomorphisms to functoriality",short="Atiyah–Floer theory",
    question="When two theories share their invariants, do they share their maps?",
