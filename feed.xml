@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Behrend functions and vanishing cycles for one curve on four quintic threefolds</title>
+      <link>https://bwuebben.github.io/papers/behrend-four-quintics/</link>
+      <guid>https://bwuebben.github.io/papers/behrend-four-quintics/#update-2026-12-19</guid>
+      <description>Four smooth quintics agree through second order along the same genus-two curve, yet one stable bundle has Behrend weights 7, 9, 9 and 11 after pushforward. A second bundle distinguishes the two middle cases. Together the two weights recover the local Hilbert scheme lengths of two double structures on the curve. When both lengths are two, the summand fixed by the cube of twisted monodromy has 768-dimensional hypercohomology on the compact component with the Calabi–Yau orientation.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>The homology of the space of super-rigid Cauchy–Riemann operators (revised)</title>
       <link>https://bwuebben.github.io/papers/homology-super-rigid-operators/</link>
       <guid>https://bwuebben.github.io/papers/homology-super-rigid-operators/#update-2026-12-19</guid>

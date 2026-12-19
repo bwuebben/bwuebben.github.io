@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-19",
+    "title": "Behrend functions and vanishing cycles for one curve on four quintic threefolds",
+    "url": "/papers/behrend-four-quintics/",
+    "description": "Four smooth quintics agree through second order along the same genus-two curve, yet one stable bundle has Behrend weights 7, 9, 9 and 11 after pushforward. A second bundle distinguishes the two middle cases. Together the two weights recover the local Hilbert scheme lengths of two double structures on the curve. When both lengths are two, the summand fixed by the cube of twisted monodromy has 768-dimensional hypercohomology on the compact component with the Calabi–Yau orientation."
+  },
+  {
+    "date": "2026-12-19",
     "title": "The homology of the space of super-rigid Cauchy–Riemann operators (revised)",
     "url": "/papers/homology-super-rigid-operators/",
     "description": "Cutting a curve along disjoint circles and regluing two lines by opposite phases produces a torus of super-rigid operators. The revision explains why the resulting classes can remain independent when the determinant operator is allowed to vary. For two copies of the same square root of the canonical bundle, interchanging the copies reverses the orientation of each odd-dimensional parameter torus. These particular classes vanish in rational homology."

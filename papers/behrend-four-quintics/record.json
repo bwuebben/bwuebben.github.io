@@ -1,0 +1,57 @@
+{
+  "slug": "behrend-four-quintics",
+  "catalogue_title": "Behrend functions and vanishing cycles for one curve on four quintic threefolds",
+  "catalogue_anchor": "behrend-four-quintics",
+  "title": "Behrend functions and vanishing cycles for one curve on four quintic threefolds",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-19",
+  "revision_date": "2026-12-19",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25419678",
+    "url": "https://doi.org/10.5281/zenodo.25419678",
+    "deposited_at": "2026-12-19T14:18:36.666044+00:00",
+    "version_doi": "10.5281/zenodo.25419679"
+  },
+  "citation_doi": "10.5281/zenodo.25419678",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/double_curve_vanishing_cycles/main.pdf"
+    },
+    {
+      "label": "LaTeX source and exact calculations",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/double_curve_vanishing_cycles"
+    }
+  ],
+  "related": [
+    {
+      "label": "Virtual classes of double covers of a genus-two curve on quintic threefolds",
+      "url": "https://bwuebben.github.io/papers/quintic-double-covers/"
+    },
+    {
+      "label": "The hunt for the integers",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#behrend-four-quintics"
+    }
+  ],
+  "verified_on": "2026-12-19",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/e444123e19dcf62d91a089d89da063db69f77bad/double_curve_vanishing_cycles/main.tex",
+  "abstract_html": "<p>The second infinitesimal neighbourhood of a smooth curve in a Calabi–Yau threefold need not determine the Behrend function at the pushforward of a stable bundle. We construct four smooth quintic threefolds containing the same genus-two curve with the same embedded second neighbourhood. For a fixed bundle of rank two and degree three, the Behrend functions of the four moduli schemes of stable sheaves take the values <math aria-label=\"7, 9, 9, 11\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>7</mn><mo>,</mo><mn>9</mn><mo>,</mo><mn>9</mn><mo>,</mo><mn>11</mn></mrow></math> at its pushforwards. A second bundle distinguishes the middle two cases. The normal bundle splits into two line bundles defining ribbons whose local Hilbert scheme lengths <math aria-label=\"(a, b)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>)</mo></mrow></math> run through <math aria-label=\"{1, 2}²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mrow><mo>{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>}</mo></mrow><mn>2</mn></msup></mrow></math>. At a general point of the divisor of bundles admitting first-order normal deformations, the critical function in our analytic chart has orders <math aria-label=\"2a + 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>a</mi><mo>+</mo><mn>2</mn></mrow></math> and <math aria-label=\"2b + 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>b</mi><mo>+</mo><mn>2</mn></mrow></math> on the two normal axes. We compute the derived restriction of the vanishing cycles to the entire divisor. For <math aria-label=\"a = b = 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>=</mo><mi>b</mi><mo>=</mo><mn>2</mn></mrow></math> and the Calabi–Yau orientation, the summand fixed by the cube of twisted monodromy consists of three copies of each of two sign local systems, extended by zero and placed in degree <math aria-label=\"−4\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>−</mo><mn>4</mn></mrow></math>. Its hypercohomology on the compact component of sheaves with cycle twice the curve has dimension <math aria-label=\"768\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>768</mn></mrow></math>.</p>",
+  "pdf": {
+    "sha256": "adae35c57cf95994fd6b4d371444f5e8cef5cc38b36071807e61655b4bc64adf",
+    "size_bytes": 414129,
+    "pages": 23,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/e444123e19dcf62d91a089d89da063db69f77bad/double_curve_vanishing_cycles/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/double_curve_vanishing_cycles/main.pdf",
+    "source_commit": "e444123e19dcf62d91a089d89da063db69f77bad",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "double_curve_vanishing_cycles/main.pdf"
+  }
+}
