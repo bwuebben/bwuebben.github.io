@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-19",
+    "title": "The homology of the space of super-rigid Cauchy–Riemann operators (revised)",
+    "url": "/papers/homology-super-rigid-operators/",
+    "description": "Cutting a curve along disjoint circles and regluing two lines by opposite phases produces a torus of super-rigid operators. The revision explains why the resulting classes can remain independent when the determinant operator is allowed to vary. For two copies of the same square root of the canonical bundle, interchanging the copies reverses the orientation of each odd-dimensional parameter torus. These particular classes vanish in rational homology."
+  },
+  {
+    "date": "2026-12-19",
     "title": "Signed residue correspondences and wall-crossing on graded spin disks",
     "url": "/papers/fjrw-signed-residues/",
     "description": "All three residue solutions can return to their starting points while the corresponding disk counts still obstruct a regular family. For two first descendents in quartic open FJRW theory, fix the extremal ends and the persisting zeros, with one simple zero of weight ½ at each one-mark event. Under the prescribed radial placement and real boundary gluing, with no other moving zeros on the unrooted disk, regularity on every parameter slice is attainable exactly when A²B admits a logarithm. A loop of winding m for this product forces signed intersections of −2m and 2m with the sphere divisor on the two rooted spaces."

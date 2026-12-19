@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>The homology of the space of super-rigid Cauchy–Riemann operators (revised)</title>
+      <link>https://bwuebben.github.io/papers/homology-super-rigid-operators/</link>
+      <guid>https://bwuebben.github.io/papers/homology-super-rigid-operators/#update-2026-12-19</guid>
+      <description>Cutting a curve along disjoint circles and regluing two lines by opposite phases produces a torus of super-rigid operators. The revision explains why the resulting classes can remain independent when the determinant operator is allowed to vary. For two copies of the same square root of the canonical bundle, interchanging the copies reverses the orientation of each odd-dimensional parameter torus. These particular classes vanish in rational homology.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Signed residue correspondences and wall-crossing on graded spin disks</title>
       <link>https://bwuebben.github.io/papers/fjrw-signed-residues/</link>
       <guid>https://bwuebben.github.io/papers/fjrw-signed-residues/#update-2026-12-19</guid>
