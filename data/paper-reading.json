@@ -944,5 +944,15 @@
       "paper": "one-mark-specialization",
       "reason": "When does the pairing at one moving point determine how curve counts specialize?"
     }
+  ],
+  "quintic-double-covers": [
+    {
+      "paper": "isolated-curves-normal-degrees",
+      "reason": "Compare a genus-two curve on a quintic whose covers remain isolated along a deformation. How much of the normal bundle does isolation determine?"
+    },
+    {
+      "paper": "geometric-universal-curve-product",
+      "reason": "See where the two choices of circle weights enter the product formula for a doubled curve."
+    }
   ]
 }

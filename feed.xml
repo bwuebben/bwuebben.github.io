@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Virtual classes of double covers of a genus-two curve on quintic threefolds</title>
+      <link>https://bwuebben.github.io/papers/quintic-double-covers/</link>
+      <guid>https://bwuebben.github.io/papers/quintic-double-covers/#update-2026-12-19</guid>
+      <description>Four smooth quintics agree through second order along a fixed genus-two curve, yet its finite double covers of arithmetic genus four contribute virtual degrees 2, 3, 3 and 4. Only two covers admit a first-order normal displacement. The cubic terms of the quintic equation determine their multiplicities independently, so the two contributions of degree three can differ in the rational Chow group. The total Gromov–Witten invariant stays fixed.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Five ways to join two disks</title>
       <link>https://bwuebben.github.io/research/geometry/open-fjrw/</link>
       <guid>https://bwuebben.github.io/research/geometry/open-fjrw/#update-2026-12-18</guid>

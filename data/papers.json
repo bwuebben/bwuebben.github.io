@@ -1730,6 +1730,10 @@
         {
           "label": "The topological string on balanced local curves from two circle actions on a Calabi–Yau fivefold",
           "url": "https://bwuebben.github.io/papers/circle-exchange-local-curves/"
+        },
+        {
+          "label": "Virtual classes of double covers of a genus-two curve on quintic threefolds",
+          "url": "https://bwuebben.github.io/papers/quintic-double-covers/"
         }
       ],
       "verified_on": "2026-11-23",
@@ -7426,6 +7430,10 @@
         {
           "label": "The hunt for the integers",
           "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#nearby-images"
+        },
+        {
+          "label": "Virtual classes of double covers of a genus-two curve on quintic threefolds",
+          "url": "https://bwuebben.github.io/papers/quintic-double-covers/"
         }
       ],
       "verified_on": "2026-12-17",
@@ -7440,6 +7448,67 @@
         "source_commit": "6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "paper_xiv/main.pdf"
+      }
+    },
+    {
+      "slug": "quintic-double-covers",
+      "catalogue_title": "Virtual classes of double covers of a genus-two curve on quintic threefolds",
+      "catalogue_anchor": "quintic-double-covers",
+      "title": "Virtual classes of double covers of a genus-two curve on quintic threefolds",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-19",
+      "revision_date": "2026-12-19",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25418542",
+        "url": "https://doi.org/10.5281/zenodo.25418542",
+        "deposited_at": "2026-12-19T13:28:23.646580+00:00",
+        "version_doi": "10.5281/zenodo.25418543"
+      },
+      "citation_doi": "10.5281/zenodo.25418542",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/double_cover_cohomology/main.pdf"
+        },
+        {
+          "label": "LaTeX source and exact calculations",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/double_cover_cohomology"
+        }
+      ],
+      "related": [
+        {
+          "label": "Isolated pseudoholomorphic curves and the degrees of their normal lines",
+          "url": "https://bwuebben.github.io/papers/isolated-curves-normal-degrees/"
+        },
+        {
+          "label": "A geometric product formula for universal curve counting on Calabi–Yau threefolds",
+          "url": "https://bwuebben.github.io/papers/geometric-universal-curve-product/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#quintic-double-covers"
+        }
+      ],
+      "verified_on": "2026-12-19",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/4d946a70bba35dfea5eb903e8b0abc57d0d84ee3/double_cover_cohomology/main.tex",
+      "abstract_html": "<p>We construct four smooth quintic threefolds in which a fixed smooth genus-two curve of degree five has the same second infinitesimal neighbourhood. In the stack of unmarked stable maps of arithmetic genus four, the finite double covers of this curve form the reduction of an open and closed component. The four virtual degrees are <math aria-label=\"2, 3, 3, 4\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn></mrow></math>. The excess class on the common surface of covers vanishes in rational Chow. Exactly two covers admit a first-order normal displacement. Under the identification by reduction and coarse pushforward, each virtual class is the sum of these two points weighted by the lengths of the nilradical of the coarse space. Varying the cubic terms along the curve prescribes these lengths independently in <math aria-label=\"{1, 2}\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>}</mo></mrow></math>. The two degree-three classes can be distinct. On a general quintic the corresponding class vanishes in rational Chow for every smooth connected genus-two curve of degree five. The curve's normal bundle has no nonzero sections after pullback by any degree-two stable map.</p><p>Near each of the four components the quintic equation defines a Koszul complex on the stack of stable maps to <math aria-label=\"projective four-space\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>ℙ</mi><mn>4</mn></msup></mrow></math>. In degree-zero hypercohomology the map forgetting support at the two exceptional covers has rank equal to the virtual degree.</p>",
+      "pdf": {
+        "sha256": "f6292aa607bbee79632c376f1ccc1c193dbad07a7f9cc8bd97af86bcd59435e3",
+        "size_bytes": 397735,
+        "pages": 24,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/4d946a70bba35dfea5eb903e8b0abc57d0d84ee3/double_cover_cohomology/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/double_cover_cohomology/main.pdf",
+        "source_commit": "4d946a70bba35dfea5eb903e8b0abc57d0d84ee3",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "double_cover_cohomology/main.pdf"
       }
     },
     {
