@@ -153,7 +153,7 @@ roles={
  'phase-flow-convergence-kronecker': 'Exponential cancellation for a surjective source differential in a two-term Kronecker complex, a sharp trace bound and harmonic convergence for polystable cohomology in the ordered chamber.',
  'kempf-ness-function-quiver-complexes': 'A primitive for bounded quiver complexes, conditions for monotonicity, a three-term counterexample and a superconnection construction on curves.',
  'phase-flow-acyclic-quivers': 'The Harder–Narasimhan filtration from metric decay rates on acyclic quivers, with corresponding cohomology results for specified complexes.',
- 'fan-symmetries-exceptional-collections': 'Fan symmetries permute the exceptional objects and each stabilizer acts on its object. For larger groups normalizing the torus, linearizations can fail even on the projective line.',
+ 'fan-symmetries-exceptional-collections': 'Fan symmetries permute the exceptional objects and each stabilizer acts on its object. For finite groups normalizing the torus, the criterion tests invariant line bundles for every subgroup.',
 
  "circle-exchange-local-curves":"Two external circles on a fivefold identify the integral stable-pair indices of a balanced local curve and of the curve times a plane in every positive degree.",
  "heterotic-k3-enhancement":"Uniform scalar scattering across separated Higgs scales, relative vector corrections and a selected curvature asymptotic on an actual heterotic K3 family.",

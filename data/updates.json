@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "Fan symmetries and exceptional collections on toric Fano varieties",
+    "url": "/papers/fan-symmetries-exceptional-collections/",
+    "description": "On a smooth projective complex toric Fano variety, invariant line bundles determine whether a finite group normalizing the torus can permute a full exceptional collection with stabilizer linearizations. Every subgroup must admit compatible lifts of its action to each line bundle it preserves. This condition is also sufficient. On the product of two projective lines, testing only the full group can miss the obstruction."
+  },
+  {
     "date": "2026-12-19",
     "title": "Formal vertex exchange in arbitrary framing rank",
     "url": "/papers/framed-vertex-exchange/",
