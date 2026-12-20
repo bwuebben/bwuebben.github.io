@@ -243,7 +243,7 @@ roles={
  "toric-local-stability-chambers":"Varying the polarization: an all-dimensional projective-bundle classification with arbitrarily many chamber boundaries, a geometric criterion, and local chambers for the 31 indecomposable semistable census cases.",
  "fjrw-central-charge-threshold":"The central-charge threshold and the explicit primary potentials of the simple Fermat singularities.",
  "fjrw-slope-ordered-factorization":"One homotopy realizes any prescribed order of the rays. Requiring one time per label subset can force simultaneous jumps.",
- "fjrw-annular-scattering":"Why consistency on the quartic annulus gives −¾ and how open recursion recovers the two extremal potentials.",
+ "fjrw-annular-scattering":"How a real arc detects the chamber orbit and matching the inward crossings recovers its differential on the quartic.",
  "fjrw-simultaneous-residues":"The number of configurations with two prescribed residue lists determines the coefficients produced by reordering two Hamiltonian flows.",
  "fjrw-theta-bases":"Follow an orbit sum around a circuit of the sextic surface. A single constant coefficient can prevent the whole basis from returning.",
  "fjrw-residue-periods":"Compare 144 generic solutions with the least positive degree of a cycle over their five phases. The latter is 36.",

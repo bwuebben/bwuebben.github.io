@@ -62,14 +62,14 @@
     <p>Follow the coefficients of <i>xy</i>⁵ and <i>x</i>⁵<i>y</i> in the two-label part of the potential. Crossing the two original walls in opposite orders gives (2, 10) and (8, 4). A mixed wall with coefficient <i>c</i> changes the first pair to (2 − 8<i>c</i>, 10 + 8<i>c</i>).</p>
     <p>Set <i>c</i> = −¾ and the paths agree at (8, 4). Set <i>c</i> = ¼ and the first path reaches (0, 12), the endpoint required by the extremal open transition.</p>
     <p>Both pairs sum to 12. In this example the relevant period depends on that sum, so the period test misses the discrepancy. <a href="/when-walls-collide/#periods">Compare the coefficients and their period class ↗</a></p>
-    <p>Where does the 12 come from? For the two twists above, open recursion determines a relative de Rham class on each smooth quartic fibre marked where it meets the axes. Its unique representative holomorphic on the compactification gives a cubic generating function. From it one recovers both extremal potentials to all orders in those twists.</p>
+    <p>Where does the 12 come from? Consistent transport would preserve any starting sum. For the two first-descendent twists, a single arc in the positive quadrant of the unit quartic measures the relevant period. The chamber equations fix the sum at 12.</p>
     <details>
-      <summary>What the annulus and the choice of coordinates determine</summary>
-      <p>Transport of functions is consistent at both smooth joints. Around the core the lattice transformation has trace 18. A Jacobi bracket transported from one lift fails to descend even on a finite cover.</p>
-      <p>In the normalized coordinates the cubic has a smaller radial pole than the quartic. Other coordinates for the same potential can violate this bound. At a different divisor, the orders of the two transported coordinates select which extremum survives along each rooted path to the marked facet.</p>
-      <p><a href="/papers/fjrw-annular-scattering/">Paper 3, §§8–9</a> gives the relative-period argument and a determinant formula for reduced coefficients of general two-variable Fermat pairs.</p>
+      <summary>What can we recover from the two crossings?</summary>
+      <p>Cross each chord toward the mixed ray. This reverses the crossing for twist (0, 1). Differentiate the two actions at zero in their respective parameters. The coefficients of the Lie bracket of the resulting vector fields give coordinates on each sheet.</p>
+      <p>Matching the fields across the cuts identifies the two coordinate planes. The linear terms of the normal multipliers along the axes then recover the same differential on the prescribed quartic, however often the path winds. Carrying characters around the core gives a different result. The monomial <i>x</i>²<i>y</i> returns as 1/<i>y</i> along the chosen loop, and at parameter order zero no nonconstant algebraic pencil is preserved even after several turns.</p>
+      <p><a href="/papers/fjrw-annular-scattering/">Paper 3, §§3 and 6</a> proves the period criterion and the reconstruction. Section 9 explains how two paths to the same marked divisor can select opposite extrema. Section 10 computes reduced coefficients for general two-variable Fermat pairs.</p>
     </details>
-    <p>Can the annulus itself supply the relative class, without starting from open recursion or choosing a lift? The local consistency calculation leaves this question open.</p>
+    <p>The comparison with spin disks uses their moments. Can one recover the same normal action directly by gluing spin disks while keeping the cotangent projection independent of the cross-ratio on a sphere bubble?</p>
   </div>
 </section>
 

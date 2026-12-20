@@ -49,6 +49,8 @@ REVISED_METADATA["compact-higgs-global-constraints"] = {"citation_doi", "abstrac
 for _slug in ("fjrw-central-charge-threshold", "fjrw-slope-ordered-factorization", "fjrw-annular-scattering"):
  AUTHORIZED_CATALOGUE_UPDATES.add(_slug)
  REVISED_METADATA[_slug] = {"abstract_html", "abstract_source", "pdf", "revision_date", "verified_on", "archive", "archive_history", "citation_doi"}
+# Paper III retains its page, catalogue anchor and DOI series under its expanded title.
+REVISED_METADATA["fjrw-annular-scattering"].update({"title", "catalogue_title", "status_note"})
 class Page(HTMLParser):
  def __init__(self,text):
   super().__init__();self.links=[];self.ids=[];self.h1=0;self.feed(text)
@@ -106,6 +108,12 @@ for anchor, paper in by_anchor.items():
 assert all(new_entries.get(k)==v for k,v in old_entries.items() if k not in AUTHORIZED_CATALOGUE_UPDATES),"Unrelated paper catalogue entries changed"
 for key in AUTHORIZED_CATALOGUE_UPDATES:
  old=old_entries[key];new=new_entries[key]
+ if key=="fjrw-annular-scattering":
+  prior="Annular scattering in quartic open FJRW theory"
+  revised="Relative periods and annular scattering in quartic open FJRW theory"
+  assert by_anchor[key]["title"]==by_anchor[key]["catalogue_title"]==revised
+  assert by_anchor[key]["citation_doi"]=="10.5281/zenodo.23643218"
+  old=old.replace(">"+prior+"</a>",">"+revised+"</a>",1)
  assert re.search(r'<span class="entry-title">.*?</span>',old,re.S)[0]==re.search(r'<span class="entry-title">.*?</span>',new,re.S)[0],"Existing title changed"
  old_links=set(re.findall(r'href="([^"]+)"',old));new_links=set(re.findall(r'href="([^"]+)"',new))
  if key in ARXIV_CATALOGUE_UPDATES:

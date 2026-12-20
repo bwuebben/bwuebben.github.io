@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-20",
+    "title": "Relative periods and annular scattering in quartic open FJRW theory",
+    "url": "/papers/fjrw-annular-scattering/",
+    "description": "One real arc on the Fermat quartic detects the relative periods that distinguish the chamber orbit for two first-descendent twists. With the first-order density fixed, holomorphic extension on the completed curve and across infinity in the rescaled family characterizes the orbit. Matching the infinitesimal crossings on the annulus recovers the same differential on the prescribed quartic. Transporting characters around the chosen core loop preserves no nonconstant algebraic pencil at order zero."
+  },
+  {
+    "date": "2026-12-20",
     "title": "Fan symmetries and exceptional collections on toric Fano varieties",
     "url": "/papers/fan-symmetries-exceptional-collections/",
     "description": "On a smooth projective complex toric Fano variety, invariant line bundles determine whether a finite group normalizing the torus can permute a full exceptional collection with stabilizer linearizations. Every subgroup must admit compatible lifts of its action to each line bundle it preserves. This condition is also sufficient. On the product of two projective lines, testing only the full group can miss the obstruction."
