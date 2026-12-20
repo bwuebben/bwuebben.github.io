@@ -41,14 +41,14 @@
   ],
   "verified_on": "2026-12-20",
   "abstract_html": "<p>Every smooth projective complex toric Fano variety <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>X</mi></math> admits a full exceptional collection in <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>D</mi><mi>b</mi></msup><mrow><mi mathvariant=\"normal\">Coh</mi><mo>(</mo><mi>X</mi><mo>)</mo></mrow></math> permuted by the automorphism group of its fan, with each object linearizable under its stabilizer. For a finite subgroup <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>Γ</mi></math> of the torus normalizer, a full exceptional collection permuted by <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>Γ</mi></math> with stabilizer linearizations exists precisely when every subgroup of <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>Γ</mi></math> linearizes all its invariant line bundles. We deduce the criterion from the diagonal resolution of Hanlon, Hicks and Lazarev by taking a determinant of cohomology. On the mirror we separate coincident critical values in either order, keeping the vanishing disks fixed. Thus distinct objects over a common value are orthogonal in every degree.</p><p>We also construct a semisimple point of convergent big quantum cohomology fixed by the fan group. For each admissible lifted phase a full exceptional collection permuted by this group realizes the integral Gamma basis of Galkin and Iritani. With compatible signs, the classes match individual primitive idempotents even when Euler eigenvalues coincide. The proof compares sheaf classes and periods on cycles of ample line bundles and uses mutation to vary the phase.</p>",
-  "abstract_source": "https://github.com/bwuebben/equivariant-quantum-geometry/blob/21eeccf6c75472faa78fb307690e8fbc7ea87d87/01_equivariant_toric_atoms/abstract.tex",
+  "abstract_source": "https://github.com/bwuebben/equivariant-quantum-geometry/blob/6fd744f79ff928b06de680aedc2f8996f7792bba/01_equivariant_toric_atoms/abstract.tex",
   "pdf": {
-    "sha256": "a4e5b6d136671dbaeb7ddc7fef2aeeb6bd359e24e3036bbbe8eb8c0f8ae70417",
-    "size_bytes": 728759,
+    "sha256": "7e0c741f599a5eb00e5cf1bceac7be519f1975873f1ccbae985771e5e97c5607",
+    "size_bytes": 728761,
     "pages": 80,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/equivariant-quantum-geometry/21eeccf6c75472faa78fb307690e8fbc7ea87d87/01_equivariant_toric_atoms/main.pdf",
+    "download_url": "https://raw.githubusercontent.com/bwuebben/equivariant-quantum-geometry/6fd744f79ff928b06de680aedc2f8996f7792bba/01_equivariant_toric_atoms/main.pdf",
     "source_url": "https://github.com/bwuebben/equivariant-quantum-geometry/blob/main/01_equivariant_toric_atoms/main.pdf",
-    "source_commit": "21eeccf6c75472faa78fb307690e8fbc7ea87d87",
+    "source_commit": "6fd744f79ff928b06de680aedc2f8996f7792bba",
     "source_repository": "https://github.com/bwuebben/equivariant-quantum-geometry",
     "source_path": "01_equivariant_toric_atoms/main.pdf"
   },
@@ -77,6 +77,11 @@
       "name": "Zenodo",
       "doi": "10.5281/zenodo.25461543",
       "url": "https://zenodo.org/records/25461543"
+    },
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.25461790",
+      "url": "https://zenodo.org/records/25461790"
     },
     {
       "name": "Zenodo",
