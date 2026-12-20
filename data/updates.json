@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-20",
+    "title": "The central-charge threshold for primary wall-crossing in two-variable open FJRW theory",
+    "url": "/papers/fjrw-central-charge-threshold/",
+    "description": "For two-variable Fermat polynomials with maximal diagonal symmetry, the genus-zero primary open FJRW counts are independent of symmetric canonical boundary conditions exactly below central charge one. The revised proof compares the possible boundary markings for the same interior data. Once the counts on proper subsets are fixed, one linear equation relates the admissible counts. With two primary insertions of maximal twist, x³ + y⁴ allows only one count, while x⁴ + y⁴ allows two with a fixed sum."
+  },
+  {
+    "date": "2026-12-20",
     "title": "Relative periods and annular scattering in quartic open FJRW theory",
     "url": "/papers/fjrw-annular-scattering/",
     "description": "One real arc on the Fermat quartic detects the relative periods that distinguish the chamber orbit for two first-descendent twists. With the first-order density fixed, holomorphic extension on the completed curve and across infinity in the rescaled family characterizes the orbit. Matching the infinitesimal crossings on the annulus recovers the same differential on the prescribed quartic. Transporting characters around the chosen core loop preserves no nonconstant algebraic pencil at order zero."

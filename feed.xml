@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>The central-charge threshold for primary wall-crossing in two-variable open FJRW theory</title>
+      <link>https://bwuebben.github.io/papers/fjrw-central-charge-threshold/</link>
+      <guid>https://bwuebben.github.io/papers/fjrw-central-charge-threshold/#update-2026-12-20</guid>
+      <description>For two-variable Fermat polynomials with maximal diagonal symmetry, the genus-zero primary open FJRW counts are independent of symmetric canonical boundary conditions exactly below central charge one. The revised proof compares the possible boundary markings for the same interior data. Once the counts on proper subsets are fixed, one linear equation relates the admissible counts. With two primary insertions of maximal twist, x³ + y⁴ allows only one count, while x⁴ + y⁴ allows two with a fixed sum.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Relative periods and annular scattering in quartic open FJRW theory</title>
       <link>https://bwuebben.github.io/papers/fjrw-annular-scattering/</link>
       <guid>https://bwuebben.github.io/papers/fjrw-annular-scattering/#update-2026-12-20</guid>

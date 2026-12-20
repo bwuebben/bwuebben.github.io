@@ -1752,9 +1752,9 @@
     },
     {
       "slug": "fjrw-central-charge-threshold",
-      "catalogue_title": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+      "catalogue_title": "The central-charge threshold for primary wall-crossing in two-variable open FJRW theory",
       "catalogue_anchor": "fjrw-central-charge-threshold",
-      "title": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+      "title": "The central-charge threshold for primary wall-crossing in two-variable open FJRW theory",
       "authors": [
         {
           "name": "Bernd Johannes Wuebben",
@@ -1764,12 +1764,12 @@
       "label": "Wall crossing and scattering in open FJRW theory",
       "status": "Preprint",
       "publication_date": "2026-08-24",
-      "revision_date": "2026-12-18",
+      "revision_date": "2026-12-20",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.23643210",
         "url": "https://doi.org/10.5281/zenodo.23643210",
-        "version_doi": "10.5281/zenodo.25385811"
+        "version_doi": "10.5281/zenodo.25465994"
       },
       "citation_doi": "10.5281/zenodo.23643210",
       "resources": [
@@ -1812,16 +1812,16 @@
           "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
         }
       ],
-      "verified_on": "2026-12-18",
-      "abstract_html": "<p>For a two-variable Fermat polynomial with maximal diagonal symmetry group, the genus-zero primary open FJRW invariants of Gross, Kelly and Tessler are independent of symmetric canonical boundary conditions if and only if the central charge is less than one. Maher established the analogous criterion for the primary wall-crossing group of open Saito potentials. Our result proves the Gross–Kelly–Tessler prediction for the simple singularities of types <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>A</mi></mrow></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>D</mi><mn>4</mn></msub></mrow></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>E</mi><mn>6</mn></msub></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>E</mi><mn>8</mn></msub></mrow></math> in this family. We prove that the wall-crossing group acts simply transitively on the realizable symmetric systems, including descendents, for each finite label set once one adjoins the multiples of the anti-diagonal torus field indexed by critical graphs with one boundary marking of each type. Moments on the positive quadrant prove preservation of the relations characterizing realizable systems for all residues of the twist sums, including those invisible to the usual periods. At or above the threshold, dependence first occurs with two interior markings if both exponents are at least four and with three otherwise. One marking of descendent degree one suffices for every pair of exponents. Below the threshold we compute the primary potentials in all four Fermat families.</p>",
-      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bfa08b4a0b5df018e700b796ad24c707b020cc34/central-charge-threshold/main.tex",
+      "verified_on": "2026-12-20",
+      "abstract_html": "<p>For a two-variable Fermat polynomial with maximal diagonal symmetry, the genus-zero primary open FJRW invariants are independent of symmetric canonical boundary conditions for every finite set of narrow interior markings if and only if the central charge is less than one. This characterizes the simple singularities in this family, as predicted by Gross, Kelly and Tessler. Fix nonempty interior data and the counts on proper subsets. If any boundary marking profiles are admissible, their counts satisfy one linear equation. All but one can be chosen freely. Gross, Kelly and Tessler's realization theorem gives disk counts for every rational choice. At or above the threshold, dependence first occurs with two primary insertions if both exponents are at least four, and three otherwise. A single first descendent of any narrow twist suffices at every central charge. For each finite label set the wall-crossing action on symmetric systems of values, including descendents, becomes simply transitive upon adjoining the reciprocal rescalings associated to critical disks with two boundary marks. At central charge one these rescalings account for all primary wall-crossing.</p>",
+      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/e7de802c0be6f627fc8fd5bfb523302a515d1f58/central-charge-threshold/main.tex",
       "pdf": {
-        "sha256": "101bf42fd9182e46126e5874b1449cf1af596917b1cb63cec7310434a06a4302",
-        "size_bytes": 436512,
+        "sha256": "ad449d25b1b996b8e60cf5af06af1a365a62d2eda2bc648ad21311dbcd8f23bf",
+        "size_bytes": 401570,
         "pages": 17,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bfa08b4a0b5df018e700b796ad24c707b020cc34/central-charge-threshold/central-charge-threshold.pdf",
+        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/e7de802c0be6f627fc8fd5bfb523302a515d1f58/central-charge-threshold/central-charge-threshold.pdf",
         "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/central-charge-threshold/central-charge-threshold.pdf",
-        "source_commit": "bfa08b4a0b5df018e700b796ad24c707b020cc34",
+        "source_commit": "e7de802c0be6f627fc8fd5bfb523302a515d1f58",
         "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
         "source_path": "central-charge-threshold/central-charge-threshold.pdf"
       },
@@ -1830,6 +1830,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.23643211",
           "url": "https://zenodo.org/records/23643211"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25385811",
+          "url": "https://zenodo.org/records/25385811"
         }
       ]
     },
@@ -1867,7 +1872,7 @@
       ],
       "related": [
         {
-          "label": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+          "label": "The central-charge threshold for primary wall-crossing in two-variable open FJRW theory",
           "url": "https://bwuebben.github.io/papers/fjrw-central-charge-threshold/"
         },
         {
@@ -1955,7 +1960,7 @@
       ],
       "related": [
         {
-          "label": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+          "label": "The central-charge threshold for primary wall-crossing in two-variable open FJRW theory",
           "url": "https://bwuebben.github.io/papers/fjrw-central-charge-threshold/"
         },
         {
@@ -2049,7 +2054,7 @@
       ],
       "related": [
         {
-          "label": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+          "label": "The central-charge threshold for primary wall-crossing in two-variable open FJRW theory",
           "url": "https://bwuebben.github.io/papers/fjrw-central-charge-threshold/"
         },
         {
@@ -2125,7 +2130,7 @@
       ],
       "related": [
         {
-          "label": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+          "label": "The central-charge threshold for primary wall-crossing in two-variable open FJRW theory",
           "url": "https://bwuebben.github.io/papers/fjrw-central-charge-threshold/"
         },
         {
@@ -2201,7 +2206,7 @@
       ],
       "related": [
         {
-          "label": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+          "label": "The central-charge threshold for primary wall-crossing in two-variable open FJRW theory",
           "url": "https://bwuebben.github.io/papers/fjrw-central-charge-threshold/"
         },
         {
@@ -2277,7 +2282,7 @@
       ],
       "related": [
         {
-          "label": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+          "label": "The central-charge threshold for primary wall-crossing in two-variable open FJRW theory",
           "url": "https://bwuebben.github.io/papers/fjrw-central-charge-threshold/"
         },
         {
@@ -2353,7 +2358,7 @@
       ],
       "related": [
         {
-          "label": "The central-charge threshold for wall-crossing in two-variable open FJRW theory",
+          "label": "The central-charge threshold for primary wall-crossing in two-variable open FJRW theory",
           "url": "https://bwuebben.github.io/papers/fjrw-central-charge-threshold/"
         },
         {

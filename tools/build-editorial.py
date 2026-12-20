@@ -241,7 +241,7 @@ roles={
  "toric-tangent-stability":"Constructions of toric Fano varieties with stable tangent bundles, compared with Kähler–Einstein conditions.",
  "toric-tangent-blowups-bundles":"Stability criteria for specified Fano blowups and bundles, with a complete exact census of Picard-number-ten eightfolds.",
  "toric-local-stability-chambers":"Varying the polarization: an all-dimensional projective-bundle classification with arbitrarily many chamber boundaries, a geometric criterion, and local chambers for the 31 indecomposable semistable census cases.",
- "fjrw-central-charge-threshold":"The central-charge threshold and the explicit primary potentials of the simple Fermat singularities.",
+ "fjrw-central-charge-threshold":"One equation for the disk counts explains the primary threshold. Reciprocal rescalings account for every primary change at central charge one.",
  "fjrw-slope-ordered-factorization":"One homotopy realizes any prescribed order of the rays. Requiring one time per label subset can force simultaneous jumps.",
  "fjrw-annular-scattering":"How a real arc detects the chamber orbit and matching the inward crossings recovers its differential on the quartic.",
  "fjrw-simultaneous-residues":"The number of configurations with two prescribed residue lists determines the coefficients produced by reordering two Hamiltonian flows.",

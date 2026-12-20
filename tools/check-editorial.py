@@ -51,6 +51,8 @@ for _slug in ("fjrw-central-charge-threshold", "fjrw-slope-ordered-factorization
  REVISED_METADATA[_slug] = {"abstract_html", "abstract_source", "pdf", "revision_date", "verified_on", "archive", "archive_history", "citation_doi"}
 # Paper III retains its page, catalogue anchor and DOI series under its expanded title.
 REVISED_METADATA["fjrw-annular-scattering"].update({"title", "catalogue_title", "status_note"})
+# Paper I now specifies primary wall-crossing. The citation DOI is unchanged.
+REVISED_METADATA["fjrw-central-charge-threshold"].update({"title", "catalogue_title"})
 class Page(HTMLParser):
  def __init__(self,text):
   super().__init__();self.links=[];self.ids=[];self.h1=0;self.feed(text)
@@ -108,6 +110,12 @@ for anchor, paper in by_anchor.items():
 assert all(new_entries.get(k)==v for k,v in old_entries.items() if k not in AUTHORIZED_CATALOGUE_UPDATES),"Unrelated paper catalogue entries changed"
 for key in AUTHORIZED_CATALOGUE_UPDATES:
  old=old_entries[key];new=new_entries[key]
+ if key=="fjrw-central-charge-threshold":
+  prior="The central-charge threshold for wall-crossing in two-variable open FJRW theory"
+  revised=prior.replace("for wall-crossing","for primary wall-crossing")
+  assert by_anchor[key]["title"]==by_anchor[key]["catalogue_title"]==revised
+  assert by_anchor[key]["citation_doi"]=="10.5281/zenodo.23643210"
+  old=old.replace(">"+prior+"</a>",">"+revised+"</a>",1)
  if key=="fjrw-annular-scattering":
   prior="Annular scattering in quartic open FJRW theory"
   revised="Relative periods and annular scattering in quartic open FJRW theory"
@@ -139,6 +147,9 @@ for p in old_papers:
   p["archive"].update(doi=current["archive"]["doi"],url=current["archive"]["url"],version_doi=current["archive"]["version_doi"])
   p["citation_doi"]=current["archive"]["doi"]
  assert {k:v for k,v in p.items() if k not in allowed}=={k:v for k,v in current.items() if k not in allowed},"Existing manuscript metadata changed: "+p["slug"]
+ for r in p["related"]:
+  if r["url"]=="https://bwuebben.github.io/papers/fjrw-central-charge-threshold/":
+   r["label"]=r["label"].replace("threshold for wall-crossing", "threshold for primary wall-crossing")
  assert all(r in current["related"] for r in p["related"]),"Existing related links removed: "+p["slug"]
 assert set(new_entries)=={p["catalogue_anchor"] for p in papers},"Catalogue and manifest differ"
 # The six subject guides at research/<guide>/ cover the catalogue exactly once.
