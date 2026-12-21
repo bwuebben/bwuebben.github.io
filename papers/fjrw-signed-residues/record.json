@@ -12,12 +12,12 @@
   "label": "Wall crossing and scattering in open FJRW theory",
   "status": "Preprint",
   "publication_date": "2026-12-19",
-  "revision_date": "2026-12-19",
+  "revision_date": "2026-12-20",
   "archive": {
     "name": "Zenodo",
     "doi": "10.5281/zenodo.25418860",
     "url": "https://doi.org/10.5281/zenodo.25418860",
-    "version_doi": "10.5281/zenodo.25418861"
+    "version_doi": "10.5281/zenodo.25488147"
   },
   "citation_doi": "10.5281/zenodo.25418860",
   "resources": [
@@ -60,17 +60,24 @@
       "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
     }
   ],
-  "verified_on": "2026-12-19",
-  "abstract_html": "<p>We determine when the zeros entering a wall-crossing on graded spin disks can follow the three solutions of a residue problem in a family of homotopies of descendent Witten multisections. For <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>&#x0002B;</mo><msup><mi>y</mi><mn>4</mn></msup></mrow></math> take the first descendents of twists <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>0</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, with one simple zero of weight <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mn>2</mn></mrow></math> at each one-mark event. Fix the extremal ends, the homotopies on proper subsets and the persisting zeros. We impose gluing on real faces without requiring pullback from closed components. For smooth nonzero targets <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>A</mi><mo>&#x0002C;</mo><mi>B</mi></mrow></math> on a compact connected manifold, prescribe the entering zeros on the unrooted disk of excess rank one by radial placement, with direction between the marks given by the phase of a cube root of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>A</mi><mn>2</mn></msup><mi>B</mi></mrow></math>. With no further moving zeros there, transversality on every parameter slice and its internal strata is attainable exactly when <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>A</mi><mn>2</mn></msup><mi>B</mi></mrow></math> admits a logarithm. Over a loop of winding <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math> for this product we construct a transverse total family. Every such family has signed weighted intersections <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mn>2</mn><mi>m</mi><mo>&#x0002C;</mo><mn>2</mn><mi>m</mi></mrow></math> with the coarse sphere divisor on the rooted profiles <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>5</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0002C;</mo><mo stretchy=\"false\">&#x00028;</mo><mn>5</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, respectively. A correspondence on the doubled disks gives signed weight <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mn>4</mn></mrow></math> per solution.</p>",
-  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/a60da5a661d3b15fbe40637228db435294f7d973/fjrw-signed-residues/main.tex",
+  "verified_on": "2026-12-21",
+  "abstract_html": "<p>Three residue solutions can return individually around a loop and still obstruct a family of Witten multisections regular on every slice. On graded spin disks for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>&#x0002B;</mo><msup><mi>y</mi><mn>4</mn></msup></mrow></math> we interchange the wall crossings for first descendents of twists <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>0</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0002C;</mo><mo stretchy=\"false\">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, assuming one simple zero of weight <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mn>2</mn></mrow></math> at each. We fix the endpoints realizing the least and greatest allowed <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi></mrow></math>-exponents of the potential and the homotopies on proper subsets of the marks.</p><p>New zeros enter an unrooted disk shared by two rooted boundary problems. We fix all other zero germs there. After choosing a boundary flag we use upper half-plane coordinates <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi><mo>&#x0002C;</mo><mi>q</mi></mrow></math> for the marks and rescale <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>p</mi><mo>&#x02212;</mo><mi mathvariant=\"normal\">i</mi><mo>&#x0002C;</mo><mi>q</mi><mo>&#x02212;</mo><mi>p</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math> by a common positive factor to obtain <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><msub><mi>c</mi><mn>1</mn></msub><mo>&#x0002C;</mo><msub><mi>c</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. We prescribe the motion of the marks by the residue equations <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>c</mi><mn>2</mn><mn>2</mn></msubsup><mo>&#x0002F;</mo><msub><mi>c</mi><mn>1</mn></msub><mo>&#x0003D;</mo><mi>A</mi></mrow></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>c</mi><mn>1</mn><mn>2</mn></msubsup><mo>&#x0002F;</mo><msub><mi>c</mi><mn>2</mn></msub><mo>&#x0003D;</mo><mi>B</mi></mrow></math>, following the assigned solution along each branch. A correspondence on the doubled disks gives total signed weight <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mn>4</mn></mrow></math> per solution.</p><p>For smooth nonvanishing targets on a compact connected manifold this motion extends to both rooted spaces with regularity on every slice and its internal strata exactly when <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>A</mi><mn>2</mn></msup><mi>B</mi></mrow></math> admits a logarithm. We impose real gluing without requiring pullback from closed components. Every loop admits a transverse total family. If <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>A</mi><mn>2</mn></msup><mi>B</mi></mrow></math> winds <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math> times, the zero surfaces for rooted boundary profiles <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>5</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0002C;</mo><mo stretchy=\"false\">&#x00028;</mo><mn>5</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> have signed weighted intersection numbers <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mn>2</mn><mi>m</mi><mo>&#x0002C;</mo><mn>2</mn><mi>m</mi></mrow></math>, respectively, with the coarse divisor where both marks lie on a sphere.</p>",
+  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/a0d4b7a6a22a7fb1f6afb5840fb3b01e89631552/fjrw-signed-residues/main.tex",
   "pdf": {
-    "sha256": "a2e5702c7f81d73d9feb631df4aabfe8a4ce94235b6224a3618b0aae833d5926",
-    "size_bytes": 373602,
-    "pages": 20,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/a60da5a661d3b15fbe40637228db435294f7d973/fjrw-signed-residues/fjrw-signed-residues.pdf",
+    "sha256": "cf4b8283d6b07e6e0e13df731b336e0c85bd62b791a5dffd4cafe33c10f9f141",
+    "size_bytes": 388883,
+    "pages": 22,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/a0d4b7a6a22a7fb1f6afb5840fb3b01e89631552/fjrw-signed-residues/fjrw-signed-residues.pdf",
     "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-signed-residues/fjrw-signed-residues.pdf",
-    "source_commit": "a60da5a661d3b15fbe40637228db435294f7d973",
+    "source_commit": "a0d4b7a6a22a7fb1f6afb5840fb3b01e89631552",
     "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
     "source_path": "fjrw-signed-residues/fjrw-signed-residues.pdf"
-  }
+  },
+  "archive_history": [
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.25418861",
+      "url": "https://zenodo.org/records/25418861"
+    }
+  ]
 }
