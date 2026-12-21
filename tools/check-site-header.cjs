@@ -60,6 +60,28 @@ function headerSnapshot() {
   return { header: box(nav.parentElement), nav: box(nav), labels, menus };
 }
 
+async function checkDismissal(page) {
+  const menus = page.locator('.site-nav details');
+  const opened = page.locator('.site-nav details[open]');
+  const first = menus.nth(0).locator('summary');
+  const second = menus.nth(1).locator('summary');
+  for (const width of [1280, 390]) {
+    await page.setViewportSize({width, height: 800});
+    await first.click();
+    await second.click();
+    assert.equal(await opened.count(), 1);
+    assert.equal(await second.evaluate(el => el.parentElement.open), true);
+    await page.keyboard.press('Tab');
+    await page.keyboard.press('Escape');
+    assert.equal(await opened.count(), 0);
+    assert.ok(await second.evaluate(el => document.activeElement === el));
+    await first.press('Enter');
+    assert.equal(await opened.count(), 1);
+    await page.mouse.click(width - 5, 140);
+    assert.equal(await opened.count(), 0);
+  }
+}
+
 async function main() {
   const groups = new Map();
   for (const route of routes) {
@@ -74,6 +96,7 @@ async function main() {
       const response = await page.goto(new URL(route, base).href, { waitUntil: 'load' });
       assert.equal(response.status(), 200, route);
       await page.evaluate(() => document.fonts.ready);
+      if (route === '/') await checkDismissal(page);
       for (const [width, height] of viewports) {
         await page.emulateMedia({ colorScheme: width === 390 ? 'dark' : 'light' });
         await page.setViewportSize({ width, height });

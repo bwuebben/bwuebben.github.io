@@ -47,12 +47,19 @@ async function checkSearch(page) {
   for (const [short, long] of [['HYM', 'Hermitian–Yang–Mills'], ['GW', 'Gromov-Witten'],
     ['PT', 'stable pairs'], ['PT theory', 'stable-pair'], ['CY', 'Calabi Yau'],
     ['AF', 'Atiyah-Floer'], ['HN', 'Harder–Narasimhan'], ['HE', 'Hermitian–Einstein'],
-    ['HRP', 'hierarchical risk parity'], ['LLV', 'Looijenga–Lunts–Verbitsky']]) {
+    ['HRP', 'hierarchical risk parity'], ['LLV', 'Looijenga–Lunts–Verbitsky'],
+    ['AI', 'artificial intelligence'], ['LLM', 'large language models'], ['M-theory', 'M theory']]) {
     const hits = await search(short);
     assert.ok(hits.length, short);
     assert.deepEqual(hits, await search(long), short);
   }
   assert.ok(!(await search('PT')).includes('small-dolbeault-stability-walls'));
+  const ai = await search('AI');
+  assert.ok(ai.includes('ai-native-asset-manager'));
+  assert.ok(!ai.includes('traceless-characters-instanton-gradings'), 'AI should not match chain');
+  assert.ok(!ai.includes('compact-higgs-finite-planck'), 'AI should not match a subscript');
+  assert.ok((await search('LLMs')).includes('validation-bottleneck'));
+  assert.ok(!(await search('M-theory')).includes('traceless-characters-instanton-gradings'));
   assert.deepEqual(await search('https://arxiv.org/pdf/2612.13019v1.pdf'), ['all-orders-circle-exchange']);
   await input.fill('10.48550/arXiv.2612.13019');
   await page.selectOption('#catalogue-sort', 'archive');

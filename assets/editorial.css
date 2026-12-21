@@ -1,5 +1,5 @@
 /* Editorial pages. Existing essays, paper records and laboratories retain their layouts. */
-.editorial { --green:#40685b; --gold:#a17b44; }
+.editorial { --green:#40685b; --gold:#85602b; }
 .edition { max-width:76rem; margin:auto; padding:4rem 2rem 3rem; }
 .edition h1,.edition h2,.edition h3 { font-family:var(--serif); font-weight:400; color:var(--ink); letter-spacing:-.035em; text-transform:none; border:0; padding:0; }
 .edition h1 { font-size:clamp(2.7rem,5.8vw,5.25rem); line-height:1.04; margin:.6rem 0 1.5rem; text-wrap:balance; }
@@ -81,6 +81,8 @@
 .prose-columns { display:grid; grid-template-columns:1fr 1fr; gap:4rem; }
 .program-papers { list-style:none; padding:0; margin:1rem 0; }
 .program-papers > li { display:grid; grid-template-columns:3rem 1fr; gap:1.2rem; padding:1.75rem 0; border-top:1px solid var(--rule); }
+.program-papers > li > div { min-width:0; overflow-wrap:anywhere; }
+.program-papers details math { max-width:100%; overflow-x:auto; }
 .program-papers .paper-number { font:1.5rem/1.5 var(--serif); color:var(--accent); }
 .program-papers h3 { font-size:1.5rem; margin:0 0 .6rem; }
 .program-papers details { margin:1rem 0 0; }
@@ -107,6 +109,23 @@
 .route a { display:inline-block; border:1px solid var(--rule); padding:.45rem .7rem; color:var(--ink); }
 .route a:hover { border-color:var(--accent); color:var(--accent); }
 .route .route-label { color:var(--ink-soft); }
+nav[data-return-label] { scroll-margin-top:1.5rem; }
+nav[data-return-label]:focus-visible { outline:1px solid var(--accent); outline-offset:.4rem; }
+.back-to-contents {
+  position:fixed; z-index:1; right:max(.75rem,env(safe-area-inset-right)); bottom:calc(.75rem + env(safe-area-inset-bottom));
+  padding:.7rem 1rem; border:1px solid var(--rule); background:var(--bg); color:var(--accent);
+  font:500 .82rem/1.5 var(--sans); box-shadow:0 2px 8px rgb(0 0 0 / .08);
+}
+.back-to-contents:hover { border-color:currentColor; }
+/* When there's no gutter, keep the link in a thin bar below the reading area. */
+@media(max-width:85rem) {
+  html:has(nav[data-return-label]) { scroll-padding-bottom:calc(3rem + env(safe-area-inset-bottom)); }
+  .back-to-contents {
+    inset:auto 0 0; padding-bottom:calc(.7rem + env(safe-area-inset-bottom)); border-width:1px 0 0;
+    box-shadow:none; text-align:center;
+  }
+  .edition:has(nav[data-return-label]) { padding-bottom:calc(5rem + env(safe-area-inset-bottom)); }
+}
 .page-contents { border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:1.2rem 0 .6rem; margin:-1.5rem 0 4rem; }
 .page-contents .kicker { margin-bottom:.6rem; }
 .page-contents ol { list-style:none; padding:0; margin:0; columns:2; column-gap:2.5rem; }
@@ -155,7 +174,7 @@
 .stage-table td:nth-child(2) { width:15rem; }
 .stage-table td a { font:1.05rem/1.35 var(--serif); }
 .edition .stage-table .status { margin:0; }
-.stage-guide { display:block; font:500 .58rem/1.8 var(--sans); letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); }
+.stage-guide { display:block; font:500 .65rem/1.7 var(--sans); letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint); }
 .focus-sub { margin:3rem 0 2.5rem; }
 .edition .focus-sub h3 { font-size:1.65rem; }
 .open-list { list-style:none; padding:0; margin:1.6rem 0 0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:3rem; border-top:1px solid var(--rule); }

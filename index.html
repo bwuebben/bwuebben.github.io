@@ -7,14 +7,15 @@
 <meta property="og:image" content="https://bwuebben.github.io/assets/social-card.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="Bernd Wuebben — Updates" href="/feed.xml">
 <!-- site:styles -->
-<link rel="stylesheet" href="assets/theme.css?v=ea3dc6e4506f">
+<link rel="stylesheet" href="assets/theme.css?v=92270714b8f4">
 <link rel="stylesheet" href="assets/style.css?v=36bde3973d6b">
 <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)">
+<script defer src="assets/navigation.js?v=59a74855a451"></script>
 <script defer src="assets/analytics.js?v=3ebf269ec1c7" data-measurement-id="G-03YWPDZM7Z"></script>
 <!-- /site:styles -->
-<link rel="stylesheet" href="/assets/editorial.css?v=4229d44b70ab">
-<link rel="stylesheet" href="/assets/home.css?v=377545e57667"><script type="application/ld+json">{
+<link rel="stylesheet" href="/assets/editorial.css?v=6558f421ed29">
+<link rel="stylesheet" href="/assets/home.css?v=192bbff6aa86"><script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "Person",
   "@id": "https://bwuebben.github.io/#person",
@@ -50,7 +51,7 @@
     <ul>
       <li><a href="./" aria-current="page">Home</a></li>
       <li>
-        <details class="nav-group has-sections">
+        <details class="nav-group has-sections" name="site-menu">
           <summary>Research Programs</summary>
           <ul class="nav-submenu">
             <li><a href="research/">Overview</a></li>
@@ -74,7 +75,7 @@
         </details>
       </li>
       <li>
-        <details class="nav-group">
+        <details class="nav-group" name="site-menu">
           <summary>Explorers</summary>
           <ul class="nav-submenu">
             <li><a href="explorers/">Visual companions</a></li>
@@ -91,7 +92,7 @@
         </details>
       </li>
       <li>
-        <details class="nav-group">
+        <details class="nav-group" name="site-menu">
           <summary>Writing</summary>
           <ul class="nav-submenu">
             <li><a href="writing/">Essays &amp; poem</a></li>
@@ -153,9 +154,17 @@
 
 <section class="section-block home-papers" aria-labelledby="selected-papers"><div class="section-top"><div><p class="kicker">From the research</p><h2 id="selected-papers">Selected papers</h2></div><a class="quiet-link" href="/papers/">Complete collection<span class="arrow" aria-hidden="true">↗</span></a></div><div class="paper-picks"><article><p class="kicker">Markets and quantitative finance</p><h3><a href="/papers/validation-bottleneck/">The Validation Bottleneck: Alpha Discovery When Hypotheses Are Free</a></h3><p class="small">Language models have made investment hypotheses free. The evidence that can judge them still arrives one year per year, and the paper works out what that does to discovery.</p></article><article><p class="kicker">Smoothability of Calabi–Yau threefolds</p><h3><a href="/papers/cy-conifold-relations/">Mirror Symmetry for Conifold Relations in Calabi–Yau Threefolds</a></h3><p class="small">Mirror symmetry trades relations among exceptional curves for relations among vanishing spheres. The paper proves the trade exact, as an equality of integral lattices, for specified Batyrev families near the maximally degenerate limit.</p></article><article><p class="kicker">Black hole information</p><h3><a href="/papers/page-curve-not-enough/">The Page Curve Is Not Enough: Universality, Ensemble Dependence, and Microscopic Ambiguity in Black Hole Information Recovery</a></h3><p class="small">An entropy curve can agree exactly while the ensembles behind it fluctuate differently and the channels behind it differ in what they keep. The paper builds exact finite examples of both.</p></article><article><p class="kicker">Markets and quantitative finance</p><h3><a href="/papers/ai-native-asset-manager/">The AI-Native Asset Manager: Institutional Cognition as Competitive Advantage</a></h3><p class="small">When analysis is cheap, the scarce resource is the architecture by which a firm generates, challenges, sizes and learns from its beliefs. The paper designs an investment firm around it.</p></article><article><p class="kicker">Donaldson theory and the Atiyah–Floer program</p><h3><a href="/papers/af-cobordism-i/">Cobordism maps and Atiyah–Floer isomorphisms for framed instanton homology I</a></h3><p class="small">Daemi, Fukaya and Lipyanskiy identified framed instanton homology with a Lagrangian Floer homology. The paper proves that such identifications also respect four-dimensional cobordism maps, over the field of two elements.</p></article><article><p class="kicker">Compact Higgs transitions</p><h3><a href="/papers/compact-higgs-finite-planck/">The Higgs Branch of a Compact Calabi–Yau Transition at Finite Planck Mass</a></h3><p class="small">Without gravity, a Higgs branch comes with a dial that can smooth its singularity. With gravity the dial disappears, and the paper shows that the singularity keeps its shape, under stated freeness and regularity hypotheses.</p></article></div></section>
 
-<section class="front-feature" aria-labelledby="essay-title">
-  <a class="front-feature-art" href="/not-enough.html" aria-label="Read Not Enough"><img src="/assets/illustrations/drums.svg" width="800" height="500" alt="Two differently shaped drums" loading="lazy"></a>
-  <div class="front-feature-copy"><p class="kicker">An essay across the research</p><h2 id="essay-title">Not Enough</h2><p>Two drums can ring identically and differ in shape. So can two track records, the radiation of two black holes and two cuts of the same knot. The essay follows what each sound leaves out.</p><a class="quiet-link" href="/not-enough.html">Read the essay <span class="arrow" aria-hidden="true">↗</span></a><a class="front-feature-more" href="/writing/">All essays ↗</a></div>
+<section id="gallery" class="front-feature front-gallery" aria-labelledby="gallery-title">
+  <a class="front-feature-art" href="/gallery/" aria-label="Explore the gallery">
+    <img src="/assets/illustrations/quintic-mesh.svg" width="540" height="500" alt="A wireframe projection of a plane section of the Fermat quintic, with curved sheets folding around several openings" loading="lazy" decoding="async">
+  </a>
+  <div class="front-feature-copy">
+    <p class="kicker">From the gallery</p>
+    <h2 id="gallery-title">Geometry beyond <em>sight.</em></h2>
+    <p>How do you draw a space with six dimensions? This mesh traces a curve on the Fermat quintic. The gallery leads from imagined forms to three computed views of that curve.</p>
+    <a class="quiet-link" href="/gallery/">Explore the gallery <span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="front-feature-more" href="/gallery/#film">Watch the film · 2 min 41 s ↗</a>
+  </div>
 </section>
 
 <section class="front-section" aria-labelledby="research-questions">

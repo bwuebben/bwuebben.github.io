@@ -75,10 +75,11 @@ def main():
     if measurement_id and not re.fullmatch(r"G-[A-Z0-9]+", measurement_id):
         raise ValueError("Expected a public GA4 web stream measurement ID")
     styles = ["assets/theme.css", "assets/style.css"]
+    menu_script = "assets/navigation.js"
     analytics = "assets/analytics.js"
     destinations = paper_destinations() if measurement_id else {}
     versions = {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:12]
-                for name in [*styles, analytics]}
+                for name in [*styles, menu_script, analytics]}
     # theme.css declares --bg twice: the light value first, the dark one inside
     # the prefers-color-scheme block. Browsers tint their chrome to match.
     backgrounds = re.findall(r"--bg:\s*(#[0-9a-fA-F]{6})", (ROOT / "assets/theme.css").read_text())
@@ -140,7 +141,7 @@ def main():
                 children = "\n".join(child_items)
                 links.append(
                     f'      <li>\n'
-                    f'        <details class="{classes}">\n'
+                    f'        <details class="{classes}" name="site-menu">\n'
                     f'          <summary>{html.escape(item["label"])}</summary>\n'
                     f'          <ul class="nav-submenu">\n{children}\n          </ul>\n'
                     f'        </details>\n'
@@ -151,6 +152,7 @@ def main():
         stylesheet_links = "\n".join(
             f'<link rel="stylesheet" href="{local_url("/" + name)}?v={versions[name]}">'
             for name in styles) + "\n" + theme_metas
+        stylesheet_links += f'\n<script defer src="{local_url("/" + menu_script)}?v={versions[menu_script]}"></script>'
         if measurement_id:
             # Ignore the old lookup when rebuilding. Only include links on this page.
             content = STYLES.sub("", source)

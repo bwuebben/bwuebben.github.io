@@ -38,6 +38,8 @@
 .front-page .front-feature { display:grid; grid-template-columns:1fr 1fr; align-items:center; background:var(--bg-panel); margin:0 0 3.75rem; }
 .front-page .front-feature-art { display:block; border:0; overflow:hidden; }
 .front-page .front-feature-art img { display:block; width:100%; height:auto; aspect-ratio:8/5; object-fit:contain; }
+.front-page .front-gallery { scroll-margin-top:2rem; }
+.front-page .front-gallery img { aspect-ratio:6/5; max-height:22.5rem; }
 .front-page .front-feature-copy { padding:2.25rem 2.7rem; }
 .front-page .front-feature-copy .kicker { margin-bottom:.8rem; }
 .front-page .front-feature h2 { font-size:2.6rem; margin-bottom:1rem; }
@@ -86,6 +88,7 @@
   .front-page .front-subject h3 { font-size:1.3rem; }
   .front-page .front-feature { grid-template-columns:1fr; margin-bottom:2.75rem; }
   .front-page .front-feature-art img { max-height:15rem; }
+  .front-page .front-gallery img { max-height:18rem; }
   .front-page .front-feature-copy { padding:1.5rem; }
   .front-page .front-feature h2 { font-size:2.2rem; }
   .front-page .front-updates { grid-template-columns:1fr; gap:1.25rem; }

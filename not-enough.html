@@ -17,17 +17,18 @@
 <meta property="og:image:alt" content="Illustration accompanying not enough">
 <meta name="twitter:card" content="summary_large_image">
 <!-- site:styles -->
-<link rel="stylesheet" href="assets/theme.css?v=ea3dc6e4506f">
+<link rel="stylesheet" href="assets/theme.css?v=92270714b8f4">
 <link rel="stylesheet" href="assets/style.css?v=36bde3973d6b">
 <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)">
+<script defer src="assets/navigation.js?v=59a74855a451"></script>
 <script defer src="assets/analytics.js?v=3ebf269ec1c7" data-measurement-id="G-03YWPDZM7Z" data-paper-links="{&quot;https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7180460&quot;:[&quot;ssrn_click&quot;,&quot;validation-bottleneck&quot;],&quot;https://arxiv.org/abs/2610.35911&quot;:[&quot;arxiv_click&quot;,&quot;cy-vanishing-cycle&quot;],&quot;https://arxiv.org/abs/2610.35915&quot;:[&quot;arxiv_click&quot;,&quot;cy-mixed-smoothing&quot;],&quot;https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6521478&quot;:[&quot;ssrn_click&quot;,&quot;page-curve-not-enough&quot;]}"></script>
 <!-- /site:styles -->
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>∑</text></svg>">
 <style>
 /* Self-contained fallbacks: the page renders the same with or without the site stylesheets. */
 :root {
-  --bg: #fbfaf8; --bg-panel: #f3f1ec; --ink: #1c1b19; --ink-soft: #55524c; --ink-faint: #86827a;
+  --bg: #fbfaf8; --bg-panel: #f3f1ec; --ink: #1c1b19; --ink-soft: #55524c; --ink-faint: #6c685f;
   --rule: #ddd9d1; --accent: #7a2e2e; --accent-lit: #a04040;
   --slate: #2d5d7e; --ochre: #8c6a1f;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
@@ -37,7 +38,7 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #16161a; --bg-panel: #1e1e23; --ink: #e7e4de; --ink-soft: #a9a49b; --ink-faint: #7c776e;
+    --bg: #16161a; --bg-panel: #1e1e23; --ink: #e7e4de; --ink-soft: #a9a49b; --ink-faint: #959086;
     --rule: #2e2e35; --accent: #d98a8a; --accent-lit: #eaa3a3;
     --slate: #8db4d2; --ochre: #d4b46a;
   }
@@ -209,7 +210,7 @@ input[type=range] { accent-color: var(--accent); width: 100%; }
     <ul>
       <li><a href="./">Home</a></li>
       <li>
-        <details class="nav-group has-sections">
+        <details class="nav-group has-sections" name="site-menu">
           <summary>Research Programs</summary>
           <ul class="nav-submenu">
             <li><a href="research/">Overview</a></li>
@@ -233,7 +234,7 @@ input[type=range] { accent-color: var(--accent); width: 100%; }
         </details>
       </li>
       <li>
-        <details class="nav-group">
+        <details class="nav-group" name="site-menu">
           <summary>Explorers</summary>
           <ul class="nav-submenu">
             <li><a href="explorers/">Visual companions</a></li>
@@ -250,7 +251,7 @@ input[type=range] { accent-color: var(--accent); width: 100%; }
         </details>
       </li>
       <li>
-        <details class="nav-group is-current">
+        <details class="nav-group is-current" name="site-menu">
           <summary>Writing</summary>
           <ul class="nav-submenu">
             <li><a href="writing/">Essays &amp; poem</a></li>

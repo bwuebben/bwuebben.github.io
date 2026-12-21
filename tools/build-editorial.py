@@ -575,6 +575,8 @@ def stage_table():
             body+=f'<tr><td><a href="{target}">{E(x["title"].rstrip("."))}</a><span class="stage-guide">{E(p["name"])}</span></td><td><span title="{E(definition,quote=True)}">{status_badge(status)}</span></td><td>{E(x["remains"])}</td></tr>'
     return body+'</tbody></table></section>'
 
+GUIDE_CONTENTS = '<nav id="contents" class="page-contents" aria-label="On this page" tabindex="-1" data-return-label="Contents"><p class="kicker">On this page</p><ol>'
+
 def build_research():
     page("research/index.html","Research","Reading guides to six strands of research by Bernd Wuebben.",'''<header class="page-intro"><p class="kicker">Research programs</p><h1>The questions<br>behind the papers.</h1><p class="intro">A paper isolates one question, sharply enough that an argument becomes possible. The sharpening has a price: the paper stops saying which constructions it borrowed, which distinctions it exposed for its neighbours, and what it left unresolved. These guides put that context back.</p><p><a class="button" href="/papers/">Complete collection of research papers ↗</a></p></header>'''+guide_rows()+stage_table()+(ROOT/"content/research-connections.html").read_text(),image="geometry")
     missing=[slug for p in programs for slug in p["slugs"] if slug not in roles]
@@ -584,7 +586,7 @@ def build_research():
         hero_art=(ROOT/f'content/{p["hero_fragment"]}.html').read_text() if p.get("hero_fragment") else f'<img src="/assets/illustrations/{p["image"]}.svg" width="800" height="500" alt="Schematic illustration of {E(p["name"])}">'
         body=f'''<header class="program-hero"><div><p class="kicker"><a href="/research/">Research</a> / {E(p["name"])}</p><h1>{p["question"]}</h1><p class="intro">{p["intro"]}</p></div>{hero_art}</header>'''
         if focus:
-            body+='<nav class="page-contents" aria-label="On this page"><p class="kicker">On this page</p><ol>'
+            body+=GUIDE_CONTENTS
             for s in focus+[dict(id="manuscripts",title="The manuscripts.",status=None)]:
                 body+=f'<li><a href="#{s["id"]}">{E(s["title"].rstrip("."))}</a>'+(status_badge(s["status"]) if s["status"] else "")+'</li>'
             body+='</ol></nav>'
@@ -660,7 +662,7 @@ def build_subguides():
                 assert lead,"The lead section must be first: "+sg["slug"]
                 body+=lead[1]
                 text=text[lead.end():]
-            body+='<nav class="page-contents" aria-label="On this page"><p class="kicker">On this page</p><ol>'
+            body+=GUIDE_CONTENTS
             for anchor,title in sections+[("manuscripts","The manuscripts.")]:
                 body+=f'<li><a href="#{anchor}">{E(re.sub(r"<[^>]+>","",title).strip().rstrip("."))}</a></li>'
             body+='</ol></nav>'+text

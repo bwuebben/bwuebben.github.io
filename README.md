@@ -102,6 +102,7 @@ node --check assets/essay-experiments.js
 node --check assets/geometry-overview-model.js
 node --check assets/geometry-overview.js
 node --check assets/catalogue-browser.js
+node --check assets/navigation.js
 node --check assets/analytics.js
 node tools/check-stability-atlas.cjs
 git diff --check
@@ -188,9 +189,11 @@ tools/render-card.sh
 ## Local preview and editing
 
 The homepage starts with routes for curious readers, researchers and finance
-practitioners, followed by the six-paper Selected papers block, a Not Enough
-essay feature, short subject guides, a featured explorer and recent updates.
-The essay and explorer share the same responsive feature layout. Edit the
+practitioners, followed by the six-paper Selected papers block, a gallery
+feature, short subject guides, a featured explorer and recent updates.
+The gallery and explorer share the same responsive feature layout. Run
+`python3 tools/build-quintic-mesh.py` to redraw the gallery feature's SVG from
+the same plane curve as the three computed views in the gallery. Edit the
 introductory copy and section structure in
 `content/home.html`, its selected papers and subject summaries in
 `tools/build-editorial.py`, and its layout in `assets/home.css`. Paper titles come
@@ -214,6 +217,8 @@ URL. The build includes identifiers from `archive` and `archive_history`, so a
 reference to an earlier edition finds the same paper. The record's preferred
 citation still controls its BibTeX. The abbreviation list in
 `assets/catalogue-browser.js` applies to both queries and indexed text.
+The compact catalogue also extracts AI, language model, machine learning and
+M-theory terms from abstract prose, excluding formulas.
 
 With the preview server running, use `node tools/check-paper-navigation.cjs`
 with Playwright and Chromium to test search, titles, identifiers, reading
@@ -255,6 +260,9 @@ with the shared markers, sets the active-page link, resolves relative paths,
 versions both stylesheets by content hash so browsers fetch changed CSS, and
 writes the two `theme-color` metas from the light and dark `--bg` values in
 `assets/theme.css`.
+The dropdowns share a native disclosure group, so only one menu opens at a time.
+`assets/navigation.js` adds dismissal on Escape, outside clicks and focus changes.
+It also adds a return link when a guide's contents list scrolls out of view.
 Navigation is ordinary HTML and works without JavaScript. The helper updates
 only the marked navigation and stylesheet blocks; page content stays editable.
 

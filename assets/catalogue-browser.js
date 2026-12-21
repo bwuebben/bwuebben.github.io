@@ -28,10 +28,14 @@
     hym: 'hermitian yang mills', he: 'hermitian einstein', gw: 'gromov witten',
     pt: 'stable pair', cy: 'calabi yau', af: 'atiyah floer', hn: 'harder narasimhan',
     hrp: 'hierarchical risk parity', llv: 'looijenga lunts verbitsky',
+    ai: 'artificial intelligence', ml: 'machine learning',
+    llm: 'large language model', llms: 'large language model',
   };
   const normalize = text => text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
     .toLowerCase().replace(/[‐‑‒–—−-]/g, ' ')
     .replace(/\b[a-z]+\b/g, word => Object.hasOwn(terms, word) ? terms[word] : word)
+    .replace(/\blanguage models\b/g, 'language model')
+    .replace(/\bm\s+theory\b/g, 'm_theory')
     // Keep this phrase together. "Stable factors" and "pairwise" can occur
     // in the same bundle abstract without any connection to stable pairs.
     .replace(/\b(?:pandharipande thomas|stable pairs?)(?: theory)?\b/g, 'stable_pair');
@@ -59,7 +63,7 @@
     // allowing a bare record number to find any edition.
     const numbers = dois.map(doi => doi.replace(/^.*?\/[a-z]+\./, ''));
     const text = normalize([paper.title, paper.full_title, paper.series, fieldNames[paper.field],
-      fieldNames[paper.program], note.textContent, ...numbers].join(' '));
+      fieldNames[paper.program], note.textContent, paper.topics, ...numbers].join(' '));
     const meta = document.createElement('div');
     meta.className = 'record-meta';
     const time = document.createElement('time');
@@ -115,10 +119,19 @@
     const byArchive = sort.value === 'archive';
     const byOriginalDate = byArchive || sort.value === 'original';
     const dateKey = byOriginalDate ? 'publication_date' : 'date';
+    // Require whole words for short alphabetic queries. Keep partial matches
+    // for longer words, so typing the beginning of a title still works.
     const tokens = normalize(search.value.trim()).split(/\s+/).filter(Boolean);
+    const matches = tokens.map(token => {
+      if (/^[a-z]{1,2}$/.test(token)) {
+        const word = new RegExp('\\b' + token + '\\b');
+        return text => word.test(text);
+      }
+      return text => text.includes(token);
+    });
     const doi = reference(search.value);
     const visible = records.filter(p => (field === 'all' || p.field === field || p.program === field)
-      && (doi ? p.dois.includes(doi) : tokens.every(t => p.text.includes(t))));
+      && (doi ? p.dois.includes(doi) : matches.every(match => match(p.text))));
     const shown = new Set(visible);
     for (const paper of records) {
       paper.container.append(paper.row);

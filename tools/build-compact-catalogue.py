@@ -41,6 +41,23 @@ def search_dois(paper):
     return sorted({a[k] for a in archives for k in ('doi', 'version_doi') if a.get(k)})
 
 
+def abstract_topics(paper):
+    """Include key terms omitted by the short summaries without embedding full abstracts."""
+    # Flattening a subscript such as a_i into "ai" would introduce a false match.
+    prose = re.sub(r'<math\b.*?</math>', ' ', paper['abstract_html'], flags=re.S)
+    text = html.unescape(re.sub(r'<[^>]+>', ' ', prose))
+    topics = []
+    if re.search(r'\b(?:LLMs?|large language models?)\b', text, re.I):
+        topics.extend(['AI', 'LLM'])
+    elif re.search(r'\b(?:AI|artificial intelligence)\b', text, re.I):
+        topics.append('AI')
+    if re.search(r'\b(?:ML|machine learning)\b', text, re.I):
+        topics.append('ML')
+    if re.search(r'\bM[-‐‑– ]theory\b', text, re.I):
+        topics.append('M-theory')
+    return ' '.join(topics)
+
+
 for subject in subjects:
     key = subject.key
     label = E(subject.label)
@@ -66,10 +83,12 @@ for subject in subjects:
                 read_url, read_label = archive['url'], archive['name']
             else:
                 read_url, read_label = slug + '/paper.pdf', 'PDF'
+            topics = abstract_topics(p)
             metadata['papers'].append({
                 'anchor': p['catalogue_anchor'], 'slug': slug, 'field': key, 'program': home_program[slug],
                 'title': p['catalogue_title'], 'series': group_name or subject.label,
                 'dois': search_dois(p),
+                **({'topics': topics} if topics else {}),
                 **({'full_title': p['title']} if p['title'] != p['catalogue_title'] else {}),
                 'archive': archive['name'] if archive else 'No archive listed',
                 'publication_date': p['publication_date'],
