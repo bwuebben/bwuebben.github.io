@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-20",
+    "title": "Witten bundles, residue equations and wall-crossing on graded spin disks",
+    "url": "/papers/fjrw-graded-spin-disks/",
+    "description": "Five gluings of two graded spin disks account for three solutions of a residue problem in quartic open FJRW theory. The revised introduction asks which solution receives the negative gluing on the critical cylinder. It goes with two positive gluings. Each remaining solution receives one positive gluing. The assignment depends on choices, but a degree-one map of tori explains why each solution has signed multiplicity one."
+  },
+  {
+    "date": "2026-12-20",
     "title": "Simultaneous residues of rational differentials and Hamiltonian wall-crossing",
     "url": "/papers/fjrw-simultaneous-residues/",
     "description": "Counting configurations of poles on the affine line gives the mixed coefficients in a factorization of two Hamiltonian flows. The revised introduction follows three marked points. Two configurations coalesce in a single collision. A determinant in the second Hamiltonian bracket recovers the multiplicity two. A separate calculation identifies which 168 of 840 quartic solutions acquire a double pole in a fixed coordinate."

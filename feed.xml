@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Witten bundles, residue equations and wall-crossing on graded spin disks</title>
+      <link>https://bwuebben.github.io/papers/fjrw-graded-spin-disks/</link>
+      <guid>https://bwuebben.github.io/papers/fjrw-graded-spin-disks/#update-2026-12-20</guid>
+      <description>Five gluings of two graded spin disks account for three solutions of a residue problem in quartic open FJRW theory. The revised introduction asks which solution receives the negative gluing on the critical cylinder. It goes with two positive gluings. Each remaining solution receives one positive gluing. The assignment depends on choices, but a degree-one map of tori explains why each solution has signed multiplicity one.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Simultaneous residues of rational differentials and Hamiltonian wall-crossing</title>
       <link>https://bwuebben.github.io/papers/fjrw-simultaneous-residues/</link>
       <guid>https://bwuebben.github.io/papers/fjrw-simultaneous-residues/#update-2026-12-20</guid>
