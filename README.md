@@ -437,11 +437,10 @@ which are converted to WebP for the page. The final section states what the
 computed images show: part of a genus-six curve inside the Fermat quintic
 threefold, not the threefold or its Ricci-flat metric.
 
-The frontispiece starts midway between the eyebrow line and the capitals of the
-heading, and the opening text is written to end level with its caption: from
-1160px up the two ends differ by a few pixels. The hero has two narrower layouts
-below 1140px and 980px. After editing that text or replacing the image, compare
-where the text and the caption end at desktop width.
+At 980px and wider, the bottom of the frontispiece image aligns with the last
+paragraph of the introduction. The caption sits in its own grid row below.
+Below 1140px the heading spans both columns, and below 980px the image and
+caption sit between the opening paragraph and the remaining text.
 
 To add an image, put a WebP file in `gallery/images/`, add a `figure` with a
 `plate` link, the pixel `width` and `height`, descriptive alt text and a caption

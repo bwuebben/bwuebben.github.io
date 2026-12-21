@@ -12,18 +12,23 @@
 .gallery-app .symbols {font-family:"STIX Two Math","Cambria Math","Noto Sans Math",var(--serif);}
 .gallery-app .small {font:13px/1.65 var(--sans);color:var(--ink-soft);margin:18px 0 0;}
 
-/* The frontispiece starts midway between the eyebrow line and the heading's capitals,
-   and the hero text is written to end level with its caption. */
-.gallery-app .gallery-hero {display:grid;grid-template-columns:.85fr 1.15fr;column-gap:clamp(36px,calc(20vw - 184px),64px);align-items:start;padding:64px 0 48px;}
+.gallery-app .gallery-hero {display:grid;grid-template-columns:.85fr 1.15fr;grid-template-areas:"intro figure" ". figure";column-gap:clamp(36px,calc(20vw - 184px),64px);align-items:start;padding:64px 0 48px;}
+.gallery-app .hero-text {grid-area:intro;align-self:end;}
 .gallery-app h1 {font-size:clamp(48px,6.4vw,84px);font-weight:400;letter-spacing:-.055em;line-height:.99;margin:0;}
 .gallery-app h1 em {color:var(--accent);font-weight:400;}
 .gallery-app .hero-copy {font-size:clamp(17.5px,1.613vw,20px);line-height:1.55;margin:20px 0 0;}
 .gallery-app .hero-notes {margin-top:14px;}
 .gallery-app .hero-notes p {font-size:clamp(15px,1.29vw,16px);line-height:1.5;margin:0 0 10px;}
 .gallery-app .hero-notes p:last-child {margin-bottom:0;}
-.gallery-app .frontispiece {margin-top:31px;}
+.gallery-app .frontispiece {grid-area:figure;}
 .gallery-app .frontispiece img {display:block;width:100%;height:auto;border-radius:4px;background:var(--plate);}
 .gallery-app .frontispiece figcaption {padding-top:9px;font:11px/1.6 var(--sans);color:var(--ink-soft);text-align:right;}
+
+/* Align the image with the last paragraph and reserve the final row for the caption. */
+@media(min-width:980px) {
+  .gallery-app .frontispiece {display:grid;grid-template-rows:subgrid;align-self:stretch;}
+  .gallery-app .frontispiece img {grid-row:1 / -2;align-self:end;}
+}
 
 .gallery-app .chapter-nav {display:flex;flex-wrap:wrap;gap:12px 36px;padding:19px 0;border-block:1px solid var(--rule);font:13px/1.5 var(--sans);}
 .gallery-app .chapter-nav a {color:var(--ink);text-decoration:none;}
@@ -105,7 +110,17 @@
 /* The text column narrows faster than the image shrinks. From 1240px down the hero type scales
    with the viewport; below 1140px the heading moves above and only the paragraphs sit beside
    the image; below 980px the hero is one column with the image after the introduction. */
-@media(max-width:1139px) {.gallery-app .gallery-hero{grid-template-areas:"head head" "lead figure" "notes figure";column-gap:48px}.gallery-app .hero-text{display:contents}.gallery-app .hero-head{grid-area:head;margin-bottom:32px}.gallery-app .hero-copy{grid-area:lead;align-self:end;margin:0;font-size:clamp(18px,1.8vw,20.5px)}.gallery-app .hero-notes{grid-area:notes;align-self:start}.gallery-app .hero-notes p{font-size:clamp(15px,calc(1.439vw + .61px),17px)}.gallery-app .frontispiece{grid-area:figure;align-self:center;margin-top:0}}
+@media(max-width:1139px) {
+  .gallery-app .gallery-hero {grid-template-areas:"head head" "lead figure" "notes figure" ". figure";column-gap:48px;}
+  .gallery-app .hero-text {display:contents;}
+  .gallery-app .hero-head {grid-area:head;margin-bottom:32px;}
+  .gallery-app .hero-copy {grid-area:lead;align-self:end;margin:0;font-size:clamp(18px,1.8vw,20.5px);}
+  .gallery-app .hero-notes {grid-area:notes;}
+  .gallery-app .hero-notes p {font-size:clamp(15px,calc(1.439vw + .61px),17px);}
+}
+@media(min-width:980px) and (max-width:1139px) {
+  .gallery-app .gallery-hero {grid-template-rows:auto 1fr auto auto;}
+}
 @media(min-width:801px) and (max-width:1139px) {.gallery-app h1 br{display:none}}
 @media(max-width:979px) {.gallery-app .gallery-hero{grid-template-columns:1fr;grid-template-areas:"head" "lead" "figure" "notes";padding:42px 0 30px}.gallery-app .hero-head{margin-bottom:22px}.gallery-app .hero-copy,.gallery-app .hero-notes{max-width:640px}.gallery-app .frontispiece{max-width:720px;margin:28px 0 24px}.gallery-app .frontispiece figcaption{text-align:left}.gallery-app .hero-notes{margin-top:0}.gallery-app .hero-notes p{font-size:16px;line-height:1.55;margin-bottom:12px}}
 @media(max-width:800px) {.gallery-app .film{padding-top:52px}.gallery-app .play{width:64px;height:64px;margin:-32px 0 0 -32px}.gallery-app .poster-label{display:none}.gallery-app .timeline .tl{display:none}.gallery-app .timeline .minor a{font-size:0}.gallery-app .credits a{margin-left:0}.gallery-app{padding:0 22px 60px}.gallery-app h1{font-size:clamp(48px,9vw,72px)}.gallery-app .frontispiece{max-width:none}.gallery-app .section-head{grid-template-columns:1fr;gap:18px}.gallery-app .collection,.gallery-app .mathematics{padding-top:52px}.gallery-app .mathematics{grid-template-columns:1fr;gap:10px}.gallery-app .plates{gap:14px}.gallery-app .plates.three{grid-template-columns:1fr}.gallery-app .endnote{margin-top:48px}}
