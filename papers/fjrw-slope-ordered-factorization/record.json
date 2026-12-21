@@ -12,12 +12,12 @@
   "label": "Wall crossing and scattering in open FJRW theory",
   "status": "Preprint",
   "publication_date": "2026-08-24",
-  "revision_date": "2026-12-18",
+  "revision_date": "2026-12-20",
   "archive": {
     "name": "Zenodo",
     "doi": "10.5281/zenodo.23643214",
     "url": "https://doi.org/10.5281/zenodo.23643214",
-    "version_doi": "10.5281/zenodo.25398556"
+    "version_doi": "10.5281/zenodo.25468375"
   },
   "citation_doi": "10.5281/zenodo.23643214",
   "resources": [
@@ -60,16 +60,16 @@
       "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
     }
   ],
-  "verified_on": "2026-12-18",
-  "abstract_html": "<p>We realize ordered factorizations of wall-crossing by homotopies of canonical boundary conditions in the genus-zero open FJRW theory of Gross, Kelly and Tessler for two-variable Fermat polynomials. Each critical graph determines a ray spanned by its two boundary-marking counts. For any two systems of invariants symmetric under relabeling of equal twists and compatible under restriction to finite label sets, we realize the factors on disjoint time intervals in any prescribed order of the rays. The homotopy is smooth on each graph and varies there on only finitely many intervals, even when the slopes are dense.</p><p>For fixed internal markings the two extremal systems retain only the least or the greatest first boundary count. Suppose their transition must assign a single time to each subset of labels. Above central charge one, let <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> be the least number of primary insertions admitting two critical graphs on the same labels. The first obstruction to separating the jumps in increasing slope order occurs in degree <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math>. On sufficiently many labels of maximal twist, every order of the subset times forces a jump on two rays on some <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math>-element subset.</p>",
-  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/2d0b4b26ac798f9490f91ba0529b120d1c429b8c/slope-ordered-factorization/main.tex",
+  "verified_on": "2026-12-20",
+  "abstract_html": "<p>In the genus-zero open FJRW theory of Gross, Kelly and Tessler for two-variable Fermat polynomials, the two boundary marking multiplicities of a critical disk determine a ray. For two realizable systems of invariants, symmetric under relabeling of equal twists and compatible under restriction to finite label sets, we factor the automorphism carrying one disk potential to the other in any prescribed order of the rays. A homotopy of canonical boundary conditions realizes each factor on a separate interval. After signed cancellation every jump there has logarithm supported on the assigned ray. Even for dense slopes the homotopy is smooth on each graph with fixed descendent degrees and varies there on only finitely many intervals.</p><p>Requiring one critical time per subset of interior labels gives an obstruction. For fixed nonempty interior data, one extremal system permits a nonzero invariant only at the least admissible number of boundary marks of the first type. The other permits it only at the greatest. Above central charge one, increasing slope order between these systems first fails under this restriction at the least primary degree admitting two critical types on the same labels. In that degree, on sufficiently many labels of maximal twist, every order of subset times forces a jump whose logarithm has nonzero terms on two rays.</p>",
+  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bef6f4e2d8e71daed7d9a5cc807e535154a10f86/slope-ordered-factorization/main.tex",
   "pdf": {
-    "sha256": "9db0c5a05a9b6877dc204142bcf8f1a737013e676b004c4e80fe650195aa16a5",
-    "size_bytes": 688600,
-    "pages": 54,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/2d0b4b26ac798f9490f91ba0529b120d1c429b8c/slope-ordered-factorization/slope-ordered-factorization.pdf",
+    "sha256": "a274ad88884e3e03e94477aaeca0b0b3bf6b5abb7bb449487ff61b394c610305",
+    "size_bytes": 621897,
+    "pages": 47,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bef6f4e2d8e71daed7d9a5cc807e535154a10f86/slope-ordered-factorization/slope-ordered-factorization.pdf",
     "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/slope-ordered-factorization/slope-ordered-factorization.pdf",
-    "source_commit": "2d0b4b26ac798f9490f91ba0529b120d1c429b8c",
+    "source_commit": "bef6f4e2d8e71daed7d9a5cc807e535154a10f86",
     "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
     "source_path": "slope-ordered-factorization/slope-ordered-factorization.pdf"
   },
@@ -83,6 +83,11 @@
       "name": "Zenodo",
       "doi": "10.5281/zenodo.25385814",
       "url": "https://zenodo.org/records/25385814"
+    },
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.25398556",
+      "url": "https://zenodo.org/records/25398556"
     }
   ]
 }

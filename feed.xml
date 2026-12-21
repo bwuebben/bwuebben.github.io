@@ -6,6 +6,20 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Slope-ordered factorization of wall-crossing in two-variable open FJRW theory</title>
+      <link>https://bwuebben.github.io/papers/fjrw-slope-ordered-factorization/</link>
+      <guid>https://bwuebben.github.io/papers/fjrw-slope-ordered-factorization/#update-2026-12-20</guid>
+      <description>In genus-zero open FJRW theory, a homotopy of canonical boundary conditions can realize any prescribed order of the rays between compatible, realizable symmetric systems. The revised introduction follows five maximal twists for the quintic. A count that vanishes at both ends takes opposite signs along two paths. Requiring one critical time per subset of labels can force two rays to contribute together.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Simultaneous residues of rational differentials and Hamiltonian wall-crossing</title>
+      <link>https://bwuebben.github.io/papers/fjrw-simultaneous-residues/</link>
+      <guid>https://bwuebben.github.io/papers/fjrw-simultaneous-residues/#update-2026-12-20</guid>
+      <description>Counting configurations of poles on the affine line gives the mixed coefficients in a factorization of two Hamiltonian flows. The revised introduction follows three marked points. Two configurations coalesce in a single collision. A determinant in the second Hamiltonian bracket recovers the multiplicity two. A separate calculation identifies which 168 of 840 quartic solutions acquire a double pole in a fixed coordinate.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>The central-charge threshold for primary wall-crossing in two-variable open FJRW theory</title>
       <link>https://bwuebben.github.io/papers/fjrw-central-charge-threshold/</link>
       <guid>https://bwuebben.github.io/papers/fjrw-central-charge-threshold/#update-2026-12-20</guid>

@@ -1852,12 +1852,12 @@
       "label": "Wall crossing and scattering in open FJRW theory",
       "status": "Preprint",
       "publication_date": "2026-08-24",
-      "revision_date": "2026-12-18",
+      "revision_date": "2026-12-20",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.23643214",
         "url": "https://doi.org/10.5281/zenodo.23643214",
-        "version_doi": "10.5281/zenodo.25398556"
+        "version_doi": "10.5281/zenodo.25468375"
       },
       "citation_doi": "10.5281/zenodo.23643214",
       "resources": [
@@ -1900,16 +1900,16 @@
           "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
         }
       ],
-      "verified_on": "2026-12-18",
-      "abstract_html": "<p>We realize ordered factorizations of wall-crossing by homotopies of canonical boundary conditions in the genus-zero open FJRW theory of Gross, Kelly and Tessler for two-variable Fermat polynomials. Each critical graph determines a ray spanned by its two boundary-marking counts. For any two systems of invariants symmetric under relabeling of equal twists and compatible under restriction to finite label sets, we realize the factors on disjoint time intervals in any prescribed order of the rays. The homotopy is smooth on each graph and varies there on only finitely many intervals, even when the slopes are dense.</p><p>For fixed internal markings the two extremal systems retain only the least or the greatest first boundary count. Suppose their transition must assign a single time to each subset of labels. Above central charge one, let <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> be the least number of primary insertions admitting two critical graphs on the same labels. The first obstruction to separating the jumps in increasing slope order occurs in degree <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math>. On sufficiently many labels of maximal twist, every order of the subset times forces a jump on two rays on some <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math>-element subset.</p>",
-      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/2d0b4b26ac798f9490f91ba0529b120d1c429b8c/slope-ordered-factorization/main.tex",
+      "verified_on": "2026-12-20",
+      "abstract_html": "<p>In the genus-zero open FJRW theory of Gross, Kelly and Tessler for two-variable Fermat polynomials, the two boundary marking multiplicities of a critical disk determine a ray. For two realizable systems of invariants, symmetric under relabeling of equal twists and compatible under restriction to finite label sets, we factor the automorphism carrying one disk potential to the other in any prescribed order of the rays. A homotopy of canonical boundary conditions realizes each factor on a separate interval. After signed cancellation every jump there has logarithm supported on the assigned ray. Even for dense slopes the homotopy is smooth on each graph with fixed descendent degrees and varies there on only finitely many intervals.</p><p>Requiring one critical time per subset of interior labels gives an obstruction. For fixed nonempty interior data, one extremal system permits a nonzero invariant only at the least admissible number of boundary marks of the first type. The other permits it only at the greatest. Above central charge one, increasing slope order between these systems first fails under this restriction at the least primary degree admitting two critical types on the same labels. In that degree, on sufficiently many labels of maximal twist, every order of subset times forces a jump whose logarithm has nonzero terms on two rays.</p>",
+      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bef6f4e2d8e71daed7d9a5cc807e535154a10f86/slope-ordered-factorization/main.tex",
       "pdf": {
-        "sha256": "9db0c5a05a9b6877dc204142bcf8f1a737013e676b004c4e80fe650195aa16a5",
-        "size_bytes": 688600,
-        "pages": 54,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/2d0b4b26ac798f9490f91ba0529b120d1c429b8c/slope-ordered-factorization/slope-ordered-factorization.pdf",
+        "sha256": "a274ad88884e3e03e94477aaeca0b0b3bf6b5abb7bb449487ff61b394c610305",
+        "size_bytes": 621897,
+        "pages": 47,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bef6f4e2d8e71daed7d9a5cc807e535154a10f86/slope-ordered-factorization/slope-ordered-factorization.pdf",
         "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/slope-ordered-factorization/slope-ordered-factorization.pdf",
-        "source_commit": "2d0b4b26ac798f9490f91ba0529b120d1c429b8c",
+        "source_commit": "bef6f4e2d8e71daed7d9a5cc807e535154a10f86",
         "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
         "source_path": "slope-ordered-factorization/slope-ordered-factorization.pdf"
       },
@@ -1923,6 +1923,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.25385814",
           "url": "https://zenodo.org/records/25385814"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25398556",
+          "url": "https://zenodo.org/records/25398556"
         }
       ]
     },
@@ -2034,12 +2039,12 @@
       "label": "Wall crossing and scattering in open FJRW theory",
       "status": "Preprint",
       "publication_date": "2026-12-18",
-      "revision_date": "2026-12-18",
+      "revision_date": "2026-12-20",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25403221",
         "url": "https://doi.org/10.5281/zenodo.25403221",
-        "version_doi": "10.5281/zenodo.25403222"
+        "version_doi": "10.5281/zenodo.25468376"
       },
       "citation_doi": "10.5281/zenodo.25403221",
       "resources": [
@@ -2082,19 +2087,26 @@
           "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
         }
       ],
-      "verified_on": "2026-12-18",
-      "abstract_html": "<p>We compute the generic degree <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>d</mi><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi></mrow></msub></mrow></math> of the map taking two monic polynomials <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0002C;</mo><mi>Q</mi></mrow></math> of degrees <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi><mo>&#x0003E;</mo><mn>0</mn></mrow></math> with distinct labelled roots, modulo affine changes of variable, to the two projective lists of finite residues of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>Q</mi><mn>2</mn></msup><mspace width=\"0.167em\" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>P</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>P</mi><mn>2</mn></msup><mspace width=\"0.167em\" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>Q</mi></mrow></math>. The map is dominant precisely when <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x02264;</mo><mn>2</mn><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>b</mi><mo>&#x02264;</mo><mn>2</mn><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math>. With <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>&#x003B9;</mi><mrow><msub><mi>X</mi><mi>H</mi></msub></mrow></msub><mo stretchy=\"false\">&#x00028;</mo><mi>d</mi><mi>x</mi><mo>&#x02227;</mo><mi>d</mi><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mi>d</mi><mi>H</mi></mrow></math>, form the product of the flows of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><msub><mi>T</mi><mn>1</mn></msub><msup><mi>x</mi><mn>2</mn></msup><mi>y</mi><mo>&#x0002F;</mo><mn>2</mn></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><msub><mi>T</mi><mn>2</mn></msub><mi>x</mi><msup><mi>y</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mn>2</mn></mrow></math> in that order, the rightmost acting first. Refactor it so that the flows act in increasing order of exponent slope. In the logarithm of the factor of slope <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> the Hamiltonian coefficient of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>T</mi><mn>1</mn><mi>a</mi></msubsup><msubsup><mi>T</mi><mn>2</mn><mi>b</mi></msubsup><msup><mi>x</mi><mrow><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msup><msup><mi>y</mi><mrow><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msup></mrow></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mn>3</mn><msub><mi>d</mi><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi></mrow></msub><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><msup><mn>2</mn><mrow><mi>a</mi><mo>&#x0002B;</mo><mi>b</mi></mrow></msup><mi>a</mi><mo>&#x00021;</mo><mi>b</mi><mo>&#x00021;</mo><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. The determinants in the successive brackets count lifts of degenerating marked curves.</p><p>For a rational differential with one zero, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math> simple poles and one pole of order <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math>, let two simple residues diverge with fixed sum and the others remain fixed. If no nonempty subsum of the merged finite list vanishes, a fraction <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> of the solutions modulo dilation extend unramified to double poles. The remaining sheets form cycles of length <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>2</mn></mrow></math> around the degeneration.</p>",
-      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/4105dcbed0da26b97fd924caacf80f04b5b585b5/fjrw-simultaneous-residues/main.tex",
+      "verified_on": "2026-12-20",
+      "abstract_html": "<p>We compute Hamiltonian wall-crossing coefficients by counting configurations of poles on the affine line. Let <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0002C;</mo><mi>Q</mi></mrow></math> be monic polynomials of degrees <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi><mo>&#x02265;</mo><mn>1</mn></mrow></math> with all roots distinct and labelled. We prescribe the finite residues of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>Q</mi><mn>2</mn></msup><mspace width=\"0.167em\" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>P</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>P</mi><mn>2</mn></msup><mspace width=\"0.167em\" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>Q</mi></mrow></math> up to a separate scalar for each list. General data occur precisely when <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x02264;</mo><mn>2</mn><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>b</mi><mo>&#x02264;</mo><mn>2</mn><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math>. On the plane with its standard area form, we reorder the flows of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mn>2</mn></msup><mi>y</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi><msup><mi>y</mi><mn>2</mn></msup></mrow></math> by slope. After normalization, the mixed coefficients in the logarithms of the factors count solutions up to affine changes of coordinate. The same weighted trees govern collisions of poles and interchanges of factors.</p><p>A second problem concerns rational differentials with their only zero at the origin and a pole of order <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02265;</mo><mn>3</mn></mrow></math> at infinity. There are at least three finite poles, all simple and labelled. Two residues diverge with fixed sum and the others remain fixed. Suppose no nonempty subsum of the merged list of finite residues vanishes. Modulo dilation, a fraction <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> of the solutions extend unramified to a double pole. The remaining sheets form monodromy cycles of length <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>2</mn></mrow></math>.</p>",
+      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bef6f4e2d8e71daed7d9a5cc807e535154a10f86/fjrw-simultaneous-residues/main.tex",
       "pdf": {
-        "sha256": "ef1ff4cb252548dba626466f95cea663e4b421dfbfaace3749870c588dc6f8b3",
-        "size_bytes": 511947,
-        "pages": 32,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/4105dcbed0da26b97fd924caacf80f04b5b585b5/fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf",
+        "sha256": "4a348a90edbe1e822521948dd68415a91e5982052b27da7ed04194d22feddfe5",
+        "size_bytes": 530074,
+        "pages": 36,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bef6f4e2d8e71daed7d9a5cc807e535154a10f86/fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf",
         "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf",
-        "source_commit": "4105dcbed0da26b97fd924caacf80f04b5b585b5",
+        "source_commit": "bef6f4e2d8e71daed7d9a5cc807e535154a10f86",
         "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
         "source_path": "fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf"
-      }
+      },
+      "archive_history": [
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25403222",
+          "url": "https://zenodo.org/records/25403222"
+        }
+      ]
     },
     {
       "slug": "fjrw-graded-spin-disks",
