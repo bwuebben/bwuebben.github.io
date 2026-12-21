@@ -1,5 +1,5 @@
 /* Gallery: Geometry beyond sight. Fonts and colours come from the site theme.
-   Every image has a dark ground, so the plates keep one in both appearances. */
+   The frontispiece follows the page theme. The plates keep their dark ground. */
 .gallery-app {--plate:#09272c;--screen:#121216;--gold:#d9b47a;max-width:1240px;margin:auto;padding:0 36px 80px;}
 .gallery-app .eyebrow,.gallery-app .chapter-number {font-family:var(--sans);font-size:11px;line-height:1.6;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);}
 .gallery-app .eyebrow {margin:0 0 20px;}
@@ -21,7 +21,7 @@
 .gallery-app .hero-notes p {font-size:clamp(15px,1.29vw,16px);line-height:1.5;margin:0 0 10px;}
 .gallery-app .hero-notes p:last-child {margin-bottom:0;}
 .gallery-app .frontispiece {grid-area:figure;}
-.gallery-app .frontispiece img {display:block;width:100%;height:auto;border-radius:4px;background:var(--plate);}
+.gallery-app .frontispiece img {display:block;width:100%;height:auto;}
 .gallery-app .frontispiece figcaption {padding-top:9px;font:11px/1.6 var(--sans);color:var(--ink-soft);text-align:right;}
 
 /* Align the image with the last paragraph and reserve the final row for the caption. */

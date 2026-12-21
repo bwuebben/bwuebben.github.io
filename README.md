@@ -192,8 +192,8 @@ The homepage starts with routes for curious readers, researchers and finance
 practitioners, followed by the six-paper Selected papers block, a gallery
 feature, short subject guides, a featured explorer and recent updates.
 The gallery and explorer share the same responsive feature layout. Run
-`python3 tools/build-quintic-mesh.py` to redraw the gallery feature's SVG from
-the same plane curve as the three computed views in the gallery. Edit the
+`python3 tools/build-quintic-mesh.py` to redraw the homepage mesh and the gallery
+frontispiece from the same plane curve as the three computed views. Edit the
 introductory copy and section structure in
 `content/home.html`, its selected papers and subject summaries in
 `tools/build-editorial.py`, and its layout in `assets/home.css`. Paper titles come
@@ -431,8 +431,9 @@ file layout and the scope of the illustration: it is educational, not a backtest
 
 `gallery/index.html`, titled *Geometry beyond sight*, is the Gallery entry in the
 top navigation. It uses the shared navigation, fonts and light/dark theme; its
-styles are scoped to `.gallery-app` in `gallery/style.css`, and the plates keep a
-dark ground in both appearances because every image has one. Preview it at
+styles are scoped to `.gallery-app` in `gallery/style.css`. The frontispiece
+is a transparent SVG with fine lines in the theme's accent colour. The plates
+keep a dark ground in both appearances. Preview it at
 <http://127.0.0.1:8000/gallery/>.
 
 The page has three sets, and each ends with a provenance note that must stay
