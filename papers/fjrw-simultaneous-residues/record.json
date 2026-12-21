@@ -17,7 +17,7 @@
     "name": "Zenodo",
     "doi": "10.5281/zenodo.25403221",
     "url": "https://doi.org/10.5281/zenodo.25403221",
-    "version_doi": "10.5281/zenodo.25468376"
+    "version_doi": "10.5281/zenodo.25469116"
   },
   "citation_doi": "10.5281/zenodo.25403221",
   "resources": [
@@ -62,14 +62,14 @@
   ],
   "verified_on": "2026-12-20",
   "abstract_html": "<p>We compute Hamiltonian wall-crossing coefficients by counting configurations of poles on the affine line. Let <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0002C;</mo><mi>Q</mi></mrow></math> be monic polynomials of degrees <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi><mo>&#x02265;</mo><mn>1</mn></mrow></math> with all roots distinct and labelled. We prescribe the finite residues of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>Q</mi><mn>2</mn></msup><mspace width=\"0.167em\" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>P</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>P</mi><mn>2</mn></msup><mspace width=\"0.167em\" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>Q</mi></mrow></math> up to a separate scalar for each list. General data occur precisely when <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x02264;</mo><mn>2</mn><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>b</mi><mo>&#x02264;</mo><mn>2</mn><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math>. On the plane with its standard area form, we reorder the flows of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mn>2</mn></msup><mi>y</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi><msup><mi>y</mi><mn>2</mn></msup></mrow></math> by slope. After normalization, the mixed coefficients in the logarithms of the factors count solutions up to affine changes of coordinate. The same weighted trees govern collisions of poles and interchanges of factors.</p><p>A second problem concerns rational differentials with their only zero at the origin and a pole of order <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02265;</mo><mn>3</mn></mrow></math> at infinity. There are at least three finite poles, all simple and labelled. Two residues diverge with fixed sum and the others remain fixed. Suppose no nonempty subsum of the merged list of finite residues vanishes. Modulo dilation, a fraction <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> of the solutions extend unramified to a double pole. The remaining sheets form monodromy cycles of length <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>2</mn></mrow></math>.</p>",
-  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bef6f4e2d8e71daed7d9a5cc807e535154a10f86/fjrw-simultaneous-residues/main.tex",
+  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/462fc12f51e410a32bc65416c53dd07005f42b68/fjrw-simultaneous-residues/main.tex",
   "pdf": {
-    "sha256": "4a348a90edbe1e822521948dd68415a91e5982052b27da7ed04194d22feddfe5",
-    "size_bytes": 530074,
+    "sha256": "e22bd560c4632919d8da20c6fb9334e6df614f2a9749c5572b6b1c181103f7e5",
+    "size_bytes": 530097,
     "pages": 36,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bef6f4e2d8e71daed7d9a5cc807e535154a10f86/fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf",
+    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/462fc12f51e410a32bc65416c53dd07005f42b68/fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf",
     "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf",
-    "source_commit": "bef6f4e2d8e71daed7d9a5cc807e535154a10f86",
+    "source_commit": "462fc12f51e410a32bc65416c53dd07005f42b68",
     "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
     "source_path": "fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf"
   },
@@ -78,6 +78,11 @@
       "name": "Zenodo",
       "doi": "10.5281/zenodo.25403222",
       "url": "https://zenodo.org/records/25403222"
+    },
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.25468376",
+      "url": "https://zenodo.org/records/25468376"
     }
   ]
 }

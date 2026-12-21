@@ -1,15 +1,15 @@
 [
   {
     "date": "2026-12-20",
-    "title": "Slope-ordered factorization of wall-crossing in two-variable open FJRW theory",
-    "url": "/papers/fjrw-slope-ordered-factorization/",
-    "description": "In genus-zero open FJRW theory, a homotopy of canonical boundary conditions can realize any prescribed order of the rays between compatible, realizable symmetric systems. The revised introduction follows five maximal twists for the quintic. A count that vanishes at both ends takes opposite signs along two paths. Requiring one critical time per subset of labels can force two rays to contribute together."
-  },
-  {
-    "date": "2026-12-20",
     "title": "Simultaneous residues of rational differentials and Hamiltonian wall-crossing",
     "url": "/papers/fjrw-simultaneous-residues/",
     "description": "Counting configurations of poles on the affine line gives the mixed coefficients in a factorization of two Hamiltonian flows. The revised introduction follows three marked points. Two configurations coalesce in a single collision. A determinant in the second Hamiltonian bracket recovers the multiplicity two. A separate calculation identifies which 168 of 840 quartic solutions acquire a double pole in a fixed coordinate."
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Slope-ordered factorization of wall-crossing in two-variable open FJRW theory",
+    "url": "/papers/fjrw-slope-ordered-factorization/",
+    "description": "In genus-zero open FJRW theory, a homotopy of canonical boundary conditions can realize any prescribed order of the rays between compatible, realizable symmetric systems. The revised introduction follows five maximal twists for the quintic. A count that vanishes at both ends takes opposite signs along two paths. Requiring one critical time per subset of labels can force two rays to contribute together."
   },
   {
     "date": "2026-12-20",
