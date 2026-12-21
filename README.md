@@ -398,11 +398,10 @@ five knot-instanton papers, six Calabi–Yau smoothability papers, the
 cobordism papers, and the Beyond HRP paper with its replication code
 respectively. A manuscript without a catalogue page yet is listed with a link
 to its research guide instead of a paper page. Titles follow `papers/index.html`.
-Every manuscript link outside the catalogue and the paper pages, including the
-explorers' "Read the paper" buttons, reading lists and the essays, leads to arXiv
-or SSRN when the catalogue's archive record names one and otherwise to the paper
-page; `tools/integrate-site.py` rewrites repository PDF links accordingly (absolute
-site addresses on `standalone.html` copies), and `tools/check-editorial.py` fails on
+Manuscript links in explorers' "Read the paper" buttons, reading lists and essays
+lead to arXiv or SSRN when the catalogue's archive record names one and otherwise
+to the paper page. `tools/integrate-site.py` rewrites repository PDF links accordingly
+(absolute site addresses on `standalone.html` copies). `tools/check-editorial.py` fails on
 a remaining repository PDF link or a reading-list entry that bypasses an arXiv or
 SSRN record. Only the catalogue and paper pages keep "current version (PDF)" links.
 The common reading-section layout lives in `assets/style.css`.
@@ -612,8 +611,12 @@ Maintain the reached-component and physical-model qualifications.
 The [Universal curve counting guide](research/calabi-yau/universal-curve-counting/)
 gives reading paths through integral generators, circle exchange and spectral
 curves, conifold specialization and local wall crossing. Its source is
-`content/universal-curve-counting-guide.html`. The parent guide keeps the transition
-examples at `#universal-curve-counting`. The two-circle introduction belongs to
+`content/universal-curve-counting-guide.html`. Link each listed paper in the prose
+using `/papers/<slug>/`. With `inline_archives` enabled, the editorial build checks
+coverage and turns these links into arXiv links or direct Zenodo records for the
+catalogued editions. The numbered reading list keeps the local paper pages.
+The parent guide keeps the transition examples at `#universal-curve-counting`.
+The two-circle introduction belongs to
 Physics. The mathematical papers in `CIRCLE_MATH` in `tools/build-editorial.py`
 share the `#circle-exchange` reading route, the Physics companion list and a
 catalogue series with a direct link to the section. The two spectral papers

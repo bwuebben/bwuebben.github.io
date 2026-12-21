@@ -345,6 +345,7 @@ SUBGUIDES={
    entry_links=[("#the-fraction","Start with two thirds"),("#normal-geometry","Try the two degrees"),("#manuscripts","Find a paper")],
    image="conifold",hero_fragment="universal-curve-weights",stylesheet="assets/universal-curve-counting.css",
    stem="universal-curve-counting-guide",section="universal-curve-counting",
+   inline_archives=True,
    companion_slugs={"circle-exchange-local-curves"},
    paper_anchors={"area-recovery-normal-bundles":"area-recovery",
                   "homology-super-rigid-operators":"moving-covers",
@@ -638,6 +639,28 @@ def manuscript_item(i,slug):
     item=FORTHCOMING[slug]
     return f'''<li><span class="paper-number">{i:02}</span><div><h3>{E(item["title"])}</h3><p class="small">{E(item["role"])}</p><p class="small">{E(item["status"])} · {item["year"]}</p><details><summary>Read a summary</summary>{item["summary"]}</details></div></li>'''
 
+def inline_archive_links(text, slugs):
+    """Resolve paper links in the guide prose before adding the local reading list."""
+    cited=set()
+    def replace(match):
+        slug=match[1]
+        paper=by_slug[slug]
+        archive=paper["archive"]
+        if archive["name"]=="arXiv":
+            url=archive["url"]
+        elif archive["name"]=="Zenodo":
+            edition=archive["version_doi"].rsplit(".",1)[1]
+            url=f"https://zenodo.org/records/{edition}"
+        else:
+            raise ValueError(f"{slug} needs an arXiv or Zenodo record")
+        cited.add(slug)
+        return f'href="{E(url)}" title="{E(paper["title"])} ({archive["name"]})"'
+    text=re.sub(r'href="/papers/([a-z0-9-]+)/"',replace,text)
+    missing=set(slugs).intersection(by_slug)-cited
+    if missing:
+        raise ValueError("Missing inline paper links: "+", ".join(sorted(missing)))
+    return text
+
 def build_subguides():
     for p in programs:
         for sg in SUBGUIDES.get(p["slug"],[]):
@@ -648,6 +671,8 @@ def build_subguides():
             missing=[s for s in slugs if s not in by_slug and s not in FORTHCOMING]
             assert not missing,"Unknown manuscripts in focused guide: "+", ".join(missing)
             assert all(s in roles for s in slugs if s in by_slug),"Every catalogue paper in a focused guide needs a role"
+            if sg.get("inline_archives"):
+                text=inline_archive_links(text,slugs)
             hero_art=(ROOT/f'content/{sg["hero_fragment"]}.html').read_text() if sg.get("hero_fragment") else f'<img src="/assets/illustrations/{sg["image"]}.svg" width="800" height="500" alt="Schematic illustration of {E(sg["short"])}">'
             subtitle=f'<p class="small">{E(sg["subtitle"])}</p>' if sg.get("subtitle") else ''
             if sg.get("intro_fragment"):
