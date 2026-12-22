@@ -12,9 +12,6 @@
 .edition .page-contents { margin-bottom: 0; border-bottom: 0; padding-bottom: 1.4rem; }
 .edition .focus h2 { font-size: clamp(1.95rem, 3vw, 2.65rem); }
 .edition .focus .kicker { color: var(--accent); }
-.edition .focus a:is([href^="https://arxiv.org/"], [href^="https://zenodo.org/"]):not(:hover) {
-  border-bottom-color: color-mix(in srgb, currentColor 40%, transparent);
-}
 .edition .focus > div { max-width: 71ch; }
 .edition .focus h3 { margin: 1.75rem 0 .7rem; }
 .edition .focus-lede { font-size: 1.28rem; line-height: 1.52; }

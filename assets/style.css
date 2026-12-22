@@ -32,6 +32,20 @@ body {
 a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
 a:hover { color: var(--accent-lit); border-bottom-color: currentColor; }
 
+/* Persistent underlines belong to prose. Guides also use paragraphs for
+   breadcrumbs, manuscript metadata and groups of standalone links. */
+main :where(
+  p:not([class]), p.prose, p.intro, p.focus-lede, p.explore, p.endnote,
+  .section-block > p.small, .prose-columns p.small, .guide-aside p.small,
+  .next-reading p.small, .paper-reading p.small
+) a:not(.button, .quiet-link, .paper-browser a, .paper-citation a, .result-paths a, .count .papers a) {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 40%, transparent);
+
+  &:hover { color: var(--accent-lit); border-bottom-color: currentColor; }
+}
+
 a:focus-visible,
 .site-nav summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
