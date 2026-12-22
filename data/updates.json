@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Integral periods of simultaneous residues on pointed lines and graded spin disks",
+    "url": "/papers/fjrw-residue-periods/",
+    "description": "For three red marks and two blue marks, the residue equations have 144 generic solutions, yet the least positive degree of an integral cycle over the five residue phases is 36. The revised introduction constructs a cycle of degree 36 and asks why subtracting cycles cannot give degree 12. On a disk, two choices of scales have the same degree six. Along the same loop of residues, the direction between the marks makes half a turn for one choice and stays fixed for the other."
+  },
+  {
+    "date": "2026-12-21",
     "title": "Signed residue correspondences and wall-crossing on graded spin disks",
     "url": "/papers/fjrw-signed-residues/",
     "description": "All three residue solutions can return to their starting points while their motion obstructs a regular family of Witten multisections on graded spin disks. The revised introduction compares two loops in the quartic theory. On one, the direction between the marks turns once and the signed intersection numbers are −6 and 6 in two different moduli spaces. On the other, the direction stays fixed and both numbers vanish. For the elementary exchange with fixed extremal ends, prescribed lower homotopies and no other moving zeros, the prescribed motion extends regularly to both spaces under real gluing exactly when the product A²B of the residue targets has a logarithm."
