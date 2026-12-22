@@ -2376,12 +2376,12 @@
       "label": "Wall crossing and scattering in open FJRW theory",
       "status": "Preprint",
       "publication_date": "2026-12-19",
-      "revision_date": "2026-12-19",
+      "revision_date": "2026-12-21",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25423372",
         "url": "https://doi.org/10.5281/zenodo.25423372",
-        "version_doi": "10.5281/zenodo.25423373"
+        "version_doi": "10.5281/zenodo.25511765"
       },
       "citation_doi": "10.5281/zenodo.25423372",
       "resources": [
@@ -2424,19 +2424,26 @@
           "url": "https://bwuebben.github.io/papers/fjrw-residue-periods/"
         }
       ],
-      "verified_on": "2026-12-19",
-      "abstract_html": "<p>We give a sufficient condition for a formal deformation of a positive hyperbolic monomial substitution in two variables to be conjugate to its monomial part. We allow Laurent supports bounded below in both eigenvector coordinates at each parameter degree. The condition orders linear forms positive on the exponent shifts of successive wall factors. Splitting the successive errors between the two ends of the infinite cyclic cover gives a continuous conjugacy and lifts the entire basis of orbit sums with its multiplication. A separate obstruction at the constant coefficient can prevent a full lift at first order, even after passage to finite covers. For the six-sheeted sextic scattering surface we classify the connected spanning subgraphs of the twelve monomial seams with one circuit. Of the 499 with positive hyperbolic trace, 495 admit a full lift in some sector and four fail in every sector. The other 171 have negative trace and admit only scalar invariants on the base among series with locally finite convolution powers.</p>",
-      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/b22022e20cff1dbc8c6a13d592b9307a8ba61216/fjrw-theta-bases/main.tex",
+      "verified_on": "2026-12-21",
+      "abstract_html": "<p>We give a sufficient condition for monomial orbit sums on an annulus to lift to a topological basis of invariants with the same multiplication. The return is a monomial substitution with exponent matrix in <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi mathvariant=\"normal\">SL</mi><mn>2</mn></msub><mo>(</mo><mi>ℤ</mi><mo>)</mo></math> of trace greater than two, followed by a finite product of formal wall automorphisms trivial at order zero. At each order we allow Laurent support in a translate of a sector between consecutive eigenrays.</p><p>For each wall factor we require a linear form in the interior of the dual sector positive on every exponent shift of that factor minus the identity. There must be finitely many such shifts per factor and order. The rays of the forms must turn monotonically, returning after one period by precomposition with the inverse matrix. Splitting corrections between the two ends of the cyclic cover gives a continuous conjugacy to the monomial substitution.</p><p>On the sextic surface of <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo>(</mo><mn>3</mn><mo>,</mo><mn>6</mn><mo>)</mo></math> open FJRW theory twelve monomial gluings join six sheets. Of the 499 connected spanning subgraphs with a single circuit of trace greater than two, 495 admit such a theta basis in some sector. In the other four a first-order obstruction excludes a full lift in every sector, even on finite covers.</p>",
+      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bb7f63788fc0e3bde66ad76dd39af679aaf5010b/fjrw-theta-bases/main.tex",
       "pdf": {
-        "sha256": "68a12c6b7a369fc5fd251036062afa47bff0954d7a50a8447058eb8ff8b10c90",
-        "size_bytes": 310970,
-        "pages": 12,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/b22022e20cff1dbc8c6a13d592b9307a8ba61216/fjrw-theta-bases/fjrw-theta-bases.pdf",
+        "sha256": "9eb8eeb9d3a42d51d45207d88acc753ed900d04c6f6018a90add345b847b9af2",
+        "size_bytes": 377227,
+        "pages": 16,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bb7f63788fc0e3bde66ad76dd39af679aaf5010b/fjrw-theta-bases/fjrw-theta-bases.pdf",
         "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-theta-bases/fjrw-theta-bases.pdf",
-        "source_commit": "b22022e20cff1dbc8c6a13d592b9307a8ba61216",
+        "source_commit": "bb7f63788fc0e3bde66ad76dd39af679aaf5010b",
         "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
         "source_path": "fjrw-theta-bases/fjrw-theta-bases.pdf"
-      }
+      },
+      "archive_history": [
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25423373",
+          "url": "https://zenodo.org/records/25423373"
+        }
+      ]
     },
     {
       "slug": "small-dolbeault-eigenvalues",

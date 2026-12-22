@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Theta bases for hyperbolic monodromy on a sextic scattering surface</title>
+      <link>https://bwuebben.github.io/papers/fjrw-theta-bases/</link>
+      <guid>https://bwuebben.github.io/papers/fjrw-theta-bases/#update-2026-12-21</guid>
+      <description>Two annuli on the sextic scattering surface have monomial returns of trace 38, yet changing one gluing leaves a wall that prevents an orbit sum from lifting. The revised introduction follows the term that reaches the origin and contributes an uncancelled half. In the opposite sector all orbit sums lift with their multiplication unchanged. Of the 499 connected spanning graphs with a single circuit of trace greater than two, 495 admit such a basis in some sector. The other four fail in every sector, even on finite covers.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Integral periods of simultaneous residues on pointed lines and graded spin disks</title>
       <link>https://bwuebben.github.io/papers/fjrw-residue-periods/</link>
       <guid>https://bwuebben.github.io/papers/fjrw-residue-periods/#update-2026-12-21</guid>

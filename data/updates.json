@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Theta bases for hyperbolic monodromy on a sextic scattering surface",
+    "url": "/papers/fjrw-theta-bases/",
+    "description": "Two annuli on the sextic scattering surface have monomial returns of trace 38, yet changing one gluing leaves a wall that prevents an orbit sum from lifting. The revised introduction follows the term that reaches the origin and contributes an uncancelled half. In the opposite sector all orbit sums lift with their multiplication unchanged. Of the 499 connected spanning graphs with a single circuit of trace greater than two, 495 admit such a basis in some sector. The other four fail in every sector, even on finite covers."
+  },
+  {
+    "date": "2026-12-21",
     "title": "Integral periods of simultaneous residues on pointed lines and graded spin disks",
     "url": "/papers/fjrw-residue-periods/",
     "description": "For three red marks and two blue marks, the residue equations have 144 generic solutions, yet the least positive degree of an integral cycle over the five residue phases is 36. The revised introduction constructs a cycle of degree 36 and asks why subtracting cycles cannot give degree 12. On a disk, two choices of scales have the same degree six. Along the same loop of residues, the direction between the marks makes half a turn for one choice and stays fixed for the other."
