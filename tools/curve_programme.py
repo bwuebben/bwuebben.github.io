@@ -74,6 +74,6 @@ def build(page, papers, write):
         return f'/{name}?v={sha256((ROOT / name).read_bytes()).hexdigest()[:12]}'
 
     page(f"research/{SLUG}/index.html", "Curves, Particles and Symmetry",
-         "What are we counting when we count curves? A lecture, a mathematical survey and seven questions connecting enumerative geometry, symmetry and particle physics.",
+         "Can we count particles by counting curves? A lecture and a mathematical survey explore how string theory and M-theory connect the geometry of curves to particle physics.",
          body, extra=f'<link rel="stylesheet" href="{asset("css")}">\n<script defer src="{asset("js")}"></script>',
          cls="curve-programme")
