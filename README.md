@@ -25,7 +25,7 @@ subject guides, `/explorers/`, `/gallery/`, `/writing/` and its interactive essa
 
 The Research Programs menu starts with Overview, followed by the six topic guides
 and the focused programme guides, grouped under Topic guides, Focused guides and Atlas. The Atlas subsection links Degeneration to its interactive paper atlas.
-The focused guides are Atiyah–Floer theory, Stability & Degeneration, Categorical Kähler Geometry, Open FJRW theory, Calabi–Yau smoothability and Universal curve counting. Equivariant Quantum Geometry has its own section and manuscript group in Geometry & moduli. In `site.json`,
+The focused guides are Atiyah–Floer theory, Stability & Degeneration, Categorical Kähler Geometry, Open FJRW theory, Calabi–Yau smoothability, Universal curve counting and Curves, Particles and Symmetry. Equivariant Quantum Geometry has its own section and manuscript group in Geometry & moduli. In `site.json`,
 an optional `heading` on a menu link inserts a section label before that link.
 
 Every public HTML page uses the same ∑ browser-tab icon, defined once in
@@ -646,6 +646,20 @@ has two programmes,
 "Knots and the pillowcase" (`content/topology-knots.html`, developing) and
 "Atiyah–Floer functoriality" (`content/topology-atiyah-floer.html`, integrated:
 Paper III joins the signed comparison to the usual framed instanton maps).
+
+### Curves, Particles and Symmetry
+
+The [programme guide](research/curves-particles-and-symmetry/) connects the
+Calabi–Yau, Geometry and Physics guides. Each paper keeps its existing catalogue
+home. Edit the seven questions in `content/curves-particles-and-symmetry.html`
+and the shared homepage and Research feature in `content/curve-programme-feature.html`.
+The editorial build calls `tools/curve_programme.py` to draw the Möbius strip,
+assemble the contents and use catalogue titles for the six preprints. The two
+overview PDFs are website reading copies in the guide directory. Preserve their
+URLs and check the page counts when replacing them. The six preprint pages link
+back to the programme alongside their subject links. With a preview server
+running, use `node tools/check-curve-programme.cjs http://127.0.0.1:8000`
+to test the two turns, the grading table, the PDFs and the reading routes.
 
 ## Open FJRW theory
 

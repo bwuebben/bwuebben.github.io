@@ -1,0 +1,79 @@
+"""Build the cross-programme guide without changing papers' existing subject homes."""
+from hashlib import sha256
+from html import escape
+from math import cos, sin, tau
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+SLUG = "curves-particles-and-symmetry"
+PAPERS = [
+    ("integral-local-series", "Which rotations work?"),
+    ("elementary-characters", "What survives on the diagonal?"),
+    ("genus-two-double", "Where do two gradings come from?"),
+    ("prescribed-cycles", "What changes when curves meet?"),
+    ("del-pezzo-periods", "How do we tell two minima apart?"),
+    ("dirac-hilbert-schemes", "Which states stay together?"),
+]
+
+
+def ribbon():
+    """Project a Möbius strip. The two edge polylines use the same angular samples."""
+    def point(t, s):
+        twist = t / 2 + .95
+        radius = 169 + s * cos(twist)
+        x = radius * sin(t)
+        y = .53 * radius * cos(t) - .848 * s * sin(twist)
+        return f"{262 + .965*x + .26*y:.1f},{171 - .26*x + .965*y:.1f}"
+
+    def rail(s, n):
+        return " ".join(point(tau*i/n, s) for i in range(n+1))
+
+    # The ruled cross-sections end at the two lifts of a point on the core circle.
+    ribs = " ".join(f"M{point(tau*i/112,-72)}L{point(tau*i/112,72)}" for i in range(112))
+    mesh = " ".join("M" + rail(j*6, 96) for j in range(-11, 12) if j)
+    a, b = rail(72, 192), rail(-72, 192)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 524 342" role="img" aria-label="A Möbius strip with two marked points at the ends of one cross-section">
+<style>
+.twist {{ --wine:#82302f; --ochre:#996223; --grid:#513125; --dot:#fbfaf8; --sea:#1a615f; }}
+@media (prefers-color-scheme:dark) {{ .twist {{ --wine:#eda09a; --ochre:#edc183; --grid:#ece0c5; --dot:#16161a; --sea:#7fd1c2; }} }}
+</style>
+<g class="twist" fill="none" stroke-linejoin="round">
+  <path d="M{a} {b}Z" fill="var(--ochre)" fill-opacity=".085" fill-rule="evenodd"/>
+  <path d="{ribs}" stroke="var(--grid)" stroke-width=".68" opacity=".52"/>
+  <path d="{mesh}" stroke="var(--wine)" stroke-width=".73" opacity=".77"/>
+  <path d="M{rail(0, 144)}" stroke="var(--ochre)" stroke-width="1.7" stroke-dasharray="3 4"/>
+  <g stroke-width="2.5">
+    <polyline class="edge" points="{a}" stroke="var(--wine)"/>
+    <polyline class="edge" points="{b}" stroke="var(--sea)"/>
+  </g>
+  <path class="cross-section" d="M{point(0,72)}L{point(0,-72)}" stroke="var(--ochre)" stroke-width="2.6"/>
+  <g stroke="var(--dot)" stroke-width="2.5">
+    <circle class="traveller" transform="translate({point(0,72)})" r="8.5" fill="var(--wine)"/>
+    <path class="traveller" transform="translate({point(0,-72)})" d="M0 -11L11 0 0 11 -11 0Z" fill="var(--sea)"/>
+  </g>
+</g>
+</svg>"""
+
+
+def build(page, papers, write):
+    art = ribbon()
+    write("assets/illustrations/twisted-ribbon.svg", art)
+    source = (ROOT / f"content/{SLUG}.html").read_text()
+    questions = re.findall(r'<section class="question" id="([^"]+)">.*?<h2>(.*?)</h2>', source, re.S)
+    assert len(questions) == 7 and len(set(anchor for anchor, _ in questions)) == 7
+    contents = "".join(f'<li><a href="#{anchor}">{title}</a></li>' for anchor, title in questions)
+    studies = "".join(
+        f'<li><a href="/papers/{slug}/"><span>{escape(question)}</span>'
+        f'{escape(papers[slug]["title"])}&nbsp;<span aria-hidden="true">↗</span></a></li>'
+        for slug, question in PAPERS
+    )
+    body = source.replace("{{RIBBON}}", art).replace("{{QUESTIONS}}", contents).replace("{{STUDIES}}", studies)
+    def asset(ext):
+        name = f"assets/{SLUG}.{ext}"
+        return f'/{name}?v={sha256((ROOT / name).read_bytes()).hexdigest()[:12]}'
+
+    page(f"research/{SLUG}/index.html", "Curves, Particles and Symmetry",
+         "What are we counting when we count curves? A lecture, a mathematical survey and seven questions connecting enumerative geometry, symmetry and particle physics.",
+         body, extra=f'<link rel="stylesheet" href="{asset("css")}">\n<script defer src="{asset("js")}"></script>',
+         cls="curve-programme")

@@ -1,0 +1,172 @@
+<header class="curve-opening">
+  <div>
+    <p class="kicker"><a href="/research/">Research Programs</a> &nbsp; / &nbsp; Focused guide</p>
+    <h1>Curves, Particles<br>and <em>Symmetry</em></h1>
+    <p class="big-question">What are we counting when we count curves?</p>
+    <div class="curve-jumps"><a class="quiet-link" href="#readings">Lecture &amp; survey ↓</a><a class="quiet-link" href="#contents">Seven questions ↓</a></div>
+    <p class="intro">Mark the ends of a line across a Möbius strip. Carry it once around the strip. There are still two marks. Each is now where the other began.</p>
+    <p class="intro">Much of my work in geometry and physics begins with this distinction. We know the count. Can we follow the individual objects?</p>
+  </div>
+  <figure class="double-cover">
+    {{RIBBON}}
+    <figcaption>
+      <button type="button" hidden>Follow one turn</button>
+      <span role="status">The two marks lie on a single edge.</span>
+    </figcaption>
+  </figure>
+</header>
+
+<section class="curve-readings" id="readings" aria-label="Two introductions to the programme">
+  <a href="curves-particles-and-symmetry.pdf" type="application/pdf">
+    <p class="kicker">Start here &nbsp; / &nbsp; Lecture</p>
+    <h2>Curves, Particles and Symmetry</h2>
+    <p>Start with the twenty-seven lines on a cubic surface. Let the surface vary and watch the lines change places. What could play the part of a line in the physics of particles?</p>
+    <span class="reading-link">Read the lecture <span aria-hidden="true">↗</span></span>
+    <span class="reading-size">PDF · 15 pages</span>
+  </a>
+  <a href="what-belongs-to-a-curve.pdf" type="application/pdf">
+    <p class="kicker">Mathematical survey</p>
+    <h2>What Belongs to a Curve?</h2>
+    <p>A curve can be isolated even when its double moves in two families. Follow their contribution from an integral product to a space of ten classes with two gradings.</p>
+    <span class="reading-link">Read the survey <span aria-hidden="true">↗</span></span>
+    <span class="reading-size">PDF · 19 pages</span>
+  </a>
+</section>
+
+<nav class="curve-index" id="contents" aria-label="On this page" tabindex="-1" data-return-label="Contents">
+  <div><p class="kicker">The programme</p><h2>Seven questions</h2>
+    <a class="quiet-link" href="#research-papers">The six research papers ↓</a>
+  </div>
+  <ol>{{QUESTIONS}}</ol>
+</nav>
+
+<section class="question" id="integers">
+  <header><p class="kicker">I &nbsp; / &nbsp; Multiple covers</p>
+    <h2>Why should there be integers?</h2>
+  </header>
+  <div>
+    <p>A map can trace a curve twice. Do we count a new curve, or have we already paid for it when we counted the original once?</p>
+    <p>Physics suggests a way to keep the books. A single particle travelling around a circle can wind twice. If we knew what each particle contributed at every winding, we could subtract all the repetitions and ask how many new particles remain. We would expect an integer, possibly negative because the count carries signs.</p>
+    <p>In the product proposed by John Pardon, I found a <a href="/papers/universal-integrality-counterexample/">fractional part of two thirds</a>. The difficulty lay in the model used for a neighbourhood of a curve. It rotated the two complex directions transverse to the curve together.</p>
+    <p>Reverse the second rotation and give the two normal lines equal degrees. For smooth projective Calabi–Yau threefolds the resulting <a href="/papers/integral-generators-threefold-curves/">universal product has integral exponents</a>. We can prove this before taking a numerical curve count.</p>
+    <a class="quiet-link" href="/research/calabi-yau/universal-curve-counting/">The hunt for the integers ↗</a>
+  </div>
+</section>
+
+<section class="question" id="circles">
+  <header><p class="kicker">II &nbsp; / &nbsp; Circle exchange</p>
+    <h2>What does it mean to exchange two circles?</h2>
+  </header>
+  <div>
+    <p>Give the curve two more complex normal directions. We can now rotate either of two pairs of directions, leaving the other pair still. Each rotation picks out its own three-dimensional space of fixed points.</p>
+    <p>On the first space we sort the objects to be counted by an integer, the Euler characteristic of a sheaf. On the second space we can ask how a state transforms when we rotate a plane. This too gives an integer, the weight of the rotation.</p>
+    <p>The surprise is that the same variable plays both parts. For balanced local curves of positive genus, the <a href="/papers/all-orders-circle-exchange/">two normalized indices agree</a> after exchanging the variables with the prescribed shift. The equality holds in every positive multiplicity, even as the normal line varies over its whole family.</p>
+    <p>An index is an alternating sum. Two contributions can disappear from it by cancelling one another. Could we follow the objects themselves <a href="/papers/circle-exchange-before-index/">before taking that sum</a>?</p>
+  </div>
+</section>
+
+<section class="question" id="symmetry">
+  <header><p class="kicker">III &nbsp; / &nbsp; Quantum geometry</p>
+    <h2>What can a symmetry distinguish that a number cannot?</h2>
+  </header>
+  <div>
+    <p>Blow up the three corners of a triangle in the projective plane. There are now two ways back to a plane. We can undo what we have just done, or we can contract the three sides of the triangle, which no longer meet.</p>
+    <p>In the mirror description there are two minima. Which minimum belongs to which plane? Both give the value −3. Even the integrals one naturally writes down at the two minima agree as functions.</p>
+    <p>The <a href="/papers/fan-symmetries-exceptional-collections/">fan symmetry theorem</a> tells us how symmetries act on the individual objects and gives orthogonality within a group of equal values. Here the symmetry interchanges the two planes. Pull back a line from each and take their difference. This class changes sign. Insert it in the measurement, and the two answers are opposite.</p>
+    <p>Fixing the sign in the comparison of the integrals <a href="/papers/del-pezzo-periods/">identifies the two objects individually</a> at a chosen phase. This gives us a useful question to take back to curves. Which measurement would separate contributions that a count combines?</p>
+    <a class="quiet-link" href="/research/geometry/#equivariant-quantum-geometry">Equivariant quantum geometry ↗</a>
+  </div>
+</section>
+
+<section class="question" id="states">
+  <header><p class="kicker">IV &nbsp; / &nbsp; Two gradings</p>
+    <h2>Where do elementary states come from?</h2>
+  </header>
+  <div>
+    <p>Take a general balanced local curve of genus two. The curve itself cannot move, but two sheets can separate and rejoin at branch points. They can do this in either normal direction. The two families of doubles meet at the original doubled curve.</p>
+    <p>There are two degrees to keep track of. One comes from varying the sheaf over a given support, the other from moving the support. If we add them too early, we lose the difference between two classes even when they have quite different origins.</p>
+    <figure class="weight-table">
+      <fieldset>
+        <legend>Ten classes on the genus-two double</legend>
+        <input type="radio" name="grading" id="two-weights" checked><label for="two-weights">Two degrees</label>
+        <input type="radio" name="grading" id="total-weight"><label for="total-weight">Add the degrees</label>
+      </fieldset>
+      <div class="split-weights">
+      <table>
+        <caption class="visually-hidden">Numbers of classes by first and second degree</caption>
+        <thead><tr><th scope="col">Weight</th><th scope="col">−2</th><th scope="col">−1</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">+1</th><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+          <tr><th scope="row">0</th><td>0</td><td>0</td><td>4</td><td>0</td><td>0</td></tr>
+          <tr><th scope="row">−1</th><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+        </tbody>
+      </table>
+      <p class="weight-note">Read the first degree across and the second down. The highlighted classes at (−2, 1) and (0, −1) belong to different triplets. What happens if we add the degrees?</p>
+      </div>
+      <div class="total-weights">
+        <table aria-label="Numbers of classes by total degree">
+          <thead><tr><th scope="col">Degree</th><th scope="col">−3</th><th scope="col">−2</th><th scope="col">−1</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th></tr></thead>
+          <tbody><tr><th scope="row">Classes</th><td>1</td><td>0</td><td>2</td><td>4</td><td>2</td><td>0</td><td>1</td></tr></tbody>
+        </table>
+        <p class="weight-note">Both highlighted classes now have degree −1. We can still count ten classes, but we can no longer read off the two triplets.</p>
+      </div>
+    </figure>
+    <p>One can <a href="/papers/elementary-characters/">count bundles with a nilpotent field</a> over finite fields in every rank. In sufficiently large degree the normalized logarithm of this count sees only the sum of the two degrees above. How can geometry separate them again?</p>
+    <p>The key is to filter the cohomology over the <em>whole</em> space of supports before restricting to one family. A class from the other family can still reach us at the crossing. For odd Euler characteristic, after removing the common Jacobian, the <a href="/papers/genus-two-double/">Calabi–Yau orientation gives the ten classes</a> above. Each of fifteen other sign choices coming from the determinant leaves only two.</p>
+    <p>A second construction begins with points in a plane. The points may move arbitrarily far apart. At positive resolution level, a <a href="/papers/dirac-hilbert-schemes/">Dirac operator on the centred Hilbert scheme</a> recovers the elementary character in every charge from square-integrable solutions. In our example it gives the same ten dimensions in the same places. Can we construct a natural map between the two spaces?</p>
+  </div>
+</section>
+
+<section class="question" id="balance">
+  <header><p class="kicker">V &nbsp; / &nbsp; Normal directions</p>
+    <h2>Why should a curve be balanced?</h2>
+  </header>
+  <div>
+    <p>We made two decisions when we recovered the integers. We rotated the normal lines in opposite directions, and we gave them equal degrees. How much of that choice did arithmetic force on us?</p>
+    <p>For a curve of genus three the normal degrees must add to four. Try two and two. Now try four and zero. In the evaluated local series both choices give integral exponents at opposite weights. In genus at least two, integrality selects the ratio of the rotation weights and leaves the division of the degrees free.</p>
+    <p>The second grading supplies a finer test. Reverse the internal rotation. Can we centre its weights so that the character is unchanged? In genus at least two, <a href="/papers/integral-local-series/">reflection at any one charge greater than one</a> detects exactly the equal division. Whether a physical theory requires that reflection remains open.</p>
+    <a class="quiet-link" href="/research/calabi-yau/universal-curve-counting/#normal-geometry">Try the two divisions of four ↗</a>
+  </div>
+</section>
+
+<section class="question" id="moving-curves">
+  <header><p class="kicker">VI &nbsp; / &nbsp; From a curve to a class</p>
+    <h2>What happens when curves meet and move?</h2>
+  </header>
+  <div>
+    <p>Arrange three curves in a triangle. To connect all three we need only two corners. There are three ways to choose them. All three enter the first joint contribution for positive-genus components on a surface when we count in the total space of its canonical bundle. With more components the same rule leads to a sum over spanning trees.</p>
+    <p>Now follow a whole pencil of genus-two curves. Their equations are linear combinations of two equations <i>f</i> and <i>g</i>. Squaring each combination traces a conic in the plane spanned by <i>f</i>², <i>fg</i> and <i>g</i>². On the surface in this example the full system of twice the class has dimension four.</p>
+    <figure>
+      <table>
+        <caption>Three stable-pair counts in the doubled class</caption>
+        <thead><tr><th scope="col">Euler characteristic</th><th scope="col">−4</th><th scope="col">−3</th><th scope="col">−2</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Doubles in the pencil</th><td>2</td><td>−15</td><td>2</td></tr>
+          <tr><th scope="row">The whole class</th><td>5</td><td>−52</td><td>322</td></tr>
+        </tbody>
+      </table>
+      <figcaption>The local threefold is the canonical bundle of a plane blown up at ten points. The last column uses very general points.</figcaption>
+    </figure>
+    <p>The numbers in the first column, 2 and 5, are just the Euler characteristics of a conic and of projective four-space. Two steps later the gap is much larger. The <a href="/papers/prescribed-cycles/">calculation over prescribed cycles</a> lets us see exactly how far we have travelled by following a single curve through its entire family.</p>
+  </div>
+</section>
+
+<section class="question" id="membranes">
+  <header><p class="kicker">VII &nbsp; / &nbsp; An open question</p>
+    <h2>What would M-theory have to explain?</h2>
+  </header>
+  <div>
+    <p>A membrane wrapped on a curve looks like a particle in the remaining dimensions. Wrap twice, and a new possibility arises. Two singly wrapped membranes may separate. What would make them a single particle?</p>
+    <p>Here is a test. In the genus-two example the two triplets contribute −2 to the genus-four coefficient of the signed count. Does that number survive in the index of normalizable relative states of two wrapped membranes, with the charges and boundary conditions fixed independently of the answer? If it does, can we still see a triplet at each of the two opposite weights?</p>
+    <p>The Dirac calculation takes place on a resolved space. As the resolution is removed, a state can spread out and lose all its mass in every bounded region. We still need a microscopic account of the dynamics and of which states survive.</p>
+    <p>And if physics sees only the whole curve class, the mathematical question remains. How far can we follow an individual contribution before it ceases to belong to the curve where we first found it?</p>
+    <a class="quiet-link" href="/research/physics/#topological-strings">Topological strings and curve counting ↗</a>
+  </div>
+</section>
+
+<section class="curve-studies" id="research-papers">
+  <p class="kicker">Further reading</p>
+  <h2>Six research papers</h2>
+  <ol>{{STUDIES}}</ol>
+  <a class="quiet-link" href="/research/calabi-yau/universal-curve-counting/#manuscripts">The wider curve-counting series ↗</a>
+</section>

@@ -38,9 +38,13 @@
           "href": "/research/ai-institutions/"
         },
         {
-          "label": "Atiyah–Floer theory",
-          "href": "/research/topology/atiyah-floer/",
+          "label": "Curves, Particles and Symmetry",
+          "href": "/research/curves-particles-and-symmetry/",
           "heading": "Focused guides"
+        },
+        {
+          "label": "Atiyah–Floer theory",
+          "href": "/research/topology/atiyah-floer/"
         },
         {
           "label": "Stability & Degeneration",

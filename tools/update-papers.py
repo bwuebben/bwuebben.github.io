@@ -126,6 +126,9 @@ def research_contexts():
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     contexts = module.paper_contexts()
+    from curve_programme import PAPERS, SLUG
+    for slug, _ in PAPERS:
+        contexts[slug]['curve_guide'] = f'/research/{SLUG}/'
     # Use the series number, independent of reading order or editorial rank.
     atlas = json.loads((ROOT / 'data/stability-degeneration-atlas.json').read_text())
     for item in atlas['papers']:
@@ -151,6 +154,8 @@ def context_line(c):
         number = c['atlas_id']
         link += (f' · <a href="../../research/geometry/quantitative-moduli/atlas/#paper-guide-{number:02}">'
                  f'Paper {number} in the Stability &amp; Degeneration atlas</a>')
+    if 'curve_guide' in c:
+        link += f' · <a href="../..{esc(c["curve_guide"])}">Curves, Particles and Symmetry</a>'
     if 'count_experiment' in c:
         anchor, title = c['count_experiment']
         link += f' · <a href="../../numerical-count/#{anchor}">{esc(title)} (interactive)</a>'

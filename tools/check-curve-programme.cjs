@@ -1,0 +1,86 @@
+// Run against the local preview with the same Playwright setup as check-site-header.cjs.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const {chromium} = require('playwright');
+const origin = process.argv[2] || 'http://127.0.0.1:8000';
+const route = '/research/curves-particles-and-symmetry/';
+const url = new URL(route, origin).href;
+const title = 'Curves, Particles and Symmetry';
+
+async function run(browser) {
+  const page = await browser.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(origin);
+  await page.locator('.site-nav summary', {hasText:'Research Programs'}).press('Enter');
+  const focus = page.locator('.nav-submenu-heading', {hasText:'Focused guides'});
+  const entry = focus.locator('+ li a');
+  assert.equal(await entry.textContent(), title);
+  await entry.click();
+  assert.equal(page.url(), url);
+  assert.equal(await page.locator('.curve-index li').count(), 7);
+  assert.equal(await page.locator('.question').count(), 7);
+  const studies = await page.locator('.curve-studies li a').evaluateAll(links => links.map(link => link.href));
+  assert.equal(new Set(studies).size, 6);
+  const pdfs = await page.locator('.curve-readings a').evaluateAll(links => links.map(link => link.href));
+  assert.deepEqual(pdfs, ['curves-particles-and-symmetry.pdf','what-belongs-to-a-curve.pdf'].map(name => url + name));
+  for (const href of pdfs) {
+    const response = await page.request.get(href);
+    assert.equal(response.status(), 200);
+    assert.match(response.headers()['content-type'], /^application\/pdf/);
+    assert.ok((await response.body()).equals(fs.readFileSync(path.join(__dirname, '..', new URL(href).pathname))));
+  }
+
+  const button = page.locator('.double-cover button');
+  const positions = () => page.locator('.traveller').evaluateAll(marks =>
+    marks.map(el => { const m = el.transform.baseVal.consolidate().matrix; return [m.e, m.f]; }));
+  const initial = await positions();
+  for (const reducedMotion of ['reduce','no-preference']) {
+    await page.emulateMedia({reducedMotion});
+    await button.press('Enter');
+    await page.locator('[role=status]', {hasText:'One turn'}).waitFor();
+    assert.deepEqual(await positions(), [...initial].reverse());
+    await button.press('Space');
+    await page.locator('[role=status]', {hasText:'Two turns'}).waitFor();
+    assert.deepEqual(await positions(), initial);
+  }
+  const expected = await page.locator('.split-weights tbody tr').evaluateAll(rows => {
+    const totals = Array(7).fill(0);
+    rows.forEach((row,y) => Array.from(row.cells).slice(1).forEach((td,x) => {
+      totals[x+2-y] += Number(td.textContent);
+    }));
+    return totals;
+  });
+  assert.equal(expected.reduce((a,b)=>a+b),10);
+  for (const width of [320,375,390,620,740,741,768,960,1024,1440]) {
+    await page.setViewportSize({width,height:800});
+    for (const [id,table] of [['total-weight','.total-weights'],['two-weights','.split-weights']]) {
+      await page.locator('label[for="'+id+'"]').click();
+      assert.ok(await page.locator(table).isVisible());
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1), width+'px');
+      if (id === 'total-weight') {
+        const actual = await page.locator(table+' td').evaluateAll(cells => cells.map(td=>Number(td.textContent)));
+        assert.deepEqual(actual, expected);
+      }
+    }
+  }
+  const plain = await browser.newPage({javaScriptEnabled:false, viewport:{width:360,height:780}});
+  await plain.goto(url);
+  assert.ok(await plain.locator('.double-cover button').isHidden());
+  assert.ok(await plain.locator('.split-weights').isVisible());
+  await plain.locator('label[for=total-weight]').click();
+  assert.ok(await plain.locator('.total-weights').isVisible());
+  for (const source of [...studies, '/', '/research/', '/research/calabi-yau/', '/research/calabi-yau/universal-curve-counting/', '/research/geometry/', '/research/physics/']) {
+    await plain.goto(new URL(source,origin).href);
+    const targets = await plain.locator('main a').evaluateAll(links => links.map(link=>link.href.split('#')[0]));
+    assert.ok(targets.includes(url), 'Missing programme link from '+source);
+  }
+  assert.deepEqual(errors,[]);
+  console.log('Guide links, both PDFs, both ribbon turns, reduced motion, ten viewport widths, weights and script-free reading passed.');
+}
+
+(async () => {
+  const browser = await chromium.launch(process.env.BROWSER_CHANNEL ? {channel:process.env.BROWSER_CHANNEL} : {});
+  try { await run(browser); } finally { await browser.close(); }
+})().catch(error=>{console.error(error);process.exitCode=1;});

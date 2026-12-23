@@ -1040,5 +1040,59 @@
       "paper": "hilbert-vertex-mirror",
       "reason": "The same torus fixed points appear in a mirror identity in which distinct partitions mix already for two points."
     }
+  ],
+  "framed-vertex-exchange": [
+    {
+      "paper": "hilbert-vertex-mirror",
+      "reason": "How do the fixed points mix under the mirror exchange for the Hilbert scheme of points in the plane?"
+    }
+  ],
+  "hilbert-vertex-mirror": [
+    {
+      "paper": "dirac-hilbert-schemes",
+      "reason": "On the same Hilbert scheme, which contributions survive when groups of points move apart?"
+    }
+  ],
+  "area-recovery-normal-bundles": [
+    {
+      "paper": "isolated-curves-normal-degrees",
+      "reason": "What can isolation during a deformation tell us about the two normal degrees?"
+    }
+  ],
+  "homology-super-rigid-operators": [
+    {
+      "paper": "isolated-curves-normal-degrees",
+      "reason": "Follow a deformation in which the curve must remain isolated even in the presence of double covers."
+    }
+  ],
+  "normal-degrees-area": [
+    {
+      "paper": "least-second-variation-covers",
+      "reason": "How small can the second variation become as the branched cover varies?"
+    }
+  ],
+  "isolated-curves-normal-degrees": [
+    {
+      "paper": "integral-local-series",
+      "reason": "Compare the geometric test for equal degrees with a reflection of the refined counting formula."
+    }
+  ],
+  "behrend-four-quintics": [
+    {
+      "paper": "quintic-double-covers",
+      "reason": "Compare the sheaf calculation with the virtual classes of maps on the same four quintics."
+    }
+  ],
+  "branch-zero-cycles": [
+    {
+      "paper": "quintic-double-covers",
+      "reason": "Follow how the ambient threefold affects the virtual zero-cycle of double covers of a fixed genus-two curve."
+    }
+  ],
+  "least-second-variation-covers": [
+    {
+      "paper": "area-recovery-normal-bundles",
+      "reason": "How does the behaviour of area on covers detect whether the normal bundle splits?"
+    }
   ]
 }

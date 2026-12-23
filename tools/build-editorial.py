@@ -515,7 +515,7 @@ def build_home():
         summary = re.split(r'(?<=[.!?])\s+(?=[A-Z])', u["description"])[0]
         date = datetime.fromisoformat(u["date"]).strftime("%-d %B %Y")
         updates.append(f'<article class="front-update"><time datetime="{u["date"]}">{date}</time><h3><a href="{E(u["url"],quote=True)}">{E(u["title"])}</a></h3><p>{E(summary)}</p></article>')
-    body = (ROOT/"content/home.html").read_text().replace("{{SELECTED_PAPERS}}", ''.join(paper_cards)).replace("{{RESEARCH_AREAS}}", research_cards()).replace("{{UPDATES}}", ''.join(updates))
+    body = (ROOT/"content/home.html").read_text().replace("{{CURVE_PROGRAMME}}", (ROOT/"content/curve-programme-feature.html").read_text()).replace("{{SELECTED_PAPERS}}", ''.join(paper_cards)).replace("{{RESEARCH_AREAS}}", research_cards()).replace("{{UPDATES}}", ''.join(updates))
     person = '<script type="application/ld+json">'+(ROOT/"data/person.json").read_text()+'</script>'
     version = __import__("hashlib").sha256((ROOT/"assets/home.css").read_bytes()).hexdigest()[:12]
     extra = f'<link rel="stylesheet" href="/assets/home.css?v={version}">'+person
@@ -590,7 +590,7 @@ def stage_table():
 GUIDE_CONTENTS = '<nav id="contents" class="page-contents" aria-label="On this page" tabindex="-1" data-return-label="Contents"><p class="kicker">On this page</p><ol>'
 
 def build_research():
-    page("research/index.html","Research","Reading guides to six strands of research by Bernd Wuebben.",'''<header class="page-intro"><p class="kicker">Research programs</p><h1>The questions<br>behind the papers.</h1><p class="intro">A paper isolates one question, sharply enough that an argument becomes possible. The sharpening has a price: the paper stops saying which constructions it borrowed, which distinctions it exposed for its neighbours, and what it left unresolved. These guides put that context back.</p><p><a class="button" href="/papers/">Complete collection of research papers ↗</a></p></header>'''+guide_rows()+stage_table()+(ROOT/"content/research-connections.html").read_text(),image="geometry")
+    page("research/index.html","Research","Reading guides to six strands of research by Bernd Wuebben.",'''<header class="page-intro"><p class="kicker">Research programs</p><h1>The questions<br>behind the papers.</h1><p class="intro">A paper isolates one question, sharply enough that an argument becomes possible. The sharpening has a price: the paper stops saying which constructions it borrowed, which distinctions it exposed for its neighbours, and what it left unresolved. These guides put that context back.</p><p><a class="button" href="/papers/">Complete collection of research papers ↗</a></p></header>'''+(ROOT/"content/curve-programme-feature.html").read_text()+guide_rows()+stage_table()+(ROOT/"content/research-connections.html").read_text(),image="geometry")
     missing=[slug for p in programs for slug in p["slugs"] if slug not in roles]
     assert not missing,"Every paper in a guide needs a one-line role in roles: "+", ".join(missing)
     for p in programs:
@@ -768,6 +768,8 @@ def main():
     build_explorers()
     build_research()
     build_subguides()
+    from curve_programme import build as build_curve_programme
+    build_curve_programme(page, by_slug, write)
     from stability_atlas import build_atlas
     build_atlas(page)
     build_about()
