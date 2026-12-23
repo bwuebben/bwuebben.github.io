@@ -988,5 +988,57 @@
       "paper": "fjrw-annular-scattering",
       "reason": "Compare the quartic annulus and the ordered wall operators at a joint."
     }
+  ],
+  "integral-local-series": [
+    {
+      "paper": "integral-generators-threefold-curves",
+      "reason": "How do local factors for a single curve become generators for counts on compact threefolds?"
+    }
+  ],
+  "elementary-characters": [
+    {
+      "paper": "genus-two-double",
+      "reason": "The large-degree calculation gives a diagonal specialization. On a genus-two double one can separate the two gradings geometrically."
+    },
+    {
+      "paper": "dirac-hilbert-schemes",
+      "reason": "The Dirac character gives an interpretation of the hook polynomials with independent variables."
+    }
+  ],
+  "genus-two-double": [
+    {
+      "paper": "elementary-characters",
+      "reason": "Compare the two gradings with the count obtained from the images of a nilpotent Higgs field."
+    },
+    {
+      "paper": "behrend-four-quintics",
+      "reason": "How do vanishing cycles change when the same sheaf is placed on four different compact threefolds?"
+    }
+  ],
+  "prescribed-cycles": [
+    {
+      "paper": "stable-pairs-triple-curve",
+      "reason": "What can obstruct integral splitting when one keeps the supporting curve fixed and increases its multiplicity to three?"
+    },
+    {
+      "paper": "genus-two-double",
+      "reason": "For a moving double cover the support map also distinguishes cohomology classes of the same total degree."
+    }
+  ],
+  "del-pezzo-periods": [
+    {
+      "paper": "fan-symmetries-exceptional-collections",
+      "reason": "How does a fan symmetry permute the integral labels when several critical points have the same value?"
+    }
+  ],
+  "dirac-hilbert-schemes": [
+    {
+      "paper": "elementary-characters",
+      "reason": "A different specialization of the hook formula counts nilpotent fields on a curve."
+    },
+    {
+      "paper": "hilbert-vertex-mirror",
+      "reason": "The same torus fixed points appear in a mirror identity in which distinct partitions mix already for two points."
+    }
   ]
 }

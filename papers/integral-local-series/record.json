@@ -1,0 +1,57 @@
+{
+  "slug": "integral-local-series",
+  "catalogue_title": "Integral generators and the normal weights of local curves",
+  "catalogue_anchor": "integral-local-series",
+  "title": "Integral generators and the normal weights of local curves",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-23",
+  "revision_date": "2026-12-23",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25582941",
+    "url": "https://doi.org/10.5281/zenodo.25582941",
+    "deposited_at": "2026-12-23T22:23:23.103948+00:00",
+    "version_doi": "10.5281/zenodo.25582942"
+  },
+  "citation_doi": "10.5281/zenodo.25582941",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/integral_local_series/main.pdf"
+    },
+    {
+      "label": "LaTeX source and checks",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/integral_local_series"
+    }
+  ],
+  "related": [
+    {
+      "label": "Integral generators for curve counting on threefolds",
+      "url": "https://bwuebben.github.io/papers/integral-generators-threefold-curves/"
+    },
+    {
+      "label": "The hunt for the integers",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#integral-local-series"
+    }
+  ],
+  "verified_on": "2026-12-23",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/e2e48d5317060445bfe4a93d3edd4d225295c7fe/integral_local_series/main.tex",
+  "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth projective curve of genus at least two and <math aria-label=\"L±\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>L</mi><mi>&#x000B1;</mi></msub></mrow></math> line bundles with <math aria-label=\"L₊ ⊗ L₋ = K_C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>L</mi><mo>&#x0002B;</mo></msub><mo>&#x02297;</mo><msub><mi>L</mi><mo>&#x02212;</mo></msub><mo>&#x0003D;</mo><msub><mi>K</mi><mi>C</mi></msub></mrow></math>. We prove that the local Gromov–Witten series of <math aria-label=\"L₊ ⊕ L₋\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>L</mi><mo>&#x0002B;</mo></msub><mo>&#x02295;</mo><msub><mi>L</mi><mo>&#x02212;</mo></msub></mrow></math> with nonzero circle weights is a product of balanced antidiagonal factors with integral exponents if and only if the weights are opposite. In that case any factorization of the canonical bundle in each genus gives a system of integral generators. For unequal degrees we detect a denominator in the contribution of a single thickening of prime multiplicity whenever the weight ratio is an integer of absolute value greater than one. For equal weights, exact calculations in degrees five and nine settle the four genera left open by the cubic obstruction. We also give a criterion for changing polynomial generators in the universal cycle algebra and show that a reflection symmetry of the refined partition formula detects equal degrees at any one multiplicity greater than one.</p>",
+  "pdf": {
+    "sha256": "0f9da3aa664f216352cbb5668f29d4a1fcfa66c1e4b2e8a1f00529e099c49aa7",
+    "size_bytes": 439644,
+    "pages": 13,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/e2e48d5317060445bfe4a93d3edd4d225295c7fe/integral_local_series/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/integral_local_series/main.pdf",
+    "source_commit": "e2e48d5317060445bfe4a93d3edd4d225295c7fe",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "integral_local_series/main.pdf"
+  }
+}

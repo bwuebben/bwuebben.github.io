@@ -6,6 +6,48 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Integral generators and the normal weights of local curves</title>
+      <link>https://bwuebben.github.io/papers/integral-local-series/</link>
+      <guid>https://bwuebben.github.io/papers/integral-local-series/#update-2026-12-23</guid>
+      <description>For a local curve of genus at least two, integrality forces opposite circle weights but allows unequal normal degrees. Reflection symmetry of the refined weights at any one multiplicity greater than one detects equality of the degrees.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Refined stable pairs and nilpotent Higgs fields on local curves</title>
+      <link>https://bwuebben.github.io/papers/elementary-characters/</link>
+      <guid>https://bwuebben.github.io/papers/elementary-characters/#update-2026-12-23</guid>
+      <description>Testing positivity on the generators of a nilpotent Higgs field retains a double curve that a test on the whole bundle would discard. In every rank and for every twist the normalized logarithmic count stabilizes in large degree. Another specialization of the same Laurent polynomial gives the normalized logarithm of the refined stable-pair series.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Two gradings on the vanishing cycles of a genus-two double</title>
+      <link>https://bwuebben.github.io/papers/genus-two-double/</link>
+      <guid>https://bwuebben.github.io/papers/genus-two-double/#update-2026-12-23</guid>
+      <description>Two classes of the same total degree on a genus-two double have different geometric origins. For general normal lines of degree one with canonical product and odd Euler characteristic, the perverse filtration separates them. Twisting the orientation by a nontrivial order-two local system from the determinant reduces the dimension after removing the Jacobian factor from ten to two.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stable pairs over prescribed cycles on local surfaces</title>
+      <link>https://bwuebben.github.io/papers/prescribed-cycles/</link>
+      <guid>https://bwuebben.github.io/papers/prescribed-cycles/#update-2026-12-23</guid>
+      <description>On the plane blown up at ten very general points, the third stable pair count over doubles of members of a genus-two pencil is 2. The whole doubled class gives 322. A formula for prescribed cycles with nodal support on a local surface records the interaction of the two branches at each node.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Integral labels and vanishing periods on the degree-six del Pezzo mirror</title>
+      <link>https://bwuebben.github.io/papers/del-pezzo-periods/</link>
+      <guid>https://bwuebben.github.io/papers/del-pezzo-periods/#update-2026-12-23</guid>
+      <description>Two minima of the degree-six del Pezzo mirror have identical scalar periods. An odd divisor distinguishes the two contractions to the plane. The periods determine a stability wall for point sheaves on the zero section of the canonical bundle. Quotients of these sheaves recover the contracted curves.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials</title>
+      <link>https://bwuebben.github.io/papers/dirac-hilbert-schemes/</link>
+      <guid>https://bwuebben.github.io/papers/dirac-hilbert-schemes/#update-2026-12-23</guid>
+      <description>An equivariant fixed point sum for two points can come entirely from free motion at infinity. For any number of points at positive resolution level, a plethystic logarithm isolates the square-integrable Dirac kernel. Its character gives unpunctured hook positivity with independent Laurent variables.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Theta bases for hyperbolic monodromy on a sextic scattering surface</title>
       <link>https://bwuebben.github.io/papers/fjrw-theta-bases/</link>
       <guid>https://bwuebben.github.io/papers/fjrw-theta-bases/#update-2026-12-21</guid>

@@ -1,0 +1,61 @@
+{
+  "slug": "dirac-hilbert-schemes",
+  "catalogue_title": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+  "catalogue_anchor": "dirac-hilbert-schemes",
+  "title": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-23",
+  "revision_date": "2026-12-23",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25582954",
+    "url": "https://doi.org/10.5281/zenodo.25582954",
+    "deposited_at": "2026-12-23T22:23:34.814839+00:00",
+    "version_doi": "10.5281/zenodo.25582955"
+  },
+  "citation_doi": "10.5281/zenodo.25582954",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/dirac_hilbert_schemes/main.pdf"
+    },
+    {
+      "label": "LaTeX source and checks",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/dirac_hilbert_schemes"
+    }
+  ],
+  "related": [
+    {
+      "label": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+      "url": "https://bwuebben.github.io/papers/hilbert-vertex-mirror/"
+    },
+    {
+      "label": "Refined stable pairs and nilpotent Higgs fields on local curves",
+      "url": "https://bwuebben.github.io/papers/elementary-characters/"
+    },
+    {
+      "label": "The hunt for the integers",
+      "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#dirac-hilbert-schemes"
+    }
+  ],
+  "verified_on": "2026-12-23",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/e2e48d5317060445bfe4a93d3edd4d225295c7fe/dirac_hilbert_schemes/abstract.tex",
+  "abstract_html": "<p>We compute the equivariant character of the <math aria-label=\"L²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>L</mi><mn>2</mn></msup></mrow></math> kernel of the Dolbeault Dirac operator on the centred Hilbert scheme of <math aria-label=\"m\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math> points of <math aria-label=\"ℂ²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>&#x02102;</mi><mn>2</mn></msup></mrow></math> with its hyperkähler quotient metric at positive level. We twist by any integral power of the tautological determinant and by <math aria-label=\"g\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi></mrow></math> independently graded exterior algebras of the holomorphic cotangent bundle. The kernel is finite-dimensional and concentrated in antiholomorphic degree <math aria-label=\"m − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math>. We obtain its ordinary character, up to a monomial, by taking the plethystic logarithm of a hook series and dividing out the translation factor. The proof compares an equivariant supertrace at two scales. At small scales it is a sum over fixed points. At large scales it is a sum over partitions of the points into groups whose centres move freely and whose internal states lie in the corresponding <math aria-label=\"L²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>L</mi><mn>2</mn></msup></mrow></math> kernels. A compactness theorem excludes concentration at intermediate scales. For determinant exponent <math aria-label=\"1 − g\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x02212;</mo><mi>g</mi></mrow></math> the formula implies the unpunctured positivity conjecture of Carlsson and Rodriguez-Villegas with independent Laurent variables.</p>",
+  "pdf": {
+    "sha256": "8ca2252f5355188bd2a48664a7e34d2778de8e963be12605559f81a97b657e9c",
+    "size_bytes": 450733,
+    "pages": 25,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/e2e48d5317060445bfe4a93d3edd4d225295c7fe/dirac_hilbert_schemes/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/dirac_hilbert_schemes/main.pdf",
+    "source_commit": "e2e48d5317060445bfe4a93d3edd4d225295c7fe",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "dirac_hilbert_schemes/main.pdf"
+  }
+}

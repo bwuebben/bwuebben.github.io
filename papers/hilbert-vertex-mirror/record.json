@@ -33,6 +33,10 @@
   ],
   "related": [
     {
+      "label": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+      "url": "https://bwuebben.github.io/papers/dirac-hilbert-schemes/"
+    },
+    {
       "label": "Formal vertex exchange in arbitrary framing rank",
       "url": "https://bwuebben.github.io/papers/framed-vertex-exchange/"
     },

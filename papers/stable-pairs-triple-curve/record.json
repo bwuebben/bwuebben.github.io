@@ -33,6 +33,10 @@
   ],
   "related": [
     {
+      "label": "Stable pairs over prescribed cycles on local surfaces",
+      "url": "https://bwuebben.github.io/papers/prescribed-cycles/"
+    },
+    {
       "label": "Area recovery, stable pairs, and the splitting of normal bundles",
       "url": "https://bwuebben.github.io/papers/area-recovery-normal-bundles/"
     },

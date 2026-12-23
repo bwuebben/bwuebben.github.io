@@ -6118,6 +6118,10 @@
       ],
       "related": [
         {
+          "label": "Integral labels and vanishing periods on the degree-six del Pezzo mirror",
+          "url": "https://bwuebben.github.io/papers/del-pezzo-periods/"
+        },
+        {
           "label": "Equivariant Quantum Geometry",
           "url": "https://bwuebben.github.io/research/geometry/#equivariant-quantum-geometry"
         }
@@ -6174,6 +6178,63 @@
       ]
     },
     {
+      "slug": "del-pezzo-periods",
+      "catalogue_title": "Integral labels and vanishing periods on the degree-six del Pezzo mirror",
+      "catalogue_anchor": "del-pezzo-periods",
+      "title": "Integral labels and vanishing periods on the degree-six del Pezzo mirror",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Equivariant quantum geometry",
+      "status": "Preprint",
+      "publication_date": "2026-12-23",
+      "revision_date": "2026-12-23",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25582952",
+        "url": "https://doi.org/10.5281/zenodo.25582952",
+        "deposited_at": "2026-12-23T22:23:32.541903+00:00",
+        "version_doi": "10.5281/zenodo.25582953"
+      },
+      "citation_doi": "10.5281/zenodo.25582952",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/del_pezzo_periods/main.pdf"
+        },
+        {
+          "label": "LaTeX source and checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/del_pezzo_periods"
+        }
+      ],
+      "related": [
+        {
+          "label": "Fan symmetries and exceptional collections on toric Fano varieties",
+          "url": "https://bwuebben.github.io/papers/fan-symmetries-exceptional-collections/"
+        },
+        {
+          "label": "Equivariant quantum geometry",
+          "url": "https://bwuebben.github.io/research/geometry/#del-pezzo-periods"
+        }
+      ],
+      "verified_on": "2026-12-23",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/e2e48d5317060445bfe4a93d3edd4d225295c7fe/del_pezzo_periods/abstract.tex",
+      "abstract_html": "<p>We determine the integral classes attached by the Gamma structure to the six critical points of the degree-six del Pezzo mirror with equal ray coefficients, in the two phase chambers adjacent to the positive real axis. The two minima have identical scalar periods. We distinguish the two contractions to the plane by solving the quantum differential equation on the line spanned by the difference of their pullback divisors. For a smooth toric Fano variety with centrally symmetric fan we also prove that the classes have absolute rank one whenever all critical points are nondegenerate and lie on the compact torus. For the del Pezzo surface we identify the vanishing periods, including their constants, with the Gamma series of the zero section in the canonical bundle. Between the saddle value and the maximum a torus area and a Mahler measure determine all six periods. They define a wall of strict semistability for every point sheaf on the zero section. Quotients of these sheaves recover the curves contracted by each of the two maps to the plane.</p>",
+      "pdf": {
+        "sha256": "a908cb732e57a65c8aa0c663a70c9cd0684bb64d55306ba4771499ff3cd7a2dc",
+        "size_bytes": 361259,
+        "pages": 16,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/e2e48d5317060445bfe4a93d3edd4d225295c7fe/del_pezzo_periods/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/del_pezzo_periods/main.pdf",
+        "source_commit": "e2e48d5317060445bfe4a93d3edd4d225295c7fe",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "del_pezzo_periods/main.pdf"
+      }
+    },
+    {
       "slug": "integral-generators-threefold-curves",
       "catalogue_title": "Integral generators for curve counting on threefolds",
       "catalogue_anchor": "integral-generators-threefold-curves",
@@ -6207,6 +6268,10 @@
         }
       ],
       "related": [
+        {
+          "label": "Integral generators and the normal weights of local curves",
+          "url": "https://bwuebben.github.io/papers/integral-local-series/"
+        },
         {
           "label": "Circle exchange for stable pairs on balanced local curves",
           "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
@@ -6252,6 +6317,63 @@
         "source_commit": "d06fa4c6446b1e51b7eb715fa9fda6e3ff134487",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "integral_factorization/main.pdf"
+      }
+    },
+    {
+      "slug": "integral-local-series",
+      "catalogue_title": "Integral generators and the normal weights of local curves",
+      "catalogue_anchor": "integral-local-series",
+      "title": "Integral generators and the normal weights of local curves",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-23",
+      "revision_date": "2026-12-23",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25582941",
+        "url": "https://doi.org/10.5281/zenodo.25582941",
+        "deposited_at": "2026-12-23T22:23:23.103948+00:00",
+        "version_doi": "10.5281/zenodo.25582942"
+      },
+      "citation_doi": "10.5281/zenodo.25582941",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/integral_local_series/main.pdf"
+        },
+        {
+          "label": "LaTeX source and checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/integral_local_series"
+        }
+      ],
+      "related": [
+        {
+          "label": "Integral generators for curve counting on threefolds",
+          "url": "https://bwuebben.github.io/papers/integral-generators-threefold-curves/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#integral-local-series"
+        }
+      ],
+      "verified_on": "2026-12-23",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/e2e48d5317060445bfe4a93d3edd4d225295c7fe/integral_local_series/main.tex",
+      "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth projective curve of genus at least two and <math aria-label=\"L±\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>L</mi><mi>&#x000B1;</mi></msub></mrow></math> line bundles with <math aria-label=\"L₊ ⊗ L₋ = K_C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>L</mi><mo>&#x0002B;</mo></msub><mo>&#x02297;</mo><msub><mi>L</mi><mo>&#x02212;</mo></msub><mo>&#x0003D;</mo><msub><mi>K</mi><mi>C</mi></msub></mrow></math>. We prove that the local Gromov–Witten series of <math aria-label=\"L₊ ⊕ L₋\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>L</mi><mo>&#x0002B;</mo></msub><mo>&#x02295;</mo><msub><mi>L</mi><mo>&#x02212;</mo></msub></mrow></math> with nonzero circle weights is a product of balanced antidiagonal factors with integral exponents if and only if the weights are opposite. In that case any factorization of the canonical bundle in each genus gives a system of integral generators. For unequal degrees we detect a denominator in the contribution of a single thickening of prime multiplicity whenever the weight ratio is an integer of absolute value greater than one. For equal weights, exact calculations in degrees five and nine settle the four genera left open by the cubic obstruction. We also give a criterion for changing polynomial generators in the universal cycle algebra and show that a reflection symmetry of the refined partition formula detects equal degrees at any one multiplicity greater than one.</p>",
+      "pdf": {
+        "sha256": "0f9da3aa664f216352cbb5668f29d4a1fcfa66c1e4b2e8a1f00529e099c49aa7",
+        "size_bytes": 439644,
+        "pages": 13,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/e2e48d5317060445bfe4a93d3edd4d225295c7fe/integral_local_series/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/integral_local_series/main.pdf",
+        "source_commit": "e2e48d5317060445bfe4a93d3edd4d225295c7fe",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "integral_local_series/main.pdf"
       }
     },
     {
@@ -6801,6 +6923,10 @@
       ],
       "related": [
         {
+          "label": "Refined stable pairs and nilpotent Higgs fields on local curves",
+          "url": "https://bwuebben.github.io/papers/elementary-characters/"
+        },
+        {
           "label": "Formal vertex exchange in arbitrary framing rank",
           "url": "https://bwuebben.github.io/papers/framed-vertex-exchange/"
         },
@@ -6893,6 +7019,71 @@
         }
       ],
       "status_note": "The PDF on this site includes the introduction revised on 12 December 2026. The first arXiv version corresponds to the 6 December text. The theorems and proofs are unchanged."
+    },
+    {
+      "slug": "elementary-characters",
+      "catalogue_title": "Refined stable pairs and nilpotent Higgs fields on local curves",
+      "catalogue_anchor": "elementary-characters",
+      "title": "Refined stable pairs and nilpotent Higgs fields on local curves",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-23",
+      "revision_date": "2026-12-23",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25582943",
+        "url": "https://doi.org/10.5281/zenodo.25582943",
+        "deposited_at": "2026-12-23T22:23:25.318013+00:00",
+        "version_doi": "10.5281/zenodo.25582944"
+      },
+      "citation_doi": "10.5281/zenodo.25582943",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/elementary_characters/main.pdf"
+        },
+        {
+          "label": "LaTeX source and checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/elementary_characters"
+        }
+      ],
+      "related": [
+        {
+          "label": "Circle exchange for stable pairs on balanced local curves",
+          "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+        },
+        {
+          "label": "Two gradings on the vanishing cycles of a genus-two double",
+          "url": "https://bwuebben.github.io/papers/genus-two-double/"
+        },
+        {
+          "label": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+          "url": "https://bwuebben.github.io/papers/dirac-hilbert-schemes/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#elementary-characters"
+        }
+      ],
+      "verified_on": "2026-12-23",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/e2e48d5317060445bfe4a93d3edd4d225295c7fe/elementary_characters/abstract.tex",
+      "abstract_html": "<p>On a smooth projective curve over a finite field we count bundles <math aria-label=\"E\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>E</mi></mrow></math> with a nilpotent field <math aria-label=\"θ: E → E ⊗ M\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003B8;</mi><mi>:</mi><mi>E</mi><mo>&#x02192;</mo><mi>E</mi><mo>&#x02297;</mo><mi>M</mi></mrow></math> such that every quotient of <math aria-label=\"E/θ(E ⊗ M⁻¹)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>E</mi><mo>&#x0002F;</mo><mi>&#x003B8;</mi><mo stretchy=\"false\">&#x00028;</mo><mi>E</mi><mo>&#x02297;</mo><msup><mi>M</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math> has nonnegative degree. For each rank and every line bundle <math aria-label=\"M\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>M</mi></mrow></math>, the coefficients of the normalized plethystic logarithm of this series are constant in sufficiently large degree. We compute the constant by diagonal specialization of an integral Laurent polynomial whose other specialization gives the normalized logarithm of the refined stable-pair series of the associated local Calabi–Yau curve. The proof fixes the ranks in the image filtration and derives a recurrence in the degree of the twist which extends the large-twist formula of Mozgovoy and O'Gorman. Over the complex numbers, in coprime rank and degree, the same diagonal multiplied by a normalized Jacobian factor gives the compactly supported Hodge–Deligne polynomial of a vanishing-cycle integral on the attracting locus of stable sheaves.</p>",
+      "pdf": {
+        "sha256": "7354c84c042c713e33016cbccce87919db622b420df5f3857f0c4e6d9bf78454",
+        "size_bytes": 429641,
+        "pages": 16,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/e2e48d5317060445bfe4a93d3edd4d225295c7fe/elementary_characters/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/elementary_characters/main.pdf",
+        "source_commit": "e2e48d5317060445bfe4a93d3edd4d225295c7fe",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "elementary_characters/main.pdf"
+      }
     },
     {
       "slug": "framed-vertex-exchange",
@@ -6990,6 +7181,10 @@
       ],
       "related": [
         {
+          "label": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+          "url": "https://bwuebben.github.io/papers/dirac-hilbert-schemes/"
+        },
+        {
           "label": "Formal vertex exchange in arbitrary framing rank",
           "url": "https://bwuebben.github.io/papers/framed-vertex-exchange/"
         },
@@ -7014,6 +7209,67 @@
         "source_commit": "26f9b09a00d1c26ba193f548abb99508bd24d003",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "hilbert_vertex_mirror/main.pdf"
+      }
+    },
+    {
+      "slug": "dirac-hilbert-schemes",
+      "catalogue_title": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+      "catalogue_anchor": "dirac-hilbert-schemes",
+      "title": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-23",
+      "revision_date": "2026-12-23",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25582954",
+        "url": "https://doi.org/10.5281/zenodo.25582954",
+        "deposited_at": "2026-12-23T22:23:34.814839+00:00",
+        "version_doi": "10.5281/zenodo.25582955"
+      },
+      "citation_doi": "10.5281/zenodo.25582954",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/dirac_hilbert_schemes/main.pdf"
+        },
+        {
+          "label": "LaTeX source and checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/dirac_hilbert_schemes"
+        }
+      ],
+      "related": [
+        {
+          "label": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+          "url": "https://bwuebben.github.io/papers/hilbert-vertex-mirror/"
+        },
+        {
+          "label": "Refined stable pairs and nilpotent Higgs fields on local curves",
+          "url": "https://bwuebben.github.io/papers/elementary-characters/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#dirac-hilbert-schemes"
+        }
+      ],
+      "verified_on": "2026-12-23",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/e2e48d5317060445bfe4a93d3edd4d225295c7fe/dirac_hilbert_schemes/abstract.tex",
+      "abstract_html": "<p>We compute the equivariant character of the <math aria-label=\"L²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>L</mi><mn>2</mn></msup></mrow></math> kernel of the Dolbeault Dirac operator on the centred Hilbert scheme of <math aria-label=\"m\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math> points of <math aria-label=\"ℂ²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>&#x02102;</mi><mn>2</mn></msup></mrow></math> with its hyperkähler quotient metric at positive level. We twist by any integral power of the tautological determinant and by <math aria-label=\"g\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi></mrow></math> independently graded exterior algebras of the holomorphic cotangent bundle. The kernel is finite-dimensional and concentrated in antiholomorphic degree <math aria-label=\"m − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math>. We obtain its ordinary character, up to a monomial, by taking the plethystic logarithm of a hook series and dividing out the translation factor. The proof compares an equivariant supertrace at two scales. At small scales it is a sum over fixed points. At large scales it is a sum over partitions of the points into groups whose centres move freely and whose internal states lie in the corresponding <math aria-label=\"L²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>L</mi><mn>2</mn></msup></mrow></math> kernels. A compactness theorem excludes concentration at intermediate scales. For determinant exponent <math aria-label=\"1 − g\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x02212;</mo><mi>g</mi></mrow></math> the formula implies the unpunctured positivity conjecture of Carlsson and Rodriguez-Villegas with independent Laurent variables.</p>",
+      "pdf": {
+        "sha256": "8ca2252f5355188bd2a48664a7e34d2778de8e963be12605559f81a97b657e9c",
+        "size_bytes": 450733,
+        "pages": 25,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/e2e48d5317060445bfe4a93d3edd4d225295c7fe/dirac_hilbert_schemes/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/dirac_hilbert_schemes/main.pdf",
+        "source_commit": "e2e48d5317060445bfe4a93d3edd4d225295c7fe",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "dirac_hilbert_schemes/main.pdf"
       }
     },
     {
@@ -7636,6 +7892,10 @@
       ],
       "related": [
         {
+          "label": "Stable pairs over prescribed cycles on local surfaces",
+          "url": "https://bwuebben.github.io/papers/prescribed-cycles/"
+        },
+        {
           "label": "Area recovery, stable pairs, and the splitting of normal bundles",
           "url": "https://bwuebben.github.io/papers/area-recovery-normal-bundles/"
         },
@@ -7664,6 +7924,67 @@
         "source_commit": "7ad638a4a89be265266449e37cba4772324c28e7",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "paper_x/main.pdf"
+      }
+    },
+    {
+      "slug": "prescribed-cycles",
+      "catalogue_title": "Stable pairs over prescribed cycles on local surfaces",
+      "catalogue_anchor": "prescribed-cycles",
+      "title": "Stable pairs over prescribed cycles on local surfaces",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-23",
+      "revision_date": "2026-12-23",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25582949",
+        "url": "https://doi.org/10.5281/zenodo.25582949",
+        "deposited_at": "2026-12-23T22:23:30.059222+00:00",
+        "version_doi": "10.5281/zenodo.25582950"
+      },
+      "citation_doi": "10.5281/zenodo.25582949",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/prescribed_cycles/main.pdf"
+        },
+        {
+          "label": "LaTeX source and checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/prescribed_cycles"
+        }
+      ],
+      "related": [
+        {
+          "label": "Stable pairs over a triple curve and an obstruction to integral splitting",
+          "url": "https://bwuebben.github.io/papers/stable-pairs-triple-curve/"
+        },
+        {
+          "label": "Two gradings on the vanishing cycles of a genus-two double",
+          "url": "https://bwuebben.github.io/papers/genus-two-double/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#prescribed-cycles"
+        }
+      ],
+      "verified_on": "2026-12-23",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/e2e48d5317060445bfe4a93d3edd4d225295c7fe/prescribed_cycles/abstract.tex",
+      "abstract_html": "<p>Let <math aria-label=\"S\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>S</mi></mrow></math> be a smooth projective complex surface. We compute the Behrend-weighted stable pair series over any prescribed cycle with nodal reduced support in the zero section of <math aria-label=\"K_S\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>K</mi><mi>S</mi></msub></mrow></math>. The formula is a sum over partitions, with one local curve factor per component and one normalized two-leg vertex per node. At every pair fixed by fibre dilation the ambient Behrend function equals <math aria-label=\"(−1)^(n + K_S · β)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mo>&#x02212;</mo><mn>1</mn><msup><mo stretchy=\"false\">&#x00029;</mo><mrow><mi>n</mi><mo>&#x0002B;</mo><msub><mi>K</mi><mi>S</mi></msub><mo>&#x000B7;</mo><mi>&#x003B2;</mi></mrow></msup></mrow></math>, where <math aria-label=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> is the Euler characteristic and <math aria-label=\"β\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003B2;</mi></mrow></math> the projected curve class. We prove this sign formula by comparing infinitesimal deformations of pairs and of covectors on the stack of surface pairs. For connected reducible support with components of positive geometric genus, the lowest-genus exponent involving all components in the balanced local curve product is a signed sum over spanning trees weighted by pointed unramified covers. On the plane blown up at ten very general points we compute the series over all multiples of members of a genus-two pencil. The first three coefficients over the doubles are <math aria-label=\"2, −15, 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mo>&#x0002C;</mo><mo>&#x02212;</mo><mn>15</mn><mo>&#x0002C;</mo><mn>2</mn></mrow></math>, whereas over the whole doubled class they are <math aria-label=\"5, −52, 322\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>5</mn><mo>&#x0002C;</mo><mo>&#x02212;</mo><mn>52</mn><mo>&#x0002C;</mo><mn>322</mn></mrow></math>.</p>",
+      "pdf": {
+        "sha256": "1e3652a16cf4f97271b3538c05206c37702e9167ee4b7983fbfe21ce5ab0883f",
+        "size_bytes": 431738,
+        "pages": 21,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/e2e48d5317060445bfe4a93d3edd4d225295c7fe/prescribed_cycles/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/prescribed_cycles/main.pdf",
+        "source_commit": "e2e48d5317060445bfe4a93d3edd4d225295c7fe",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "prescribed_cycles/main.pdf"
       }
     },
     {
@@ -8045,6 +8366,10 @@
       ],
       "related": [
         {
+          "label": "Two gradings on the vanishing cycles of a genus-two double",
+          "url": "https://bwuebben.github.io/papers/genus-two-double/"
+        },
+        {
           "label": "Virtual classes of double covers of a genus-two curve on quintic threefolds",
           "url": "https://bwuebben.github.io/papers/quintic-double-covers/"
         },
@@ -8065,6 +8390,71 @@
         "source_commit": "e444123e19dcf62d91a089d89da063db69f77bad",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "double_curve_vanishing_cycles/main.pdf"
+      }
+    },
+    {
+      "slug": "genus-two-double",
+      "catalogue_title": "Two gradings on the vanishing cycles of a genus-two double",
+      "catalogue_anchor": "genus-two-double",
+      "title": "Two gradings on the vanishing cycles of a genus-two double",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-23",
+      "revision_date": "2026-12-23",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25582945",
+        "url": "https://doi.org/10.5281/zenodo.25582945",
+        "deposited_at": "2026-12-23T22:23:27.645778+00:00",
+        "version_doi": "10.5281/zenodo.25582946"
+      },
+      "citation_doi": "10.5281/zenodo.25582945",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/genus_two_double/main.pdf"
+        },
+        {
+          "label": "LaTeX source and checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/genus_two_double"
+        }
+      ],
+      "related": [
+        {
+          "label": "Behrend functions and vanishing cycles for one curve on four quintic threefolds",
+          "url": "https://bwuebben.github.io/papers/behrend-four-quintics/"
+        },
+        {
+          "label": "Refined stable pairs and nilpotent Higgs fields on local curves",
+          "url": "https://bwuebben.github.io/papers/elementary-characters/"
+        },
+        {
+          "label": "Stable pairs over prescribed cycles on local surfaces",
+          "url": "https://bwuebben.github.io/papers/prescribed-cycles/"
+        },
+        {
+          "label": "The hunt for the integers",
+          "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#genus-two-double"
+        }
+      ],
+      "verified_on": "2026-12-23",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/e2e48d5317060445bfe4a93d3edd4d225295c7fe/genus_two_double/abstract.tex",
+      "abstract_html": "<p>We compute the perverse filtration induced by the support map for stable sheaves of class twice the zero section and odd Euler characteristic on a local genus-two curve. The normal bundle is the sum of two general line bundles of degree one with canonical product. For the Calabi–Yau orientation, the compactly supported cohomology of vanishing cycles on either attracting locus of the antidiagonal action has reduced polynomial <math aria-label=\"(q⁻² + 1 + q²)(t⁻¹ + t) + 4\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><msup><mi>q</mi><mrow><mo>&#x02212;</mo><mn>2</mn></mrow></msup><mo>&#x0002B;</mo><mn>1</mn><mo>&#x0002B;</mo><msup><mi>q</mi><mn>2</mn></msup><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">&#x00028;</mo><msup><mi>t</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mo>&#x0002B;</mo><mi>t</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0002B;</mo><mn>4</mn></mrow></math>, where reduction removes the Jacobian factor. This realizes both gradings of the two-box partition formula with the curve variables set to one. The image of the support map is a pair of intersecting lines. On each branch the gluing of vanishing cycles is governed by a rank-five map from the six-dimensional middle cohomology of a Prym surface. The kernel is generated by an ample class on the surface where the three components of the fixed-determinant moduli space meet. Twisting the orientation by any of the fifteen nontrivial local systems of order two from the determinant changes the reduced polynomial to <math aria-label=\"q⁻¹ + q\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>q</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mo>&#x0002B;</mo><mi>q</mi></mrow></math>.</p>",
+      "pdf": {
+        "sha256": "0c48fe6647ebff3e9d6beb8d72fe990dc44fe8ff8b127a8b9846e2ff0c4b9a4b",
+        "size_bytes": 350459,
+        "pages": 17,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/e2e48d5317060445bfe4a93d3edd4d225295c7fe/genus_two_double/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/genus_two_double/main.pdf",
+        "source_commit": "e2e48d5317060445bfe4a93d3edd4d225295c7fe",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "genus_two_double/main.pdf"
       }
     },
     {

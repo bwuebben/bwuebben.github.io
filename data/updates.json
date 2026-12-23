@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "Integral generators and the normal weights of local curves",
+    "url": "/papers/integral-local-series/",
+    "description": "For a local curve of genus at least two, integrality forces opposite circle weights but allows unequal normal degrees. Reflection symmetry of the refined weights at any one multiplicity greater than one detects equality of the degrees."
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Refined stable pairs and nilpotent Higgs fields on local curves",
+    "url": "/papers/elementary-characters/",
+    "description": "Testing positivity on the generators of a nilpotent Higgs field retains a double curve that a test on the whole bundle would discard. In every rank and for every twist the normalized logarithmic count stabilizes in large degree. Another specialization of the same Laurent polynomial gives the normalized logarithm of the refined stable-pair series."
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Two gradings on the vanishing cycles of a genus-two double",
+    "url": "/papers/genus-two-double/",
+    "description": "Two classes of the same total degree on a genus-two double have different geometric origins. For general normal lines of degree one with canonical product and odd Euler characteristic, the perverse filtration separates them. Twisting the orientation by a nontrivial order-two local system from the determinant reduces the dimension after removing the Jacobian factor from ten to two."
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Stable pairs over prescribed cycles on local surfaces",
+    "url": "/papers/prescribed-cycles/",
+    "description": "On the plane blown up at ten very general points, the third stable pair count over doubles of members of a genus-two pencil is 2. The whole doubled class gives 322. A formula for prescribed cycles with nodal support on a local surface records the interaction of the two branches at each node."
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Integral labels and vanishing periods on the degree-six del Pezzo mirror",
+    "url": "/papers/del-pezzo-periods/",
+    "description": "Two minima of the degree-six del Pezzo mirror have identical scalar periods. An odd divisor distinguishes the two contractions to the plane. The periods determine a stability wall for point sheaves on the zero section of the canonical bundle. Quotients of these sheaves recover the contracted curves."
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+    "url": "/papers/dirac-hilbert-schemes/",
+    "description": "An equivariant fixed point sum for two points can come entirely from free motion at infinity. For any number of points at positive resolution level, a plethystic logarithm isolates the square-integrable Dirac kernel. Its character gives unpunctured hook positivity with independent Laurent variables."
+  },
+  {
     "date": "2026-12-21",
     "title": "Theta bases for hyperbolic monodromy on a sextic scattering surface",
     "url": "/papers/fjrw-theta-bases/",
