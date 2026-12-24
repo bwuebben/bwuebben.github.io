@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-23",
+    "title": "Curves, Particles and Symmetry",
+    "url": "/papers/curves-particles-and-symmetry/",
+    "description": "Follow one of the twenty-seven lines on a cubic surface around a loop. The surface returns to its starting point, but the line may have changed places with another. This lecture asks what we can follow when the objects counted are curves in a threefold or particles made by wrapping a membrane."
+  },
+  {
+    "date": "2026-12-23",
+    "title": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+    "url": "/papers/what-belongs-to-a-curve/",
+    "description": "An isolated genus-two curve can have two moving families of double covers. Reversing one rotation subtracts two copies of the genus-four class. The support map separates two triplets of cohomology classes that the numerical count combines. What would identify them with bound states of two membranes?"
+  },
+  {
+    "date": "2026-12-23",
     "title": "Integral generators and the normal weights of local curves",
     "url": "/papers/integral-local-series/",
     "description": "For a local curve of genus at least two, integrality forces opposite circle weights but allows unequal normal degrees. Reflection symmetry of the refined weights at any one multiplicity greater than one detects equality of the degrees."

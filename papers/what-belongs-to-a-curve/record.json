@@ -1,0 +1,69 @@
+{
+  "slug": "what-belongs-to-a-curve",
+  "catalogue_title": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+  "catalogue_anchor": "what-belongs-to-a-curve",
+  "title": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Mathematical survey",
+  "status": "Preprint",
+  "publication_date": "2026-12-23",
+  "revision_date": "2026-12-23",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25583592",
+    "url": "https://doi.org/10.5281/zenodo.25583592",
+    "deposited_at": "2026-12-24T01:09:36.079933+00:00",
+    "version_doi": "10.5281/zenodo.25583593"
+  },
+  "citation_doi": "10.5281/zenodo.25583592",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/what_belongs_to_a_curve/main.pdf"
+    },
+    {
+      "label": "LaTeX source and checks",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/what_belongs_to_a_curve"
+    }
+  ],
+  "related": [
+    {
+      "label": "Curves, Particles and Symmetry",
+      "url": "https://bwuebben.github.io/papers/curves-particles-and-symmetry/"
+    },
+    {
+      "label": "Two gradings on the vanishing cycles of a genus-two double",
+      "url": "https://bwuebben.github.io/papers/genus-two-double/"
+    },
+    {
+      "label": "Refined stable pairs and nilpotent Higgs fields on local curves",
+      "url": "https://bwuebben.github.io/papers/elementary-characters/"
+    },
+    {
+      "label": "Stable pairs over prescribed cycles on local surfaces",
+      "url": "https://bwuebben.github.io/papers/prescribed-cycles/"
+    },
+    {
+      "label": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+      "url": "https://bwuebben.github.io/papers/dirac-hilbert-schemes/"
+    }
+  ],
+  "verified_on": "2026-12-23",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/7e5044fba0a7e0ee33918104cbe5a33de794b3aa/what_belongs_to_a_curve/main.tex",
+  "abstract_html": "<p>A curve in a Calabi–Yau threefold can be isolated even when its double moves in two families. Which contributions of the double belong to the original curve? For a balanced local curve of genus two, replacing scalar by antidiagonal normal weights subtracts two copies of the genus-four class in the universal cycle algebra. We describe the two families and recover the numerical image of this difference by removing the charge-one contribution from the partition function. The antidiagonal factors give an integral product for compact Calabi–Yau threefolds. For balanced local curves of positive genus, exchanging two fixed loci in a fivefold interchanges the counting and rotation variables in the modified stable-pair index over the Picard variety. The genus-four coefficient reappears in a character with two gradings. For the general balanced genus-two double the perverse filtration on the support map separates two triplets which the numerical count combines. We explain why the orientation matters, how square-integrable spinors enter the problem in every charge, and what one would have to show to identify the triplets with bound states of two wrapped membranes.</p>",
+  "pdf": {
+    "sha256": "7b2ab4f368f240d957577c1958975e106ac91352f949254959b03ade5846ec19",
+    "size_bytes": 383611,
+    "pages": 19,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/7e5044fba0a7e0ee33918104cbe5a33de794b3aa/what_belongs_to_a_curve/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/what_belongs_to_a_curve/main.pdf",
+    "source_commit": "7e5044fba0a7e0ee33918104cbe5a33de794b3aa",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "what_belongs_to_a_curve/main.pdf"
+  }
+}

@@ -1094,5 +1094,25 @@
       "paper": "area-recovery-normal-bundles",
       "reason": "How does the behaviour of area on covers detect whether the normal bundle splits?"
     }
+  ],
+  "curves-particles-and-symmetry": [
+    {
+      "paper": "what-belongs-to-a-curve",
+      "reason": "Follow the two moving families of doubles through the calculation of the genus-four term."
+    },
+    {
+      "paper": "integral-local-series",
+      "reason": "Which part of the local model does integrality force, and how can we detect equal normal degrees?"
+    }
+  ],
+  "what-belongs-to-a-curve": [
+    {
+      "paper": "curves-particles-and-symmetry",
+      "reason": "The lecture puts the example of the double beside a question about following individual lines on a cubic surface."
+    },
+    {
+      "paper": "genus-two-double",
+      "reason": "See how the support map separates the two gradings and how a change of orientation affects the answer."
+    }
   ]
 }

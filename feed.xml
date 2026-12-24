@@ -6,6 +6,20 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Curves, Particles and Symmetry</title>
+      <link>https://bwuebben.github.io/papers/curves-particles-and-symmetry/</link>
+      <guid>https://bwuebben.github.io/papers/curves-particles-and-symmetry/#update-2026-12-23</guid>
+      <description>Follow one of the twenty-seven lines on a cubic surface around a loop. The surface returns to its starting point, but the line may have changed places with another. This lecture asks what we can follow when the objects counted are curves in a threefold or particles made by wrapping a membrane.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What belongs to a curve? Multiple covers, circle exchange and elementary states</title>
+      <link>https://bwuebben.github.io/papers/what-belongs-to-a-curve/</link>
+      <guid>https://bwuebben.github.io/papers/what-belongs-to-a-curve/#update-2026-12-23</guid>
+      <description>An isolated genus-two curve can have two moving families of double covers. Reversing one rotation subtracts two copies of the genus-four class. The support map separates two triplets of cohomology classes that the numerical count combines. What would identify them with bound states of two membranes?</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Integral generators and the normal weights of local curves</title>
       <link>https://bwuebben.github.io/papers/integral-local-series/</link>
       <guid>https://bwuebben.github.io/papers/integral-local-series/#update-2026-12-23</guid>

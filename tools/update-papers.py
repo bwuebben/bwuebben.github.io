@@ -127,7 +127,7 @@ def research_contexts():
     spec.loader.exec_module(module)
     contexts = module.paper_contexts()
     from curve_programme import PAPERS, SLUG
-    for slug, _ in PAPERS:
+    for slug, _ in [*PAPERS, (SLUG, 'Lecture'), ('what-belongs-to-a-curve', 'Survey')]:
         contexts[slug]['curve_guide'] = f'/research/{SLUG}/'
     # Use the series number, independent of reading order or editorial rank.
     atlas = json.loads((ROOT / 'data/stability-degeneration-atlas.json').read_text())

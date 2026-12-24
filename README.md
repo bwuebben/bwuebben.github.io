@@ -654,9 +654,9 @@ Calabi–Yau, Geometry and Physics guides. Each paper keeps its existing catalog
 home. Edit the seven questions in `content/curves-particles-and-symmetry.html`
 and the shared homepage and Research feature in `content/curve-programme-feature.html`.
 The editorial build calls `tools/curve_programme.py` to draw the Möbius strip,
-assemble the contents and use catalogue titles for the six preprints. The two
-overview PDFs are website reading copies in the guide directory. Preserve their
-URLs and check the page counts when replacing them. The six preprint pages link
+assemble the contents and use catalogue titles for the six preprints. The lecture and survey have individual paper records. Keep both PDFs in the
+guide directory byte-identical to the current paper copies in `papers/`. Preserve
+the guide URLs and check the page counts when replacing them. The six preprint pages link
 back to the programme alongside their subject links. With a preview server
 running, use `node tools/check-curve-programme.cjs http://127.0.0.1:8000`
 to test the two turns, the grading table, the PDFs and the reading routes.

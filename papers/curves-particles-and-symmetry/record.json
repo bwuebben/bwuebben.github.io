@@ -1,0 +1,65 @@
+{
+  "slug": "curves-particles-and-symmetry",
+  "catalogue_title": "Curves, Particles and Symmetry",
+  "catalogue_anchor": "curves-particles-and-symmetry",
+  "title": "Curves, Particles and Symmetry",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Introductory lecture",
+  "status": "Preprint",
+  "publication_date": "2026-12-23",
+  "revision_date": "2026-12-23",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25583590",
+    "url": "https://doi.org/10.5281/zenodo.25583590",
+    "deposited_at": "2026-12-24T01:09:33.646372+00:00",
+    "version_doi": "10.5281/zenodo.25583591"
+  },
+  "citation_doi": "10.5281/zenodo.25583590",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/curves_particles_and_symmetry/main.pdf"
+    },
+    {
+      "label": "LaTeX source",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/curves_particles_and_symmetry"
+    }
+  ],
+  "related": [
+    {
+      "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+      "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
+    },
+    {
+      "label": "Integral generators and the normal weights of local curves",
+      "url": "https://bwuebben.github.io/papers/integral-local-series/"
+    },
+    {
+      "label": "Integral labels and vanishing periods on the degree-six del Pezzo mirror",
+      "url": "https://bwuebben.github.io/papers/del-pezzo-periods/"
+    },
+    {
+      "label": "Circle exchange for stable pairs on balanced local curves",
+      "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+    }
+  ],
+  "verified_on": "2026-12-23",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/7e5044fba0a7e0ee33918104cbe5a33de794b3aa/curves_particles_and_symmetry/main.tex",
+  "abstract_html": "<p>One can know how many curves there are and still be uncertain what the individual objects of the count ought to be. In the geometry of Calabi–Yau threefolds the difficulty arises as soon as a curve can be covered several times. Physics suggests that one should count elementary particles and let the particles account for the multiple covers. I describe a programme to discover how much of this suggestion geometry can carry out on its own. Two results play a central part. The universal count on a projective Calabi–Yau threefold factors with integral exponents using local curves with equal normal degrees and opposite rotations. For such local curves of positive genus, circle exchange in the normalized stable-pair indices allows the Euler characteristic of a sheaf to be read as a rotation weight. A related question arises in quantum geometry. How can one follow individual objects when the eigenvalues that distinguish them coincide?</p>",
+  "pdf": {
+    "sha256": "a45aa60112d479b4d2fca12ad9a5cac5d1d340cd34ca4f68ad3deed94766ac08",
+    "size_bytes": 333426,
+    "pages": 15,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/7e5044fba0a7e0ee33918104cbe5a33de794b3aa/curves_particles_and_symmetry/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/curves_particles_and_symmetry/main.pdf",
+    "source_commit": "7e5044fba0a7e0ee33918104cbe5a33de794b3aa",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "curves_particles_and_symmetry/main.pdf"
+  }
+}
