@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-24",
   "papers": [
     {
       "slug": "af-cobordism-i",
@@ -10,8 +10,16 @@
       "significance": "Every smooth projective complex toric Fano variety has a full exceptional collection permuted by its fan symmetries. At a symmetry-fixed quantum parameter, the objects realize the individual integral Gamma classes. Even when two Euler eigenvalues coincide, their objects remain distinguishable and are orthogonal in both directions."
     },
     {
+      "slug": "hitchin-dirac-three-points",
+      "significance": "Which square-integrable harmonic form corresponds to a given class in the perverse graded cohomology of a Hitchin system? In rank three the comparison matches relative Lefschetz operators with infinitesimal changes of plane coordinates. In a genus-two example the same relation among eight candidates explains why a representation occurs seven times on each side."
+    },
+    {
       "slug": "all-orders-circle-exchange",
       "significance": "Exchanging two circles in a Calabi–Yau fivefold turns the variable recording the Euler characteristic of a stable pair on a balanced local curve into a plane rotation weight on the other fixed threefold. The two indices determine one another in every positive genus and curve degree. Their equality in integral K-theory over the Picard variety detects the theta divisor already in degree one."
+    },
+    {
+      "slug": "dirac-hilbert-schemes",
+      "significance": "A cluster of points can stay together while moving freely away from the others. The plethystic logarithm removes the contributions of all such separations. After factoring out translations, the formula gives the character of the square-integrable kernel of the twisted Dirac operator at positive resolution level, for every number of points and every determinant power."
     },
     {
       "slug": "local-hym-reduction",
@@ -32,6 +40,10 @@
     {
       "slug": "phase-flow-acyclic-quivers",
       "significance": "The decay rate of a vector’s length under the minimizing flow determines its step in the Harder–Narasimhan filtration. This holds for every nonzero representation of a finite acyclic quiver, every initial metric and all vertex charges in the upper half-plane. The limiting mass is the sum of the masses of the filtration factors."
+    },
+    {
+      "slug": "hilbert-vertex-mirror",
+      "significance": "Mirror symmetry exchanges the degree and equivariant variables of a vertex function. The formal identity holds separately at each partition, yet for two points a pole in one vertex cancels against a term from the other. A triangular matrix of elliptic stable envelopes gives the meromorphic identity for every number of points."
     },
     {
       "slug": "l2-hodge-llv",
@@ -60,6 +72,14 @@
     {
       "slug": "canonical-metrics-singular-k3-moduli",
       "significance": "On the specified K3 moduli spaces with twice-primitive Mukai vector, the harmonic metric from gauge theory agrees with the canonical singular Ricci-flat metric. The theorem identifies its tangent cones and gives a quadratic approximation to them. This comparison also supplies a geometric input to the L² Hodge theorem for singular K3 moduli spaces."
+    },
+    {
+      "slug": "elementary-characters",
+      "significance": "The ranks of successive quotients in the image filtration of a nilpotent Higgs field form a partition. Keeping that partition fixed gives a recurrence in the degree of the twisting line bundle. In every rank and for every twist, a single integral Laurent polynomial relates the stabilized logarithmic count over a finite field to refined stable pairs on a local Calabi–Yau curve."
+    },
+    {
+      "slug": "prescribed-cycles",
+      "significance": "How much of a stable pair count depends on the cycle within its homology class? For a cycle with nodal reduced support, a factor at each node records how the branches meet. On the plane blown up at ten very general points, the count at Euler characteristic −2 is 2 for doubles of members of a genus-two pencil and 322 for the full doubled class."
     }
   ]
 }
