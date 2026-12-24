@@ -1,11 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
 <title>A point approaches a square chamber wall as a network develops three distinct spectral scales</title>
+<style>
+@media (prefers-color-scheme: dark) {
+  rect { fill: #181e24; }
+  .chamber, .network { stroke: #99d6ce; }
+  .boundary { fill: #99d6ce; fill-opacity: .09; stroke-width: 2.5; }
+  .grid { opacity: .35; stroke-width: 1.6; }
+  .motion, .short { stroke: #f5a3a7; }
+  .motion { stroke-width: 3; }
+  .point { fill: #ff9c9f; }
+  .arrow { stroke: #f3dfb8; stroke-width: 2.5; }
+  .nodes { stroke: #181e24; fill: #91c9ed; }
+  .scales { stroke-width: 4; }
+  .middle { stroke: #91c9ed; }
+  .long { stroke: #f4cc7a; }
+  .labels { fill: #f4e4c1; font-size: 25px; }
+}
+</style>
 <rect width="800" height="500" fill="#f3f1ec"/>
-<g fill="none" stroke="#426956"><path d="M85 135H305V355H85Z" fill="#426956" fill-opacity=".05" stroke-width="1.5"/><path d="M140 135V355M195 135V355M250 135V355M85 190H305M85 245H305M85 300H305" opacity=".18"/><path d="M105 240H195" stroke="#7a2e2e" stroke-dasharray="4 6"/></g>
-<circle cx="105" cy="240" r="18" fill="#7a2e2e" opacity=".1"/><circle cx="105" cy="240" r="6" fill="#7a2e2e"/>
-<path d="M340 245H395M383 237L395 245 383 253" stroke="#86827a" fill="none"/>
-<g stroke="#426956" fill="none"><path d="M450 155H650M450 155V335" stroke-width="1.5"/><path d="M650 155V335H450" stroke-width="7" opacity=".6"/></g>
-<g stroke="#f3f1ec" stroke-width="3"><circle cx="450" cy="155" r="17" fill="#7a2e2e"/><circle cx="650" cy="155" r="17" fill="#365e83"/><circle cx="650" cy="335" r="17" fill="#365e83"/><circle cx="450" cy="335" r="17" fill="#365e83"/></g>
-<g fill="none" stroke-width="2"><path d="M450 400H474" stroke="#7a2e2e"/><path d="M450 417H540" stroke="#365e83"/><path d="M450 434H650" stroke="#936b28"/></g>
-<g fill="#55524c" font-family="Georgia,serif" font-size="16"><text x="85" y="105">A chamber</text><text x="450" y="105">A soft direction</text></g>
+<g class="chamber" fill="none" stroke="#426956">
+  <path class="boundary" d="M85 135H305V355H85Z" fill="#426956" fill-opacity=".05" stroke-width="1.5"/>
+  <path class="grid" d="M140 135V355M195 135V355M250 135V355M85 190H305M85 245H305M85 300H305" opacity=".18"/>
+  <path class="motion" d="M105 240H195" stroke="#7a2e2e" stroke-dasharray="4 6"/>
+</g>
+<g class="point" fill="#7a2e2e">
+  <circle cx="105" cy="240" r="18" opacity=".1"/><circle cx="105" cy="240" r="6"/>
+</g>
+<path class="arrow" d="M340 245H395M383 237L395 245 383 253" stroke="#86827a" fill="none"/>
+<g class="network" stroke="#426956" fill="none">
+  <path d="M450 155H650M450 155V335" stroke-width="1.5"/>
+  <path d="M650 155V335H450" stroke-width="7" opacity=".6"/>
+</g>
+<g class="nodes" stroke="#f3f1ec" stroke-width="3" fill="#365e83">
+  <circle class="point" cx="450" cy="155" r="17" fill="#7a2e2e"/>
+  <circle cx="650" cy="155" r="17"/><circle cx="650" cy="335" r="17"/><circle cx="450" cy="335" r="17"/>
+</g>
+<g class="scales" fill="none" stroke-width="2">
+  <path class="short" d="M450 400H474" stroke="#7a2e2e"/>
+  <path class="middle" d="M450 417H540" stroke="#365e83"/>
+  <path class="long" d="M450 434H650" stroke="#936b28"/>
+</g>
+<g class="labels" fill="#55524c" font-family="Georgia,serif" font-size="16">
+  <text x="85" y="105">A chamber</text><text x="450" y="105">A soft direction</text>
+</g>
 </svg>

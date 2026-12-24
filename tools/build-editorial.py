@@ -26,11 +26,13 @@ def write(path, text):
 def link(url, text, cls="quiet-link"):
     return f'<a class="{cls}" href="{url}">{text}<span class="arrow" aria-hidden="true">↗</span></a>'
 
-def art(name, content, caption, *, dark_stroke=None):
-    backdrop = '<rect width="800" height="500" fill="#f3f1ec"/>'
-    if dark_stroke:
-        # Let the surrounding panel show through. The external SVG needs its own theme rule.
-        backdrop = f'<style>@media (prefers-color-scheme: dark) {{ g {{ stroke: {dark_stroke}; stroke-width: 2; }} }}</style>'
+def art(name, content, caption, *, dark_css="", defs="", transparent=False):
+    # An external SVG cannot inherit the page's palette. Match the dark explorer plates.
+    backdrop = '' if transparent else '<rect width="800" height="500" fill="#f3f1ec"/>'
+    if dark_css:
+        if not transparent:
+            dark_css = "svg > rect { fill: #181e24; } " + dark_css.strip()
+        backdrop = f'{defs}<style>@media (prefers-color-scheme: dark) {{ {dark_css} }}</style>' + backdrop
     write(f"assets/illustrations/{name}.svg", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
 <title>{E(caption)}</title>{backdrop}
 <g fill="none" stroke="#7a2e2e" stroke-width="1.6">{content}</g>
@@ -52,8 +54,16 @@ def artworks():
         t=i*2*math.pi/700
         pts.append((400+72*(math.sin(t)+2*math.sin(2*t)),250+72*(math.cos(t)-2*math.cos(2*t))))
     path="M"+" L".join(f"{x:.2f},{y:.2f}" for x,y in pts)
-    knot=f'<path d="{path}" stroke="#40685b" stroke-width="5"/><ellipse cx="400" cy="245" rx="240" ry="175" stroke="#a17b44" stroke-dasharray="4 8"/><path d="M100 245H700" opacity=".15"/>'
-    art("knot",knot,"Schematic planar projection of a trefoil")
+    knot=f'<path class="trefoil" d="{path}" stroke="#40685b" stroke-width="5"/><ellipse cx="400" cy="245" rx="240" ry="175" stroke="#a17b44" stroke-dasharray="4 8"/><path d="M100 245H700" opacity=".15"/>'
+    art("knot",knot,"Schematic planar projection of a trefoil",
+        defs="""<defs><linearGradient id="thread" x2="0.8" y2="1">
+          <stop stop-color="#bfe9db"/><stop offset="1" stop-color="#79c5d6"/>
+        </linearGradient></defs>""",
+        dark_css="""
+          g { stroke: #c8d6da; }
+          .trefoil { stroke: url(#thread); stroke-width: 6; }
+          ellipse { stroke: #ebca87; stroke-width: 2; }
+        """)
     geom=""
     for j in range(-11,12):
         y=250+j*16
@@ -63,23 +73,48 @@ def artworks():
         x=math.cos(math.radians(a))*188
         geom+=f'<path d="M{400+x} 74 Q400 240 400 250 Q400 260 {400+x} 426" opacity=".3"/>'
     art("conifold",geom,'A schematic pinched surface, a lower-dimensional analogy for a singularity',
-        dark_stroke="#eaa3a3")
+        dark_css="g { stroke: #eaa3a3; stroke-width: 2; }", transparent=True)
     flow=""
     def torus(u,v):
         return 400+(180+65*math.cos(v))*math.cos(u),250+(180+65*math.cos(v))*math.sin(u)*.52+65*math.sin(v)*.85
-    for axis in (0,1):
+    for axis, direction in enumerate(("parallels", "meridians")):
+        flow += f'<g class="{direction}">'
         for j in range(24):
             fixed=2*math.pi*j/24
             pts=[torus(2*math.pi*i/160,fixed) if axis==0 else torus(fixed,2*math.pi*i/160) for i in range(161)]
             path="M"+" L".join(f"{x:.2f},{y:.2f}" for x,y in pts)
             flow+=f'<path d="{path}" opacity=".38" stroke-width="1.1"/>'
-    art("cobordism",flow,"A wireframe torus, a lower-dimensional illustration of a handle")
+        flow += "</g>"
+    art("cobordism",flow,"A wireframe torus, a lower-dimensional illustration of a handle",
+        dark_css="""
+          path { stroke: #ffbc9d; stroke-width: 1.85; opacity: .72; }
+          .meridians path { stroke: #99d9db; opacity: .58; }
+        """)
     tree='<path d="M400 100V180H200V260H100V350 M200 260H300V350 M400 180H600V260H500V350 M600 260H700V350" stroke="#86827a" stroke-width="2"/>'
     for x,y,r in [(400,100,18),(200,180,13),(600,180,13),(100,350,10),(300,350,10),(500,350,10),(700,350,10)]:
         tree+=f'<circle cx="{x}" cy="{y}" r="{r}" fill="#f3f1ec" stroke-width="2"/>'
+    # Give the signed bars a common zero line and clearance below the leaves in dark mode.
+    signals = '<path d="M60 426H740" stroke="#a8c0c7" stroke-opacity=".52" stroke-width="1.8"/>'
     for x,h in [(100,45),(300,25),(500,-25),(700,65)]:
         tree+=f'<path d="M{x} 420v{-h}" stroke="#40685b" stroke-width="8"/>'
-    art("portfolio",tree,"A schematic allocation tree with positive and negative signals")
+        color = '#8edbd2' if h > 0 else '#f7a6a9'
+        signals += f'<path d="M{x} 426v{-h}" stroke="{color}" stroke-width="14"/>'
+    branches = """<g stroke="#9bc2ce" stroke-width="3">
+      <path d="M400 80V162H200V244H100V306 M200 244H300V306 M400 162H600V244H500V306 M600 244H700V306"/>
+      <circle cx="400" cy="80" r="36" fill="url(#halo)" stroke="none"/>
+      <circle cx="400" cy="80" r="17" fill="#ebc981" stroke="#ffeac1"/>
+      <g stroke="#ebc981" fill="#3b3530">
+        <circle cx="200" cy="162" r="14"/><circle cx="600" cy="162" r="14"/>
+      </g>
+    </g>"""
+    leaves = ''.join(f'<circle cx="{x}" cy="306" r="10" fill="#19333c" stroke="#9bd3dc" stroke-width="3"/>'
+                     for x in (100,300,500,700))
+    art("portfolio", f'<g class="day">{tree}</g><g class="night" display="none">{branches}{leaves}{signals}</g>',
+        "A schematic allocation tree with positive and negative signals",
+        defs="""<defs><radialGradient id="halo">
+          <stop stop-color="#ebc981" stop-opacity=".5"/><stop offset="1" stop-color="#ebc981" stop-opacity="0"/>
+        </radialGradient></defs>""",
+        dark_css=".day { display: none; } .night { display: inline; }")
     nodes=[(140,130),(140,250),(140,370),(360,160),(360,340),(600,250)]
     lines=""
     for i,j in [(0,3),(1,3),(1,4),(2,4),(3,5),(4,5)]:
@@ -483,7 +518,9 @@ def status_badge(status):
 
 def explorer_card(x):
     route,img,kicker,title,desc,meta=x
-    return f'''<a class="visual-link" href="/{route}/"><div class="art-panel"><img src="/assets/illustrations/{img}.svg" alt="" width="800" height="500" loading="lazy"></div><p class="kicker">{kicker}</p><h3>{title} <span class="arrow" aria-hidden="true">↗</span></h3><p>{desc}</p><p class="small">{meta}</p></a>'''
+    asset = f"assets/illustrations/{img}.svg"
+    version = __import__("hashlib").sha256((ROOT / asset).read_bytes()).hexdigest()[:12]
+    return f'''<a class="visual-link" href="/{route}/"><div class="art-panel"><img src="/{asset}?v={version}" alt="" width="800" height="500" loading="lazy"></div><p class="kicker">{kicker}</p><h3>{title} <span class="arrow" aria-hidden="true">↗</span></h3><p>{desc}</p><p class="small">{meta}</p></a>'''
 
 # The homepage offers short entry points; full scope lives in the research guides.
 HOME_SUBJECTS = {
