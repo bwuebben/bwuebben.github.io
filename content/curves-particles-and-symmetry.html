@@ -5,7 +5,8 @@
     <p class="big-question">Can we count particles by counting curves?</p>
     <div class="curve-jumps"><a class="quiet-link" href="#readings">Lecture &amp; survey ↓</a><a class="quiet-link" href="#contents">Seven questions ↓</a></div>
     <p class="intro">Imagine watching a particle move through space. In M-theory, what looks like a point may be a membrane wrapped around a tiny surface in the extra dimensions. To a geometer, that surface is a complex curve.</p>
-    <p class="intro">String theory suggests that even a particle’s spin can leave a trace in a count of curves. I want to know how far this connection goes. If two membranes wrap the same curve, can geometry tell us whether they bind to form a new particle?</p>
+    <p class="intro">Particles in BPS states are as light as supersymmetry allows for their charge. <a href="https://arxiv.org/abs/hep-th/9812127" title="M-Theory and Topological Strings II (arXiv)">Rajesh Gopakumar and Cumrun Vafa</a> proposed that even the spin of these particles leaves a trace in the way string theory counts curves.</p>
+    <p class="intro">I want to know how far this connection goes. If two membranes wrap the same curve, can geometry tell us whether they bind to form a new particle?</p>
   </div>
   <figure class="double-cover">
     {{RIBBON}}
@@ -47,10 +48,11 @@
     <h2>Why should there be integers?</h2>
   </header>
   <div>
-    <p>A map can trace a curve twice. Do we count a new curve, or have we already paid for it when we counted the original once?</p>
-    <p>Physics suggests a way to keep the books. A single particle travelling around a circle can wind twice. If we knew what each particle contributed at every winding, we could subtract all the repetitions and ask how many new particles remain. We would expect an integer, possibly negative because the count carries signs.</p>
-    <p>In the product proposed by John Pardon, I found a <a href="/papers/universal-integrality-counterexample/">fractional part of two thirds</a>. The difficulty lay in the model used for a neighbourhood of a curve. It rotated the two complex directions transverse to the curve together.</p>
-    <p>Reverse the second rotation and give the two normal lines equal degrees. For smooth projective Calabi–Yau threefolds the resulting <a href="/papers/integral-generators-threefold-curves/">universal product has integral exponents</a>. We can prove this before taking a numerical curve count.</p>
+    <p>Gromov–Witten theory counts maps from surfaces. Two maps can have exactly the same image, yet one covers the curve once and the other twice. What, if anything, is new the second time?</p>
+    <p>Send a particle of charge one twice round a circle. Now send a particle of charge two round it once. In the topological string, both journeys contribute in degree two. The Gopakumar–Vafa formula tells us how to account for repeated windings. The integers we seek count the new states, with signs.</p>
+    <p><a href="https://arxiv.org/abs/2308.02948" title="Universally counting curves in Calabi–Yau threefolds (arXiv)">John Pardon</a> asked for integers at an earlier stage, before we even choose a way to count curves. Take one model curve of each genus. Collect the contributions of the curve, its double, its triple and so on in a single series. Can we build the universal answer by multiplying integer powers of these series?</p>
+    <p>In the product he proposed, I found an exponent with a <a href="/papers/universal-integrality-counterexample/">fractional part of two thirds</a>. The difficulty lay in the model for a neighbourhood of a curve. It rotated the two complex directions transverse to the curve together.</p>
+    <p>Reverse the second rotation and give the two normal lines equal degrees. For smooth projective Calabi–Yau threefolds the resulting <a href="/papers/integral-generators-threefold-curves/">universal product has integral exponents</a>.</p>
     <a class="quiet-link" href="/research/calabi-yau/universal-curve-counting/">The hunt for the integers ↗</a>
   </div>
 </section>
@@ -60,9 +62,11 @@
     <h2>What does it mean to exchange two circles?</h2>
   </header>
   <div>
+    <p>In <a href="https://arxiv.org/abs/1404.2323"><em>Membranes and Sheaves</em></a>, Nikita Nekrasov and Andrei Okounkov proposed that a variable used to count curves in three complex dimensions could measure a rotation in five. What happens if we have two rotations to choose from?</p>
     <p>Give the curve two more complex normal directions. We can now rotate either of two pairs of directions, leaving the other pair still. Each rotation picks out its own three-dimensional space of fixed points.</p>
-    <p>On the first space we sort the objects to be counted by an integer, the Euler characteristic of a sheaf. On the second space we can ask how a state transforms when we rotate a plane. This too gives an integer, the weight of the rotation.</p>
-    <p>The surprise is that the same variable plays both parts. For balanced local curves of positive genus, the <a href="/papers/all-orders-circle-exchange/">two normalized indices agree</a> after exchanging the variables with the prescribed shift. The equality holds in every positive multiplicity, even as the normal line varies over its whole family.</p>
+    <p>On each space we count <a href="https://arxiv.org/abs/0707.2348" title="Curve counting via stable pairs in the derived category (arXiv)">stable pairs</a>, introduced by Rahul Pandharipande and Richard Thomas. In the simplest case, picture a smooth curve with a few points marked on it. A sheaf and a section that vanishes at those points record this information. Add one point and the Euler characteristic of the sheaf goes up by one.</p>
+    <p>Once we have used one circle to pick out the space, the other is still free to turn. It gives us a second integer, the weight of the rotation.</p>
+    <p>Exchange the circles and the two integers trade places, up to a shift. For balanced local curves of positive genus, the <a href="/papers/all-orders-circle-exchange/">two normalized indices agree</a> under this exchange in every positive multiplicity, even as the normal line varies over its whole family.</p>
     <p>An index is an alternating sum. Two contributions can disappear from it by cancelling one another. Could we follow the objects themselves <a href="/papers/circle-exchange-before-index/">before taking that sum</a>?</p>
   </div>
 </section>
@@ -158,7 +162,7 @@
     <h2>What would M-theory have to explain?</h2>
   </header>
   <div>
-    <p>Return to the two membranes. Whether they bind or drift apart, their total charge is the same. What measurement could distinguish the two possibilities?</p>
+    <p>Return to the two membranes. Whether they bind or drift apart, their total charge is the same. How could we tell whether there is a new BPS particle of charge two?</p>
     <p>Here is a test. In the genus-two example the two triplets contribute −2 to the genus-four coefficient of the signed count. Does that number survive in the index of normalizable relative states of two wrapped membranes, with the charges and boundary conditions fixed independently of the answer? If it does, can we still see a triplet at each of the two opposite weights?</p>
     <p>The Dirac calculation takes place on a resolved space. As the resolution is removed, a state can spread out and lose all its mass in every bounded region. We still need a microscopic account of the dynamics and of which states survive.</p>
     <p>And if physics sees only the whole curve class, the mathematical question remains. How far can we follow an individual contribution before it ceases to belong to the curve where we first found it?</p>
