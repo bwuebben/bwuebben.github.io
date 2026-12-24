@@ -26,9 +26,13 @@ def write(path, text):
 def link(url, text, cls="quiet-link"):
     return f'<a class="{cls}" href="{url}">{text}<span class="arrow" aria-hidden="true">↗</span></a>'
 
-def art(name, content, caption):
+def art(name, content, caption, *, dark_stroke=None):
+    backdrop = '<rect width="800" height="500" fill="#f3f1ec"/>'
+    if dark_stroke:
+        # Let the surrounding panel show through. The external SVG needs its own theme rule.
+        backdrop = f'<style>@media (prefers-color-scheme: dark) {{ g {{ stroke: {dark_stroke}; stroke-width: 2; }} }}</style>'
     write(f"assets/illustrations/{name}.svg", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
-<title>{E(caption)}</title><rect width="800" height="500" fill="#f3f1ec"/>
+<title>{E(caption)}</title>{backdrop}
 <g fill="none" stroke="#7a2e2e" stroke-width="1.6">{content}</g>
 </svg>''')
 
@@ -58,7 +62,8 @@ def artworks():
     for a in range(0,360,30):
         x=math.cos(math.radians(a))*188
         geom+=f'<path d="M{400+x} 74 Q400 240 400 250 Q400 260 {400+x} 426" opacity=".3"/>'
-    art("conifold",geom,'A schematic pinched surface, a lower-dimensional analogy for a singularity')
+    art("conifold",geom,'A schematic pinched surface, a lower-dimensional analogy for a singularity',
+        dark_stroke="#eaa3a3")
     flow=""
     def torus(u,v):
         return 400+(180+65*math.cos(v))*math.cos(u),250+(180+65*math.cos(v))*math.sin(u)*.52+65*math.sin(v)*.85
