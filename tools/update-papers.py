@@ -129,7 +129,7 @@ def research_contexts():
     from curve_programme import FEATURED, INTRODUCTIONS, SLUG
     # Preserve the original reading routes when the featured selection changes.
     linked = {slug for slug, _ in FEATURED} | set(INTRODUCTIONS)
-    for slug in linked | {'elementary-characters', 'del-pezzo-periods'}:
+    for slug in linked | {'elementary-characters', 'del-pezzo-periods', 'hitchin-dirac-three-points'}:
         contexts[slug]['curve_guide'] = f'/research/{SLUG}/'
     # Use the series number, independent of reading order or editorial rank.
     atlas = json.loads((ROOT / 'data/stability-degeneration-atlas.json').read_text())

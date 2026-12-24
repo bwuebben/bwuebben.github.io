@@ -1033,12 +1033,12 @@
   ],
   "dirac-hilbert-schemes": [
     {
-      "paper": "elementary-characters",
-      "reason": "A different specialization of the hook formula counts nilpotent fields on a curve."
+      "paper": "hitchin-dirac-three-points",
+      "reason": "In rank three one can identify individual harmonic forms with Hitchin classes, even when the same representation occurs seven times."
     },
     {
-      "paper": "hilbert-vertex-mirror",
-      "reason": "The same torus fixed points appear in a mirror identity in which distinct partitions mix already for two points."
+      "paper": "elementary-characters",
+      "reason": "A different specialization of the hook formula counts nilpotent fields on a curve."
     }
   ],
   "framed-vertex-exchange": [
@@ -1113,6 +1113,16 @@
     {
       "paper": "genus-two-double",
       "reason": "See how the support map separates the two gradings and how a change of orientation affects the answer."
+    }
+  ],
+  "hitchin-dirac-three-points": [
+    {
+      "paper": "dirac-hilbert-schemes",
+      "reason": "How can a fixed point formula distinguish a square-integrable state from free motion? Start with two points and separate the clusters."
+    },
+    {
+      "paper": "elementary-characters",
+      "reason": "A different specialization of the partition series counts bundles with a nilpotent Higgs field over a finite field."
     }
   ]
 }

@@ -46,6 +46,7 @@ PAPER_GROUPS = [
         "elementary-characters",
         "genus-two-double",
         "dirac-hilbert-schemes",
+        "hitchin-dirac-three-points",
         "spectral-cover-poles",
         "spectral-cubic-crossing-formula",
     ]),

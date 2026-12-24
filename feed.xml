@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Hitchin cohomology and Dirac kernels on the Hilbert scheme of three points</title>
+      <link>https://bwuebben.github.io/papers/hitchin-dirac-three-points/</link>
+      <guid>https://bwuebben.github.io/papers/hitchin-dirac-three-points/#update-2026-12-24</guid>
+      <description>Which harmonic form corresponds to a given class in the cohomology of a Hitchin system? In rank three, for curves of any genus with prescribed nilpotent residue closures, the comparison identifies the perverse graded intersection cohomology for fixed determinant and trace zero, invariant under three-torsion, with square-integrable Dirac kernels on the centred Hilbert scheme of three points at positive level. The resulting character proves the Carlsson–Rodriguez-Villegas positivity conjecture in rank three.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Curves, Particles and Symmetry</title>
       <link>https://bwuebben.github.io/papers/curves-particles-and-symmetry/</link>
       <guid>https://bwuebben.github.io/papers/curves-particles-and-symmetry/#update-2026-12-23</guid>

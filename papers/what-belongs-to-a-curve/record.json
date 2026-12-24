@@ -51,6 +51,10 @@
     {
       "label": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
       "url": "https://bwuebben.github.io/papers/dirac-hilbert-schemes/"
+    },
+    {
+      "label": "Hitchin cohomology and Dirac kernels on the Hilbert scheme of three points",
+      "url": "https://bwuebben.github.io/papers/hitchin-dirac-three-points/"
     }
   ],
   "verified_on": "2026-12-23",
