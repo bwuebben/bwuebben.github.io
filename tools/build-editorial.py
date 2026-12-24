@@ -772,7 +772,7 @@ def main():
     build_research()
     build_subguides()
     from curve_programme import build as build_curve_programme
-    build_curve_programme(page, by_slug, write)
+    build_curve_programme(page, by_slug, write, GROUPS)
     from stability_atlas import build_atlas
     build_atlas(page)
     build_about()

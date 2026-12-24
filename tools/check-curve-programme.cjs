@@ -21,8 +21,24 @@ async function run(browser) {
   assert.equal(page.url(), url);
   assert.equal(await page.locator('.curve-index li').count(), 7);
   assert.equal(await page.locator('.question').count(), 7);
-  const studies = await page.locator('.curve-studies li a').evaluateAll(links => links.map(link => link.href));
-  assert.equal(new Set(studies).size, 6);
+  const starters = page.locator('.curve-studies ol a');
+  const studies = await starters.evaluateAll(links => links.map(link => link.href));
+  assert.equal(studies.length, 8);
+  assert.equal(new Set(studies).size, studies.length);
+  assert.ok(await starters.evaluateAll(links => links.every(link => link.firstElementChild.textContent.trim())));
+  const catalogue = page.locator('#complete-list');
+  const toggle = catalogue.locator('summary');
+  assert.match(await toggle.textContent(), /^All papers in this programme/);
+  assert.ok(await catalogue.locator('ul').first().isHidden());
+  await toggle.press('Enter');
+  assert.ok(await catalogue.locator('ul').first().isVisible());
+  const allPapers = await catalogue.locator('li a').evaluateAll(links => links.map(link => link.href));
+  assert.equal(new Set(allPapers).size, allPapers.length);
+  for (const href of studies) assert.ok(allPapers.includes(href), href);
+  for (const href of allPapers) {
+    assert.equal(new URL(href).origin, new URL(origin).origin);
+    assert.equal((await page.request.head(href)).status(), 200, href);
+  }
   const pdfs = await page.locator('.curve-readings a').evaluateAll(links => links.map(link => link.href));
   assert.deepEqual(pdfs, ['curves-particles-and-symmetry.pdf','what-belongs-to-a-curve.pdf'].map(name => url + name));
   for (const href of pdfs) {
@@ -67,11 +83,14 @@ async function run(browser) {
   }
   const plain = await browser.newPage({javaScriptEnabled:false, viewport:{width:360,height:780}});
   await plain.goto(url);
+  await plain.locator('#complete-list summary').click();
+  assert.ok(await plain.locator('#complete-list li a').last().isVisible());
   assert.ok(await plain.locator('.double-cover button').isHidden());
   assert.ok(await plain.locator('.split-weights').isVisible());
   await plain.locator('label[for=total-weight]').click();
   assert.ok(await plain.locator('.total-weights').isVisible());
-  for (const source of [...studies, '/', '/research/', '/research/calabi-yau/', '/research/calabi-yau/universal-curve-counting/', '/research/geometry/', '/research/physics/']) {
+  for (const source of [...studies, '/papers/elementary-characters/', '/papers/del-pezzo-periods/',
+      '/', '/research/', '/research/calabi-yau/', '/research/calabi-yau/universal-curve-counting/', '/research/geometry/', '/research/physics/']) {
     await plain.goto(new URL(source,origin).href);
     const targets = await plain.locator('main a').evaluateAll(links => links.map(link=>link.href.split('#')[0]));
     assert.ok(targets.includes(url), 'Missing programme link from '+source);

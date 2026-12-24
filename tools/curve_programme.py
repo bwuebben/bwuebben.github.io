@@ -7,13 +7,74 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = "curves-particles-and-symmetry"
-PAPERS = [
-    ("integral-local-series", "Which rotations work?"),
-    ("elementary-characters", "What survives on the diagonal?"),
-    ("genus-two-double", "Where do two gradings come from?"),
-    ("prescribed-cycles", "What changes when curves meet?"),
-    ("del-pezzo-periods", "How do we tell two minima apart?"),
-    ("dirac-hilbert-schemes", "Which states stay together?"),
+INTRODUCTIONS = (SLUG, "what-belongs-to-a-curve")
+FEATURED = [
+    ("integral-generators-threefold-curves", "The algebraic foundation"),
+    ("all-orders-circle-exchange", "The all-orders theorem"),
+    ("circle-exchange-before-index", "The underlying geometric object in degree one"),
+    ("fan-symmetries-exceptional-collections", "The equivariant quantum geometry foundation"),
+    ("genus-two-double", "The geometric origin of the two gradings"),
+    ("integral-local-series", "The balance question"),
+    ("prescribed-cycles", "Interacting and moving curves"),
+    ("dirac-hilbert-schemes", "The all-charge construction in the resolved model"),
+]
+
+# Reading order across subject guides. Keep the lecture and survey at the top of the page.
+PAPER_GROUPS = [
+    ("Universal counting and the search for integers", [
+        "universal-integrality-counterexample",
+        "triple-curves-unbounded-denominators",
+        "antidiagonal-universal-curve-counting",
+        "geometric-universal-curve-product",
+        "integral-generators-threefold-curves",
+        "universal-conifold-counting",
+    ]),
+    ("Circle exchange and its geometric origin", [
+        "circle-exchange-local-curves",
+        "refined-circle-exchange-local-curves",
+        "quadratic-cubic-circle-exchange",
+        "all-orders-circle-exchange",
+        "circle-exchange-before-index",
+        "framed-vertex-exchange",
+        "hilbert-vertex-mirror",
+    ]),
+    ("Fan symmetries and mirror periods", [
+        "fan-symmetries-exceptional-collections",
+        "del-pezzo-periods",
+    ]),
+    ("Elementary states, gradings and spectral covers", [
+        "elementary-characters",
+        "genus-two-double",
+        "dirac-hilbert-schemes",
+        "spectral-cover-poles",
+        "spectral-cubic-crossing-formula",
+    ]),
+    ("Balance, rigidity and the two normal directions", [
+        "integral-local-series",
+        "area-recovery-normal-bundles",
+        "homology-super-rigid-operators",
+        "normal-degrees-area",
+        "isolated-curves-normal-degrees",
+        "least-second-variation-covers",
+    ]),
+    ("Hilbert schemes, singular curves and specialization", [
+        "derived-indecomposables-planar-curves",
+        "proper-subcurves-plane-curve",
+        "integral-hilbert-chow-multiple-curves",
+        "length-exterior-degree-plane-curves",
+        "one-mark-specialization",
+        "integral-relations-nodal-curves",
+        "stable-pairs-triple-curve",
+    ]),
+    ("Moving curves, compact threefolds and wall crossing", [
+        "prescribed-cycles",
+        "quintic-double-covers",
+        "behrend-four-quintics",
+        "branch-zero-cycles",
+        "unramified-local-gw-wall-crossing",
+        "branched-triples-local-wall-crossing",
+        "spin-local-gw-of-curves",
+    ]),
 ]
 
 
@@ -56,7 +117,28 @@ def ribbon():
 </svg>"""
 
 
-def build(page, papers, write):
+def paper_groups(papers, subject_groups):
+    """Check the reading list against the subject guides as the catalogue grows."""
+    sections = {"universal-curve-counting", "equivariant-quantum-geometry", "topological-strings"}
+    expected = {slug for groups in subject_groups.values() for _, section, members in groups
+                if section in sections for slug in members} - set(INTRODUCTIONS)
+    ordered = [slug for _, members in PAPER_GROUPS for slug in members]
+    assert len(ordered) == len(set(ordered)), "Duplicate paper in the programme reading list"
+    assert set(ordered) == expected, f"Check programme membership: {set(ordered) ^ expected}"
+    assert {slug for slug, _ in FEATURED} <= expected
+    sections_html = []
+    for subject, members in PAPER_GROUPS:
+        links = "".join(
+            f'<li><a href="/papers/{slug}/">{escape(papers[slug]["title"])}</a></li>'
+            for slug in members
+        )
+        sections_html.append(
+            f'<section class="curve-biblio-section"><h3>{escape(subject)}</h3><ul>{links}</ul></section>'
+        )
+    return "".join(sections_html)
+
+
+def build(page, papers, write, subject_groups):
     art = ribbon()
     write("assets/illustrations/twisted-ribbon.svg", art)
     source = (ROOT / f"content/{SLUG}.html").read_text()
@@ -64,11 +146,13 @@ def build(page, papers, write):
     assert len(questions) == 7 and len(set(anchor for anchor, _ in questions)) == 7
     contents = "".join(f'<li><a href="#{anchor}">{title}</a></li>' for anchor, title in questions)
     studies = "".join(
-        f'<li><a href="/papers/{slug}/"><span>{escape(question)}</span>'
+        f'<li><a href="/papers/{slug}/"><span>{escape(role)}</span>'
         f'{escape(papers[slug]["title"])}&nbsp;<span aria-hidden="true">↗</span></a></li>'
-        for slug, question in PAPERS
+        for slug, role in FEATURED
     )
     body = source.replace("{{RIBBON}}", art).replace("{{QUESTIONS}}", contents).replace("{{STUDIES}}", studies)
+    body = body.replace("{{PAPER_GROUPS}}", paper_groups(papers, subject_groups))
+
     def asset(ext):
         name = f"assets/{SLUG}.{ext}"
         return f'/{name}?v={sha256((ROOT / name).read_bytes()).hexdigest()[:12]}'

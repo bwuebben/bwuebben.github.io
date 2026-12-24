@@ -126,8 +126,10 @@ def research_contexts():
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     contexts = module.paper_contexts()
-    from curve_programme import PAPERS, SLUG
-    for slug, _ in [*PAPERS, (SLUG, 'Lecture'), ('what-belongs-to-a-curve', 'Survey')]:
+    from curve_programme import FEATURED, INTRODUCTIONS, SLUG
+    # Preserve the original reading routes when the featured selection changes.
+    linked = {slug for slug, _ in FEATURED} | set(INTRODUCTIONS)
+    for slug in linked | {'elementary-characters', 'del-pezzo-periods'}:
         contexts[slug]['curve_guide'] = f'/research/{SLUG}/'
     # Use the series number, independent of reading order or editorial rank.
     atlas = json.loads((ROOT / 'data/stability-degeneration-atlas.json').read_text())
