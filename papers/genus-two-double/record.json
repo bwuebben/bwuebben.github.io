@@ -51,6 +51,14 @@
     {
       "label": "The hunt for the integers",
       "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#genus-two-double"
+    },
+    {
+      "label": "Witten deformation and the determinant class on a genus-two double",
+      "url": "https://bwuebben.github.io/papers/witten-genus-two-double/"
+    },
+    {
+      "label": "Vanishing cycles of a balanced genus-two triple",
+      "url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/"
     }
   ],
   "verified_on": "2026-12-23",

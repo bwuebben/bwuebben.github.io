@@ -1,0 +1,61 @@
+{
+  "slug": "balanced-genus-two-triple",
+  "catalogue_title": "Vanishing cycles of a balanced genus-two triple",
+  "catalogue_anchor": "balanced-genus-two-triple",
+  "title": "Vanishing cycles of a balanced genus-two triple",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-25",
+  "revision_date": "2026-12-25",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25635791",
+    "url": "https://doi.org/10.5281/zenodo.25635791",
+    "version_doi": "10.5281/zenodo.25635792",
+    "deposited_at": "2026-12-25T16:54:03.205073+00:00"
+  },
+  "citation_doi": "10.5281/zenodo.25635791",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/balanced_genus_two_triple/main.pdf"
+    },
+    {
+      "label": "source and checks",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/balanced_genus_two_triple"
+    }
+  ],
+  "related": [
+    {
+      "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+      "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
+    },
+    {
+      "label": "Witten deformation and the determinant class on a genus-two double",
+      "url": "https://bwuebben.github.io/papers/witten-genus-two-double/"
+    },
+    {
+      "label": "Two gradings on the vanishing cycles of a genus-two double",
+      "url": "https://bwuebben.github.io/papers/genus-two-double/"
+    }
+  ],
+  "verified_on": "2026-12-25",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/57ea82ef4d4be18f80b90b173a773d29b0eac204/balanced_genus_two_triple/abstract.tex",
+  "abstract_html": "<p>We compute the perverse filtration on the vanishing cycles of stable sheaves of class <math aria-label=\"3[C]\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>3</mn><mo stretchy=\"false\">[</mo><mi>C</mi><mo stretchy=\"false\">]</mo></mrow></math> on the sum of two general degree-one line bundles of canonical product over a genus-two curve <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>. We use the orientation from the critical presentation by polar parts, fix a determinant of degree one and take invariants under the three-torsion of the Jacobian. We truncate on the full support base before taking compact cohomology over one branch. Of the <math aria-label=\"173\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>173</mn></mrow></math> dimensions, the <math aria-label=\"59\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>59</mn></mrow></math> where total and perverse degree agree form the image of compactly supported cohomology in ordinary cohomology on the full moduli space. The two strict inequalities account for <math aria-label=\"57\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>57</mn></mrow></math> dimensions each. We determine the bigraded Hodge structures. Their formal symplectic character agrees with the third coefficient of the plethystic logarithm of the genus-two hook series for Hilbert schemes of the plane at determinant power zero, divided by the one-box factor. The proof identifies the image of restriction to the opposite punctured branch through ordinary degree seven with the span of universal classes. Flags of nilpotent fields give the upper bound, and intersection pairings on the quotient by dilation give the ranks.</p>",
+  "pdf": {
+    "sha256": "46cc6aa44de115c7ebae1f8669f4e564570a8dd182aff4a16051eba0bf4ce0da",
+    "size_bytes": 385311,
+    "pages": 21,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/57ea82ef4d4be18f80b90b173a773d29b0eac204/balanced_genus_two_triple/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/balanced_genus_two_triple/main.pdf",
+    "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "balanced_genus_two_triple/main.pdf"
+  }
+}

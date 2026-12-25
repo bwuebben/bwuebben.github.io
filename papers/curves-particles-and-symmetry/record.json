@@ -12,13 +12,13 @@
   "label": "Introductory lecture",
   "status": "Preprint",
   "publication_date": "2026-12-23",
-  "revision_date": "2026-12-23",
+  "revision_date": "2026-12-25",
   "archive": {
     "name": "Zenodo",
     "doi": "10.5281/zenodo.25583590",
     "url": "https://doi.org/10.5281/zenodo.25583590",
-    "deposited_at": "2026-12-24T01:09:33.646372+00:00",
-    "version_doi": "10.5281/zenodo.25583591"
+    "version_doi": "10.5281/zenodo.25635845",
+    "deposited_at": "2026-12-25T16:57:04.911945+00:00"
   },
   "citation_doi": "10.5281/zenodo.25583590",
   "resources": [
@@ -47,19 +47,30 @@
     {
       "label": "Circle exchange for stable pairs on balanced local curves",
       "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+    },
+    {
+      "label": "Witten deformation and the determinant class on a genus-two double",
+      "url": "https://bwuebben.github.io/papers/witten-genus-two-double/"
     }
   ],
-  "verified_on": "2026-12-23",
-  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/7e5044fba0a7e0ee33918104cbe5a33de794b3aa/curves_particles_and_symmetry/main.tex",
-  "abstract_html": "<p>One can know how many curves there are and still be uncertain what the individual objects of the count ought to be. In the geometry of Calabi–Yau threefolds the difficulty arises as soon as a curve can be covered several times. Physics suggests that one should count elementary particles and let the particles account for the multiple covers. I describe a programme to discover how much of this suggestion geometry can carry out on its own. Two results play a central part. The universal count on a projective Calabi–Yau threefold factors with integral exponents using local curves with equal normal degrees and opposite rotations. For such local curves of positive genus, circle exchange in the normalized stable-pair indices allows the Euler characteristic of a sheaf to be read as a rotation weight. A related question arises in quantum geometry. How can one follow individual objects when the eigenvalues that distinguish them coincide?</p>",
+  "verified_on": "2026-12-25",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/57ea82ef4d4be18f80b90b173a773d29b0eac204/curves_particles_and_symmetry/main.tex",
+  "abstract_html": "<p>One can know how many curves there are and still be uncertain what the individual objects of the count ought to be. In the geometry of Calabi–Yau threefolds the difficulty arises as soon as a curve can be covered several times. Physics suggests that one should count elementary particles and let the particles account for the multiple covers. I describe a programme to discover how much of this suggestion geometry can carry out on its own. Two results play a central part. On a smooth projective threefold with trivial canonical bundle and <math aria-label=\"H1(𝒪)=H2(𝒪)=0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>H</mi><mn>1</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D4AA;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><msup><mi>H</mi><mn>2</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D4AA;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mn>0</mn></mrow></math>, the universal count factors with integral exponents using local curves with equal normal degrees and opposite rotations. For such local curves of positive genus, circle exchange in the normalized stable-pair indices allows the Euler characteristic of a sheaf to be read as a rotation weight. To identify the proposed particle states one must say which operations the identification should preserve. I illustrate this question with a curve of genus two taken twice and with symmetries that exchange two objects having the same eigenvalue in quantum cohomology.</p>",
   "pdf": {
-    "sha256": "a45aa60112d479b4d2fca12ad9a5cac5d1d340cd34ca4f68ad3deed94766ac08",
-    "size_bytes": 333426,
-    "pages": 15,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/7e5044fba0a7e0ee33918104cbe5a33de794b3aa/curves_particles_and_symmetry/main.pdf",
+    "sha256": "cd95a5183f214225362fa733b73923b092a3983b4c4037cf5b9e24e390318f3e",
+    "size_bytes": 367542,
+    "pages": 16,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/57ea82ef4d4be18f80b90b173a773d29b0eac204/curves_particles_and_symmetry/main.pdf",
     "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/curves_particles_and_symmetry/main.pdf",
-    "source_commit": "7e5044fba0a7e0ee33918104cbe5a33de794b3aa",
+    "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
     "source_repository": "https://github.com/bwuebben/universal-curve-counting",
     "source_path": "curves_particles_and_symmetry/main.pdf"
-  }
+  },
+  "archive_history": [
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.25583591",
+      "url": "https://doi.org/10.5281/zenodo.25583591"
+    }
+  ]
 }

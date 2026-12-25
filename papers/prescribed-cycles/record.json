@@ -43,6 +43,10 @@
     {
       "label": "The hunt for the integers",
       "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#prescribed-cycles"
+    },
+    {
+      "label": "Stable pairs on two elliptic curves meeting in a Calabi–Yau threefold",
+      "url": "https://bwuebben.github.io/papers/rigid-elliptic-node/"
     }
   ],
   "verified_on": "2026-12-23",

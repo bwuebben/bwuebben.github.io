@@ -1396,13 +1396,13 @@
       "label": "Introductory lecture",
       "status": "Preprint",
       "publication_date": "2026-12-23",
-      "revision_date": "2026-12-23",
+      "revision_date": "2026-12-25",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25583590",
         "url": "https://doi.org/10.5281/zenodo.25583590",
-        "deposited_at": "2026-12-24T01:09:33.646372+00:00",
-        "version_doi": "10.5281/zenodo.25583591"
+        "version_doi": "10.5281/zenodo.25635845",
+        "deposited_at": "2026-12-25T16:57:04.911945+00:00"
       },
       "citation_doi": "10.5281/zenodo.25583590",
       "resources": [
@@ -1431,21 +1431,32 @@
         {
           "label": "Circle exchange for stable pairs on balanced local curves",
           "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+        },
+        {
+          "label": "Witten deformation and the determinant class on a genus-two double",
+          "url": "https://bwuebben.github.io/papers/witten-genus-two-double/"
         }
       ],
-      "verified_on": "2026-12-23",
-      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/7e5044fba0a7e0ee33918104cbe5a33de794b3aa/curves_particles_and_symmetry/main.tex",
-      "abstract_html": "<p>One can know how many curves there are and still be uncertain what the individual objects of the count ought to be. In the geometry of Calabi–Yau threefolds the difficulty arises as soon as a curve can be covered several times. Physics suggests that one should count elementary particles and let the particles account for the multiple covers. I describe a programme to discover how much of this suggestion geometry can carry out on its own. Two results play a central part. The universal count on a projective Calabi–Yau threefold factors with integral exponents using local curves with equal normal degrees and opposite rotations. For such local curves of positive genus, circle exchange in the normalized stable-pair indices allows the Euler characteristic of a sheaf to be read as a rotation weight. A related question arises in quantum geometry. How can one follow individual objects when the eigenvalues that distinguish them coincide?</p>",
+      "verified_on": "2026-12-25",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/57ea82ef4d4be18f80b90b173a773d29b0eac204/curves_particles_and_symmetry/main.tex",
+      "abstract_html": "<p>One can know how many curves there are and still be uncertain what the individual objects of the count ought to be. In the geometry of Calabi–Yau threefolds the difficulty arises as soon as a curve can be covered several times. Physics suggests that one should count elementary particles and let the particles account for the multiple covers. I describe a programme to discover how much of this suggestion geometry can carry out on its own. Two results play a central part. On a smooth projective threefold with trivial canonical bundle and <math aria-label=\"H1(𝒪)=H2(𝒪)=0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>H</mi><mn>1</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D4AA;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><msup><mi>H</mi><mn>2</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D4AA;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mn>0</mn></mrow></math>, the universal count factors with integral exponents using local curves with equal normal degrees and opposite rotations. For such local curves of positive genus, circle exchange in the normalized stable-pair indices allows the Euler characteristic of a sheaf to be read as a rotation weight. To identify the proposed particle states one must say which operations the identification should preserve. I illustrate this question with a curve of genus two taken twice and with symmetries that exchange two objects having the same eigenvalue in quantum cohomology.</p>",
       "pdf": {
-        "sha256": "a45aa60112d479b4d2fca12ad9a5cac5d1d340cd34ca4f68ad3deed94766ac08",
-        "size_bytes": 333426,
-        "pages": 15,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/7e5044fba0a7e0ee33918104cbe5a33de794b3aa/curves_particles_and_symmetry/main.pdf",
+        "sha256": "cd95a5183f214225362fa733b73923b092a3983b4c4037cf5b9e24e390318f3e",
+        "size_bytes": 367542,
+        "pages": 16,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/57ea82ef4d4be18f80b90b173a773d29b0eac204/curves_particles_and_symmetry/main.pdf",
         "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/curves_particles_and_symmetry/main.pdf",
-        "source_commit": "7e5044fba0a7e0ee33918104cbe5a33de794b3aa",
+        "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "curves_particles_and_symmetry/main.pdf"
-      }
+      },
+      "archive_history": [
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25583591",
+          "url": "https://doi.org/10.5281/zenodo.25583591"
+        }
+      ]
     },
     {
       "slug": "what-belongs-to-a-curve",
@@ -1461,13 +1472,13 @@
       "label": "Mathematical survey",
       "status": "Preprint",
       "publication_date": "2026-12-23",
-      "revision_date": "2026-12-23",
+      "revision_date": "2026-12-25",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25583592",
         "url": "https://doi.org/10.5281/zenodo.25583592",
-        "deposited_at": "2026-12-24T01:09:36.079933+00:00",
-        "version_doi": "10.5281/zenodo.25583593"
+        "version_doi": "10.5281/zenodo.25635844",
+        "deposited_at": "2026-12-25T16:57:04.991763+00:00"
       },
       "citation_doi": "10.5281/zenodo.25583592",
       "resources": [
@@ -1504,21 +1515,44 @@
         {
           "label": "Hitchin cohomology and Dirac kernels on the Hilbert scheme of three points",
           "url": "https://bwuebben.github.io/papers/hitchin-dirac-three-points/"
+        },
+        {
+          "label": "Higher direct images under Hilbert–Chow and positivity of hook polynomials",
+          "url": "https://bwuebben.github.io/papers/hilbert-chow-hooks/"
+        },
+        {
+          "label": "Stable pairs on two elliptic curves meeting in a Calabi–Yau threefold",
+          "url": "https://bwuebben.github.io/papers/rigid-elliptic-node/"
+        },
+        {
+          "label": "Witten deformation and the determinant class on a genus-two double",
+          "url": "https://bwuebben.github.io/papers/witten-genus-two-double/"
+        },
+        {
+          "label": "Vanishing cycles of a balanced genus-two triple",
+          "url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/"
         }
       ],
-      "verified_on": "2026-12-23",
-      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/7e5044fba0a7e0ee33918104cbe5a33de794b3aa/what_belongs_to_a_curve/main.tex",
-      "abstract_html": "<p>A curve in a Calabi–Yau threefold can be isolated even when its double moves in two families. Which contributions of the double belong to the original curve? For a balanced local curve of genus two, replacing scalar by antidiagonal normal weights subtracts two copies of the genus-four class in the universal cycle algebra. We describe the two families and recover the numerical image of this difference by removing the charge-one contribution from the partition function. The antidiagonal factors give an integral product for compact Calabi–Yau threefolds. For balanced local curves of positive genus, exchanging two fixed loci in a fivefold interchanges the counting and rotation variables in the modified stable-pair index over the Picard variety. The genus-four coefficient reappears in a character with two gradings. For the general balanced genus-two double the perverse filtration on the support map separates two triplets which the numerical count combines. We explain why the orientation matters, how square-integrable spinors enter the problem in every charge, and what one would have to show to identify the triplets with bound states of two wrapped membranes.</p>",
+      "verified_on": "2026-12-25",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/57ea82ef4d4be18f80b90b173a773d29b0eac204/what_belongs_to_a_curve/main.tex",
+      "abstract_html": "<p>An isolated curve can have moving doubles. Which contributions of the doubles belong to the original curve? We survey this question for local curves with normal bundle split into two lines of degree <math aria-label=\"g−1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math> and canonical product, where <math aria-label=\"g\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi></mrow></math> is the genus. In genus two, replacing equal normal weights by opposite weights subtracts two genus-four classes in the rational universal cycle algebra. We recover the numerical difference by removing the charge-one contribution. Opposite weights give an integral product on smooth projective threefolds with trivial canonical bundle and <math aria-label=\"H1(𝒪)=H2(𝒪)=0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>H</mi><mn>1</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D4AA;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><msup><mi>H</mi><mn>2</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D4AA;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mn>0</mn></mrow></math>. In positive genus circle exchange interchanges counting and rotation variables in the modified stable-pair index over the Picard variety. We describe an obstruction to identifying a geometric operator with spatial raising for stable sheaves on a general genus-two double. We fix a determinant of degree one, use the global critical chart orientation and take two-torsion invariants in compactly supported vanishing cohomology over one branch. Multiplication by the normalized determinant class has nonzero cube on this space. Its cube vanishes on the perverse graded space, which carries two triplets and four singlets.</p>",
       "pdf": {
-        "sha256": "7b2ab4f368f240d957577c1958975e106ac91352f949254959b03ade5846ec19",
-        "size_bytes": 383611,
-        "pages": 19,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/7e5044fba0a7e0ee33918104cbe5a33de794b3aa/what_belongs_to_a_curve/main.pdf",
+        "sha256": "02a3a4ce70f877688df592dd0cdff9b8ae8ef1eae9df0d7a504eda8b14241dc7",
+        "size_bytes": 424943,
+        "pages": 24,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/57ea82ef4d4be18f80b90b173a773d29b0eac204/what_belongs_to_a_curve/main.pdf",
         "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/what_belongs_to_a_curve/main.pdf",
-        "source_commit": "7e5044fba0a7e0ee33918104cbe5a33de794b3aa",
+        "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "what_belongs_to_a_curve/main.pdf"
-      }
+      },
+      "archive_history": [
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25583593",
+          "url": "https://doi.org/10.5281/zenodo.25583593"
+        }
+      ]
     },
     {
       "slug": "universal-conifold-counting",
@@ -7402,6 +7436,10 @@
         {
           "label": "The hunt for the integers",
           "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#dirac-hilbert-schemes"
+        },
+        {
+          "label": "Higher direct images under Hilbert–Chow and positivity of hook polynomials",
+          "url": "https://bwuebben.github.io/papers/hilbert-chow-hooks/"
         }
       ],
       "verified_on": "2026-12-23",
@@ -7471,6 +7509,10 @@
         {
           "label": "The hunt for the integers",
           "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#hitchin-dirac-three-points"
+        },
+        {
+          "label": "Higher direct images under Hilbert–Chow and positivity of hook polynomials",
+          "url": "https://bwuebben.github.io/papers/hilbert-chow-hooks/"
         }
       ],
       "verified_on": "2026-12-24",
@@ -8186,6 +8228,10 @@
         {
           "label": "The hunt for the integers",
           "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#prescribed-cycles"
+        },
+        {
+          "label": "Stable pairs on two elliptic curves meeting in a Calabi–Yau threefold",
+          "url": "https://bwuebben.github.io/papers/rigid-elliptic-node/"
         }
       ],
       "verified_on": "2026-12-23",
@@ -8660,6 +8706,14 @@
         {
           "label": "The hunt for the integers",
           "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/#genus-two-double"
+        },
+        {
+          "label": "Witten deformation and the determinant class on a genus-two double",
+          "url": "https://bwuebben.github.io/papers/witten-genus-two-double/"
+        },
+        {
+          "label": "Vanishing cycles of a balanced genus-two triple",
+          "url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/"
         }
       ],
       "verified_on": "2026-12-23",
@@ -8796,6 +8850,250 @@
         "source_commit": "6c6560a7d2fd04eab9d0ace4923e510cbbb5d11b",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "paper_xv/main.pdf"
+      }
+    },
+    {
+      "slug": "hilbert-chow-hooks",
+      "catalogue_title": "Higher direct images under Hilbert–Chow and positivity of hook polynomials",
+      "catalogue_anchor": "hilbert-chow-hooks",
+      "title": "Higher direct images under Hilbert–Chow and positivity of hook polynomials",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-25",
+      "revision_date": "2026-12-25",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25635759",
+        "url": "https://doi.org/10.5281/zenodo.25635759",
+        "version_doi": "10.5281/zenodo.25635760",
+        "deposited_at": "2026-12-25T16:52:53.272824+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25635759",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/hilbert_chow_hooks/main.pdf"
+        },
+        {
+          "label": "source and checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/hilbert_chow_hooks"
+        }
+      ],
+      "related": [
+        {
+          "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+          "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
+        },
+        {
+          "label": "Hitchin cohomology and Dirac kernels on the Hilbert scheme of three points",
+          "url": "https://bwuebben.github.io/papers/hitchin-dirac-three-points/"
+        },
+        {
+          "label": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+          "url": "https://bwuebben.github.io/papers/dirac-hilbert-schemes/"
+        }
+      ],
+      "verified_on": "2026-12-25",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/57ea82ef4d4be18f80b90b173a773d29b0eac204/hilbert_chow_hooks/main.tex",
+      "abstract_html": "<p>We give a recursive criterion for extending products of coherent cohomology classes across the diagonals of the symmetric powers of the complex plane. On the Hilbert scheme we take <math aria-label=\"g\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi></mrow></math> copies of the exterior algebra of forms with total twist <math aria-label=\"(detV)−a\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mo movablelimits=\"true\">det</mo><mi>V</mi><msup><mo stretchy=\"false\">&#x00029;</mo><mrow><mo>&#x02212;</mo><mi>a</mi></mrow></msup></mrow></math> for the tautological bundle <math aria-label=\"V\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>V</mi></mrow></math>. If the Hilbert–Chow direct images are recovered from products of top direct images in all smaller lengths, the only possible defect in length <math aria-label=\"m≥2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math> is a cokernel in degree <math aria-label=\"m−2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02212;</mo><mn>2</mn></mrow></math>. Up to translations it is the kernel of forgetting punctual support in degree <math aria-label=\"m−1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math>. The corresponding normalized coefficient in the plethystic logarithm of the hook series is the sum of the characters of centred top cohomology and this kernel. For <math aria-label=\"g≥2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math> we prove extension in every length when <math aria-label=\"2a&gt;3(g−1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>a</mi><mo>&#x0003E;</mo><mn>3</mn><mo stretchy=\"false\">&#x00028;</mo><mi>g</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> and through length three when <math aria-label=\"a≥g−1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x02265;</mo><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math>, giving coefficient positivity through length four in the latter range. At three points and <math aria-label=\"a=g−1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x0003D;</mo><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math> we use a previously established surjection from centred second cohomology onto the invariants of rank-three Hitchin cohomology under Jacobian three-torsion. The resulting lower bound equals the upper bound from the logarithm.</p>",
+      "pdf": {
+        "sha256": "1f78a889abf967b8f8108bb537b2a73da843716d4c074049430154fd56d3151f",
+        "size_bytes": 345382,
+        "pages": 11,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/57ea82ef4d4be18f80b90b173a773d29b0eac204/hilbert_chow_hooks/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/hilbert_chow_hooks/main.pdf",
+        "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "hilbert_chow_hooks/main.pdf"
+      }
+    },
+    {
+      "slug": "rigid-elliptic-node",
+      "catalogue_title": "Stable pairs on two elliptic curves meeting in a Calabi–Yau threefold",
+      "catalogue_anchor": "rigid-elliptic-node",
+      "title": "Stable pairs on two elliptic curves meeting in a Calabi–Yau threefold",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-25",
+      "revision_date": "2026-12-25",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25635768",
+        "url": "https://doi.org/10.5281/zenodo.25635768",
+        "version_doi": "10.5281/zenodo.25635769",
+        "deposited_at": "2026-12-25T16:52:53.085460+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25635768",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/rigid_elliptic_node/main.pdf"
+        },
+        {
+          "label": "source and checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/rigid_elliptic_node"
+        }
+      ],
+      "related": [
+        {
+          "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+          "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
+        },
+        {
+          "label": "Stable pairs over prescribed cycles on local surfaces",
+          "url": "https://bwuebben.github.io/papers/prescribed-cycles/"
+        }
+      ],
+      "verified_on": "2026-12-25",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/57ea82ef4d4be18f80b90b173a773d29b0eac204/rigid_elliptic_node/main.tex",
+      "abstract_html": "<p>We compute the first stable-pair count over the cycle <math aria-label=\"2E1+E2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><msub><mi>E</mi><mn>1</mn></msub><mo>&#x0002B;</mo><msub><mi>E</mi><mn>2</mn></msub></mrow></math> for two elliptic curves meeting in one node in a noncompact Calabi–Yau threefold. We glue tubes in flat unitary bundles <math aria-label=\"Li⊕Li−1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>L</mi><mi>i</mi></msub><mo>&#x02295;</mo><msubsup><mi>L</mi><mi>i</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msubsup></mrow></math> with <math aria-label=\"L12\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>L</mi><mn>1</mn><mn>2</mn></msubsup></mrow></math> and <math aria-label=\"L2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>L</mi><mn>2</mn></msub></mrow></math> nontrivial. The second branch projects nontrivially to both normal summands of the first. We assume infinitesimal rigidity of the union and of the three maps obtained by replacing <math aria-label=\"E1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>E</mi><mn>1</mn></msub></mrow></math> by a connected étale double cover. The minimum Euler characteristic is <math aria-label=\"−1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></math>. The reduced parameter space of the minimizing pairs is an elliptic curve. The ambient moduli space has two embedded points, each with local ideal <math aria-label=\"(tξ,ξ2)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>t</mi><mi>&#x003BE;</mi><mo>&#x0002C;</mo><msup><mi>&#x003BE;</mi><mn>2</mn></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math> in a smooth surface germ. Its Behrend-weighted Euler characteristic along the curve is four. The rigidity conditions locate the two points at simple zeros of an elliptic function. At either zero the discriminant of the two sheets obstructs every transverse deformation at second order.</p>",
+      "pdf": {
+        "sha256": "03af6a5a109676290704d658a1afd3968395ec7b0473de3611e6fa611c548790",
+        "size_bytes": 329602,
+        "pages": 11,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/57ea82ef4d4be18f80b90b173a773d29b0eac204/rigid_elliptic_node/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/rigid_elliptic_node/main.pdf",
+        "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "rigid_elliptic_node/main.pdf"
+      }
+    },
+    {
+      "slug": "witten-genus-two-double",
+      "catalogue_title": "Witten deformation and the determinant class on a genus-two double",
+      "catalogue_anchor": "witten-genus-two-double",
+      "title": "Witten deformation and the determinant class on a genus-two double",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-25",
+      "revision_date": "2026-12-25",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25635771",
+        "url": "https://doi.org/10.5281/zenodo.25635771",
+        "version_doi": "10.5281/zenodo.25635772",
+        "deposited_at": "2026-12-25T16:54:58.460688+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25635771",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/witten_genus_two_double/main.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/witten_genus_two_double"
+        }
+      ],
+      "related": [
+        {
+          "label": "Curves, Particles and Symmetry",
+          "url": "https://bwuebben.github.io/papers/curves-particles-and-symmetry/"
+        },
+        {
+          "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+          "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
+        },
+        {
+          "label": "Vanishing cycles of a balanced genus-two triple",
+          "url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/"
+        },
+        {
+          "label": "Two gradings on the vanishing cycles of a genus-two double",
+          "url": "https://bwuebben.github.io/papers/genus-two-double/"
+        }
+      ],
+      "verified_on": "2026-12-25",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/57ea82ef4d4be18f80b90b173a773d29b0eac204/witten_genus_two_double/abstract.tex",
+      "abstract_html": "<p>We determine the Jordan form of determinant multiplication on the vanishing cohomology of stable sheaves of class twice the zero section of a local genus-two curve. The normal bundle is the sum of two general degree-one line bundles with canonical product. We fix a determinant of degree one, take invariants under tensoring by two-torsion line bundles and use compact supports on one attracting locus. The two nontrivial blocks have lengths four and two. On the associated graded for the perverse filtration both have length three. A nonzero cube on the stable bundle space obstructs a splitting commuting with determinant multiplication. We recover the filtration from the growth of harmonic norms for a signed Witten deformation on a smooth critical chart. The metric is cylindrical at infinity in a slab about the zero level of the real part of the function. As the perturbation tends to zero, the harmonic projections converge strongly. The limiting space represents the four-dimensional invariant image of compactly supported in ordinary vanishing cohomology on the full fixed-determinant space.</p>",
+      "pdf": {
+        "sha256": "e348ddb34139610aab88f02c6eec7c4082f90aebc09a8a3ef1cffa10c4e1576f",
+        "size_bytes": 344552,
+        "pages": 13,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/57ea82ef4d4be18f80b90b173a773d29b0eac204/witten_genus_two_double/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/witten_genus_two_double/main.pdf",
+        "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "witten_genus_two_double/main.pdf"
+      }
+    },
+    {
+      "slug": "balanced-genus-two-triple",
+      "catalogue_title": "Vanishing cycles of a balanced genus-two triple",
+      "catalogue_anchor": "balanced-genus-two-triple",
+      "title": "Vanishing cycles of a balanced genus-two triple",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-25",
+      "revision_date": "2026-12-25",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25635791",
+        "url": "https://doi.org/10.5281/zenodo.25635791",
+        "version_doi": "10.5281/zenodo.25635792",
+        "deposited_at": "2026-12-25T16:54:03.205073+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25635791",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/balanced_genus_two_triple/main.pdf"
+        },
+        {
+          "label": "source and checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/balanced_genus_two_triple"
+        }
+      ],
+      "related": [
+        {
+          "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+          "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
+        },
+        {
+          "label": "Witten deformation and the determinant class on a genus-two double",
+          "url": "https://bwuebben.github.io/papers/witten-genus-two-double/"
+        },
+        {
+          "label": "Two gradings on the vanishing cycles of a genus-two double",
+          "url": "https://bwuebben.github.io/papers/genus-two-double/"
+        }
+      ],
+      "verified_on": "2026-12-25",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/57ea82ef4d4be18f80b90b173a773d29b0eac204/balanced_genus_two_triple/abstract.tex",
+      "abstract_html": "<p>We compute the perverse filtration on the vanishing cycles of stable sheaves of class <math aria-label=\"3[C]\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>3</mn><mo stretchy=\"false\">[</mo><mi>C</mi><mo stretchy=\"false\">]</mo></mrow></math> on the sum of two general degree-one line bundles of canonical product over a genus-two curve <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>. We use the orientation from the critical presentation by polar parts, fix a determinant of degree one and take invariants under the three-torsion of the Jacobian. We truncate on the full support base before taking compact cohomology over one branch. Of the <math aria-label=\"173\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>173</mn></mrow></math> dimensions, the <math aria-label=\"59\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>59</mn></mrow></math> where total and perverse degree agree form the image of compactly supported cohomology in ordinary cohomology on the full moduli space. The two strict inequalities account for <math aria-label=\"57\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>57</mn></mrow></math> dimensions each. We determine the bigraded Hodge structures. Their formal symplectic character agrees with the third coefficient of the plethystic logarithm of the genus-two hook series for Hilbert schemes of the plane at determinant power zero, divided by the one-box factor. The proof identifies the image of restriction to the opposite punctured branch through ordinary degree seven with the span of universal classes. Flags of nilpotent fields give the upper bound, and intersection pairings on the quotient by dilation give the ranks.</p>",
+      "pdf": {
+        "sha256": "46cc6aa44de115c7ebae1f8669f4e564570a8dd182aff4a16051eba0bf4ce0da",
+        "size_bytes": 385311,
+        "pages": 21,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/57ea82ef4d4be18f80b90b173a773d29b0eac204/balanced_genus_two_triple/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/balanced_genus_two_triple/main.pdf",
+        "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "balanced_genus_two_triple/main.pdf"
       }
     }
   ]

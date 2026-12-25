@@ -12,13 +12,13 @@
   "label": "Mathematical survey",
   "status": "Preprint",
   "publication_date": "2026-12-23",
-  "revision_date": "2026-12-23",
+  "revision_date": "2026-12-25",
   "archive": {
     "name": "Zenodo",
     "doi": "10.5281/zenodo.25583592",
     "url": "https://doi.org/10.5281/zenodo.25583592",
-    "deposited_at": "2026-12-24T01:09:36.079933+00:00",
-    "version_doi": "10.5281/zenodo.25583593"
+    "version_doi": "10.5281/zenodo.25635844",
+    "deposited_at": "2026-12-25T16:57:04.991763+00:00"
   },
   "citation_doi": "10.5281/zenodo.25583592",
   "resources": [
@@ -55,19 +55,42 @@
     {
       "label": "Hitchin cohomology and Dirac kernels on the Hilbert scheme of three points",
       "url": "https://bwuebben.github.io/papers/hitchin-dirac-three-points/"
+    },
+    {
+      "label": "Higher direct images under Hilbert–Chow and positivity of hook polynomials",
+      "url": "https://bwuebben.github.io/papers/hilbert-chow-hooks/"
+    },
+    {
+      "label": "Stable pairs on two elliptic curves meeting in a Calabi–Yau threefold",
+      "url": "https://bwuebben.github.io/papers/rigid-elliptic-node/"
+    },
+    {
+      "label": "Witten deformation and the determinant class on a genus-two double",
+      "url": "https://bwuebben.github.io/papers/witten-genus-two-double/"
+    },
+    {
+      "label": "Vanishing cycles of a balanced genus-two triple",
+      "url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/"
     }
   ],
-  "verified_on": "2026-12-23",
-  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/7e5044fba0a7e0ee33918104cbe5a33de794b3aa/what_belongs_to_a_curve/main.tex",
-  "abstract_html": "<p>A curve in a Calabi–Yau threefold can be isolated even when its double moves in two families. Which contributions of the double belong to the original curve? For a balanced local curve of genus two, replacing scalar by antidiagonal normal weights subtracts two copies of the genus-four class in the universal cycle algebra. We describe the two families and recover the numerical image of this difference by removing the charge-one contribution from the partition function. The antidiagonal factors give an integral product for compact Calabi–Yau threefolds. For balanced local curves of positive genus, exchanging two fixed loci in a fivefold interchanges the counting and rotation variables in the modified stable-pair index over the Picard variety. The genus-four coefficient reappears in a character with two gradings. For the general balanced genus-two double the perverse filtration on the support map separates two triplets which the numerical count combines. We explain why the orientation matters, how square-integrable spinors enter the problem in every charge, and what one would have to show to identify the triplets with bound states of two wrapped membranes.</p>",
+  "verified_on": "2026-12-25",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/57ea82ef4d4be18f80b90b173a773d29b0eac204/what_belongs_to_a_curve/main.tex",
+  "abstract_html": "<p>An isolated curve can have moving doubles. Which contributions of the doubles belong to the original curve? We survey this question for local curves with normal bundle split into two lines of degree <math aria-label=\"g−1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math> and canonical product, where <math aria-label=\"g\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi></mrow></math> is the genus. In genus two, replacing equal normal weights by opposite weights subtracts two genus-four classes in the rational universal cycle algebra. We recover the numerical difference by removing the charge-one contribution. Opposite weights give an integral product on smooth projective threefolds with trivial canonical bundle and <math aria-label=\"H1(𝒪)=H2(𝒪)=0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>H</mi><mn>1</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D4AA;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><msup><mi>H</mi><mn>2</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D4AA;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mn>0</mn></mrow></math>. In positive genus circle exchange interchanges counting and rotation variables in the modified stable-pair index over the Picard variety. We describe an obstruction to identifying a geometric operator with spatial raising for stable sheaves on a general genus-two double. We fix a determinant of degree one, use the global critical chart orientation and take two-torsion invariants in compactly supported vanishing cohomology over one branch. Multiplication by the normalized determinant class has nonzero cube on this space. Its cube vanishes on the perverse graded space, which carries two triplets and four singlets.</p>",
   "pdf": {
-    "sha256": "7b2ab4f368f240d957577c1958975e106ac91352f949254959b03ade5846ec19",
-    "size_bytes": 383611,
-    "pages": 19,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/7e5044fba0a7e0ee33918104cbe5a33de794b3aa/what_belongs_to_a_curve/main.pdf",
+    "sha256": "02a3a4ce70f877688df592dd0cdff9b8ae8ef1eae9df0d7a504eda8b14241dc7",
+    "size_bytes": 424943,
+    "pages": 24,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/57ea82ef4d4be18f80b90b173a773d29b0eac204/what_belongs_to_a_curve/main.pdf",
     "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/what_belongs_to_a_curve/main.pdf",
-    "source_commit": "7e5044fba0a7e0ee33918104cbe5a33de794b3aa",
+    "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
     "source_repository": "https://github.com/bwuebben/universal-curve-counting",
     "source_path": "what_belongs_to_a_curve/main.pdf"
-  }
+  },
+  "archive_history": [
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.25583593",
+      "url": "https://doi.org/10.5281/zenodo.25583593"
+    }
+  ]
 }

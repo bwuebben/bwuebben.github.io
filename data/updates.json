@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "Witten deformation and the determinant class on a genus-two double",
+    "url": "/papers/witten-genus-two-double/",
+    "description": "On a genus-two double, three successive multiplications by the determinant class can be nonzero. On the perverse associated graded the third power vanishes. The growth of harmonic norms recovers the filtration for a specified cylindrical Witten deformation. The choice of physical dynamics remains open."
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Vanishing cycles of a balanced genus-two triple",
+    "url": "/papers/balanced-genus-two-triple/",
+    "description": "Which classes on one family of triple curves reach the other family through their common origin? For the balanced genus-two triple, the invariant vanishing cohomology has dimensions 57, 59 and 57 according to the order of total and perverse degree. The middle 59 form the image of compactly supported in ordinary cohomology. The bigraded character agrees with the third normalized hook coefficient."
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Higher direct images under Hilbert–Chow and positivity of hook polynomials",
+    "url": "/papers/hilbert-chow-hooks/",
+    "description": "When points collide, which products of coherent classes extend across the diagonal? Once extension holds for shorter lengths, the only possible defect is the kernel of forgetting punctual support. It contributes positively to the logarithm of the hook series. The rank-three Hitchin comparison settles the boundary case at three points."
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Stable pairs on two elliptic curves meeting in a Calabi–Yau threefold",
+    "url": "/papers/rigid-elliptic-node/",
+    "description": "An elliptic family of stable pairs has ordinary Euler characteristic zero and Behrend-weighted count four. In a specified local Calabi–Yau threefold, two embedded points account for the difference. The discriminant of the two sheets detects the obstruction at each point."
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Curves, Particles and Symmetry (revised)",
+    "url": "/papers/curves-particles-and-symmetry/",
+    "description": "Can we follow a particular particle as we follow a line on a cubic surface? The revised lecture asks what an identification of states must preserve. A genus-two example shows how two spaces with identical dimensions can give different answers after three applications of the same operation."
+  },
+  {
+    "date": "2026-12-25",
+    "title": "What belongs to a curve? Multiple covers, circle exchange and elementary states (revised)",
+    "url": "/papers/what-belongs-to-a-curve/",
+    "description": "Which contributions of a moving double belong to the original curve? The revised survey follows the determinant action through the perverse filtration, compares the double with a triple and explains how an elliptic family of Euler characteristic zero can contribute four."
+  },
+  {
     "date": "2026-12-24",
     "title": "Hitchin cohomology and Dirac kernels on the Hilbert scheme of three points",
     "url": "/papers/hitchin-dirac-three-points/",

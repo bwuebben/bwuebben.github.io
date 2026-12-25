@@ -1,0 +1,65 @@
+{
+  "slug": "witten-genus-two-double",
+  "catalogue_title": "Witten deformation and the determinant class on a genus-two double",
+  "catalogue_anchor": "witten-genus-two-double",
+  "title": "Witten deformation and the determinant class on a genus-two double",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-25",
+  "revision_date": "2026-12-25",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25635771",
+    "url": "https://doi.org/10.5281/zenodo.25635771",
+    "version_doi": "10.5281/zenodo.25635772",
+    "deposited_at": "2026-12-25T16:54:58.460688+00:00"
+  },
+  "citation_doi": "10.5281/zenodo.25635771",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/witten_genus_two_double/main.pdf"
+    },
+    {
+      "label": "LaTeX source",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/witten_genus_two_double"
+    }
+  ],
+  "related": [
+    {
+      "label": "Curves, Particles and Symmetry",
+      "url": "https://bwuebben.github.io/papers/curves-particles-and-symmetry/"
+    },
+    {
+      "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+      "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
+    },
+    {
+      "label": "Vanishing cycles of a balanced genus-two triple",
+      "url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/"
+    },
+    {
+      "label": "Two gradings on the vanishing cycles of a genus-two double",
+      "url": "https://bwuebben.github.io/papers/genus-two-double/"
+    }
+  ],
+  "verified_on": "2026-12-25",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/57ea82ef4d4be18f80b90b173a773d29b0eac204/witten_genus_two_double/abstract.tex",
+  "abstract_html": "<p>We determine the Jordan form of determinant multiplication on the vanishing cohomology of stable sheaves of class twice the zero section of a local genus-two curve. The normal bundle is the sum of two general degree-one line bundles with canonical product. We fix a determinant of degree one, take invariants under tensoring by two-torsion line bundles and use compact supports on one attracting locus. The two nontrivial blocks have lengths four and two. On the associated graded for the perverse filtration both have length three. A nonzero cube on the stable bundle space obstructs a splitting commuting with determinant multiplication. We recover the filtration from the growth of harmonic norms for a signed Witten deformation on a smooth critical chart. The metric is cylindrical at infinity in a slab about the zero level of the real part of the function. As the perturbation tends to zero, the harmonic projections converge strongly. The limiting space represents the four-dimensional invariant image of compactly supported in ordinary vanishing cohomology on the full fixed-determinant space.</p>",
+  "pdf": {
+    "sha256": "e348ddb34139610aab88f02c6eec7c4082f90aebc09a8a3ef1cffa10c4e1576f",
+    "size_bytes": 344552,
+    "pages": 13,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/57ea82ef4d4be18f80b90b173a773d29b0eac204/witten_genus_two_double/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/witten_genus_two_double/main.pdf",
+    "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "witten_genus_two_double/main.pdf"
+  }
+}

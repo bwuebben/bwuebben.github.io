@@ -1,0 +1,57 @@
+{
+  "slug": "rigid-elliptic-node",
+  "catalogue_title": "Stable pairs on two elliptic curves meeting in a Calabi–Yau threefold",
+  "catalogue_anchor": "rigid-elliptic-node",
+  "title": "Stable pairs on two elliptic curves meeting in a Calabi–Yau threefold",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-25",
+  "revision_date": "2026-12-25",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25635768",
+    "url": "https://doi.org/10.5281/zenodo.25635768",
+    "version_doi": "10.5281/zenodo.25635769",
+    "deposited_at": "2026-12-25T16:52:53.085460+00:00"
+  },
+  "citation_doi": "10.5281/zenodo.25635768",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/rigid_elliptic_node/main.pdf"
+    },
+    {
+      "label": "source and checks",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/rigid_elliptic_node"
+    }
+  ],
+  "related": [
+    {
+      "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+      "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
+    },
+    {
+      "label": "Stable pairs over prescribed cycles on local surfaces",
+      "url": "https://bwuebben.github.io/papers/prescribed-cycles/"
+    }
+  ],
+  "verified_on": "2026-12-25",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/57ea82ef4d4be18f80b90b173a773d29b0eac204/rigid_elliptic_node/main.tex",
+  "abstract_html": "<p>We compute the first stable-pair count over the cycle <math aria-label=\"2E1+E2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><msub><mi>E</mi><mn>1</mn></msub><mo>&#x0002B;</mo><msub><mi>E</mi><mn>2</mn></msub></mrow></math> for two elliptic curves meeting in one node in a noncompact Calabi–Yau threefold. We glue tubes in flat unitary bundles <math aria-label=\"Li⊕Li−1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>L</mi><mi>i</mi></msub><mo>&#x02295;</mo><msubsup><mi>L</mi><mi>i</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msubsup></mrow></math> with <math aria-label=\"L12\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>L</mi><mn>1</mn><mn>2</mn></msubsup></mrow></math> and <math aria-label=\"L2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>L</mi><mn>2</mn></msub></mrow></math> nontrivial. The second branch projects nontrivially to both normal summands of the first. We assume infinitesimal rigidity of the union and of the three maps obtained by replacing <math aria-label=\"E1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>E</mi><mn>1</mn></msub></mrow></math> by a connected étale double cover. The minimum Euler characteristic is <math aria-label=\"−1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></math>. The reduced parameter space of the minimizing pairs is an elliptic curve. The ambient moduli space has two embedded points, each with local ideal <math aria-label=\"(tξ,ξ2)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>t</mi><mi>&#x003BE;</mi><mo>&#x0002C;</mo><msup><mi>&#x003BE;</mi><mn>2</mn></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math> in a smooth surface germ. Its Behrend-weighted Euler characteristic along the curve is four. The rigidity conditions locate the two points at simple zeros of an elliptic function. At either zero the discriminant of the two sheets obstructs every transverse deformation at second order.</p>",
+  "pdf": {
+    "sha256": "03af6a5a109676290704d658a1afd3968395ec7b0473de3611e6fa611c548790",
+    "size_bytes": 329602,
+    "pages": 11,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/57ea82ef4d4be18f80b90b173a773d29b0eac204/rigid_elliptic_node/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/rigid_elliptic_node/main.pdf",
+    "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "rigid_elliptic_node/main.pdf"
+  }
+}

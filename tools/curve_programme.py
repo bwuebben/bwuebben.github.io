@@ -47,6 +47,9 @@ PAPER_GROUPS = [
         "genus-two-double",
         "dirac-hilbert-schemes",
         "hitchin-dirac-three-points",
+        "witten-genus-two-double",
+        "balanced-genus-two-triple",
+        "hilbert-chow-hooks",
         "spectral-cover-poles",
         "spectral-cubic-crossing-formula",
     ]),
@@ -69,6 +72,7 @@ PAPER_GROUPS = [
     ]),
     ("Moving curves, compact threefolds and wall crossing", [
         "prescribed-cycles",
+        "rigid-elliptic-node",
         "quintic-double-covers",
         "behrend-four-quintics",
         "branch-zero-cycles",
