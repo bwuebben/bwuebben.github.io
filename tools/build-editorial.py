@@ -554,7 +554,7 @@ def curve_programme_feature(*, show_film=False):
     feature = (ROOT/"content/curve-programme-feature.html").read_text()
     links = link("/research/curves-particles-and-symmetry/", "Explore the programme ")
     if show_film:
-        film = link("https://www.youtube.com/watch?v=34Uc9EMSu6c", "Watch on YouTube ")
+        film = link("https://www.youtube.com/watch?v=dx637lcOiAw", "Watch on YouTube ")
         links = f'<div class="entry-links">{links}{film}</div>'
     return feature.replace("{{PROGRAMME_LINKS}}", links)
 

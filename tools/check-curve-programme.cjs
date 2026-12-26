@@ -42,7 +42,7 @@ async function run(browser) {
   const resources = page.locator('.curve-readings a');
   assert.equal(await resources.count(), 3);
   const film = resources.last();
-  assert.equal(await film.getAttribute('href'), 'https://www.youtube.com/watch?v=34Uc9EMSu6c');
+  assert.equal(await film.getAttribute('href'), 'https://www.youtube.com/watch?v=dx637lcOiAw');
   assert.match(await film.innerText(), /Watch on YouTube/);
   assert.equal(await film.locator('.reading-size').textContent(), '10:20');
   const pdfs = await page.locator('.curve-readings a[type="application/pdf"]').evaluateAll(links => links.map(link => link.href));
