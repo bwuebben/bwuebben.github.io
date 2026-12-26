@@ -21,6 +21,55 @@ async function run(browser) {
   assert.equal(page.url(), url);
   assert.equal(await page.locator('.curve-index li').count(), 7);
   assert.equal(await page.locator('.question').count(), 7);
+  assert.equal(await page.locator('h1').textContent(), 'How are new particles born?');
+  assert.ok(await page.locator('.signed-plot').isVisible());
+  await page.locator('#with-direction').press('ArrowLeft');
+  assert.ok(await page.locator('#speed-only').isChecked());
+  assert.ok(await page.locator('.speed-plot').isVisible());
+  assert.ok(await page.locator('.signed-plot').isHidden());
+  await page.locator('#speed-only').press('ArrowRight');
+  assert.ok(await page.locator('.signed-plot').isVisible());
+  assert.ok(await page.locator('.speed-plot').isHidden());
+
+  // Compare the plotted points with the two conditional flight laws.
+  for (const signed of [false, true]) {
+    for (const state of ['a','b']) {
+      const plot = signed ? '.signed-plot' : '.speed-plot';
+      const curve = page.locator(plot+' .state-'+state+' path.density');
+      const points = (await curve.getAttribute('d')).slice(1).split(' ').map(p=>p.split(',').map(Number));
+      assert.equal(points.length, 181);
+      const direction = signed && state === 'a' ? -1 : 1;
+      for (const [i, [x, y]] of points.entries()) {
+        const v = i / 60;
+        const expectedX = signed ? 263 + direction * 74 * v : 41 + 148 * v;
+        const expectedY = 172 - 117 * (4 / Math.PI) / (1 + v*v)**2;
+        assert.ok(Math.abs(x-expectedX) < .0051 && Math.abs(y-expectedY) < .0051, plot+' '+state+' at '+v);
+      }
+    }
+  }
+  await page.locator('.curve-jumps a[href="#conjectures"]').click();
+  assert.equal(page.url(), url+'#conjectures');
+  assert.deepEqual(await page.locator('.conjecture-name').allTextContents(), [
+    'Three-dimensional mirror symmetry', 'Wrapped-membrane–Rozansky–Witten correspondence',
+    'Canonical filtration conjecture'
+  ]);
+  const tests = page.locator('#conjectures details');
+  assert.equal(await tests.count(), 3);
+  for (const test of await tests.all()) {
+    const summary = test.locator('summary');
+    await summary.press('Enter');
+    assert.ok(await test.locator('p a').isVisible());
+    await summary.press('Enter');
+    assert.ok(await test.locator('p').isHidden());
+  }
+  await page.locator('#release figcaption a').click();
+  assert.ok(await page.locator(':target').isVisible());
+  await page.locator('#flight-law summary').press('Enter');
+  assert.ok(await page.locator('#flight-law p').first().isVisible());
+  const missing = await page.locator('main a[href^="#"]').evaluateAll(links =>
+    links.map(link=>link.hash.slice(1)).filter(id=>!document.getElementById(id)));
+  assert.deepEqual(missing, []);
+
   const starters = page.locator('.curve-studies ol a');
   const studies = await starters.evaluateAll(links => links.map(link => link.href));
   assert.equal(studies.length, 8);
@@ -97,6 +146,12 @@ async function run(browser) {
   }
   const plain = await browser.newPage({javaScriptEnabled:false, viewport:{width:360,height:780}});
   await plain.goto(url);
+  await plain.locator('label[for=speed-only]').click();
+  assert.ok(await plain.locator('.speed-plot').isVisible());
+  await plain.locator('label[for=with-direction]').click();
+  assert.ok(await plain.locator('.signed-plot').isVisible());
+  await plain.locator('#canonical-filtration summary').click();
+  assert.ok(await plain.locator('#canonical-filtration details p').isVisible());
   await plain.locator('#complete-list summary').click();
   assert.ok(await plain.locator('#complete-list li a').last().isVisible());
   assert.ok(await plain.locator('.double-cover button').isHidden());
@@ -110,7 +165,7 @@ async function run(browser) {
     assert.ok(targets.includes(url), 'Missing programme link from '+source);
   }
   assert.deepEqual(errors,[]);
-  console.log('Guide links, both PDFs, film, both ribbon turns, reduced motion, twelve viewport widths, weights and script-free reading passed.');
+  console.log('Both flight laws, all three conjectures, guide links, both PDFs, film, both ribbon turns, reduced motion, twelve viewport widths, weights and script-free reading passed.');
 }
 
 (async () => {

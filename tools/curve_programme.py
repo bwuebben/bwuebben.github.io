@@ -1,7 +1,7 @@
 """Build the cross-programme guide without changing papers' existing subject homes."""
 from hashlib import sha256
 from html import escape
-from math import cos, sin, tau
+from math import cos, pi, sin, tau
 from pathlib import Path
 import re
 
@@ -9,14 +9,14 @@ ROOT = Path(__file__).resolve().parents[1]
 SLUG = "curves-particles-and-symmetry"
 INTRODUCTIONS = (SLUG, "what-belongs-to-a-curve")
 FEATURED = [
-    ("integral-generators-threefold-curves", "The algebraic foundation"),
-    ("all-orders-circle-exchange", "The all-orders theorem"),
-    ("circle-exchange-before-index", "The underlying geometric object in degree one"),
-    ("fan-symmetries-exceptional-collections", "The equivariant quantum geometry foundation"),
-    ("genus-two-double", "The geometric origin of the two gradings"),
-    ("integral-local-series", "The balance question"),
-    ("prescribed-cycles", "Interacting and moving curves"),
-    ("dirac-hilbert-schemes", "The all-charge construction in the resolved model"),
+    ("framed-wall-scattering", "What a disappearing particle leaves behind"),
+    ("all-orders-circle-exchange", "The identity a mirror duality must explain"),
+    ("integral-generators-threefold-curves", "Why the elementary contributions are integral"),
+    ("genus-two-double", "Ten geometric classes on a double curve"),
+    ("dirac-hilbert-schemes", "Normalizable states on the resolved space"),
+    ("witten-genus-two-double", "Why spin raising needs a filtration"),
+    ("ordinary-classes-hilbert-schemes", "The singlet detected at infinity"),
+    ("two-quaternionic-branches", "When two transverse vacua give no bound state"),
 ]
 
 # Reading order across subject guides. Keep the lecture and survey at the top of the page.
@@ -85,6 +85,57 @@ PAPER_GROUPS = [
         "spin-local-gw-of-curves",
     ]),
 ]
+
+
+def flight_plot(signed):
+    """Limiting law in the long-flight experiment, in the units of section 1."""
+    mode = "signed" if signed else "speed"
+    title = ("The two states escape on opposite rays" if signed
+             else "The two speed distributions coincide")
+    desc = ("The negative half belongs to A and the positive half to B." if signed
+            else "Both states have the same probability density at every speed.")
+    desc += " On each occupied ray the density at speed v is 4 divided by the product of pi and the square of (1 plus v squared)."
+    legend = "Signed velocity in field space" if signed else "Speed in field space"
+    left, right, base = 41, 485, 172
+    origin = (left + right) / 2 if signed else left
+    width = (right - origin) / 3
+    scale = 117
+    def y(v):
+        return base - scale * 4 / (pi * (1 + v*v)**2)
+
+    drawing = [f'''<svg viewBox="0 0 512 227" role="img" aria-labelledby="{mode}-title {mode}-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="{mode}-title">{title}</title><desc id="{mode}-desc">{desc}</desc>
+<text class="axis-label" x="8" y="13">Probability density</text>''']
+    for value in (0.5, 1):
+        row = base - scale * value
+        drawing.append(f'<path class="grid" d="M{left} {row}H{right}"/><text x="{left-8}" y="{row+5}" text-anchor="end">{value}</text>')
+
+    for state, sign in [('a', -1 if signed else 1), ('b', 1)]:
+        pts = [(origin + sign * width * n / 60, y(n / 60)) for n in range(181)]
+        curve = 'M' + ' '.join(f'{x:.2f},{v:.2f}' for x, v in pts)
+        # Oppositely ruled fills keep the two distributions distinct in print.
+        ident = f"{mode}-{state}"
+        angle = -32 if state == 'a' else 32
+        drawing.append(f'''<g class="state-{state}">
+<defs><pattern id="{ident}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate({angle})"><path d="M0 0V5" stroke="currentColor" stroke-width="2.1"/></pattern></defs>
+<path d="{curve}V{base}H{origin}Z" fill="currentColor" opacity=".08"/>
+<path d="{curve}V{base}H{origin}Z" fill="url(#{ident})" opacity=".58"/>
+<path d="{curve}" fill="none" stroke="currentColor" stroke-width="2.8" class="density"/>
+</g>''')
+    drawing.append(f'<path class="axis" d="M{left} {base}H{right}M{origin} {base}V{y(0):.2f}"/>')
+    for index in range(-3 if signed else 0, 4):
+        x = origin + width * index
+        tick = str(index).replace('-', '−')
+        drawing.append(f'<path class="axis" d="M{x} {base}v5"/><text x="{x}" y="{base+21}" text-anchor="middle">{tick}</text>')
+    drawing.append(f'<text x="263" y="220" text-anchor="middle" class="axis-label">{legend} (scaled)</text>')
+    if signed:
+        drawing.append('''<g class="state-a"><text class="curve-label" x="133" y="91">A</text><path d="M184 85H160m7 -6l-7 6 7 6" class="arrow-line"/></g>
+<g class="state-b"><text class="curve-label" x="378" y="91">B</text><path d="M340 85H364m-7 -6l7 6 -7 6" class="arrow-line"/></g>''')
+    else:
+        drawing.append('''<text class="curve-label" x="255" y="91"><tspan class="state-a">A</tspan> and <tspan class="state-b">B</tspan></text>
+<path class="axis" d="M239 85H182L146 106"/>''')
+    drawing.append("</svg>")
+    return '\n'.join(drawing)
 
 
 def ribbon():
@@ -160,6 +211,7 @@ def build(page, papers, write, subject_groups):
         for slug, role in FEATURED
     )
     body = source.replace("{{RIBBON}}", art).replace("{{QUESTIONS}}", contents).replace("{{STUDIES}}", studies)
+    body = body.replace("{{SPEED}}", flight_plot(False)).replace("{{DIRECTION}}", flight_plot(True))
     body = body.replace("{{PAPER_GROUPS}}", paper_groups(papers, subject_groups))
 
     def asset(ext):
@@ -167,6 +219,6 @@ def build(page, papers, write, subject_groups):
         return f'/{name}?v={sha256((ROOT / name).read_bytes()).hexdigest()[:12]}'
 
     page(f"research/{SLUG}/index.html", "Curves, Particles and Symmetry",
-         "Can we count particles by counting curves? A lecture, a mathematical survey and an animated film explore how string theory and M-theory connect the geometry of curves to particle physics.",
+         "How are new particles born? A scattering experiment and three conjectures about wrapped membranes, mirror symmetry and the geometric origin of spin.",
          body, extra=f'<link rel="stylesheet" href="{asset("css")}">\n<script defer src="{asset("js")}"></script>',
          cls="curve-programme")

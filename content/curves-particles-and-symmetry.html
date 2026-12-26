@@ -1,21 +1,60 @@
 <header class="curve-opening">
   <div>
-    <p class="kicker"><a href="/research/">Research Programs</a> &nbsp; / &nbsp; Focused guide</p>
-    <h1>Curves, Particles<br>and <em>Symmetry</em></h1>
-    <p class="big-question">Can we count particles by counting curves?</p>
-    <div class="curve-jumps"><a class="quiet-link" href="#readings">Lecture, survey &amp; film ↓</a><a class="quiet-link" href="#contents">Seven questions ↓</a></div>
-    <p class="intro">Imagine watching a particle move through space. In M-theory, what looks like a point may be a membrane wrapped around a tiny surface in the extra dimensions. To a geometer, that surface is a complex curve.</p>
-    <p class="intro">Particles in BPS states are as light as supersymmetry allows for their charge. <a href="https://arxiv.org/abs/hep-th/9812127" title="M-Theory and Topological Strings II (arXiv)">Rajesh Gopakumar and Cumrun Vafa</a> proposed that even the spin of these particles leaves a trace in the way string theory counts curves.</p>
-    <p class="intro">I want to know how far this connection goes. If two membranes wrap the same curve, can geometry tell us whether they bind to form a new particle?</p>
+    <p class="kicker"><a href="/research/">Research Programs</a> &nbsp; / &nbsp; Curves, Particles and Symmetry</p>
+    <h1>How are new <em>particles born?</em></h1>
+    <p class="intro">A hydrogen atom weighs a little less than a free proton and a free electron together. That tiny difference tells us how much energy it takes to pull them apart. Can two particles bind even when the difference is exactly zero?</p>
+    <p class="intro">In M-theory a membrane wrapped around a tiny curve in the extra dimensions looks like a particle. Suppose it is as light as supersymmetry allows for its charge. We call it a <a href="#membranes">BPS particle</a>. Now wrap two identical membranes the same way. A BPS particle of twice the charge would weigh exactly as much as the two far apart.</p>
+    <p class="birth-question">Can the geometry of the curve tell us whether the two bind, and what spin the new particle would have?</p>
+    <nav class="curve-jumps" aria-label="Explore the programme"><a class="quiet-link" href="#conjectures">Three conjectures ↓</a><a class="quiet-link" href="#readings">Lecture, survey &amp; film ↓</a><a class="quiet-link" href="#contents">Seven questions ↓</a></nav>
   </div>
-  <figure class="double-cover">
-    {{RIBBON}}
-    <figcaption>
-      <button type="button" hidden>Follow one turn</button>
-      <span role="status">Two marks on a Möbius strip. What can a count miss?</span>
-    </figcaption>
+  <figure class="release-experiment" id="release">
+    <p class="kicker">The reverse experiment</p>
+    <h2>Which state did I release?</h2>
+    <p>I prepare one of two bound states, A or B, in a supersymmetric model. Then I switch off the binding. Which measurement tells you what I prepared?</p>
+    <fieldset>
+      <legend class="visually-hidden">Choose what to measure after release</legend>
+      <input type="radio" name="measurement" id="speed-only"><label for="speed-only">Speed alone</label>
+      <input type="radio" name="measurement" id="with-direction" checked><label for="with-direction">Speed and direction</label>
+    </fieldset>
+    <div class="speed-plot">{{SPEED}}<p>The two curves coincide. Even the entire speed distribution leaves the choice of A or B a secret.</p></div>
+    <div class="signed-plot">{{DIRECTION}}<p>The waves go in opposite directions. A negative sign identifies A and a positive sign identifies B.</p></div>
+    <figcaption>The curves show the long-flight limit near threshold in a <a href="#framed-model">framed model</a>. The sign tells us which side of zero a field occupies. It says nothing about left or right in ordinary space.</figcaption>
   </figure>
 </header>
+
+<section class="conjectures" id="conjectures" aria-labelledby="conjecture-title">
+  <h2 id="conjecture-title">Three fundamental conjectures</h2>
+  <p class="conjecture-intro">In the model, each outgoing wave remembers which state we released. Its route of escape is called a scattering channel. Now turn the question around. Could a particle be born when a scattering channel acquires a bound state? Could the geometry of the curve select the channel and determine the spin?</p>
+  <div class="conjecture-list">
+    <article id="mirror-symmetry">
+      <h3>Why do the two circles give the same answer?</h3>
+      <p class="conjecture-name">Three-dimensional mirror symmetry</p>
+      <p>Two circles of rotations act on the space around a curve. Exchange them and an integer in the curve count becomes a rotation weight. For balanced local curves of positive genus the <a href="#circles">two indices agree</a> after a shift. I conjecture that this equality reflects a mirror duality between the wrapped-membrane theory and a Rozansky–Witten model.</p>
+      <details>
+        <summary>A test for the duality</summary>
+        <p>The <a href="/papers/all-orders-circle-exchange/">identity holds in every positive degree</a>, even as a normal line varies over its whole family. Already in degree one a class associated with the theta divisor appears. Can the duality recover it? Comparing the two numbers at each fixed line would miss it.</p>
+      </details>
+    </article>
+    <article id="wrapped-membrane">
+      <h3>Which quantum system gives us the particles?</h3>
+      <p class="conjecture-name">Wrapped-membrane–<wbr>Rozansky–Witten correspondence</p>
+      <p>I conjecture that a Rozansky–Witten model on the Hilbert scheme of points in a plane describes the protected states of wrapped membranes. This space remembers how points collide. For a general balanced genus-two curve taken twice, a <a href="/papers/dirac-hilbert-schemes/">Dirac equation</a> on the resolved space gives the predicted ten normalizable states.</p>
+      <details>
+        <summary>A test for the correspondence</summary>
+        <p>The equation depends on a choice of line bundle. For three points in genus two, changing the determinant power from zero to −1 changes the answer from <a href="what-belongs-to-a-curve.pdf#page=16">173 states to 429</a>. Can the membrane theory fix that choice and tell us how to prepare a state from a point on the curve?</p>
+      </details>
+    </article>
+    <article id="canonical-filtration">
+      <h3>How does a geometric class acquire spin?</h3>
+      <p class="conjecture-name">Canonical filtration conjecture</p>
+      <p>I conjecture that the limiting behaviour of a supersymmetric quantum system selects a filtration of the curve’s geometric BPS cohomology. These nested subspaces give the particle representations on their successive quotients. For a <a href="#states">curve taken twice</a> we can recover the filtration in a model by following the norms of classes.</p>
+      <details>
+        <summary>A test for the filtration</summary>
+        <p>On the double, can physics select the subspaces before we use the predicted spins? On the triple, a <a href="/papers/ordinary-classes-hilbert-schemes/">period at infinity</a> detects the one line that ordinary cohomology misses among twelve spatial singlets at internal weight zero. Can we identify that line on the curve itself?</p>
+      </details>
+    </article>
+  </div>
+</section>
 
 <section class="curve-readings" id="readings" aria-label="Lecture, survey and film">
   <a href="curves-particles-and-symmetry.pdf" type="application/pdf">
@@ -53,10 +92,18 @@
 <section class="question" id="integers">
   <header><p class="kicker">I &nbsp; / &nbsp; Multiple covers</p>
     <h2>Why should there be integers?</h2>
+    <figure class="double-cover">
+    {{RIBBON}}
+    <figcaption>
+      <button type="button" hidden>Follow one turn</button>
+      <span role="status">Two marks. How many turns bring each one home?</span>
+    </figcaption>
+  </figure>
   </header>
   <div>
     <p>Gromov–Witten theory counts maps from surfaces. Two maps can have exactly the same image, yet one covers the curve once and the other twice. What, if anything, is new the second time?</p>
-    <p>Send a particle of charge one twice round a circle. Now send a particle of charge two round it once. In the topological string, both journeys contribute in degree two. The Gopakumar–Vafa formula tells us how to account for repeated windings. The integers we seek count the new states, with signs.</p>
+    <p>Follow a mark on the edge of the Möbius strip. One trip around the central circle exchanges the two marks. It takes two trips to return each one to its starting point.</p>
+    <p>Compare a particle of charge one going twice round a circle with a particle of charge two going round it once. In the topological string, both journeys contribute in degree two. <a href="https://arxiv.org/abs/hep-th/9812127" title="M-Theory and Topological Strings II (arXiv)">Rajesh Gopakumar and Cumrun Vafa</a> proposed that a count of elementary particles, with signs and spins, would account for the curve counts once we include the repeated windings.</p>
     <p><a href="https://arxiv.org/abs/2308.02948" title="Universally counting curves in Calabi–Yau threefolds (arXiv)">John Pardon</a> asked for integers at an earlier stage, before we even choose a way to count curves. Take one model curve of each genus. Collect the contributions of the curve, its double, its triple and so on in a single series. Can we build the universal answer by multiplying integer powers of these series?</p>
     <p>In the product he proposed, I found an exponent with a <a href="/papers/universal-integrality-counterexample/">fractional part of two thirds</a>. The difficulty lay in the model for a neighbourhood of a curve. It rotated the two complex directions transverse to the curve together.</p>
     <p>Reverse the second rotation and give the two normal lines equal degrees. For smooth projective Calabi–Yau threefolds the resulting <a href="/papers/integral-generators-threefold-curves/">universal product has integral exponents</a>.</p>
@@ -102,7 +149,7 @@
   </header>
   <div>
     <p>Two independent particles of charge one and a single particle of charge one winding twice both leave traces in degree two. Set aside what charge one already predicts. What is left for a new particle?</p>
-    <p>Take a general balanced local curve of genus two. The curve itself cannot move, but two sheets can separate and rejoin at branch points. They can do this in either normal direction. The two families of doubles meet at the original doubled curve.</p>
+    <p>Take a general balanced local curve of genus two. The curve itself cannot move, but two sheets can separate and rejoin at branch points. They can do this in either normal direction. The two families of doubles meet at the original doubled curve. The count predicts two groups of three states of spin one, or <em>triplets</em>, and four states of spin zero, or <em>singlets</em>.</p>
     <p>There are two degrees to keep track of. One comes from varying the sheaf over a given support, the other from moving the support. If we add them too early, we lose the difference between two classes even when they have quite different origins.</p>
     <figure class="weight-table">
       <fieldset>
@@ -134,7 +181,7 @@
     <p>The key is to filter the cohomology over the <em>whole</em> space of supports before restricting to one family. A class from the other family can still reach us at the crossing. For odd Euler characteristic, after removing the common Jacobian, the <a href="/papers/genus-two-double/">Calabi–Yau orientation gives the ten classes</a> above. Each of fifteen other sign choices coming from the determinant leaves only two.</p>
     <p>A second construction begins with points in a plane. The points may move arbitrarily far apart. At positive resolution level, a <a href="/papers/dirac-hilbert-schemes/">Dirac operator on the centred Hilbert scheme</a> recovers the elementary character in every charge from square-integrable solutions. In our example it gives the same ten dimensions in the same places. Can we construct a natural map between the two spaces?</p>
     <p>Try to match the ten classes by following a single operation. In a triplet we can climb from the bottom to the middle and from the middle to the top. A third step gives zero. On the curve, multiplication by a determinant class appears to do the same job. But <a href="/papers/witten-genus-two-double/">a third step can still give a nonzero answer</a>.</p>
-    <p>The extra step crosses from one row to the other. A filtration lets us study one row at a time. Then the third step vanishes. In a model with a cylindrical end we can recognize the filtration by following the norm of each fixed class as a perturbation is turned off. Does the physics of a wrapped membrane pick out that filtration?</p>
+    <p>The calculation reduces to cutting an intersection of two quadrics by three hyperplanes. We get four points, with a factor of one half for each cut. The answer is ½. The extra step crosses from one row to the other. A filtration lets us study one row at a time. Then the third step vanishes. In a model with a cylindrical end we can recognize the filtration by following the norm of each fixed class as a perturbation is turned off. Does the physics of a wrapped membrane pick out that filtration?</p>
     <p>On a <a href="/papers/balanced-genus-two-triple/">curve taken three times</a> the same geometric question involves 173 dimensions. Just 59 survive the map from compactly supported to ordinary cohomology. The same number appears in the middle weight on the centred Hilbert scheme of three points in the plane.</p>
     <p>Can ordinary cohomology identify these two spaces? With two exterior factors and no determinant twist, the 59 square-integrable harmonic forms on the Hilbert scheme give just eleven independent ordinary classes. To detect the <a href="/papers/ordinary-classes-hilbert-schemes/">other 48 dimensions</a>, move one point far from the pair and integrate over a large three-sphere. A correspondence with the curve would have to account for these periods at infinity.</p>
     <p>A related question has an answer for <a href="/papers/hitchin-dirac-three-points/">three points and rank-three Higgs bundles</a>. In one example on a genus-two curve, a triplet occurs seven times after we fix the symplectic representation. Even if we know all the weights, we can still mix the seven copies. To tell them apart we start with eight candidates. Exactly the same combination vanishes on the curve and on the plane. The comparison works in every genus at positive resolution level. Whether the corresponding states survive when the resolution is removed remains open.</p>
@@ -181,17 +228,26 @@
 </section>
 
 <section class="question" id="membranes">
-  <header><p class="kicker">VII &nbsp; / &nbsp; An open question</p>
-    <h2>What would M-theory have to explain?</h2>
+  <header><p class="kicker">VII &nbsp; / &nbsp; The binding threshold</p>
+    <h2>When do two membranes become one particle?</h2>
+    <a class="quiet-link" href="#release">Return to the experiment ↑</a>
   </header>
   <div>
-    <p>Could two descriptions of the same count reveal a duality between physical theories? One possibility is three-dimensional mirror symmetry between the theory on a wrapped membrane and a Rozansky–Witten model on the Hilbert scheme of points. Circle exchange would then be one consequence. A stronger test would match the states and the operations on them.</p>
-    <p>Return to the two membranes. Whether they bind or drift apart, their total charge is the same. How could we tell whether there is a new BPS particle of charge two?</p>
-    <p>Geometry gives us a number against which to test a physical theory. In the genus-two example the two triplets contribute −2 to the genus-four coefficient of the signed count. Does that number survive in the index of normalizable relative states of two wrapped membranes, with the charges and boundary conditions fixed independently of the answer? If it does, can we still see a triplet at each of the two opposite weights?</p>
-    <p>We can follow the two triplets in a <a href="/papers/framed-wall-scattering/">framed quantum mechanics</a>. Suddenly remove the binding. The energy distributions are identical. Yet near threshold the waves escape in opposite directions along a gauge scalar. In the <a href="curves-particles-and-symmetry.pdf#page=14">experiment at the end of the lecture</a>, the sign of that scalar tells us which triplet we started with. The unresolved step is to derive the preparation and dynamics of the two wrapped membranes themselves.</p>
-    <p>Two <a href="what-belongs-to-a-curve.pdf#page=24">further experiments in the survey</a> show why this is delicate. On a resolved space, keeping only the ground states in a <a href="/papers/threshold-matrix-elements/">transition amplitude</a> can double the answer. In a model with <a href="/papers/two-quaternionic-branches/">two branches of vacua</a>, each branch supports a transverse ground state, yet no normalizable state of zero energy exists on the full space.</p>
-    <p>Suppose the test succeeds. Would a count of such particles, with their spins and signs, recover precisely the integers in the universal product on a compact Calabi–Yau threefold?</p>
-    <p>And if physics sees only the whole curve class, the mathematical question remains. How far can we follow an individual contribution before it ceases to belong to the curve where we first found it?</p>
+    <p>Return to the weighing experiment. Take two identical BPS membranes wrapped with the same orientation and no other charges. The smallest mass supersymmetry allows at twice the charge is exactly twice the original mass.</p>
+    <p>How then could we recognize a new particle? Let the pair travel freely and look only at the motion of one membrane relative to the other. A bound state must have a wavefunction whose squared magnitude has finite integral over all the relative configurations. There must be such a <a href="what-belongs-to-a-curve.pdf#page=22">normalizable state at the threshold</a> where the two can separate.</p>
+    <p>Think of a wave that spreads over ever larger distances as its energy falls towards zero. You can normalize it at every step and still find, in the limit, that the probability of seeing it in any fixed region has fallen to zero. Where has the particle gone?</p>
+    <p id="framed-model">In the <a href="/papers/framed-wall-scattering/">quantum mechanics of the opening experiment</a> an extra field, called a framing, lets us study this question. A and B stand for states chosen from two different spin-one triplets. For every positive value of the binding parameter both triplets exist. At zero neither survives as a normalizable ground state. The framing is still there.</p>
+    <p>Switch off the binding suddenly. The energy distributions agree exactly. A symmetry explains that equality, but it reverses time. It compares an outgoing wave in one experiment with an <em>incoming</em> wave in the other. To predict what comes out in both, we must follow the motion.</p>
+    <p>Near threshold, the two waves start on opposite sides of the origin in a field coordinate. What prevents either from crossing? Supersymmetry gives us a second wave to follow in each case, obtained by applying the supercharge to the first. Following the pair fixes the <a href="curves-particles-and-symmetry.pdf#page=15">boundary condition at the origin</a>. The limiting waves reflect. Even after binding is lost, the sign of the field remembers which triplet we chose.</p>
+    <details class="flight-law" id="flight-law">
+      <summary>What the two curves in the experiment measure</summary>
+      <p>The field coordinate <i>s</i> is the mean of the two eigenvalues of a Hermitian matrix. A has internal weight +1 and escapes along the negative ray. B has weight −1 and escapes along the positive ray. The probability of assigning the wrong sign tends to zero uniformly in time as the initial parameter ζ approaches zero from above.</p>
+      <p>For the speed law we also wait a long time <i>t</i>, so that <i>t</i>ζ² tends to infinity. The scaled speed <i>v</i> = |<i>s</i>|/(ζ<i>t</i>) has limiting density 4/[π(1 + <i>v</i>²)²] for <i>v</i> &gt; 0. The signed plot uses <i>s</i>/(ζ<i>t</i>). Both plots show the portion up to speed 3. <a href="what-belongs-to-a-curve.pdf#page=24">Derivation in the survey</a></p>
+    </details>
+    <p>Now try to run the experiment backwards. Which incoming wave must we prepare, and how must we turn on the binding, to make one particle? Knowing that a bound state exists leaves open whether a given pair will enter it. For the wrapped membranes we must also derive the dynamics without assuming the extra field.</p>
+    <p>Two <a href="what-belongs-to-a-curve.pdf#page=24">further experiments</a> show what can go wrong. Keeping only ground states in a <a href="/papers/threshold-matrix-elements/">transition amplitude</a> can double the answer. In a model with <a href="/papers/two-quaternionic-branches/">two branches of vacua</a>, each branch supports a transverse ground state, yet no normalizable state of zero energy exists on the full space.</p>
+    <p>Geometry gives us a specific prediction to test. In the genus-two example the two triplets contribute −2 to the genus-four coefficient of the signed count. Can we derive the charges and boundary conditions from the theory of two wrapped membranes and recover that number by counting normalizable relative states? Even then, we would have to find a spin-one triplet at each of the two opposite internal weights.</p>
+    <p>The stakes go beyond this example. Are the <a href="#integers">integers in the universal product</a> counts of particles with their spins and signs? We can begin by asking where the −2 comes from. Could waves that are free to separate account for it, or are we witnessing the birth of a particle?</p>
     <a class="quiet-link" href="/research/physics/#topological-strings">Topological strings and curve counting ↗</a>
   </div>
 </section>
@@ -199,7 +255,7 @@
 <section class="curve-studies" id="research-papers">
   <p class="kicker">Further reading</p>
   <h2>Eight papers to start with</h2>
-  <p class="reading-intro">The <a href="#readings">lecture and survey</a> tell the story. For the proofs, here are eight places to begin, in the order the questions arise above.</p>
+  <p class="reading-intro">For the <a href="#release">release experiment</a>, begin with the first paper. For the geometric evidence behind the <a href="#conjectures">three conjectures</a>, follow the route from circle exchange to spin and the behaviour of states at infinity.</p>
   <ol>{{STUDIES}}</ol>
   <details id="complete-list">
     <summary>All papers in this programme <span>Grouped by subject</span></summary>

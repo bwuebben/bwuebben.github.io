@@ -651,10 +651,13 @@ Paper III joins the signed comparison to the usual framed instanton maps).
 
 The [programme guide](research/curves-particles-and-symmetry/) connects the
 Calabi–Yau, Geometry and Physics guides. Each paper keeps its existing catalogue
-home. Edit the seven questions in `content/curves-particles-and-symmetry.html`
+home. Edit the opening experiment, three conjectures and seven questions in
+`content/curves-particles-and-symmetry.html`
 and the shared homepage and Research feature in `content/curve-programme-feature.html`.
-The editorial build calls `tools/curve_programme.py` to draw the Möbius strip
-and assemble the contents and reading lists. Edit `FEATURED` for the eight
+The editorial build calls `tools/curve_programme.py` to plot the limiting speed
+and signed velocity laws, draw the Möbius strip and assemble the contents and
+reading lists. The plots use the opening formula in the FI wall preprint.
+Each curve gives a separate normalized distribution on its ray. Edit `FEATURED` for the eight
 starting papers and their short descriptions. Add each new research paper to
 one subject in `PAPER_GROUPS`. The build checks coverage against the three
 subject guides and takes paper titles from the catalogue. Keep the expandable
@@ -665,7 +668,7 @@ guide directory byte-identical to the current paper copies in `papers/`. Preserv
 the guide URLs and check the page counts when replacing them. The featured paper
 pages link back to the programme alongside their subject links. With a preview server
 running, use `node tools/check-curve-programme.cjs http://127.0.0.1:8000`
-to test the two turns, the grading table, the PDFs and the reading routes.
+to test the measurements, conjectures, two turns, grading table, PDFs and reading routes.
 
 ## Open FJRW theory
 
