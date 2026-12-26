@@ -1,4 +1,4 @@
-/* The programme joins three subject guides, with the lecture and survey first. */
+/* The programme joins three subject guides, with the lecture, survey and film first. */
 .curve-programme #main { padding-top:2.8rem; }
 .curve-jumps { display:none; }
 .curve-opening { display:grid; grid-template-columns:1.05fr 1fr; gap:2rem; align-items:center; margin-bottom:2.7rem; }
@@ -14,9 +14,15 @@
 .double-cover button:hover { background:var(--bg-panel); }
 .double-cover button[aria-disabled=true] { cursor:progress; }
 .double-cover button:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
-.curve-readings { scroll-margin-top:1rem; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); border-block:1px solid var(--ink); }
-.curve-readings a { display:grid; grid-template-columns:1fr auto; grid-template-rows:auto auto 1fr auto; padding:2.1rem 2.35rem 1.95rem; color:var(--ink); border:none; }
-.curve-readings a:first-child { background:var(--bg-panel); border-right:1px solid var(--rule); }
+.curve-readings { scroll-margin-top:1rem; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-block:1px solid var(--ink); }
+.curve-readings a { display:grid; grid-template-columns:1fr auto; grid-template-rows:auto auto 1fr auto; column-gap:.65rem; padding:1.9rem clamp(1.15rem,2.2vw,1.9rem); color:var(--ink); border:none; }
+.curve-readings a:nth-child(odd) { background:var(--bg-panel); }
+.curve-readings a + a { border-left:1px solid var(--rule); }
+@media(min-width:951px) {
+  @supports (grid-template-rows:subgrid) {
+    .curve-readings a { grid-row:span 4; grid-template-rows:subgrid; }
+  }
+}
 .curve-readings :is(p,h2) { grid-column:1 / -1; }
 .curve-readings .kicker { color:var(--accent); margin:0 0 .65rem; }
 .curve-readings h2 { font-size:clamp(1.85rem,2.55vw,2.32rem); margin-bottom:.75rem; }
@@ -82,13 +88,16 @@
 @media(max-width:950px) {
   .curve-opening { gap:1rem; }
   .curve-index, .curve-programme .question { gap:2.5rem; }
+  .curve-readings { grid-template-columns:minmax(0,1fr); }
   .curve-readings a { padding:1.6rem; }
+  .curve-readings a + a { border-left:0; border-top:1px solid var(--rule); }
+  .curve-readings p:not(.kicker) { max-width:40rem; }
   .curve-studies ol { column-gap:2rem; }
   .double-cover figcaption { flex-direction:column; }
 }
 @media(max-width:740px) {
   .curve-programme #main { padding:1.6rem 1.3rem 5rem; }
-  .curve-opening,.curve-readings,.curve-index,.curve-programme .question,.curve-studies ol { grid-template-columns:minmax(0,1fr); }
+  .curve-opening,.curve-index,.curve-programme .question,.curve-studies ol { grid-template-columns:minmax(0,1fr); }
   .curve-jumps { display:flex; gap:.7rem 1.4rem; flex-wrap:wrap; margin-bottom:1.3rem; }
   .curve-jumps .quiet-link { font-size:.8rem; }
   .curve-opening .intro { font-size:1rem; }
@@ -97,7 +106,6 @@
   .double-cover { width:100%; max-width:26rem; justify-self:center; }
   .double-cover svg { max-height:15rem; }
   .curve-readings a { padding:1.55rem 1.2rem; }
-  .curve-readings a:first-child { border-right:0; border-bottom:1px solid var(--rule); }
   .curve-readings h2 { font-size:1.85rem; }
   .curve-index,.curve-programme .question,.curve-studies { padding:2.6rem 0; gap:1.5rem; }
   .curve-programme .question > div { font-size:1.075rem; min-width:0; }

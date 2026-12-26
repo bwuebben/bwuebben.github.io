@@ -39,7 +39,13 @@ async function run(browser) {
     assert.equal(new URL(href).origin, new URL(origin).origin);
     assert.equal((await page.request.head(href)).status(), 200, href);
   }
-  const pdfs = await page.locator('.curve-readings a').evaluateAll(links => links.map(link => link.href));
+  const resources = page.locator('.curve-readings a');
+  assert.equal(await resources.count(), 3);
+  const film = resources.last();
+  assert.equal(await film.getAttribute('href'), 'https://www.youtube.com/watch?v=34Uc9EMSu6c');
+  assert.match(await film.innerText(), /Watch on YouTube/);
+  assert.equal(await film.locator('.reading-size').textContent(), '10:20');
+  const pdfs = await page.locator('.curve-readings a[type="application/pdf"]').evaluateAll(links => links.map(link => link.href));
   assert.deepEqual(pdfs, ['curves-particles-and-symmetry.pdf','what-belongs-to-a-curve.pdf'].map(name => url + name));
   for (const href of pdfs) {
     const response = await page.request.get(href);
@@ -69,8 +75,16 @@ async function run(browser) {
     return totals;
   });
   assert.equal(expected.reduce((a,b)=>a+b),10);
-  for (const width of [320,375,390,620,740,741,768,960,1024,1440]) {
+  for (const width of [320,375,390,620,740,741,768,950,951,960,1024,1440]) {
     await page.setViewportSize({width,height:800});
+    const cards = await resources.evaluateAll(nodes => nodes.map(node => {
+      const {top,bottom,left,right} = node.getBoundingClientRect();
+      return {top,bottom,left,right};
+    }));
+    for (let i=1; i<cards.length; i++) {
+      const a=cards[i-1], b=cards[i];
+      assert.ok(width<=950 ? a.bottom<=b.top && a.left===b.left : a.right<=b.left && a.top===b.top, width+'px');
+    }
     for (const [id,table] of [['total-weight','.total-weights'],['two-weights','.split-weights']]) {
       await page.locator('label[for="'+id+'"]').click();
       assert.ok(await page.locator(table).isVisible());
@@ -96,7 +110,7 @@ async function run(browser) {
     assert.ok(targets.includes(url), 'Missing programme link from '+source);
   }
   assert.deepEqual(errors,[]);
-  console.log('Guide links, both PDFs, both ribbon turns, reduced motion, ten viewport widths, weights and script-free reading passed.');
+  console.log('Guide links, both PDFs, film, both ribbon turns, reduced motion, twelve viewport widths, weights and script-free reading passed.');
 }
 
 (async () => {
