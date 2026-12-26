@@ -24,31 +24,49 @@ async function run(browser) {
   assert.equal(await page.locator('h1').textContent(), title);
   assert.equal(await page.locator('h1 em').textContent(), 'Symmetry');
   assert.equal(await page.locator('h1 + .big-question').textContent(), 'How are new particles born?');
-  assert.ok(await page.locator('.signed-plot').isVisible());
-  await page.locator('#with-direction').press('ArrowLeft');
-  assert.ok(await page.locator('#speed-only').isChecked());
-  assert.ok(await page.locator('.speed-plot').isVisible());
-  assert.ok(await page.locator('.signed-plot').isHidden());
-  await page.locator('#speed-only').press('ArrowRight');
-  assert.ok(await page.locator('.signed-plot').isVisible());
-  assert.ok(await page.locator('.speed-plot').isHidden());
-
-  // Compare the plotted points with the two conditional flight laws.
-  for (const signed of [false, true]) {
-    for (const state of ['a','b']) {
-      const plot = signed ? '.signed-plot' : '.speed-plot';
-      const curve = page.locator(plot+' .state-'+state+' path.density');
-      const points = (await curve.getAttribute('d')).slice(1).split(' ').map(p=>p.split(',').map(Number));
-      assert.equal(points.length, 181);
-      const direction = signed && state === 'a' ? -1 : 1;
-      for (const [i, [x, y]] of points.entries()) {
-        const v = i / 60;
-        const expectedX = signed ? 263 + direction * 74 * v : 41 + 148 * v;
-        const expectedY = 172 - 117 * (4 / Math.PI) / (1 + v*v)**2;
-        assert.ok(Math.abs(x-expectedX) < .0051 && Math.abs(y-expectedY) < .0051, plot+' '+state+' at '+v);
-      }
+  const exhibit = page.locator('#collision');
+  assert.equal(await exhibit.locator('h2').textContent(), 'How many ways can two points meet?');
+  assert.equal(await page.locator('#release, #flight-law').count(), 0);
+  const separation = exhibit.locator('#separation');
+  const direction = exhibit.locator('#direction');
+  // Normalize signed zero at the cardinal angles.
+  const position = async selector => exhibit.locator(selector).evaluateAll(nodes =>
+    nodes.map(el => [el.cx.baseVal.value + 0, el.cy.baseVal.value + 0]));
+  const points = '.point-pair circle', mark = '.line-mark';
+  const initialMark = await position(mark);
+  await separation.press('Home');
+  assert.equal(await exhibit.locator('#separation-value').textContent(), 'Coincident');
+  assert.ok(await exhibit.locator('.point-pair line').isHidden());
+  assert.deepEqual(await position(mark), initialMark);
+  await direction.press('Home');
+  assert.deepEqual(await position(mark), [[75,0]]);
+  await direction.press('ArrowRight');
+  assert.notDeepEqual(await position(mark), [[75,0]]);
+  assert.deepEqual(await position(points), [[0,0],[0,0]]);
+  await direction.press('End');
+  assert.deepEqual(await position(mark), [[75,0]]);
+  await separation.press('End');
+  // A horizontal SVG line has zero bounding-box height even when painted.
+  assert.equal(await exhibit.locator('.point-pair line').evaluate(el=>getComputedStyle(el).visibility), 'visible');
+  assert.deepEqual(await position(points), [[165,0],[-165,0]]);
+  // For each unoriented line, verify both the projected pair and the double angle.
+  for (const angle of [0, 26, 45, 90, 135, 180]) {
+    await direction.fill(String(angle));
+    const a = Math.PI * angle / 180;
+    const [u,v] = await position(points);
+    const ends = await exhibit.locator('.point-pair line').evaluate(line =>
+      [[line.x1.baseVal.value, line.y1.baseVal.value], [line.x2.baseVal.value, line.y2.baseVal.value]]);
+    for (const [i,pt] of [u,v].entries()) {
+      assert.ok(Math.hypot(ends[i][0]-pt[0], ends[i][1]-pt[1]) < .001);
     }
+    const [[x,y]] = await position(mark);
+    assert.ok(Math.abs(u[0] + v[0]) < .001 && Math.abs(u[1] + v[1]) < .001);
+    assert.ok(Math.abs(v[0] - 165*Math.cos(a)) < .001 && Math.abs(v[1] + 60*Math.sin(a)) < .001);
+    assert.ok(Math.abs(x - 75*Math.cos(2*a)) < .001 && Math.abs(y + 56.25*Math.sin(2*a)) < .001);
   }
+  await exhibit.locator('summary').press('Enter');
+  assert.ok(await exhibit.locator('details p').isVisible());
+  await exhibit.locator('summary').press('Enter');
   await page.locator('.curve-jumps a[href="#conjectures"]').click();
   assert.equal(page.url(), url+'#conjectures');
   assert.deepEqual(await page.locator('.conjecture-name').allTextContents(), [
@@ -64,10 +82,8 @@ async function run(browser) {
     await summary.press('Enter');
     assert.ok(await test.locator('p').isHidden());
   }
-  await page.locator('#release figcaption a').click();
-  assert.ok(await page.locator(':target').isVisible());
-  await page.locator('#flight-law summary').press('Enter');
-  assert.ok(await page.locator('#flight-law p').first().isVisible());
+  await page.locator('.conjecture-intro a[href="#collision"]').click();
+  assert.equal(page.url(), url+'#collision');
   const missing = await page.locator('main a[href^="#"]').evaluateAll(links =>
     links.map(link=>link.hash.slice(1)).filter(id=>!document.getElementById(id)));
   assert.deepEqual(missing, []);
@@ -148,10 +164,10 @@ async function run(browser) {
   }
   const plain = await browser.newPage({javaScriptEnabled:false, viewport:{width:360,height:780}});
   await plain.goto(url);
-  await plain.locator('label[for=speed-only]').click();
-  assert.ok(await plain.locator('.speed-plot').isVisible());
-  await plain.locator('label[for=with-direction]').click();
-  assert.ok(await plain.locator('.signed-plot').isVisible());
+  assert.ok(await plain.locator('#collision svg').isVisible());
+  assert.ok(await plain.locator('#collision input').first().isHidden());
+  await plain.locator('#collision summary').click();
+  assert.ok(await plain.locator('#collision details p').isVisible());
   await plain.locator('#canonical-filtration summary').click();
   assert.ok(await plain.locator('#canonical-filtration details p').isVisible());
   await plain.locator('#complete-list summary').click();
@@ -167,7 +183,7 @@ async function run(browser) {
     assert.ok(targets.includes(url), 'Missing programme link from '+source);
   }
   assert.deepEqual(errors,[]);
-  console.log('Both flight laws, all three conjectures, guide links, both PDFs, film, both ribbon turns, reduced motion, twelve viewport widths, weights and script-free reading passed.');
+  console.log('Two-point collision and projective line, all three conjectures, guide links, both PDFs, film, both ribbon turns, reduced motion, twelve viewport widths, weights and script-free reading passed.');
 }
 
 (async () => {

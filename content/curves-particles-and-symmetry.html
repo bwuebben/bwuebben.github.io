@@ -8,24 +8,31 @@
     <p class="birth-question">Can the geometry of the curve tell us whether the two bind, and what spin the new particle would have?</p>
     <nav class="curve-jumps" aria-label="Explore the programme"><a class="quiet-link" href="#conjectures">Three conjectures ↓</a><a class="quiet-link" href="#readings">Lecture, survey &amp; film ↓</a><a class="quiet-link" href="#contents">Seven questions ↓</a></nav>
   </div>
-  <figure class="release-experiment" id="release">
-    <p class="kicker">The reverse experiment</p>
-    <h2>Which state did I release?</h2>
-    <p>I prepare one of two bound states, A or B, in a supersymmetric model. Then I switch off the binding. Which measurement tells you what I prepared?</p>
-    <fieldset>
-      <legend class="visually-hidden">Choose what to measure after release</legend>
-      <input type="radio" name="measurement" id="speed-only"><label for="speed-only">Speed alone</label>
-      <input type="radio" name="measurement" id="with-direction" checked><label for="with-direction">Speed and direction</label>
-    </fieldset>
-    <div class="speed-plot">{{SPEED}}<p>The two curves coincide. Even the entire speed distribution leaves the choice of A or B a secret.</p></div>
-    <div class="signed-plot">{{DIRECTION}}<p>The waves go in opposite directions. A negative sign identifies A and a positive sign identifies B.</p></div>
-    <figcaption>The curves show the long-flight limit near threshold in a <a href="#framed-model">framed model</a>. The sign tells us which side of zero a field occupies. It says nothing about left or right in ordinary space.</figcaption>
+  <figure class="point-collision" id="collision" aria-labelledby="collision-title">
+    <p class="kicker">Two points in a plane</p>
+    <h2 id="collision-title">How many ways can two points meet?</h2>
+    {{COLLISION}}
+    <figcaption>
+      <p class="collision-instructions">Bring the two red points together. Now change the direction of approach. In the plane nothing moves. On the sphere the gold mark still turns. It remembers the line along which they met.</p>
+      <div class="collision-controls" hidden>
+        <label for="separation">Separation</label>
+        <output for="separation" id="separation-value">79%</output>
+        <input type="range" id="separation" min="0" max="100" value="79">
+        <label for="direction">Direction</label>
+        <output for="direction" id="direction-value">26°</output>
+        <input type="range" id="direction" min="0" max="180" value="26">
+      </div>
+      <details>
+        <summary>Why a sphere?</summary>
+        <p>At a collision the Hilbert scheme of two points in the complex plane remembers a tangent line. All the complex lines through a point form a projective line, which is a sphere. The drawing lets you explore the real directions. They trace the gold circle. Turn the line through 180° and you have the same line again.</p>
+      </details>
+    </figcaption>
   </figure>
 </header>
 
 <section class="conjectures" id="conjectures" aria-labelledby="conjecture-title">
   <h2 id="conjecture-title">Three fundamental conjectures</h2>
-  <p class="conjecture-intro">In the model, each outgoing wave remembers which state we released. Its route of escape is called a scattering channel. Now turn the question around. Could a particle be born when a scattering channel acquires a bound state? Could the geometry of the curve select the channel and determine the spin?</p>
+  <p class="conjecture-intro">We can record where <a href="#collision">two points meet</a>. The Hilbert scheme also remembers the line along which they approached. When two membranes wrap the same curve, what information does nature keep? How much of it can we read in the spin of a particle?</p>
   <div class="conjecture-list">
     <article id="mirror-symmetry">
       <h3>Why do the two circles give the same answer?</h3>
@@ -231,22 +238,15 @@
 <section class="question" id="membranes">
   <header><p class="kicker">VII &nbsp; / &nbsp; The binding threshold</p>
     <h2>When do two membranes become one particle?</h2>
-    <a class="quiet-link" href="#release">Return to the experiment ↑</a>
   </header>
   <div>
     <p>Return to the weighing experiment. Take two identical BPS membranes wrapped with the same orientation and no other charges. The smallest mass supersymmetry allows at twice the charge is exactly twice the original mass.</p>
     <p>How then could we recognize a new particle? Let the pair travel freely and look only at the motion of one membrane relative to the other. A bound state must have a wavefunction whose squared magnitude has finite integral over all the relative configurations. There must be such a <a href="what-belongs-to-a-curve.pdf#page=22">normalizable state at the threshold</a> where the two can separate.</p>
     <p>Think of a wave that spreads over ever larger distances as its energy falls towards zero. You can normalize it at every step and still find, in the limit, that the probability of seeing it in any fixed region has fallen to zero. Where has the particle gone?</p>
-    <p id="framed-model">In the <a href="/papers/framed-wall-scattering/">quantum mechanics of the opening experiment</a> an extra field, called a framing, lets us study this question. A and B stand for states chosen from two different spin-one triplets. For every positive value of the binding parameter both triplets exist. At zero neither survives as a normalizable ground state. The framing is still there.</p>
-    <p>Switch off the binding suddenly. The energy distributions agree exactly. A symmetry explains that equality, but it reverses time. It compares an outgoing wave in one experiment with an <em>incoming</em> wave in the other. To predict what comes out in both, we must follow the motion.</p>
-    <p>Near threshold, the two waves start on opposite sides of the origin in a field coordinate. What prevents either from crossing? Supersymmetry gives us a second wave to follow in each case, obtained by applying the supercharge to the first. Following the pair fixes the <a href="curves-particles-and-symmetry.pdf#page=15">boundary condition at the origin</a>. The limiting waves reflect. Even after binding is lost, the sign of the field remembers which triplet we chose.</p>
-    <details class="flight-law" id="flight-law">
-      <summary>What the two curves in the experiment measure</summary>
-      <p>The field coordinate <i>s</i> is the mean of the two eigenvalues of a Hermitian matrix. A has internal weight +1 and escapes along the negative ray. B has weight −1 and escapes along the positive ray. The probability of assigning the wrong sign tends to zero uniformly in time as the initial parameter ζ approaches zero from above.</p>
-      <p>For the speed law we also wait a long time <i>t</i>, so that <i>t</i>ζ² tends to infinity. The scaled speed <i>v</i> = |<i>s</i>|/(ζ<i>t</i>) has limiting density 4/[π(1 + <i>v</i>²)²] for <i>v</i> &gt; 0. The signed plot uses <i>s</i>/(ζ<i>t</i>). Both plots show the portion up to speed 3. <a href="what-belongs-to-a-curve.pdf#page=24">Derivation in the survey</a></p>
-    </details>
-    <p>Now try to run the experiment backwards. Which incoming wave must we prepare, and how must we turn on the binding, to make one particle? Knowing that a bound state exists leaves open whether a given pair will enter it. For the wrapped membranes we must also derive the dynamics without assuming the extra field.</p>
-    <p>Two <a href="what-belongs-to-a-curve.pdf#page=24">further experiments</a> show what can go wrong. Keeping only ground states in a <a href="/papers/threshold-matrix-elements/">transition amplitude</a> can double the answer. In a model with <a href="/papers/two-quaternionic-branches/">two branches of vacua</a>, each branch supports a transverse ground state, yet no normalizable state of zero energy exists on the full space.</p>
+    <p id="framed-model">In a <a href="/papers/framed-wall-scattering/">supersymmetric model with an extra field</a>, called a framing, two spin-one triplets exist for every positive value of the binding parameter. When the parameter reaches zero, neither survives as a normalizable ground state. The framing is still there.</p>
+    <p>Can we still tell which triplet we started with? If we switch off the binding suddenly, the two waves have identical energy distributions. Yet near threshold they escape in opposite directions along a field coordinate. Following each wave together with its image under the supercharge determines the <a href="curves-particles-and-symmetry.pdf#page=15">boundary condition at the origin</a> that keeps them apart.</p>
+    <p>Could two incoming membranes form a particle? Knowing that a bound state exists leaves open whether a given pair will enter it. For the wrapped membranes we must also derive the dynamics without assuming the extra field.</p>
+    <p>Two <a href="what-belongs-to-a-curve.pdf#page=24">other models</a> show what can go wrong. Keeping only ground states in a <a href="/papers/threshold-matrix-elements/">transition amplitude</a> can double the answer. In a model with <a href="/papers/two-quaternionic-branches/">two branches of vacua</a>, each branch supports a transverse ground state, yet no normalizable state of zero energy exists on the full space.</p>
     <p>Geometry gives us a specific prediction to test. In the genus-two example the two triplets contribute −2 to the genus-four coefficient of the signed count. Can we derive the charges and boundary conditions from the theory of two wrapped membranes and recover that number by counting normalizable relative states? Even then, we would have to find a spin-one triplet at each of the two opposite internal weights.</p>
     <p>The stakes go beyond this example. Are the <a href="#integers">integers in the universal product</a> counts of particles with their spins and signs? We can begin by asking where the −2 comes from. Could waves that are free to separate account for it, or are we witnessing the birth of a particle?</p>
     <a class="quiet-link" href="/research/physics/#topological-strings">Topological strings and curve counting ↗</a>
@@ -256,7 +256,7 @@
 <section class="curve-studies" id="research-papers">
   <p class="kicker">Further reading</p>
   <h2>Eight papers to start with</h2>
-  <p class="reading-intro">For the <a href="#release">release experiment</a>, begin with the first paper. For the geometric evidence behind the <a href="#conjectures">three conjectures</a>, follow the route from circle exchange to spin and the behaviour of states at infinity.</p>
+  <p class="reading-intro">For the geometry of the <a href="#collision">two colliding points</a>, see the <a href="/papers/dirac-hilbert-schemes/">Dirac equation on the Hilbert scheme</a>. For the evidence behind the <a href="#conjectures">three conjectures</a>, follow the route from circle exchange to spin and the behaviour of states at infinity.</p>
   <ol>{{STUDIES}}</ol>
   <details id="complete-list">
     <summary>All papers in this programme <span>Grouped by subject</span></summary>
