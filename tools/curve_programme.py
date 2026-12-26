@@ -1,7 +1,7 @@
 """Build the cross-programme guide without changing papers' existing subject homes."""
 from hashlib import sha256
 from html import escape
-from math import atan2, cos, sin, sqrt, tan, tau
+from math import atan2, cos, exp, sin, sqrt, tan, tau
 from pathlib import Path
 import re
 
@@ -196,6 +196,97 @@ def ribbon():
 </svg>"""
 
 
+def torus():
+    """Project the two circle parameters, keeping the visible half of each meridian."""
+    R, r, tilt, height = 123, 44, .6, .8
+
+    def point(t, p):
+        radius = R + r*cos(p)
+        return f'{radius*cos(t):.2f},{tilt*radius*sin(t)-height*r*sin(p):.2f}'
+
+    def meridian(t, back=False, steps=16):
+        # The outward normal faces us when height sin(t) cos(p) + tilt sin(p) > 0.
+        start = atan2(-height*sin(t), tilt) + (tau/2 if back else 0)
+        return 'M' + ' '.join(point(t, start + tau*i/(2*steps)) for i in range(steps+1))
+
+    def latitude(p):
+        radius, y = R + r*cos(p), -height*r*sin(p)
+        a = f'{radius:.2f},{tilt*radius:.2f}'
+        threshold = -tilt*sin(p)/height
+        if threshold >= abs(cos(p)):
+            return ''
+        if threshold <= -abs(cos(p)):
+            return f'M{-radius:.2f},{y:.2f}a{a} 0 1 0 {2*radius:.2f},0a{a} 0 1 0 {-2*radius:.2f},0'
+        s = threshold / cos(p)
+        x, v = radius*sqrt(1-s*s), y + radius*tilt*s
+        return f'M{-x:.2f},{v:.2f}A{a} 0 {int(threshold<0)} {int(cos(p)<0)} {x:.2f},{v:.2f}'
+
+    def rim(sign):
+        # The two silhouettes are offsets of the projected central ellipse.
+        points = []
+        for i in range(96):
+            t = tau*i/96
+            d = sign*r / sqrt((tilt*cos(t))**2 + sin(t)**2)
+            points.append(f'{(R+tilt*d)*cos(t):.2f},{(tilt*R+d)*sin(t):.2f}')
+        return 'M' + ' '.join(points) + 'Z'
+
+    mesh = ''.join(meridian(tau*i/64) for i in range(64))
+    mesh += ''.join(latitude(tau*i/24) for i in range(24))
+    # Place the marked meridian between two mesh lines.
+    t = tau*9.5/64
+    x, y = point(t, 0).split(',')
+    return f"""<svg viewBox="0 0 420 260" role="img" aria-label="Two angles on a torus. The x circle goes around the hole and the y circle around the tube.">
+        <defs>
+          <linearGradient id="torus-light" x2="85%" y2="45%">
+            <stop stop-color="var(--sea)" stop-opacity=".04"/>
+            <stop offset="1" stop-color="var(--sea)" stop-opacity=".22"/>
+          </linearGradient>
+        </defs>
+        <g transform="translate(210 127) rotate(-12.6)" fill="none" stroke-linejoin="round">
+          <path d="{rim(1)}{rim(-1)}" fill-rule="evenodd" fill="url(#torus-light)" stroke="var(--grid)"/>
+          <path d="{mesh}" stroke="var(--grid)" stroke-width=".7" opacity=".82"/>
+          <g stroke-dasharray="6 6" stroke-width="1.5">
+            <path d="M-167,0A167,100.2 0 0 1 167,0" stroke="var(--accent)"/>
+            <path d="{meridian(t, True, 32)}" stroke="var(--sea)"/>
+          </g>
+          <path class="x-circle" d="{latitude(0)}" stroke="var(--accent)"/>
+          <path class="y-circle" d="{meridian(t, steps=32)}" stroke="var(--sea)"/>
+          <circle cx="{x}" cy="{y}" r="6" fill="var(--gold)" stroke="var(--bg)" stroke-width="2"/>
+        </g>
+        <text x="32" y="214" fill="var(--accent)">x</text>
+        <text x="316" y="235" fill="var(--sea)">y</text>
+      </svg>"""
+
+
+def horn():
+    """Sections of the probability horn at initial stretch L=4, with 48 units per axial step."""
+    def rings(start, length, count):
+        parts = []
+        for i in range(count+1):
+            x = start + length*i/count
+            radius = 107/2 * exp(-x/2)
+            parts.append(f'<ellipse cx="{48*x:.2f}" rx="{.39*radius:.3f}" ry="{radius:.3f}"/>')
+        return ''.join(parts)
+
+    spokes = ''.join(f'M0 0L{cos(tau*i/24):.4f},{sin(tau*i/24):.4f}' for i in range(24))
+    grid = ''.join(f'<circle r="{i/9:.4f}"/>' for i in range(1,9))
+    return f"""<svg viewBox="0 0 420 260" role="img" aria-label="A horn extends indefinitely to the right. The gold ring is one unit from its mouth. Volume up to the ring measures the probability of being within that distance.">
+        <g transform="translate(65 143) rotate(-15.66)" fill="none">
+          <g class="horn-sections" stroke="var(--sea)">{rings(1, 5.5, 40)}<path/></g>
+          <g class="horn-sections" stroke="var(--accent)">{rings(0, 1, 10)}<path/></g>
+          <g class="mouth" transform="scale(20.865 53.5)" stroke="var(--accent)">
+            <circle r="1" fill="var(--bg)" stroke-width=".04"/>
+            <circle r="1" fill="var(--accent)" fill-opacity=".14" stroke="none"/>
+            <g stroke-width=".016">{grid}<path d="{spokes}"/></g>
+          </g>
+          <ellipse class="gold-ring" cx="48" rx="12.655" ry="32.450" stroke="var(--gold)" stroke-width="3"/>
+          <path class="leader" d="M48 -32.45L44 -61L64 -73" stroke="var(--gold)" stroke-width="1.4"/>
+        </g>
+        <text x="115" y="58" fill="var(--ink-soft)">Fixed distance</text>
+        <text x="381" y="62" fill="var(--sea)" font-size="22">⋯</text>
+      </svg>"""
+
+
 def paper_groups(papers, subject_groups):
     """Check the reading list against the subject guides as the catalogue grows."""
     sections = {"universal-curve-counting", "equivariant-quantum-geometry", "topological-strings"}
@@ -231,6 +322,7 @@ def build(page, papers, write, subject_groups):
     )
     body = source.replace("{{RIBBON}}", art).replace("{{QUESTIONS}}", contents).replace("{{STUDIES}}", studies)
     body = body.replace("{{COLLISION}}", collision())
+    body = body.replace("{{TORUS}}", torus()).replace("{{HORN}}", horn())
     body = body.replace("{{PAPER_GROUPS}}", paper_groups(papers, subject_groups))
 
     def asset(ext):

@@ -149,6 +149,56 @@ async function run(browser) {
     await page.locator('[role=status]', {hasText:'Two turns'}).waitFor();
     assert.deepEqual(await positions(), initial);
   }
+  // The two powers of x^(-2)y switch roles. The shifted count on X' is 1 - 2.
+  const values = id => page.locator('#'+id+' .sketch-values b').allTextContents();
+  const exchange = page.locator('#exchange button');
+  const rotation = () => page.locator('#exchange .x-circle, #exchange .y-circle')
+    .evaluateAll(paths => paths.map(p => parseFloat(getComputedStyle(p).strokeWidth)));
+  assert.deepEqual(await values('exchange'), ['−2','+1']);
+  const [thin, thick] = await rotation();
+  assert.ok(thin < thick);
+  await exchange.press('Enter');
+  assert.deepEqual(await rotation(), [thick,thin]);
+  assert.deepEqual(await values('exchange'), ['−1','−2']);
+  await exchange.press('Space');
+  assert.deepEqual(await values('exchange'), ['−2','+1']);
+
+  const advance = page.locator('#steps button').first();
+  const markers = () => page.locator('#steps .chain-position:visible')
+    .evaluateAll(nodes => nodes.map(mark => mark.x.baseVal.value));
+  assert.deepEqual(await markers(), [38,38]);
+  for (const x of [94,150]) {
+    await advance.press('Enter');
+    assert.deepEqual(await markers(), [x,x]);
+  }
+  await advance.press('Space');
+  assert.deepEqual(await markers(), [206]);
+  assert.deepEqual(await values('steps'), ['½ of top class','Zero']);
+  assert.ok(await advance.isDisabled());
+  assert.equal(await page.locator('#steps .chain-end:visible').count(), 2);
+  await page.locator('#steps button').last().press('Enter');
+  assert.deepEqual(await values('steps'), ['Start','Start']);
+  assert.deepEqual(await markers(), [38,38]);
+
+  // Check the integrated density and the cross-sectional area at the fixed ring.
+  const slider = page.locator('#horn-scale');
+  for (const [L, expected] of [[4,'63.2%'],[1,'98.2%'],[16,'22.1%'],[4,'63.2%']]) {
+    if (L === 1 || L === 16) await slider.press(L === 1 ? 'Home' : 'End');
+    else await slider.fill(String(L));
+    assert.deepEqual(await values('horn'), ['100%', expected]);
+    assert.equal(await slider.getAttribute('aria-valuetext'), L.toFixed(1)+' times, '+expected+' before the ring');
+    const [cx, r] = await page.locator('#horn .gold-ring').evaluate(
+      node => [node.cx.baseVal.value, node.ry.baseVal.value]);
+    assert.equal(cx, 48);
+    assert.ok(Math.abs(L * (r/107)**2 - Math.exp(-4/L)) < .00001);
+  }
+  for (const id of ['exchange','steps','horn']) {
+    const figure = page.locator('#'+id);
+    assert.ok(await figure.locator('svg').isVisible());
+    await figure.locator('summary').press('Enter');
+    assert.ok(await figure.locator('details p').first().isVisible());
+  }
+
   const expected = await page.locator('.split-weights tbody tr').evaluateAll(rows => {
     const totals = Array(7).fill(0);
     rows.forEach((row,y) => Array.from(row.cells).slice(1).forEach((td,x) => {
@@ -162,6 +212,8 @@ async function run(browser) {
   assert.deepEqual(rows,[[1,0,1,0,1],[0,0,4,0,0],[1,0,1,0,1]]);
   for (const width of [320,375,390,620,740,741,768,950,951,960,1024,1440]) {
     await page.setViewportSize({width,height:800});
+    assert.ok(await page.locator('.curve-sketch').evaluateAll(figures =>
+      figures.every(figure => figure.scrollWidth <= figure.clientWidth + 1)), 'Figures at '+width+'px');
     const cards = await resources.evaluateAll(nodes => nodes.map(node => {
       const {top,bottom,left,right} = node.getBoundingClientRect();
       return {top,bottom,left,right};
@@ -193,6 +245,12 @@ async function run(browser) {
   await plain.locator('#complete-list summary').click();
   assert.ok(await plain.locator('#complete-list li a').last().isVisible());
   assert.ok(await plain.locator('.double-cover button').isHidden());
+  assert.equal(await plain.locator('.curve-sketch svg:visible').count(), 3);
+  assert.equal(await plain.locator('.sketch-controls:visible').count(), 0);
+  assert.deepEqual(await plain.locator('.sketch-values b').allTextContents(),
+    ['−2','+1','½ of top class','Zero','100%','63.2%']);
+  assert.equal(await plain.locator('#steps .chain-end:visible').count(), 2);
+  assert.equal(await plain.locator('#horn .horn-sections ellipse').count(), 52);
   assert.ok(await plain.locator('.split-weights').isVisible());
   await plain.locator('label[for=total-weight]').click();
   assert.ok(await plain.locator('.total-weights').isVisible());
@@ -203,7 +261,7 @@ async function run(browser) {
     assert.ok(targets.includes(url), 'Missing programme link from '+source);
   }
   assert.deepEqual(errors,[]);
-  console.log('Five questions and ten states, two-point collision, all three conjectures, guide links, both PDFs, film, both ribbon turns, reduced motion, twelve viewport widths, weights and script-free reading passed.');
+  console.log('Five questions and ten states, two-point collision, all three conjectures, guide links, both PDFs, film, both ribbon turns, circle exchange, determinant chains, probability horn, reduced motion, twelve viewport widths, weights and script-free reading passed.');
 }
 
 (async () => {

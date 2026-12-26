@@ -80,3 +80,94 @@
     requestAnimationFrame(move);
   });
 })();
+
+// The same monomial x^(-2)y has counting exponent chi on X and chi+2 on X'.
+(() => {
+  const figure = document.querySelector('.curve-programme #exchange');
+  if (!figure) return;
+  const button = figure.querySelector('button');
+  const [chi, weight] = figure.querySelectorAll('.sketch-values b');
+  button.addEventListener('click', () => {
+    const exchanged = figure.classList.toggle('exchanged');
+    chi.textContent = exchanged ? '−1' : '−2';
+    weight.textContent = exchanged ? '−2' : '+1';
+    button.textContent = exchanged ? 'Exchange back' : 'Exchange circles';
+  });
+  figure.querySelector('.sketch-controls').hidden = false;
+})();
+
+// Without scripting the diagram shows the result of the third multiplication.
+(() => {
+  const figure = document.querySelector('.curve-programme #steps');
+  if (!figure) return;
+  const [next, restart] = figure.querySelectorAll('button');
+  const [original, graded] = figure.querySelectorAll('.sketch-values b');
+  const marks = figure.querySelectorAll('.chain-position');
+  let step = 0;
+  function show(n) {
+    step = n;
+    figure.classList.toggle('complete', n === 3);
+    for (const mark of marks) mark.setAttribute('x', 38 + 56*n);
+    const label = n ? 'Step ' + n : 'Start';
+    original.textContent = n === 3 ? '½ of top class' : label;
+    graded.textContent = n === 3 ? 'Zero' : label;
+    next.textContent = ['Take one step', 'Take step two', 'Take step three', 'Third step'][n];
+    next.setAttribute('aria-disabled', String(n === 3));
+    restart.disabled = n === 0;
+  }
+  next.addEventListener('click', () => { if (step < 3) show(step + 1); });
+  restart.addEventListener('click', () => { show(0); next.focus(); });
+  show(0);
+  figure.querySelector('.sketch-controls').hidden = false;
+})();
+
+// The limiting amplitude is 2 exp(-2r) on one ray. At stretch L the density
+// is 4 exp(-4x/L)/L. Draw radii proportional to its square root.
+(() => {
+  const figure = document.querySelector('.curve-programme #horn');
+  if (!figure) return;
+  const slider = figure.querySelector('input');
+  const fraction = figure.querySelector('.sketch-values div:last-child b');
+  const stretch = figure.querySelector('output');
+  const sections = Array.from(figure.querySelectorAll('.horn-sections'), group => ({
+    rings: Array.from(group.querySelectorAll('ellipse')),
+    mesh: group.querySelector('path')
+  }));
+  const mouth = figure.querySelector('.mouth');
+  const ring = figure.querySelector('.gold-ring');
+  const leader = figure.querySelector('.leader');
+
+  function draw() {
+    const L = slider.valueAsNumber;
+    const radius = x => 107 / Math.sqrt(L) * Math.exp(-2*x/L);
+    function resize(ellipse) {
+      const x = ellipse.cx.baseVal.value;
+      const r = radius(x/48);
+      ellipse.setAttribute('rx', .39*r);
+      ellipse.setAttribute('ry', r);
+      return {x, r};
+    }
+    for (const {rings, mesh} of sections) {
+      const crossSections = rings.map(resize);
+      // Connect points at the same angle along the near side of the horn.
+      let path = '';
+      for (let i = 0; i <= 16; i++) {
+        const angle = Math.PI * (i/16 - .5);
+        const dx = .39*Math.cos(angle), dy = Math.sin(angle);
+        path += 'M' + crossSections.map(({x,r}) =>
+          (x + dx*r).toFixed(2) + ',' + (dy*r).toFixed(2)).join(' ');
+      }
+      mesh.setAttribute('d', path);
+    }
+    mouth.setAttribute('transform', 'scale(' + .39*radius(0) + ' ' + radius(0) + ')');
+    resize(ring);
+    leader.setAttribute('d', 'M48 ' + (-radius(1)) + 'L44 -61L64 -73');
+    const percentage = (-100*Math.expm1(-4/L)).toFixed(1) + '%';
+    fraction.textContent = percentage;
+    stretch.value = L.toFixed(1) + '×';
+    slider.setAttribute('aria-valuetext', L.toFixed(1) + ' times, ' + percentage + ' before the ring');
+  }
+  slider.addEventListener('input', draw);
+  draw();
+  figure.querySelector('.sketch-controls').hidden = false;
+})();

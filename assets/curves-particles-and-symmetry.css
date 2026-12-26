@@ -92,6 +92,43 @@
 .curve-programme .question p:last-child { margin-bottom:0; }
 .curve-programme .question > div { max-width:39rem; font-size:1.13rem; line-height:1.67; }
 .curve-programme .question figure { margin:2rem 0; }
+/* Figures for the circle exchange, determinant action and limiting density. */
+.curve-sketch { --sea:#156560; --gold:#bf7a18; --grid:#65706b; }
+@media(prefers-color-scheme:dark) {
+  .curve-sketch { --sea:#87d9cb; --gold:#ffc36d; --grid:#b6beb4; }
+}
+.curve-programme .question figure.curve-sketch { max-width:29rem; margin:1.5rem auto 0; }
+.curve-sketch svg { width:100%; height:auto; display:block; font:16px var(--sans); }
+.sketch-values { display:grid; grid-template-columns:1fr 1fr; gap:.55rem; text-align:center; font:.82rem/1.4 var(--sans); color:var(--ink-soft); padding-top:.8rem; border-top:1px solid var(--rule); }
+.sketch-values b { display:block; font:1.6rem/1.4 var(--serif); color:var(--ink); font-variant-numeric:tabular-nums; }
+.sketch-controls:not([hidden]) { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:.65rem; margin-top:.8rem; color:var(--accent); font:500 .88rem/1.4 var(--sans); }
+.sketch-controls button { cursor:pointer; color:var(--accent); background:transparent; border:1px solid var(--rule); padding:.6rem .85rem; font:inherit; }
+.sketch-controls button:first-child { background:var(--accent); color:var(--bg); border-color:var(--accent); }
+.sketch-controls button:enabled:hover { border-color:var(--accent); }
+.sketch-controls button:first-child:not([aria-disabled=true]):hover { background:var(--accent-lit); }
+.sketch-controls button:is(:disabled,[aria-disabled=true]) { cursor:default; opacity:.55; }
+.sketch-controls input { width:55%; min-width:5rem; height:2.5rem; margin:0; accent-color:var(--accent); cursor:ew-resize; }
+.sketch-controls input:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.sketch-controls output { width:3.2em; font-variant-numeric:tabular-nums; }
+.curve-programme .question .curve-sketch figcaption { font:1.05rem/1.45 var(--serif); color:var(--ink); text-wrap:pretty; }
+#exchange text { font:italic 27px var(--serif); }
+#exchange :is(.x-circle,.y-circle) { stroke-width:2.3; }
+#exchange:not(.exchanged) .y-circle, #exchange.exchanged .x-circle { stroke-width:4.8; }
+#exchange:not(.exchanged) .sketch-values div:first-child b, #exchange.exchanged .sketch-values div:last-child b,
+#steps .sketch-values div:first-child b { color:var(--accent); }
+#exchange:not(.exchanged) .sketch-values div:last-child b, #exchange.exchanged .sketch-values div:first-child b,
+#steps .sketch-values div:last-child b { color:var(--sea); }
+#steps .chain-heading, #steps .chain-end { font:italic 21px var(--serif); fill:currentColor; }
+#steps .chain-end { font-size:27px; }
+#steps:not(.complete) .chain-end, #steps.complete .chain-position.graded { display:none; }
+#steps .sketch-controls button:first-child { min-width:9.25rem; }
+#steps .sketch-values b { font-size:clamp(1.1rem,1.75vw,1.45rem); line-height:2.25rem; }
+#horn .horn-sections { opacity:.78; stroke-width:.75; }
+#horn .horn-sections ellipse { opacity:.75; }
+@media(max-width:740px) {
+  .curve-programme .question figure.curve-sketch { margin-top:1rem; }
+  .sketch-controls button { min-height:44px; }
+}
 .question table { width:100%; border-collapse:collapse; font:1.05rem/1.4 var(--sans); font-variant-numeric:tabular-nums; }
 .question caption { font:1.33rem/1.3 var(--serif); margin-bottom:1rem; text-align:left; }
 .question th,.question td { padding:.57rem .35rem; text-align:center; border-bottom:1px solid var(--rule); font-weight:400; }

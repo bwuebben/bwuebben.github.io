@@ -132,6 +132,22 @@
 <section class="question" id="circles">
   <header><p class="kicker">II &nbsp; / &nbsp; Symmetry</p>
     <h2>How can a count become a rotation?</h2>
+    <figure class="curve-sketch" id="exchange">
+      {{TORUS}}
+      <div class="sketch-values" role="status" aria-atomic="true">
+        <div>Euler characteristic <b>−2</b></div>
+        <div>Rotation weight <b>+1</b></div>
+      </div>
+      <div class="sketch-controls" hidden><button type="button">Exchange circles</button></div>
+      <figcaption>
+        The thick circle measures rotation. When we exchange the circles, the red −2 moves from the Euler characteristic to the rotation weight.
+        <details>
+          <summary>Why does +1 become −1?</summary>
+          <p>The torus shows the two rotation angles. Look at the coefficient of <i>x</i>⁻²<i>y</i> in the normalized index of the genus-two double. Here −2 is an exponent. In the first description it gives the Euler characteristic. The exponent +1 gives the rotation weight.</p>
+          <p>In the second description the exponent of <i>y</i> includes a shift of <i>m</i>(<i>g</i> − 1) for multiplicity <i>m</i> and genus <i>g</i>. Here that is 2 × (2 − 1). Subtract it to recover the Euler characteristic, +1 − 2 = −1. The exponent of <i>x</i> now gives the rotation weight, −2.</p>
+        </details>
+      </figcaption>
+    </figure>
   </header>
   <div>
     <p>So far we have changed the way a single circle rotates the two normal directions. Now keep the opposite weights fixed and change which circle we use. Give the curve two more complex normal directions. We now have two pairs of directions and a circle rotating each pair. Choose one circle. Its fixed points form a threefold, and the other circle is free to rotate that threefold.</p>
@@ -199,6 +215,64 @@
 <section class="question" id="spin">
   <header><p class="kicker">IV &nbsp; / &nbsp; Spin</p>
     <h2>What happens on the third step?</h2>
+    <figure class="curve-sketch complete" id="steps">
+      <svg viewBox="0 0 420 260" role="img" aria-label="Before grading the two chains have lengths four and two. After grading both have length three. In each picture four dots stand alone.">
+        <defs>
+          <g id="chain-link" stroke="currentColor" stroke-width="1.7" fill="none">
+            <path d="M12 0H44M38 -4L44 0L38 4"/>
+          </g>
+          <g id="chain-pair" fill="currentColor">
+            <circle r="7"/><use href="#chain-link"/><circle cx="56" r="7"/>
+          </g>
+          <g id="chain-three" fill="currentColor">
+            <use href="#chain-pair"/><use href="#chain-link" x="56"/><circle cx="112" r="7"/>
+          </g>
+          <g id="isolated-classes" fill="none" stroke="var(--grid)" stroke-width="1.6">
+            <circle cx="314" cy="59" r="7"/><circle cx="354" cy="59" r="7"/>
+            <circle cx="314" cy="99" r="7"/><circle cx="354" cy="99" r="7"/>
+            <text x="334" y="25" fill="var(--ink-soft)" stroke="none" text-anchor="middle">Isolated</text>
+          </g>
+          <g id="chain-mark" stroke="var(--gold)">
+            <circle r="12" fill="none" stroke-width="2"/><circle r="7" fill="var(--gold)"/>
+          </g>
+        </defs>
+        <g color="var(--accent)">
+          <text class="chain-heading" x="18" y="26">Before grading</text>
+          <use href="#chain-three" x="38" y="59"/><use href="#chain-link" x="150" y="59"/>
+          <circle cx="206" cy="59" r="7" fill="currentColor"/>
+          <use href="#chain-pair" x="38" y="99"/><use href="#isolated-classes"/>
+          <use class="chain-position" href="#chain-mark" x="206" y="59"/>
+          <text class="chain-end" x="229" y="67">½</text>
+        </g>
+        <path d="M18 127H401" stroke="var(--rule)"/>
+        <g color="var(--sea)">
+          <text class="chain-heading" x="18" y="157">After grading</text>
+          <use href="#chain-three" x="38" y="190"/><use href="#chain-three" x="38" y="230"/>
+          <use href="#isolated-classes" y="131"/>
+          <use class="chain-position graded" href="#chain-mark" x="38" y="190"/>
+          <g class="chain-end">
+            <path d="M164 190H191" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <text x="200" y="198">0</text>
+          </g>
+        </g>
+      </svg>
+      <div class="sketch-values" role="status" aria-atomic="true">
+        <div>Original space <b>½ of top class</b></div>
+        <div>Graded space <b>Zero</b></div>
+      </div>
+      <div class="sketch-controls" hidden>
+        <button type="button">Take one step</button>
+        <button type="button">Restart</button>
+      </div>
+      <figcaption>
+        The gold mark starts at the lowest degree in each picture. What happens when you try to take the third step?
+        <details>
+          <summary>What do the arrows mean?</summary>
+          <p>Each dot is a basis vector. Each arrow means that multiplying by the determinant class takes us to the next vector, up to scale. An isolated dot maps to zero in one step.</p>
+          <p>The two pictures use different bases. Start at the bottom class. In the original space three multiplications give half the top class in the geometric normalization. On the successive quotients of the filtration the third power vanishes. All ten dimensions remain, but now both chains have length three.</p>
+        </details>
+      </figcaption>
+    </figure>
   </header>
   <div>
     <p>Choose <em>Two degrees</em> in the <a href="#ten">table</a>. Put your finger on the leftmost occupied square in the bottom row. The spin-raising operator should take you to the middle of the row and then to its rightmost square. There is nowhere left to go. The third step must give zero.</p>
@@ -213,6 +287,27 @@
 <section class="question" id="membranes">
   <header><p class="kicker">V &nbsp; / &nbsp; Dynamics</p>
     <h2>When do two membranes become one particle?</h2>
+    <figure class="curve-sketch" id="horn">
+      {{HORN}}
+      <div class="sketch-values">
+        <div>Total volume <b>100%</b></div>
+        <div>Before the ring <b>63.2%</b></div>
+      </div>
+      <div class="sketch-controls" hidden>
+        <label for="horn-scale">Stretch</label>
+        <input type="range" min="1" max="16" step="0.1" value="4" id="horn-scale">
+        <output for="horn-scale" aria-live="off">4.0×</output>
+      </div>
+      <figcaption>
+        The horn’s volume represents probability for one of the six charged states in the <a href="#framed-model">framed model</a>. As the horn stretches, how much stays between the opening and the gold ring?
+        <details>
+          <summary>What does the horn represent?</summary>
+          <p>As binding weakens, the two triplets have the same limiting profile on opposite rays in field space. The horn extends along one of these rays. Each cross section has area proportional to the probability density there.</p>
+          <p>At stretch <i>L</i> we draw the rescaled limiting density (4/<i>L</i>) exp(−4<i>x</i>/<i>L</i>). The ring stays at <i>x</i> = 1. The fraction before it is 1 − exp(−4/<i>L</i>). As <i>L</i> grows, this fraction tends to zero even though the total probability stays one.</p>
+          <p>This drawing illustrates the limit. At finite binding the full wavefunction depends on other coordinates as well.</p>
+        </details>
+      </figcaption>
+    </figure>
   </header>
   <div>
     <p>We could try weighing them. A hydrogen atom weighs a little less than a free proton and electron together. For our membranes the scales would tell us nothing.</p>

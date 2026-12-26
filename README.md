@@ -654,9 +654,14 @@ Calabi–Yau, Geometry and Physics guides. Each paper keeps its existing catalog
 home. Edit the two-point collision, three conjectures and five questions about the genus-two double in
 `content/curves-particles-and-symmetry.html`
 and the shared homepage and Research feature in `content/curve-programme-feature.html`.
-The editorial build calls `tools/curve_programme.py` to draw the collision and
-the Möbius strip and to assemble the contents and reading lists. The guide
-script moves the pair along a line at angle θ. Its mark on the sphere travels
+The editorial build calls `tools/curve_programme.py` to draw the collision,
+Möbius strip, torus and probability horn and to assemble the contents and reading lists.
+The determinant chains are inline SVG in the guide source. The figures remain readable
+without scripting. Interactive controls are enabled by `assets/curves-particles-and-symmetry.js`.
+The torus exchanges the roles of the exponents of x⁻²y with a shift of two.
+The chains show multiplication before and after passing to the associated graded.
+The horn displays the rescaled limiting density in the framed model. In the opening figure,
+the script moves the pair along a line at angle θ. Its mark on the sphere travels
 through twice that angle since a half-turn gives the same line. Edit
 `FEATURED` for the eight starting papers and their short descriptions. Add each
 new research paper to one subject in `PAPER_GROUPS`. The build checks coverage against the three
@@ -668,7 +673,7 @@ guide directory byte-identical to the current paper copies in `papers/`. Preserv
 the guide URLs and check the page counts when replacing them. The featured paper
 pages link back to the programme alongside their subject links. With a preview server
 running, use `node tools/check-curve-programme.cjs http://127.0.0.1:8000`
-to test the collision, conjectures, two turns, grading table, PDFs and reading routes.
+to test all the figures and controls, conjectures, grading table, PDFs and reading routes.
 
 ## Open FJRW theory
 
