@@ -27,7 +27,9 @@ async function run(browser) {
   const sameTen = 'Have we been following the same ten states all along?';
   assert.equal(await page.locator('.birth-question').textContent(), sameTen);
   assert.equal(await page.locator('.closing-question').textContent(), sameTen);
-  assert.equal(await page.locator('.curve-opening + #conjectures').count(), 1);
+  assert.equal(await page.locator('.curve-opening + #readings + .small + #conjectures + #contents').count(), 1);
+  assert.deepEqual(await page.locator('.curve-jumps a').evaluateAll(links =>
+    links.map(a => a.hash)), ['#readings','#conjectures','#contents']);
   assert.equal(await page.locator('h1').textContent(), title);
   assert.equal(await page.locator('h1 em').textContent(), 'Symmetry');
   assert.equal(await page.locator('h1 + .big-question').textContent(), 'How are new particles born?');
@@ -218,6 +220,8 @@ async function run(browser) {
       const {top,bottom,left,right} = node.getBoundingClientRect();
       return {top,bottom,left,right};
     }));
+    const conjecturesTop = await page.locator('#conjectures').evaluate(el => el.getBoundingClientRect().top);
+    assert.ok(cards.every(card => card.bottom <= conjecturesTop), 'Readings above conjectures at '+width+'px');
     for (let i=1; i<cards.length; i++) {
       const a=cards[i-1], b=cards[i];
       assert.ok(width<=950 ? a.bottom<=b.top && a.left===b.left : a.right<=b.left && a.top===b.top, width+'px');
