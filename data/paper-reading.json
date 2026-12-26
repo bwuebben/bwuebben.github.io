@@ -1124,5 +1124,45 @@
       "paper": "elementary-characters",
       "reason": "A different specialization of the partition series counts bundles with a nilpotent Higgs field over a finite field."
     }
+  ],
+  "witten-genus-two-double": [
+    {
+      "paper": "genus-two-double",
+      "reason": "How does the support map separate the two triplets before we study the action of the determinant class?"
+    },
+    {
+      "paper": "balanced-genus-two-triple",
+      "reason": "For a triple, the image of compactly supported cohomology in ordinary cohomology grows from four dimensions to 59. Which classes reach the other branch?"
+    }
+  ],
+  "balanced-genus-two-triple": [
+    {
+      "paper": "witten-genus-two-double",
+      "reason": "On the double, a third multiplication by the determinant class shows what a comparison of graded dimensions can miss."
+    },
+    {
+      "paper": "what-belongs-to-a-curve",
+      "reason": "Page 14 explains why the rank-three Hitchin correspondence gives 429 dimensions while the balanced triple gives 173."
+    }
+  ],
+  "hilbert-chow-hooks": [
+    {
+      "paper": "hitchin-dirac-three-points",
+      "reason": "At three points the Hitchin comparison gives the lower bound that rules out a failure of extension at the boundary twist."
+    },
+    {
+      "paper": "dirac-hilbert-schemes",
+      "reason": "Follow the analytic proof of positivity in every length by separating the square-integrable states from freely moving groups of points."
+    }
+  ],
+  "rigid-elliptic-node": [
+    {
+      "paper": "prescribed-cycles",
+      "reason": "What changes when the two elliptic curves lie on a surface? The stable-pair formula assigns an interaction factor to their node."
+    },
+    {
+      "paper": "what-belongs-to-a-curve",
+      "reason": "Compare the two exceptional members of the elliptic family with the moving doubles in a genus-two pencil."
+    }
   ]
 }

@@ -9,7 +9,7 @@
     "date": "2026-12-25",
     "title": "Vanishing cycles of a balanced genus-two triple",
     "url": "/papers/balanced-genus-two-triple/",
-    "description": "Which classes on one family of triple curves reach the other family through their common origin? For the balanced genus-two triple, the invariant vanishing cohomology has dimensions 57, 59 and 57 according to the order of total and perverse degree. The middle 59 form the image of compactly supported in ordinary cohomology. The bigraded character agrees with the third normalized hook coefficient."
+    "description": "Which classes on one family of triple curves reach the other family through their common origin? For the balanced genus-two triple, total and perverse degree agree in 59 of the 173 dimensions of invariant vanishing cohomology. These 59 form the image of compactly supported cohomology in ordinary cohomology. Each strict inequality accounts for 57 dimensions. The bigraded character agrees with the third normalized hook coefficient."
   },
   {
     "date": "2026-12-25",
