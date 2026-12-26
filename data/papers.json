@@ -1435,6 +1435,10 @@
         {
           "label": "Witten deformation and the determinant class on a genus-two double",
           "url": "https://bwuebben.github.io/papers/witten-genus-two-double/"
+        },
+        {
+          "label": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
+          "url": "https://bwuebben.github.io/papers/framed-wall-scattering/"
         }
       ],
       "verified_on": "2026-12-25",
@@ -7440,6 +7444,10 @@
         {
           "label": "Higher direct images under Hilbert–Chow and positivity of hook polynomials",
           "url": "https://bwuebben.github.io/papers/hilbert-chow-hooks/"
+        },
+        {
+          "label": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
+          "url": "https://bwuebben.github.io/papers/framed-wall-scattering/"
         }
       ],
       "verified_on": "2026-12-23",
@@ -9019,6 +9027,10 @@
         {
           "label": "Two gradings on the vanishing cycles of a genus-two double",
           "url": "https://bwuebben.github.io/papers/genus-two-double/"
+        },
+        {
+          "label": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
+          "url": "https://bwuebben.github.io/papers/framed-wall-scattering/"
         }
       ],
       "verified_on": "2026-12-25",
@@ -9094,6 +9106,71 @@
         "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "balanced_genus_two_triple/main.pdf"
+      }
+    },
+    {
+      "slug": "framed-wall-scattering",
+      "catalogue_title": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
+      "catalogue_anchor": "framed-wall-scattering",
+      "title": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-25",
+      "revision_date": "2026-12-26",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25664042",
+        "url": "https://doi.org/10.5281/zenodo.25664042",
+        "version_doi": "10.5281/zenodo.25664043",
+        "deposited_at": "2026-12-26T17:46:29.260504+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25664042",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/framed_wall_scattering/main.pdf"
+        },
+        {
+          "label": "Analytical appendix (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/framed_wall_scattering/supplement/estimates.pdf"
+        },
+        {
+          "label": "LaTeX source and checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/framed_wall_scattering"
+        }
+      ],
+      "related": [
+        {
+          "label": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+          "url": "https://bwuebben.github.io/papers/dirac-hilbert-schemes/"
+        },
+        {
+          "label": "Witten deformation and the determinant class on a genus-two double",
+          "url": "https://bwuebben.github.io/papers/witten-genus-two-double/"
+        },
+        {
+          "label": "Curves, Particles and Symmetry",
+          "url": "https://bwuebben.github.io/papers/curves-particles-and-symmetry/"
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/ab1e011c345a90da558af6a844e58b2ca52fd86b/framed_wall_scattering/abstract.tex",
+      "abstract_html": "<p>A sudden change of the Fayet–Iliopoulos parameter from <math aria-label=\"ζ&gt;0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003B6;</mi><mo>&#x0003E;</mo><mn>0</mn></mrow></math> to zero releases two triplets of supersymmetric bound states. Their energy distributions agree exactly. In the threshold limit they escape in opposite directions in field space. We derive their scattering waves in massless four-supercharge <math aria-label=\"U(2)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x00055;</mi><mo stretchy=\"false\">&#x00028;</mo><mn>2</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> quantum mechanics with one fundamental, a traceless adjoint, two twisted adjoints and zero determinant charge. We restrict to singlets of the <math aria-label=\"Sp(2)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mrow><mi mathvariant=\"normal\">S</mi><mi mathvariant=\"normal\">p</mi></mrow><mo stretchy=\"false\">&#x00028;</mo><mn>2</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> mixing the twisted adjoints. For every <math aria-label=\"ζ&gt;0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003B6;</mi><mo>&#x0003E;</mo><mn>0</mn></mrow></math> there is exactly one normalizable ground multiplet of spatial spin one at each Higgs weight <math aria-label=\"m=±1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0003D;</mo><mi>&#x000B1;</mi><mn>1</mn></mrow></math>. Neither survives at zero. The disappearing states and their supercharge images select independent reflecting ends, with Neumann conditions on the Higgs doublet of the central gaugino and Dirichlet conditions on its twisted doublet. Reflection holds in mean square at threshold. As <math aria-label=\"ζ↓0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003B6;</mi><mo>&#x02193;</mo><mn>0</mn></mrow></math>, the incoming and outgoing waves each recover the prepared state in norm. The trace scalar <math aria-label=\"s=Trσ/2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>s</mi><mo>&#x0003D;</mo><mrow><mi mathvariant=\"normal\">T</mi><mi mathvariant=\"normal\">r</mi></mrow><mspace width=\"0.167em\" /><mi>&#x003C3;</mi><mo>&#x0002F;</mo><mn>2</mn></mrow></math> then has sign <math aria-label=\"−m\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mi>m</mi></mrow></math> with probability tending to one uniformly in time after the switch. If also <math aria-label=\"tζ² → ∞\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi><msup><mi>&#x003B6;</mi><mn>2</mn></msup><mo>&#x02192;</mo><mo>&#x0221E;</mo></mrow></math>, the scaled speed <math aria-label=\"v=|s|/(ζt)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>v</mi><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x0007C;</mo><mi>s</mi><mo stretchy=\"false\">&#x0007C;</mo><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>&#x003B6;</mi><mi>t</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math> has limiting density <math aria-label=\"4/[π(1+v²)²]\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>4</mn><mo>&#x0002F;</mo><mo stretchy=\"false\">[</mo><mi>&#x003C0;</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><msup><mi>v</mi><mn>2</mn></msup><msup><mo stretchy=\"false\">&#x00029;</mo><mn>2</mn></msup><mo stretchy=\"false\">]</mo></mrow></math>. Acting once with a normalized real central gaugino preserves the initial position distribution and the direction of escape but multiplies this density by <math aria-label=\"v²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>v</mi><mn>2</mn></msup></mrow></math>.</p>",
+      "pdf": {
+        "sha256": "53d5fd3b3be7698b51a69d9dbcb320b9326876a8a2cafd51f0d499f0b80ae2d2",
+        "size_bytes": 564812,
+        "pages": 61,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/ab1e011c345a90da558af6a844e58b2ca52fd86b/framed_wall_scattering/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/framed_wall_scattering/main.pdf",
+        "source_commit": "ab1e011c345a90da558af6a844e58b2ca52fd86b",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "framed_wall_scattering/main.pdf"
       }
     }
   ]

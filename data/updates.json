@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
+    "url": "/papers/framed-wall-scattering/",
+    "description": "Two supersymmetric bound states can have identical energy distributions after binding is lost and still escape in opposite directions in field space. In framed U(2) quantum mechanics, the two charged triplets and their supercharge images determine reflecting boundary conditions at threshold. Acting on the fermions alone changes the distribution of escape speeds while preserving every initial position probability."
+  },
+  {
     "date": "2026-12-25",
     "title": "Witten deformation and the determinant class on a genus-two double",
     "url": "/papers/witten-genus-two-double/",

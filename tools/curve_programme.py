@@ -46,6 +46,7 @@ PAPER_GROUPS = [
         "elementary-characters",
         "genus-two-double",
         "dirac-hilbert-schemes",
+        "framed-wall-scattering",
         "hitchin-dirac-three-points",
         "witten-genus-two-double",
         "balanced-genus-two-triple",

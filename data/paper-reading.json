@@ -1164,5 +1164,15 @@
       "paper": "what-belongs-to-a-curve",
       "reason": "Compare the two exceptional members of the elliptic family with the moving doubles in a genus-two pencil."
     }
+  ],
+  "framed-wall-scattering": [
+    {
+      "paper": "dirac-hilbert-schemes",
+      "reason": "Where do the triplets come from? The square-integrable Dirac kernel on the resolved Hilbert scheme gives the two opposite weights."
+    },
+    {
+      "paper": "witten-genus-two-double",
+      "reason": "On the geometric side, how can a filtration separate the two triplets when multiplication by a determinant class mixes them?"
+    }
   ]
 }
