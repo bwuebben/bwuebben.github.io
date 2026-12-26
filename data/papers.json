@@ -1439,6 +1439,10 @@
         {
           "label": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
           "url": "https://bwuebben.github.io/papers/framed-wall-scattering/"
+        },
+        {
+          "label": "Absence of Normalizable Ground States in a Model with Two Quaternionic Branches",
+          "url": "https://bwuebben.github.io/papers/two-quaternionic-branches/"
         }
       ],
       "verified_on": "2026-12-25",
@@ -7448,6 +7452,10 @@
         {
           "label": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
           "url": "https://bwuebben.github.io/papers/framed-wall-scattering/"
+        },
+        {
+          "label": "Threshold Contributions to Supersymmetric Matrix Elements on Eguchi–Hanson Space",
+          "url": "https://bwuebben.github.io/papers/threshold-matrix-elements/"
         }
       ],
       "verified_on": "2026-12-23",
@@ -9157,6 +9165,14 @@
         {
           "label": "Curves, Particles and Symmetry",
           "url": "https://bwuebben.github.io/papers/curves-particles-and-symmetry/"
+        },
+        {
+          "label": "Threshold Contributions to Supersymmetric Matrix Elements on Eguchi–Hanson Space",
+          "url": "https://bwuebben.github.io/papers/threshold-matrix-elements/"
+        },
+        {
+          "label": "Absence of Normalizable Ground States in a Model with Two Quaternionic Branches",
+          "url": "https://bwuebben.github.io/papers/two-quaternionic-branches/"
         }
       ],
       "verified_on": "2026-12-26",
@@ -9171,6 +9187,128 @@
         "source_commit": "ab1e011c345a90da558af6a844e58b2ca52fd86b",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "framed_wall_scattering/main.pdf"
+      }
+    },
+    {
+      "slug": "threshold-matrix-elements",
+      "catalogue_title": "Threshold Contributions to Supersymmetric Matrix Elements on Eguchi–Hanson Space",
+      "catalogue_anchor": "threshold-matrix-elements",
+      "title": "Threshold Contributions to Supersymmetric Matrix Elements on Eguchi–Hanson Space",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-26",
+      "revision_date": "2026-12-26",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25664854",
+        "url": "https://doi.org/10.5281/zenodo.25664854",
+        "version_doi": "10.5281/zenodo.25664855",
+        "deposited_at": "2026-12-26T18:19:22.084386+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25664854",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/threshold_matrix_elements/main.pdf"
+        },
+        {
+          "label": "LaTeX source and checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/threshold_matrix_elements"
+        }
+      ],
+      "related": [
+        {
+          "label": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+          "url": "https://bwuebben.github.io/papers/dirac-hilbert-schemes/"
+        },
+        {
+          "label": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
+          "url": "https://bwuebben.github.io/papers/framed-wall-scattering/"
+        },
+        {
+          "label": "Absence of Normalizable Ground States in a Model with Two Quaternionic Branches",
+          "url": "https://bwuebben.github.io/papers/two-quaternionic-branches/"
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/e37b4d0c3d5f6968a03601e21c0641bec245b0d7/threshold_matrix_elements/abstract.tex",
+      "abstract_html": "<p>How long must one wait in Euclidean time before ground states alone give an accurate transition amplitude? For a pair of operators of range <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi></mrow></math> in supersymmetric quantum mechanics on Eguchi–Hanson space, the transition to ground-state dominance occurs on the time scale <math aria-label=\"L2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>L</mi><mn>2</mn></msup></mrow></math>. At every fixed separation the ground-state sum tends to twice the full amplitude as <math aria-label=\"L→∞\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi><mo>&#x02192;</mo><mo>&#x0221E;</mo></mrow></math>. Between two fixed normalizable ground states we create and annihilate an internal fermion and add the two orders. Their anticommutator gives an independent equal-time measurement by multiplication by a quadratic function. Both uncut operators formally anticommute with the Dolbeault supercharge, but each takes the initial state outside the Hilbert space. We use a common smooth radial cutoff <math aria-label=\"χ(r/L)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C7;</mi><mo stretchy=\"false\">&#x00028;</mo><mi>r</mi><mo>&#x0002F;</mo><mi>L</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, equal to one for <math aria-label=\"r≤L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi><mo>&#x02264;</mo><mi>L</mi></mrow></math> and zero for <math aria-label=\"r≥2L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi><mo>&#x02265;</mo><mn>2</mn><mi>L</mi></mrow></math>. In units of the limiting equal-time amplitude, the continuum contribution in <math aria-label=\"0&lt;E≤q2/(4L2)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>0</mn><mo>&#x0003C;</mo><mi>E</mi><mo>&#x02264;</mo><msup><mi>q</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mn>4</mn><msup><mi>L</mi><mn>2</mn></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math> tends to <math aria-label=\"−(2∫0∞χ(s)J2(qs)ds/s)2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">&#x00028;</mo><mn>2</mn><msubsup><mo>&#x0222B;</mo><mn>0</mn><mo>&#x0221E;</mo></msubsup><mi>&#x003C7;</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><msub><mi>J</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>q</mi><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mspace width=\"0.167em\" /><mi>d</mi><mi>s</mi><mo>&#x0002F;</mo><mi>s</mi><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">&#x00029;</mo></mrow><mn>2</mn></msup></mrow></math>. We derive this law from the tails of the ground states, fixed by periods on the exceptional sphere, and obtain the amplitude uniformly in the separation <math aria-label=\"t\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi></mrow></math>. For nonincreasing <math aria-label=\"χ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C7;</mi></mrow></math> the limiting amplitude rises strictly from one to two as a function of <math aria-label=\"t/L2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi><mo>&#x0002F;</mo><msup><mi>L</mi><mn>2</mn></msup></mrow></math>, although the limiting spectral density changes sign.</p>",
+      "pdf": {
+        "sha256": "530e49121ab053695600e0ae9584a72330aea3c4bcecc2802b9ca6829c68fda0",
+        "size_bytes": 433890,
+        "pages": 31,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/e37b4d0c3d5f6968a03601e21c0641bec245b0d7/threshold_matrix_elements/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/threshold_matrix_elements/main.pdf",
+        "source_commit": "e37b4d0c3d5f6968a03601e21c0641bec245b0d7",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "threshold_matrix_elements/main.pdf"
+      }
+    },
+    {
+      "slug": "two-quaternionic-branches",
+      "catalogue_title": "Absence of Normalizable Ground States in a Model with Two Quaternionic Branches",
+      "catalogue_anchor": "two-quaternionic-branches",
+      "title": "Absence of Normalizable Ground States in a Model with Two Quaternionic Branches",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-26",
+      "revision_date": "2026-12-26",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25664885",
+        "url": "https://doi.org/10.5281/zenodo.25664885",
+        "version_doi": "10.5281/zenodo.25664886",
+        "deposited_at": "2026-12-26T18:19:33.098754+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25664885",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/two_quaternionic_branches/main.pdf"
+        },
+        {
+          "label": "LaTeX source and checks",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/two_quaternionic_branches"
+        }
+      ],
+      "related": [
+        {
+          "label": "Threshold Contributions to Supersymmetric Matrix Elements on Eguchi–Hanson Space",
+          "url": "https://bwuebben.github.io/papers/threshold-matrix-elements/"
+        },
+        {
+          "label": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
+          "url": "https://bwuebben.github.io/papers/framed-wall-scattering/"
+        },
+        {
+          "label": "Curves, Particles and Symmetry",
+          "url": "https://bwuebben.github.io/papers/curves-particles-and-symmetry/"
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/e37b4d0c3d5f6968a03601e21c0641bec245b0d7/two_quaternionic_branches/abstract.tex",
+      "abstract_html": "<p>We prove the absence of square-integrable ground states in a four-supercharge model on flat <math aria-label=\"ℍ2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>&#x0210D;</mi><mn>2</mn></msup></mrow></math> for every real coupling <math aria-label=\"g≠0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02260;</mo><mn>0</mn></mrow></math>. The two quaternions <math aria-label=\"x,y\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi></mrow></math> enter the supercharges through Clifford multiplication by <math aria-label=\"gxby\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mi>x</mi><mi>b</mi><mi>y</mi></mrow></math>, with <math aria-label=\"b\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>b</mi></mrow></math> ranging over the standard quaternion basis. The essential spectrum of the Hamiltonian is <math aria-label=\"[0,∞)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">[</mo><mn>0</mn><mo>&#x0002C;</mo><mo>&#x0221E;</mo><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. Each punctured branch of the zero set of the potential <math aria-label=\"g2|x|2|y|2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>g</mi><mn>2</mn></msup><mo stretchy=\"false\">&#x0007C;</mo><mi>x</mi><msup><mo stretchy=\"false\">&#x0007C;</mo><mn>2</mn></msup><mo stretchy=\"false\">&#x0007C;</mo><mi>y</mi><msup><mo stretchy=\"false\">&#x0007C;</mo><mn>2</mn></msup></mrow></math> carries a transverse supersymmetric vacuum. Invariance under a lifted <math aria-label=\"Sp(1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mrow><mi mathvariant=\"normal\">S</mi><mi mathvariant=\"normal\">p</mi></mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> action forces the vacuum coefficient of any zero mode to be radial. Its equation and the transverse gap imply rapid decay along both branches. To exclude binding at the intersection, we construct a complex supercharge <math aria-label=\"Q\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>Q</mi></mrow></math> for which every <math aria-label=\"Q\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>Q</mi></mrow></math>-closed Schwartz form has a smooth primitive of polynomial growth. The construction reduces to a square-zero polynomial matrix whose off-diagonal blocks are an outer product and its adjugate. Restriction to the two branches detects every class in its polynomial cohomology. Rapid decay then justifies integration by parts against the primitive.</p>",
+      "pdf": {
+        "sha256": "5f552b740e8ba87e94f98154216e6649b8b3f0dd47025075b07845710d5ce4f7",
+        "size_bytes": 278314,
+        "pages": 14,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/e37b4d0c3d5f6968a03601e21c0641bec245b0d7/two_quaternionic_branches/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/two_quaternionic_branches/main.pdf",
+        "source_commit": "e37b4d0c3d5f6968a03601e21c0641bec245b0d7",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "two_quaternionic_branches/main.pdf"
       }
     }
   ]

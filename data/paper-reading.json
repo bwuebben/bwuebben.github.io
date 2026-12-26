@@ -1174,5 +1174,25 @@
       "paper": "witten-genus-two-double",
       "reason": "On the geometric side, how can a filtration separate the two triplets when multiplication by a determinant class mixes them?"
     }
+  ],
+  "threshold-matrix-elements": [
+    {
+      "paper": "dirac-hilbert-schemes",
+      "reason": "Where do the external states come from? The Dirac calculation constructs the normalizable states on the resolved space."
+    },
+    {
+      "paper": "two-quaternionic-branches",
+      "reason": "Can there be a continuum at zero energy without any bound state there? Two intersecting branches give a direct test."
+    }
+  ],
+  "two-quaternionic-branches": [
+    {
+      "paper": "framed-wall-scattering",
+      "reason": "See how a gauge constraint and a parameter that controls binding change the threshold problem."
+    },
+    {
+      "paper": "threshold-matrix-elements",
+      "reason": "On a resolved space genuine ground states coexist with a continuum reaching zero. Find out how the continuum changes a measurement."
+    }
   ]
 }

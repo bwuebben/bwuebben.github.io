@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-26",
+    "title": "Threshold Contributions to Supersymmetric Matrix Elements on Eguchi–Hanson Space",
+    "url": "/papers/threshold-matrix-elements/",
+    "description": "On Eguchi–Hanson space the sum over supersymmetric ground states approaches twice the full transition amplitude as the detector range grows at fixed Euclidean time. The continuum supplies the missing contribution at energies of order the inverse squared range. For a nonincreasing radial cutoff the limiting amplitude rises strictly from one to two in units of the equal-time signal."
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Absence of Normalizable Ground States in a Model with Two Quaternionic Branches",
+    "url": "/papers/two-quaternionic-branches/",
+    "description": "Two branches of classical vacua each carry a transverse supersymmetric ground state away from their intersection. In a four-supercharge model on two quaternions the full Hamiltonian has essential spectrum beginning at zero. No square-integrable ground state survives, even in the rotation-invariant sector."
+  },
+  {
+    "date": "2026-12-26",
     "title": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
     "url": "/papers/framed-wall-scattering/",
     "description": "Two supersymmetric bound states can have identical energy distributions after binding is lost and still escape in opposite directions in field space. In framed U(2) quantum mechanics, the two charged triplets and their supercharge images determine reflecting boundary conditions at threshold. Acting on the fermions alone changes the distribution of escape speeds while preserving every initial position probability."
