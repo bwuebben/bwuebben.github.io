@@ -9,12 +9,12 @@ ROOT = Path(__file__).resolve().parents[1]
 SLUG = "curves-particles-and-symmetry"
 INTRODUCTIONS = (SLUG, "what-belongs-to-a-curve")
 FEATURED = [
-    ("framed-wall-scattering", "What a disappearing particle leaves behind"),
-    ("all-orders-circle-exchange", "The identity a mirror duality must explain"),
-    ("integral-generators-threefold-curves", "Why the elementary contributions are integral"),
     ("genus-two-double", "Ten geometric classes on a double curve"),
     ("dirac-hilbert-schemes", "Normalizable states on the resolved space"),
     ("witten-genus-two-double", "Why spin raising needs a filtration"),
+    ("framed-wall-scattering", "What a disappearing particle leaves behind"),
+    ("integral-generators-threefold-curves", "Why the elementary contributions are integral"),
+    ("all-orders-circle-exchange", "The identity a mirror duality must explain"),
     ("ordinary-classes-hilbert-schemes", "The singlet detected at infinity"),
     ("two-quaternionic-branches", "When two transverse vacua give no bound state"),
 ]
@@ -222,7 +222,7 @@ def build(page, papers, write, subject_groups):
     write("assets/illustrations/twisted-ribbon.svg", art)
     source = (ROOT / f"content/{SLUG}.html").read_text()
     questions = re.findall(r'<section class="question" id="([^"]+)">.*?<h2>(.*?)</h2>', source, re.S)
-    assert len(questions) == 7 and len(set(anchor for anchor, _ in questions)) == 7
+    assert [anchor for anchor, _ in questions] == ["integers", "circles", "states", "spin", "membranes"]
     contents = "".join(f'<li><a href="#{anchor}">{title}</a></li>' for anchor, title in questions)
     studies = "".join(
         f'<li><a href="/papers/{slug}/"><span>{escape(role)}</span>'
@@ -238,6 +238,6 @@ def build(page, papers, write, subject_groups):
         return f'/{name}?v={sha256((ROOT / name).read_bytes()).hexdigest()[:12]}'
 
     page(f"research/{SLUG}/index.html", "Curves, Particles and Symmetry",
-         "How are new particles born? Follow two points as they meet, then explore three conjectures about wrapped membranes, mirror symmetry and the geometric origin of spin.",
+         "How are new particles born? A genus-two curve taken twice gives ten geometric classes and a Dirac equation gives ten states. Have we been following the same ten states all along?",
          body, extra=f'<link rel="stylesheet" href="{asset("css")}">\n<script defer src="{asset("js")}"></script>',
          cls="curve-programme")

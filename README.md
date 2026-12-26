@@ -651,7 +651,7 @@ Paper III joins the signed comparison to the usual framed instanton maps).
 
 The [programme guide](research/curves-particles-and-symmetry/) connects the
 Calabi–Yau, Geometry and Physics guides. Each paper keeps its existing catalogue
-home. Edit the two-point collision, three conjectures and seven questions in
+home. Edit the two-point collision, three conjectures and five questions about the genus-two double in
 `content/curves-particles-and-symmetry.html`
 and the shared homepage and Research feature in `content/curve-programme-feature.html`.
 The editorial build calls `tools/curve_programme.py` to draw the collision and

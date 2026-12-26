@@ -3,10 +3,11 @@
     <p class="kicker"><a href="/research/">Research Programs</a> &nbsp; / &nbsp; Focused guide</p>
     <h1>Curves, Particles <br>and <em>Symmetry</em></h1>
     <p class="big-question">How are new particles born?</p>
-    <p class="intro">A hydrogen atom weighs a little less than a free proton and a free electron together. That tiny difference tells us how much energy it takes to pull them apart. Can two particles bind even when the difference is exactly zero?</p>
-    <p class="intro">In M-theory a membrane wrapped around a tiny curve in the extra dimensions looks like a particle. Suppose it is as light as supersymmetry allows for its charge. We call it a <a href="#membranes">BPS particle</a>. Now wrap two identical membranes the same way. A BPS particle of twice the charge would weigh exactly as much as the two far apart.</p>
-    <p class="birth-question">Can the geometry of the curve tell us whether the two bind, and what spin the new particle would have?</p>
-    <nav class="curve-jumps" aria-label="Explore the programme"><a class="quiet-link" href="#conjectures">Three conjectures ↓</a><a class="quiet-link" href="#readings">Lecture, survey &amp; film ↓</a><a class="quiet-link" href="#contents">Seven questions ↓</a></nav>
+    <p class="intro">In M-theory a membrane wrapped around a tiny curve looks like a particle. Can two membranes wrapped around the same curve bind to form a new particle?</p>
+    <p class="intro">Take a curve with two handles, a curve of genus two. In our example the curve cannot move. Its double can move in two different families.</p>
+    <p class="intro">Study the double and you find ten geometric classes. Start again with <a href="#collision">two points in a plane</a> and solve a Dirac equation. You find ten independent normalizable solutions. Both calculations give the same pattern of weights, <a href="#states">three, four, three</a>.</p>
+    <p class="birth-question">Have we been following the same ten states all along?</p>
+    <nav class="curve-jumps" aria-label="Explore the programme"><a class="quiet-link" href="#conjectures">Three conjectures ↓</a><a class="quiet-link" href="#contents">Follow the ten ↓</a><a class="quiet-link" href="#readings">Lecture, survey &amp; film ↓</a></nav>
   </div>
   <figure class="point-collision" id="collision" aria-labelledby="collision-title">
     <p class="kicker">Two points in a plane</p>
@@ -32,33 +33,33 @@
 
 <section class="conjectures" id="conjectures" aria-labelledby="conjecture-title">
   <h2 id="conjecture-title">Three fundamental conjectures</h2>
-  <p class="conjecture-intro">We can record where <a href="#collision">two points meet</a>. The Hilbert scheme also remembers the line along which they approached. When two membranes wrap the same curve, what information does nature keep? How much of it can we read in the spin of a particle?</p>
+  <p class="conjecture-intro">Suppose I put my finger on one of the ten classes. Could you tell me which wavefunction to prepare? To answer that question we would have to understand the agreement between two counts, identify the quantum system and explain how rotations act on its states.</p>
   <div class="conjecture-list">
     <article id="mirror-symmetry">
-      <h3>Why do the two circles give the same answer?</h3>
+      <h3>Why do two circles give the same answer?</h3>
       <p class="conjecture-name">Three-dimensional mirror symmetry</p>
-      <p>Two circles of rotations act on the space around a curve. Exchange them and an integer in the curve count becomes a rotation weight. For balanced local curves of positive genus the <a href="#circles">two indices agree</a> after a shift. I conjecture that this equality reflects a mirror duality between the wrapped-membrane theory and a Rozansky–Witten model.</p>
+      <p>Exchange two circles of rotations around a curve and an integer in the count becomes a rotation weight. For balanced local curves of positive genus the <a href="#circles">two indices agree</a> after a shift. I conjecture that this identity reflects a mirror duality between the theory on the wrapped membrane and a Rozansky–Witten model.</p>
       <details>
         <summary>A test for the duality</summary>
-        <p>The <a href="/papers/all-orders-circle-exchange/">identity holds in every positive degree</a>, even as a normal line varies over its whole family. Already in degree one a class associated with the theta divisor appears. Can the duality recover it? Comparing the two numbers at each fixed line would miss it.</p>
+        <p>The <a href="/papers/all-orders-circle-exchange/">identity holds in every positive degree</a>, even as a normal line varies over its whole family. Already in degree one a class associated with the theta divisor appears. Can the duality recover it? Comparing numbers at each fixed line would miss it.</p>
       </details>
     </article>
     <article id="wrapped-membrane">
-      <h3>Which quantum system gives us the particles?</h3>
+      <h3>Which quantum system supplies the states?</h3>
       <p class="conjecture-name">Wrapped-membrane–<wbr>Rozansky–Witten correspondence</p>
-      <p>I conjecture that a Rozansky–Witten model on the Hilbert scheme of points in a plane describes the protected states of wrapped membranes. This space remembers how points collide. For a general balanced genus-two curve taken twice, a <a href="/papers/dirac-hilbert-schemes/">Dirac equation</a> on the resolved space gives the predicted ten normalizable states.</p>
+      <p>The <a href="#collision">gold mark on the sphere</a> records how two points met. The Hilbert scheme of points in a plane keeps this information. I conjecture that a Rozansky–Witten model on this space describes the protected states of wrapped membranes.</p>
       <details>
         <summary>A test for the correspondence</summary>
-        <p>The equation depends on a choice of line bundle. For three points in genus two, changing the determinant power from zero to −1 changes the answer from <a href="what-belongs-to-a-curve.pdf#page=16">173 states to 429</a>. Can the membrane theory fix that choice and tell us how to prepare a state from a point on the curve?</p>
+        <p>Can the membrane theory specify how to prepare a state from a point on the curve? It must also fix the line bundle in the Dirac equation. For three points in genus two, changing the determinant power from zero to −1 changes the answer from <a href="what-belongs-to-a-curve.pdf#page=16">173 states to 429</a>.</p>
       </details>
     </article>
     <article id="canonical-filtration">
       <h3>How does a geometric class acquire spin?</h3>
       <p class="conjecture-name">Canonical filtration conjecture</p>
-      <p>I conjecture that the limiting behaviour of a supersymmetric quantum system selects a filtration of the curve’s geometric BPS cohomology. These nested subspaces give the particle representations on their successive quotients. For a <a href="#states">curve taken twice</a> we can recover the filtration in a model by following the norms of classes.</p>
+      <p>I conjecture that the limiting behaviour of a supersymmetric quantum system selects a sequence of nested subspaces in the geometric <a href="#membranes">BPS</a> cohomology of the curve. On the successive quotients of this <a href="#spin">filtration</a>, the classes carry the spin representations of the particles.</p>
       <details>
         <summary>A test for the filtration</summary>
-        <p>On the double, can physics select the subspaces before we use the predicted spins? On the triple, a <a href="/papers/ordinary-classes-hilbert-schemes/">period at infinity</a> detects the one line that ordinary cohomology misses among twelve spatial singlets at internal weight zero. Can we identify that line on the curve itself?</p>
+        <p>Can the theory select the subspaces of the original ten before we use the predicted spins? For a genus-two curve taken three times, a <a href="/papers/ordinary-classes-hilbert-schemes/">period at infinity</a> detects the one line that ordinary cohomology misses among twelve spatial singlets at internal weight zero. Can we identify that line on the curve itself?</p>
       </details>
     </article>
   </div>
@@ -68,14 +69,14 @@
   <a href="curves-particles-and-symmetry.pdf" type="application/pdf">
     <p class="kicker">Start here &nbsp; / &nbsp; Lecture</p>
     <h2>Curves, Particles and Symmetry</h2>
-    <p>Follow a line on a cubic surface as the surface varies. Then choose a particle without telling me which one. If you switch off the binding, can I still tell which one you chose?</p>
+    <p>Follow one of the 27 lines on a cubic surface. Then try to follow one of the ten states on the double. How much of its identity survives the journey?</p>
     <span class="reading-link">Read the lecture <span aria-hidden="true">↗</span></span>
     <span class="reading-size">PDF · 18 pages</span>
   </a>
   <a href="what-belongs-to-a-curve.pdf" type="application/pdf">
     <p class="kicker">Mathematical survey</p>
     <h2>What Belongs to a Curve?</h2>
-    <p>A curve can be isolated even when its double moves in two families. Follow their contributions to ten cohomology classes and test whether the geometry reproduces the action of spin.</p>
+    <p>Follow a coefficient of −2 from two families of moving curves to two spin-one triplets. Test the proposed spin action with three multiplications.</p>
     <span class="reading-link">Read the survey <span aria-hidden="true">↗</span></span>
     <span class="reading-size">PDF · 28 pages</span>
   </a>
@@ -91,75 +92,65 @@
 <p class="small" style="margin-top: .85rem"><a href="/papers/curves-particles-and-symmetry/">Lecture and citation</a> &nbsp; · &nbsp; <a href="/papers/what-belongs-to-a-curve/">Survey and citation</a></p>
 
 <nav class="curve-index" id="contents" aria-label="On this page" tabindex="-1" data-return-label="Contents">
-  <div><p class="kicker">The programme</p><h2>Seven questions</h2>
+  <div><p class="kicker">Five questions</p><h2>The genus-two double</h2>
     <a class="quiet-link" href="#research-papers">Research papers ↓</a>
   </div>
   <ol>{{QUESTIONS}}</ol>
 </nav>
 
 <section class="question" id="integers">
-  <header><p class="kicker">I &nbsp; / &nbsp; Multiple covers</p>
-    <h2>Why should there be integers?</h2>
+  <header><p class="kicker">I &nbsp; / &nbsp; Counting</p>
+    <h2>What is new the second time?</h2>
     <figure class="double-cover">
-    {{RIBBON}}
-    <figcaption>
-      <button type="button" hidden>Follow one turn</button>
-      <span role="status">Two marks. How many turns bring each one home?</span>
-    </figcaption>
-  </figure>
+      {{RIBBON}}
+      <figcaption>
+        <button type="button" hidden>Follow one turn</button>
+        <span role="status">Two marks. How many turns bring each one home?</span>
+      </figcaption>
+    </figure>
   </header>
   <div>
-    <p>Gromov–Witten theory counts maps from surfaces. Two maps can have exactly the same image, yet one covers the curve once and the other twice. What, if anything, is new the second time?</p>
-    <p>Follow a mark on the edge of the Möbius strip. One trip around the central circle exchanges the two marks. It takes two trips to return each one to its starting point.</p>
-    <p>Compare a particle of charge one going twice round a circle with a particle of charge two going round it once. In the topological string, both journeys contribute in degree two. <a href="https://arxiv.org/abs/hep-th/9812127" title="M-Theory and Topological Strings II (arXiv)">Rajesh Gopakumar and Cumrun Vafa</a> proposed that a count of elementary particles, with signs and spins, would account for the curve counts once we include the repeated windings.</p>
-    <p><a href="https://arxiv.org/abs/2308.02948" title="Universally counting curves in Calabi–Yau threefolds (arXiv)">John Pardon</a> asked for integers at an earlier stage, before we even choose a way to count curves. Take one model curve of each genus. Collect the contributions of the curve, its double, its triple and so on in a single series. Can we build the universal answer by multiplying integer powers of these series?</p>
-    <p>In the product he proposed, I found an exponent with a <a href="/papers/universal-integrality-counterexample/">fractional part of two thirds</a>. The difficulty lay in the model for a neighbourhood of a curve. It rotated the two complex directions transverse to the curve together.</p>
-    <p>Reverse the second rotation and give the two normal lines equal degrees. For smooth projective Calabi–Yau threefolds the resulting <a href="/papers/integral-generators-threefold-curves/">universal product has integral exponents</a>.</p>
-    <p>Where else might we have met these integers? In symplectic geometry, Ionel and Parker group nearby curves into clusters and count the elementary clusters with signs. Under the hypotheses of my <a href="/papers/geometric-universal-curve-product/">product formula</a>, their integers are exactly the exponents we have just found.</p>
-    <a class="quiet-link" href="/research/calabi-yau/universal-curve-counting/">The hunt for the integers ↗</a>
+    <p>Follow a mark on the edge of the Möbius strip. After one trip around the central circle it has traded places with the other mark. You need a second trip to bring it home.</p>
+    <p>Now imagine counting journeys around a circle. A particle of charge one going round twice and a particle of charge two going round once both contribute in degree two. In the proposal of <a href="https://arxiv.org/abs/hep-th/9812127">Rajesh Gopakumar and Cumrun Vafa</a>, we must account for repeated journeys before we can read off the contribution of new particles.</p>
+    <p>Return to our genus-two curve. It sits in a space of three complex dimensions. In our example the two directions normal to the curve are given by two line bundles of the same degree. We call this the balanced case. A single sheet cannot move off the curve. Two sheets can separate along either normal direction. They exchange places as we go around either of two branch points. Joined in this way, they form a smooth curve of genus four.</p>
+    <p>There are two families of these curves, one for each direction. They meet at the original curve counted twice, the <em>double</em>. How much of the count belongs to the double and how much to the moving curves?</p>
+    <p>Rotate both normal directions together and you get one answer. Rotate them oppositely and you get another. Subtract the first answer from the second. The difference is <a href="what-belongs-to-a-curve.pdf#page=1">−2 times the elementary genus-four contribution</a>. Each family accounts for one copy. The sign comes from the orientation in the comparison.</p>
+    <p>Why prefer one rule? With equal rotation weights, a proposed universal product can require <a href="/papers/universal-integrality-counterexample/">fractional exponents</a>. With opposite weights and equal normal degrees I proved that the <a href="/papers/integral-generators-threefold-curves/">exponents are integers</a> for smooth projective Calabi–Yau threefolds. Could the −2 itself be telling us something about particles?</p>
+    <details id="balance">
+      <summary>Why choose opposite rotations and equal degrees?</summary>
+      <p><a href="https://arxiv.org/abs/2308.02948">John Pardon</a> asked whether one could write the universal answer as a product of integer powers of model series, one series for each genus. The choice of rotations and the degrees of the two normal lines enter the model.</p>
+      <p>The two choices have different explanations. In genus at least two, integrality of the evaluated local series forces opposite weights. It leaves the division of degrees open. Reflection symmetry of the internal weights at <a href="/papers/integral-local-series/">any one charge greater than one</a> picks out the equal division. For our genus-two curve the two degrees are one and one.</p>
+    </details>
+    <details id="moving-curves">
+      <summary>How much can we learn from a whole family of doubles?</summary>
+      <p>In a different example let the genus-two curve move in a pencil. Doubling every member traces a conic in a projective four-space of divisors. The first stable-pair counts are the Euler characteristics of the conic and the whole space, 2 and 5. Two terms later, for very general points in the construction, the <a href="/papers/prescribed-cycles/">counts are 2 and 322</a>. Even the entire family of doubles sees only part of the class.</p>
+      <p>Under the hypotheses of the <a href="/papers/geometric-universal-curve-product/">global comparison</a> the integral exponents agree with the signed elementary-cluster counts of Ionel and Parker. Assigning a share to an individual curve when families meet is a further problem.</p>
+    </details>
   </div>
 </section>
 
 <section class="question" id="circles">
-  <header><p class="kicker">II &nbsp; / &nbsp; Circle exchange</p>
-    <h2>What does it mean to exchange two circles?</h2>
+  <header><p class="kicker">II &nbsp; / &nbsp; Symmetry</p>
+    <h2>How can a count become a rotation?</h2>
   </header>
   <div>
-    <p>In <a href="https://arxiv.org/abs/1404.2323"><em>Membranes and Sheaves</em></a>, Nikita Nekrasov and Andrei Okounkov proposed that a variable used to count curves in three complex dimensions could measure a rotation in five. What happens if we have two rotations to choose from?</p>
-    <p>Give the curve two more complex normal directions. We can now rotate either of two pairs of directions, leaving the other pair still. Each rotation picks out its own three-dimensional space of fixed points.</p>
-    <p>On each space we count <a href="https://arxiv.org/abs/0707.2348" title="Curve counting via stable pairs in the derived category (arXiv)">stable pairs</a>, introduced by Rahul Pandharipande and Richard Thomas. In the simplest case, picture a smooth curve with a few points marked on it. A sheaf and a section that vanishes at those points record this information. Add one point and the Euler characteristic of the sheaf goes up by one.</p>
-    <p>Once we have used one circle to pick out the space, the other is still free to turn. It gives us a second integer, the weight of the rotation.</p>
-    <p>Exchange the circles and the two integers trade places, up to a shift. For balanced local curves of positive genus, the <a href="/papers/all-orders-circle-exchange/">two normalized indices agree</a> under this exchange in every positive multiplicity, even as the normal line varies over its whole family.</p>
-    <p>An index is an alternating sum. Two contributions can disappear from it by cancelling one another. Could we follow the objects themselves <a href="/papers/circle-exchange-before-index/">before taking that sum</a>?</p>
-    <p>In degree one I found a space with two projections and a single complex on it. Each projection recovers one of the two descriptions. In degree two even a successful comparison can hide how the pieces fit together. In one calculation on a genus-two curve, forgetting a determinant erases two extension classes. Can we construct the common object in every degree while keeping track of where the pieces meet?</p>
-  </div>
-</section>
-
-<section class="question" id="symmetry">
-  <header><p class="kicker">III &nbsp; / &nbsp; Quantum geometry</p>
-    <h2>What can a symmetry distinguish that a number cannot?</h2>
-  </header>
-  <div>
-    <p>Through each point of a smooth quadric surface pass two straight lines, one from each of two families. We can project the surface in either direction. On the mirror, two critical points have the same value, zero. How can we tell which belongs to which family?</p>
-    <p>My <a href="/papers/fan-symmetries-exceptional-collections/">fan symmetry theorem</a> gives every smooth projective toric Fano variety a full exceptional collection whose members the symmetries of the fan permute. On the quadric, two line bundles in the collection label the two points individually. Project one way and the first survives while the second disappears. Project the other way and their roles reverse.</p>
-    <p>Where does this enter the particle problem? In the <a href="what-belongs-to-a-curve.pdf#page=18">model for two colliding points</a>, we encounter a singularity called the conifold. It has two small resolutions. The space comparing them contains this very quadric. The maps to the two resolutions project it along its two families of lines.</p>
-    <p>Here is a harder test. Blow up the three corners of a triangle in the projective plane. There are now two ways back to a plane. We can undo what we have just done, or we can contract the three sides of the triangle, which no longer meet.</p>
-    <p>In the mirror description there are two minima. Which minimum belongs to which plane? Both give the value −3. Even the integrals one naturally writes down at the two minima agree as functions.</p>
-    <p>Here the symmetry interchanges the two planes. Pull back a line from each and take their difference. This class changes sign. Insert it in the measurement, and the two answers are opposite.</p>
-    <p>Fixing the sign in the comparison of the integrals <a href="/papers/del-pezzo-periods/">identifies the two objects individually</a> at a chosen phase. This gives us a useful question to take back to curves. Which measurement would separate contributions that a count combines?</p>
-    <a class="quiet-link" href="/research/geometry/#equivariant-quantum-geometry">Equivariant quantum geometry ↗</a>
+    <p>So far we have changed the way a single circle rotates the two normal directions. Now keep the opposite weights fixed and change which circle we use. Give the curve two more complex normal directions. We now have two pairs of directions and a circle rotating each pair. Choose one circle. Its fixed points form a threefold, and the other circle is free to rotate that threefold.</p>
+    <p>Count <a href="https://arxiv.org/abs/0707.2348">stable pairs</a> on the threefold. For the simplest example picture a smooth curve with marked points. Adding a point increases an integer in the count, the Euler characteristic, by one. The remaining rotation supplies a second integer, its weight.</p>
+    <p>Exchange the circles. The two integers trade places, up to a shift. This is a version of the exchange proposed by <a href="https://arxiv.org/abs/1404.2323">Nikita Nekrasov and Andrei Okounkov</a>. For balanced local curves of positive genus I proved that the <a href="/papers/all-orders-circle-exchange/">normalized indices agree in every positive degree</a>, even as a normal line varies over its whole family.</p>
+    <p>An index is an alternating sum. Two states can cancel out of it. Does each circle see a different aspect of the same object? In degree one, <a href="/papers/circle-exchange-before-index/">one complex with two projections</a> gives both answers. In one calculation on the genus-two double, forgetting the determinant erases two extension classes that tell us how pieces are joined. A common construction that retains these attachments in every degree is still missing. To follow a state we will need to keep track of the crossing.</p>
+    <details id="symmetry">
+      <summary>How can symmetry distinguish two planes with the same mirror value?</summary>
+      <p>Blow up the three corners of a triangle in the projective plane. We can recover a plane by undoing the blowups or by contracting the three sides, which no longer meet. A symmetry exchanges these two choices.</p>
+      <p>On the mirror, two minima have the same value, −3. Even the corresponding integrals agree. Pull back a line from each plane and take the difference of their classes. This difference changes sign under the symmetry. Including it in the integrals gives <a href="/papers/del-pezzo-periods/">opposite answers</a>. A measurement sensitive to the exchange separates what the original count combined.</p>
+      <p><a href="/research/geometry/#equivariant-quantum-geometry">Equivariant quantum geometry ↗</a></p>
+    </details>
   </div>
 </section>
 
 <section class="question" id="states">
-  <header><p class="kicker">IV &nbsp; / &nbsp; Two gradings</p>
-    <h2>Where do elementary states come from?</h2>
-  </header>
-  <div>
-    <p>Two independent particles of charge one and a single particle of charge one winding twice both leave traces in degree two. Set aside what charge one already predicts. What is left for a new particle?</p>
-    <p>Take a general balanced local curve of genus two. The curve itself cannot move, but two sheets can separate and rejoin at branch points. They can do this in either normal direction. The two families of doubles meet at the original doubled curve. The count predicts two groups of three states of spin one, or <em>triplets</em>, and four states of spin zero, or <em>singlets</em>.</p>
-    <p>There are two degrees to keep track of. One comes from varying the sheaf over a given support, the other from moving the support. If we add them too early, we lose the difference between two classes even when they have quite different origins.</p>
-    <figure class="weight-table">
+  <header><p class="kicker">III &nbsp; / &nbsp; Geometry</p>
+    <h2>Where do the ten come from?</h2>
+    <figure class="weight-table" id="ten">
       <fieldset>
         <legend>Ten classes on the genus-two double</legend>
         <input type="radio" name="grading" id="two-weights" checked><label for="two-weights">Two degrees</label>
@@ -175,80 +166,66 @@
           <tr><th scope="row">−1</th><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
         </tbody>
       </table>
-      <p class="weight-note">Read the first degree across and the second down. The highlighted classes at (−2, 1) and (0, −1) belong to different triplets. What happens if we add the degrees?</p>
+      <p class="weight-note">Read spatial weights across and internal weights down. The highlighted entries lie in different triplets. Try adding the degrees.</p>
       </div>
       <div class="total-weights">
         <table aria-label="Numbers of classes by total degree">
           <thead><tr><th scope="col">Degree</th><th scope="col">−3</th><th scope="col">−2</th><th scope="col">−1</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th></tr></thead>
           <tbody><tr><th scope="row">Classes</th><td>1</td><td>0</td><td>2</td><td>4</td><td>2</td><td>0</td><td>1</td></tr></tbody>
         </table>
-        <p class="weight-note">Both highlighted classes now have degree −1. We can still count ten classes, but we can no longer read off the two triplets.</p>
+        <p class="weight-note">Both highlighted classes now have degree −1. The total is still ten. Which of the two classes came from the upper row?</p>
       </div>
     </figure>
-    <p>One can <a href="/papers/elementary-characters/">count bundles with a nilpotent field</a> over finite fields in every rank. In sufficiently large degree the normalized logarithm of this count sees only the sum of the two degrees above. How can geometry separate them again?</p>
-    <p>The key is to filter the cohomology over the <em>whole</em> space of supports before restricting to one family. A class from the other family can still reach us at the crossing. For odd Euler characteristic, after removing the common Jacobian, the <a href="/papers/genus-two-double/">Calabi–Yau orientation gives the ten classes</a> above. Each of fifteen other sign choices coming from the determinant leaves only two.</p>
-    <p>A second construction begins with points in a plane. The points may move arbitrarily far apart. At positive resolution level, a <a href="/papers/dirac-hilbert-schemes/">Dirac operator on the centred Hilbert scheme</a> recovers the elementary character in every charge from square-integrable solutions. In our example it gives the same ten dimensions in the same places. Can we construct a natural map between the two spaces?</p>
-    <p>Try to match the ten classes by following a single operation. In a triplet we can climb from the bottom to the middle and from the middle to the top. A third step gives zero. On the curve, multiplication by a determinant class appears to do the same job. But <a href="/papers/witten-genus-two-double/">a third step can still give a nonzero answer</a>.</p>
-    <p>The calculation reduces to cutting an intersection of two quadrics by three hyperplanes. We get four points, with a factor of one half for each cut. The answer is ½. The extra step crosses from one row to the other. A filtration lets us study one row at a time. Then the third step vanishes. In a model with a cylindrical end we can recognize the filtration by following the norm of each fixed class as a perturbation is turned off. Does the physics of a wrapped membrane pick out that filtration?</p>
-    <p>On a <a href="/papers/balanced-genus-two-triple/">curve taken three times</a> the same geometric question involves 173 dimensions. Just 59 survive the map from compactly supported to ordinary cohomology. The same number appears in the middle weight on the centred Hilbert scheme of three points in the plane.</p>
-    <p>Can ordinary cohomology identify these two spaces? With two exterior factors and no determinant twist, the 59 square-integrable harmonic forms on the Hilbert scheme give just eleven independent ordinary classes. To detect the <a href="/papers/ordinary-classes-hilbert-schemes/">other 48 dimensions</a>, move one point far from the pair and integrate over a large three-sphere. A correspondence with the curve would have to account for these periods at infinity.</p>
-    <p>A related question has an answer for <a href="/papers/hitchin-dirac-three-points/">three points and rank-three Higgs bundles</a>. In one example on a genus-two curve, a triplet occurs seven times after we fix the symplectic representation. Even if we know all the weights, we can still mix the seven copies. To tell them apart we start with eight candidates. Exactly the same combination vanishes on the curve and on the plane. The comparison works in every genus at positive resolution level. Whether the corresponding states survive when the resolution is removed remains open.</p>
-    <p>Return to the ten dimensions of the double. With determinant power zero, the first coherent cohomology group on the centred Hilbert scheme of two points accounts for seven. Where do the other three come from? When the points collide, <a href="/papers/hilbert-chow-hooks/">three independent products fail to extend</a>. The logarithm counts those missing terms with a positive sign.</p>
-    <p>When the points separate into groups, each group carries its own internal states and can move freely relative to the others. Putting those motions back into the count explains how to recover the full series. The calculation also has a consequence for the <a href="what-belongs-to-a-curve.pdf#page=13">unpunctured hook polynomials of Carlsson and Rodriguez-Villegas</a>. Their coefficients are nonnegative.</p>
+  </header>
+  <div>
+    <p>Return to the double and set aside everything that charge one already predicts, including two independent particles. Remove the freedom to translate the system as a whole and the common contribution of line bundles on the curve. What remains is a prediction for the internal states of a new particle.</p>
+    <p>Read the table by rows. The top row has one class at each of the weights −2, 0 and 2. These are the three weights of spin one in our convention, a <em>triplet</em>. The bottom row gives a second triplet with the opposite internal weight. Between them are four spin-zero <em>singlets</em>. That makes ten.</p>
+    <h3>Start with the curve</h3>
+    <p>A line bundle assigns a line to each point of a curve. A sheaf lets us keep track of data of this kind even when the two sheets come together. We can vary the sheaf while keeping its supporting curve fixed, or allow the curve itself to move. The two degrees in the table keep track of these two kinds of variation. Add them too soon and classes from different triplets have the same label.</p>
+    <p>Follow just one family of moving doubles. How can we get both triplets? One contribution extends along the family we follow. The other reaches us from the second family at the one point where the two meet. This is why we must study the map sending a sheaf to its supporting curve <em>before</em> restricting to either family.</p>
+    <p>On a smooth fibre there are six candidates for the middle member of a triplet. Just one survives the gluing at the crossing. The four singlets come from the third cohomology of the space of stable bundles with fixed determinant. With the Calabi–Yau choice of signs we obtain <a href="/papers/genus-two-double/">all ten classes in the predicted places</a>.</p>
+    <h3>Start with two points</h3>
+    <p>Bring the <a href="#collision">two points in the plane</a> together, remembering the line of approach. Remove their common translation. On the resulting smooth space we can solve a <a href="/papers/dirac-hilbert-schemes/">Dirac equation</a>. The genus enters through the choice of coefficients. The points can separate arbitrarily far, so we require the integral of the squared size of each solution to be finite.</p>
+    <p>At positive resolution the solutions reproduce the entire table. The method gives the elementary character in every charge.</p>
+    <p>Now change the basis of the four solutions in the centre. Every entry in the table stays the same. How could we tell which solution corresponds to a particular class on the curve?</p>
+    <details id="reduction">
+      <summary>Which two spaces are being compared?</summary>
+      <p>Take two general normal line bundles of degree one whose product is the canonical bundle. On the sheaf side fix a determinant of degree one, take compactly supported vanishing cohomology on one attracting locus and keep the invariants under tensoring by two-torsion line bundles. The table gives the dimensions on the associated graded for the perverse filtration. Each of the fifteen nontrivial sign twists coming from the determinant leaves just two classes.</p>
+      <p>On the centred Hilbert scheme of two points take the square-integrable kernel with two exterior algebra factors and determinant power zero. Use the grading convention of the <a href="what-belongs-to-a-curve.pdf#page=13">survey</a> and set the handle variables to one in the character. Equality of these graded dimensions leaves the map between individual classes open.</p>
+    </details>
   </div>
 </section>
 
-<section class="question" id="balance">
-  <header><p class="kicker">V &nbsp; / &nbsp; Normal directions</p>
-    <h2>Why should a curve be balanced?</h2>
+<section class="question" id="spin">
+  <header><p class="kicker">IV &nbsp; / &nbsp; Spin</p>
+    <h2>What happens on the third step?</h2>
   </header>
   <div>
-    <p>We made two decisions when we recovered the integers. We rotated the normal lines in opposite directions, and we gave them equal degrees. How much of that choice did arithmetic force on us?</p>
-    <p>For a curve of genus three the normal degrees must add to four. Try two and two. Now try four and zero. In the evaluated local series both choices give integral exponents at opposite weights. In genus at least two, integrality selects the ratio of the rotation weights and leaves the division of the degrees free.</p>
-    <p>The second grading supplies a finer test. Reverse the internal rotation. Can we centre its weights so that the character is unchanged? In genus at least two, <a href="/papers/integral-local-series/">reflection at any one charge greater than one</a> detects exactly the equal division. So symmetry singles out a basis where integrality alone allows many.</p>
-    <p>One membrane offers a clue. In a <a href="what-belongs-to-a-curve.pdf#page=17">free model</a>, a normalizable vacuum requires the curve to have no first-order motion. For the split curves here, this requires balance and excludes the special lines that admit a nonzero section. But we have just seen an isolated curve whose double moves. Why should one rule govern every multiple?</p>
-    <a class="quiet-link" href="/research/calabi-yau/universal-curve-counting/#normal-geometry">Try the two divisions of four ↗</a>
-  </div>
-</section>
-
-<section class="question" id="moving-curves">
-  <header><p class="kicker">VI &nbsp; / &nbsp; From a curve to a class</p>
-    <h2>What happens when curves meet and move?</h2>
-  </header>
-  <div>
-    <p>Arrange three curves in a triangle. To connect all three we need only two corners. There are three ways to choose them. All three enter the first joint contribution for positive-genus components on a surface when we count in the total space of its canonical bundle. With more components the same rule leads to a sum over spanning trees.</p>
-    <p>Now follow a whole pencil of genus-two curves. Their equations are linear combinations of two equations <i>f</i> and <i>g</i>. Squaring each combination traces a conic in the plane spanned by <i>f</i>², <i>fg</i> and <i>g</i>². On the surface in this example the full system of twice the class has dimension four.</p>
-    <figure>
-      <table>
-        <caption>Three stable-pair counts in the doubled class</caption>
-        <thead><tr><th scope="col">Euler characteristic</th><th scope="col">−4</th><th scope="col">−3</th><th scope="col">−2</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Doubles in the pencil</th><td>2</td><td>−15</td><td>2</td></tr>
-          <tr><th scope="row">The whole class</th><td>5</td><td>−52</td><td>322</td></tr>
-        </tbody>
-      </table>
-      <figcaption>The local threefold is the canonical bundle of a plane blown up at ten points. The last column uses very general points.</figcaption>
-    </figure>
-    <p>The numbers in the first column, 2 and 5, are just the Euler characteristics of a conic and of projective four-space. Two steps later the gap is much larger. The <a href="/papers/prescribed-cycles/">calculation over prescribed cycles</a> lets us see exactly how far we have travelled by following a single curve through its entire family.</p>
-    <p>Try holding the curve still and changing the space around it. I put <a href="/papers/behrend-four-quintics/">the same genus-two curve in four smooth quintic threefolds</a>. The four neighbourhoods agree through second order. Yet the same bundle on the curve has Behrend weights 7, 9, 9 and 11 in the four spaces of sheaves. Even with the curve fixed, the surrounding geometry enters the answer.</p>
-    <p>Even an elliptic family with Euler characteristic zero can contribute. For <a href="/papers/rigid-elliptic-node/">two elliptic curves meeting at a node</a>, the ambient space of stable pairs has an extra infinitesimal direction at two members of the family. Each changes the weight from −1 to +1. The total is four.</p>
+    <p>Choose <em>Two degrees</em> in the <a href="#ten">table</a>. Put your finger on the leftmost occupied square in the bottom row. The spin-raising operator should take you to the middle of the row and then to its rightmost square. There is nowhere left to go. The third step must give zero.</p>
+    <p>On the curve, the natural candidate for this operation is multiplication by a normalized determinant class. Apply it three times to the bottom class. The answer is <a href="/papers/witten-genus-two-double/">half the top class</a>. That takes us all the way to the upper right corner. No change of basis can make this third step vanish.</p>
+    <p>Where does the half come from? The hard step is to reduce the calculation to a space of stable bundles. This space is the intersection of two quadrics in projective five-space. Three general hyperplanes cut out four points. Each multiplication contributes a factor of ½, so the result is four divided by eight.</p>
+    <p>There is a way to recover the two triplets. The geometry of the crossing singles out three nested spaces of dimensions 3, 7 and 10. Keep the first space and at each subsequent step take only what is new, by forming the quotient by the preceding space. Here are our three, four and three again. On these successive pieces the third step gives zero. On the original space repeated multiplication links the six classes in chains of lengths four and two. On the graded space it gives two chains of length three.</p>
+    <p>Could a quantum system select this filtration on its own? In an auxiliary supersymmetric model with a cylindrical end, measure the norm of a fixed class as the strength of a perturbation tends to zero. The classes whose norms tend to zero form the first space. Those whose norms stay bounded form the second. The remaining classes have norms that grow without bound.</p>
+    <p>We can therefore recover the filtration in this model without first specifying the spins. What would make a wrapped membrane choose the same filtration?</p>
   </div>
 </section>
 
 <section class="question" id="membranes">
-  <header><p class="kicker">VII &nbsp; / &nbsp; The binding threshold</p>
+  <header><p class="kicker">V &nbsp; / &nbsp; Dynamics</p>
     <h2>When do two membranes become one particle?</h2>
   </header>
   <div>
-    <p>Return to the weighing experiment. Take two identical BPS membranes wrapped with the same orientation and no other charges. The smallest mass supersymmetry allows at twice the charge is exactly twice the original mass.</p>
-    <p>How then could we recognize a new particle? Let the pair travel freely and look only at the motion of one membrane relative to the other. A bound state must have a wavefunction whose squared magnitude has finite integral over all the relative configurations. There must be such a <a href="what-belongs-to-a-curve.pdf#page=22">normalizable state at the threshold</a> where the two can separate.</p>
-    <p>Think of a wave that spreads over ever larger distances as its energy falls towards zero. You can normalize it at every step and still find, in the limit, that the probability of seeing it in any fixed region has fallen to zero. Where has the particle gone?</p>
-    <p id="framed-model">In a <a href="/papers/framed-wall-scattering/">supersymmetric model with an extra field</a>, called a framing, two spin-one triplets exist for every positive value of the binding parameter. When the parameter reaches zero, neither survives as a normalizable ground state. The framing is still there.</p>
-    <p>Can we still tell which triplet we started with? If we switch off the binding suddenly, the two waves have identical energy distributions. Yet near threshold they escape in opposite directions along a field coordinate. Following each wave together with its image under the supercharge determines the <a href="curves-particles-and-symmetry.pdf#page=15">boundary condition at the origin</a> that keeps them apart.</p>
-    <p>Could two incoming membranes form a particle? Knowing that a bound state exists leaves open whether a given pair will enter it. For the wrapped membranes we must also derive the dynamics without assuming the extra field.</p>
-    <p>Two <a href="what-belongs-to-a-curve.pdf#page=24">other models</a> show what can go wrong. Keeping only ground states in a <a href="/papers/threshold-matrix-elements/">transition amplitude</a> can double the answer. In a model with <a href="/papers/two-quaternionic-branches/">two branches of vacua</a>, each branch supports a transverse ground state, yet no normalizable state of zero energy exists on the full space.</p>
-    <p>Geometry gives us a specific prediction to test. In the genus-two example the two triplets contribute −2 to the genus-four coefficient of the signed count. Can we derive the charges and boundary conditions from the theory of two wrapped membranes and recover that number by counting normalizable relative states? Even then, we would have to find a spin-one triplet at each of the two opposite internal weights.</p>
-    <p>The stakes go beyond this example. Are the <a href="#integers">integers in the universal product</a> counts of particles with their spins and signs? We can begin by asking where the −2 comes from. Could waves that are free to separate account for it, or are we witnessing the birth of a particle?</p>
+    <p>We could try weighing them. A hydrogen atom weighs a little less than a free proton and electron together. For our membranes the scales would tell us nothing.</p>
+    <p>Suppose a membrane wrapped around the curve is as light as supersymmetry allows for its charge. Such a state is called BPS. Wrap two identical membranes in the same direction. A BPS particle carrying twice the charge would weigh exactly as much as the two at rest, far apart.</p>
+    <p>We have to look at the motion of one membrane relative to the other. Can we find a <a href="what-belongs-to-a-curve.pdf#page=22">normalizable state</a> at the very energy at which the two can separate?</p>
+    <h3 id="framed-model">What becomes of the six charged states?</h3>
+    <p>There is a related quantum system in which we can follow both triplets. It has an extra field, called a framing. In the sector studied in the <a href="/papers/framed-wall-scattering/">framed U(2) model</a> there is one normalizable spin-one triplet at each of the two internal weights +1 and −1 for every positive value of the binding parameter. At zero, neither survives as a normalizable ground state.</p>
+    <p>I prepare a state in one triplet and suddenly switch off the binding. Can you tell which triplet I chose? The entire energy distribution is identical in the two cases. Yet near threshold the waves escape in opposite directions along a field coordinate. Its sign remembers the choice. The states and their images under the supercharge select the <a href="curves-particles-and-symmetry.pdf#page=15">reflecting boundary condition</a> that keeps the waves apart.</p>
+    <p>That accounts for six states in the framed model. The fate of the four neutral singlets is open. And turning off the binding leaves the extra field in place. We still have to derive the dynamics of the two wrapped membranes themselves.</p>
+    <h3>Where did the minus two go?</h3>
+    <p>At the beginning we found <a href="#integers">two families of genus-four curves</a>. Now take the signed count of the ten and restore the common factor. The two triplets together contribute exactly <a href="what-belongs-to-a-curve.pdf#page=8">−2 to the genus-four coefficient</a>. Can the theory of the wrapped membranes produce this number from normalizable relative states? Or could waves free to separate contribute to the same count?</p>
+    <p>Even a correct answer of −2 would leave us with work to do. We would have to find a triplet at each of the two opposite weights. And I would still like to put my finger on one of the four classes in the centre of the table and tell you which wavefunction to prepare.</p>
+    <p class="closing-question">Have we been following the same ten states all along?</p>
     <a class="quiet-link" href="/research/physics/#topological-strings">Topological strings and curve counting ↗</a>
   </div>
 </section>
@@ -256,7 +233,7 @@
 <section class="curve-studies" id="research-papers">
   <p class="kicker">Further reading</p>
   <h2>Eight papers to start with</h2>
-  <p class="reading-intro">For the geometry of the <a href="#collision">two colliding points</a>, see the <a href="/papers/dirac-hilbert-schemes/">Dirac equation on the Hilbert scheme</a>. For the evidence behind the <a href="#conjectures">three conjectures</a>, follow the route from circle exchange to spin and the behaviour of states at infinity.</p>
+  <p class="reading-intro">The first two papers arrive at the ten from opposite directions. The next two ask how to recognize spin and how to follow a state when the binding disappears. The full list below includes the work on integral counts, symmetry and moving curves.</p>
   <ol>{{STUDIES}}</ol>
   <details id="complete-list">
     <summary>All papers in this programme <span>Grouped by subject</span></summary>

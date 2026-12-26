@@ -5,7 +5,7 @@
 .curve-opening h1 { font-size:clamp(2.65rem,5.45vw,4.95rem); line-height:1.01; margin:1.3rem 0 .85rem; letter-spacing:-.045em; }
 .curve-opening .big-question { font-size:clamp(1.5rem,2.55vw,2.2rem); font-style:italic; line-height:1.25; letter-spacing:-.02em; text-wrap:balance; margin:0 0 1.2rem; }
 .curve-opening .intro { font-size:1.12rem; max-width:32rem; line-height:1.53; margin-bottom:.85rem; }
-.curve-opening .birth-question { font-size:clamp(1.25rem,1.85vw,1.53rem); line-height:1.34; letter-spacing:-.015em; text-wrap:pretty; margin:1.25rem 0; }
+.curve-opening .birth-question { font-size:clamp(1.5rem,2.15vw,1.95rem); line-height:1.2; letter-spacing:-.025em; text-wrap:balance; margin:1.2rem 0; }
 .curve-jumps { display:flex; flex-wrap:wrap; gap:.8rem 1.35rem; }
 .curve-jumps .quiet-link { font-size:.85rem; }
 .curve-programme :is(summary,button):focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
@@ -80,6 +80,14 @@
 .curve-index li a::before { content:counter(question,upper-roman); color:var(--accent); font:.75rem/1.4 var(--serif); flex:0 0 2.2rem; }
 .curve-index li a:is(:hover,:focus-visible) { color:var(--accent); }
 .curve-programme .question h2 { font-size:clamp(2rem,3.15vw,2.9rem); margin:0; }
+.curve-programme .question h3 { font:1.65rem/1.2 var(--serif); letter-spacing:-.025em; margin:1.65rem 0 .7rem; text-wrap:balance; }
+.curve-programme .question details { margin-top:1.1rem; border-top:1px solid var(--rule); padding:.65rem 0 0; scroll-margin-top:1.5rem; }
+.curve-programme .question summary { color:var(--accent); cursor:pointer; font:500 .95rem/1.5 var(--sans); padding:.35rem 0; }
+.curve-programme .question summary:hover { text-decoration:underline; text-underline-offset:.25em; }
+.curve-programme .question details p { margin:1rem 0 0; font-size:1.05rem; line-height:1.58; color:var(--ink-soft); }
+.curve-programme .question .closing-question { font:italic clamp(1.6rem,2.2vw,2rem)/1.28 var(--serif); color:var(--accent); text-wrap:balance; margin:1.6rem 0; }
+.curve-programme .question header { min-width:0; }
+.curve-programme .question figure.weight-table { margin:1.7rem 0 0; scroll-margin-top:2rem; }
 .curve-programme .question .kicker { color:var(--accent); }
 .curve-programme .question p:last-child { margin-bottom:0; }
 .curve-programme .question > div { max-width:39rem; font-size:1.13rem; line-height:1.67; }
@@ -130,6 +138,8 @@
 @media(max-width:950px) {
   .curve-opening { gap:1.5rem; }
   .curve-opening .intro { font-size:1.04rem; }
+  .question .weight-table label { padding:.52rem .6rem; }
+  .weight-table th { font-size:.78rem; }
   .conjecture-list { grid-template-columns:minmax(0,1fr); gap:1.35rem; }
   .conjecture-list article { padding-top:1.35rem; }
   .conjecture-list article h3 { font-size:1.7rem; }

@@ -19,8 +19,15 @@ async function run(browser) {
   assert.equal(await entry.textContent(), title);
   await entry.click();
   assert.equal(page.url(), url);
-  assert.equal(await page.locator('.curve-index li').count(), 7);
-  assert.equal(await page.locator('.question').count(), 7);
+  const chapters = ['integers', 'circles', 'states', 'spin', 'membranes'];
+  assert.deepEqual(await page.locator('.curve-index li a').evaluateAll(links =>
+    links.map(a=>a.hash.slice(1))), chapters);
+  assert.deepEqual(await page.locator('.question').evaluateAll(sections =>
+    sections.map(section=>section.id)), chapters);
+  const sameTen = 'Have we been following the same ten states all along?';
+  assert.equal(await page.locator('.birth-question').textContent(), sameTen);
+  assert.equal(await page.locator('.closing-question').textContent(), sameTen);
+  assert.equal(await page.locator('.curve-opening + #conjectures').count(), 1);
   assert.equal(await page.locator('h1').textContent(), title);
   assert.equal(await page.locator('h1 em').textContent(), 'Symmetry');
   assert.equal(await page.locator('h1 + .big-question').textContent(), 'How are new particles born?');
@@ -82,8 +89,14 @@ async function run(browser) {
     await summary.press('Enter');
     assert.ok(await test.locator('p').isHidden());
   }
-  await page.locator('.conjecture-intro a[href="#collision"]').click();
+  await page.locator('#wrapped-membrane a[href="#collision"]').click();
   assert.equal(page.url(), url+'#collision');
+  for (const id of ['balance','moving-curves','symmetry','reduction']) {
+    const detail = page.locator('#'+id);
+    await detail.locator('summary').press('Enter');
+    assert.ok(await detail.locator('p').first().isVisible());
+    await detail.locator('summary').press('Enter');
+  }
   const missing = await page.locator('main a[href^="#"]').evaluateAll(links =>
     links.map(link=>link.hash.slice(1)).filter(id=>!document.getElementById(id)));
   assert.deepEqual(missing, []);
@@ -91,6 +104,8 @@ async function run(browser) {
   const starters = page.locator('.curve-studies ol a');
   const studies = await starters.evaluateAll(links => links.map(link => link.href));
   assert.equal(studies.length, 8);
+  assert.deepEqual(studies.slice(0,2).map(href=>new URL(href).pathname),
+    ['/papers/genus-two-double/', '/papers/dirac-hilbert-schemes/']);
   assert.equal(new Set(studies).size, studies.length);
   assert.ok(await starters.evaluateAll(links => links.every(link => link.firstElementChild.textContent.trim())));
   const catalogue = page.locator('#complete-list');
@@ -141,7 +156,10 @@ async function run(browser) {
     }));
     return totals;
   });
-  assert.equal(expected.reduce((a,b)=>a+b),10);
+  assert.deepEqual(expected,[1,0,2,4,2,0,1]);
+  const rows = await page.locator('#ten .split-weights tbody tr').evaluateAll(rows =>
+    rows.map(row => Array.from(row.cells).slice(1).map(cell=>Number(cell.textContent))));
+  assert.deepEqual(rows,[[1,0,1,0,1],[0,0,4,0,0],[1,0,1,0,1]]);
   for (const width of [320,375,390,620,740,741,768,950,951,960,1024,1440]) {
     await page.setViewportSize({width,height:800});
     const cards = await resources.evaluateAll(nodes => nodes.map(node => {
@@ -156,6 +174,8 @@ async function run(browser) {
       await page.locator('label[for="'+id+'"]').click();
       assert.ok(await page.locator(table).isVisible());
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1), width+'px');
+      assert.ok(await page.locator('#ten').evaluate(figure =>
+        figure.scrollWidth <= figure.clientWidth + 1), 'Table fit at '+width+'px');
       if (id === 'total-weight') {
         const actual = await page.locator(table+' td').evaluateAll(cells => cells.map(td=>Number(td.textContent)));
         assert.deepEqual(actual, expected);
@@ -183,7 +203,7 @@ async function run(browser) {
     assert.ok(targets.includes(url), 'Missing programme link from '+source);
   }
   assert.deepEqual(errors,[]);
-  console.log('Two-point collision and projective line, all three conjectures, guide links, both PDFs, film, both ribbon turns, reduced motion, twelve viewport widths, weights and script-free reading passed.');
+  console.log('Five questions and ten states, two-point collision, all three conjectures, guide links, both PDFs, film, both ribbon turns, reduced motion, twelve viewport widths, weights and script-free reading passed.');
 }
 
 (async () => {
