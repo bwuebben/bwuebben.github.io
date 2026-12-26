@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-26",
+    "title": "Curves, Particles and Symmetry (revised lecture)",
+    "url": "/papers/curves-particles-and-symmetry/",
+    "description": "Can we still distinguish two particles after they cease to be bound? In a framed supersymmetric model two triplets have identical energy distributions after the binding is switched off. At threshold, the sign of a gauge scalar tells an observer which triplet was prepared. How a wrapped curve would prepare either state remains open."
+  },
+  {
+    "date": "2026-12-26",
+    "title": "What belongs to a curve? Multiple covers, circle exchange and elementary states (revised survey)",
+    "url": "/papers/what-belongs-to-a-curve/",
+    "description": "For a genus-two curve taken twice, multiplication by the determinant class acts as spin raising on the successive quotients of a filtration. Its cube on the original ten classes is nonzero. In the comparison for three points, ordinary cohomology misses one of twelve spatial singlets at weight zero. A period at infinity detects that line."
+  },
+  {
+    "date": "2026-12-26",
     "title": "Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points",
     "url": "/papers/ordinary-classes-hilbert-schemes/",
     "description": "On the centred Hilbert scheme of three points with two exterior factors and no determinant twist, 59 square-integrable harmonic forms in the middle weight give just eleven independent ordinary Dolbeault classes. Periods over large three-spheres detect the other 48 dimensions. For m ≥ 3 points and g ≥ 2 exterior factors, the map first loses injectivity 1 + (g−1)(m−1) steps above the lowest harmonic weight and remains surjective through that weight."

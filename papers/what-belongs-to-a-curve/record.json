@@ -12,13 +12,13 @@
   "label": "Mathematical survey",
   "status": "Preprint",
   "publication_date": "2026-12-23",
-  "revision_date": "2026-12-25",
+  "revision_date": "2026-12-26",
   "archive": {
     "name": "Zenodo",
     "doi": "10.5281/zenodo.25583592",
     "url": "https://doi.org/10.5281/zenodo.25583592",
-    "version_doi": "10.5281/zenodo.25635844",
-    "deposited_at": "2026-12-25T16:57:04.991763+00:00"
+    "version_doi": "10.5281/zenodo.25667430",
+    "deposited_at": "2026-12-26T20:15:03.758695+00:00"
   },
   "citation_doi": "10.5281/zenodo.25583592",
   "resources": [
@@ -73,16 +73,16 @@
       "url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/"
     }
   ],
-  "verified_on": "2026-12-25",
-  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/57ea82ef4d4be18f80b90b173a773d29b0eac204/what_belongs_to_a_curve/main.tex",
-  "abstract_html": "<p>An isolated curve can have moving doubles. Which contributions of the doubles belong to the original curve? We survey this question for local curves with normal bundle split into two lines of degree <math aria-label=\"g−1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math> and canonical product, where <math aria-label=\"g\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi></mrow></math> is the genus. In genus two, replacing equal normal weights by opposite weights subtracts two genus-four classes in the rational universal cycle algebra. We recover the numerical difference by removing the charge-one contribution. Opposite weights give an integral product on smooth projective threefolds with trivial canonical bundle and <math aria-label=\"H1(𝒪)=H2(𝒪)=0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>H</mi><mn>1</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D4AA;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><msup><mi>H</mi><mn>2</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D4AA;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mn>0</mn></mrow></math>. In positive genus circle exchange interchanges counting and rotation variables in the modified stable-pair index over the Picard variety. We describe an obstruction to identifying a geometric operator with spatial raising for stable sheaves on a general genus-two double. We fix a determinant of degree one, use the global critical chart orientation and take two-torsion invariants in compactly supported vanishing cohomology over one branch. Multiplication by the normalized determinant class has nonzero cube on this space. Its cube vanishes on the perverse graded space, which carries two triplets and four singlets.</p>",
+  "verified_on": "2026-12-26",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/76fe7d98c99654d762efc3a5c08b93a2ff674c8d/what_belongs_to_a_curve/main.tex",
+  "abstract_html": "<p>An isolated curve can have moving doubles. Which contributions of the doubles belong to the original curve? We survey this question for local curves with two normal lines of equal degree and canonical product. Circle exchange preserves a family of indices. What can such identities tell us about individual states? In every positive multiplicity the reduced character extracted from the local hook series by a plethystic logarithm is realized by a twisted square-integrable Dirac kernel on the centred Hilbert scheme of points in the plane at positive resolution parameter. For a general genus-two double, this kernel and the perverse graded space of reduced vanishing cohomology both give two spin-one triplets and four singlets. On the original ten classes determinant multiplication has nonzero cube, so it cannot act as spatial raising. For three points in genus two, the map from harmonic forms to ordinary cohomology kills one line among twelve spatial singlets at weight zero. A period at infinity detects it. In a framed gauge theory the two charged triplets of the double cease to be bound and their directions of escape at threshold distinguish them.</p>",
   "pdf": {
-    "sha256": "02a3a4ce70f877688df592dd0cdff9b8ae8ef1eae9df0d7a504eda8b14241dc7",
-    "size_bytes": 424943,
-    "pages": 24,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/57ea82ef4d4be18f80b90b173a773d29b0eac204/what_belongs_to_a_curve/main.pdf",
+    "sha256": "6b5b6d6137c0a191ae8210df68744bcae26d13231df732b712dfcc3a0982a7cd",
+    "size_bytes": 438910,
+    "pages": 28,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/76fe7d98c99654d762efc3a5c08b93a2ff674c8d/what_belongs_to_a_curve/main.pdf",
     "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/what_belongs_to_a_curve/main.pdf",
-    "source_commit": "57ea82ef4d4be18f80b90b173a773d29b0eac204",
+    "source_commit": "76fe7d98c99654d762efc3a5c08b93a2ff674c8d",
     "source_repository": "https://github.com/bwuebben/universal-curve-counting",
     "source_path": "what_belongs_to_a_curve/main.pdf"
   },
@@ -91,6 +91,11 @@
       "name": "Zenodo",
       "doi": "10.5281/zenodo.25583593",
       "url": "https://doi.org/10.5281/zenodo.25583593"
+    },
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.25635844",
+      "url": "https://doi.org/10.5281/zenodo.25635844"
     }
   ]
 }
