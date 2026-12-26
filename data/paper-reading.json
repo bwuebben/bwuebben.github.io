@@ -1194,5 +1194,15 @@
       "paper": "threshold-matrix-elements",
       "reason": "On a resolved space genuine ground states coexist with a continuum reaching zero. Find out how the continuum changes a measurement."
     }
+  ],
+  "ordinary-classes-hilbert-schemes": [
+    {
+      "paper": "dirac-hilbert-schemes",
+      "reason": "The character of the square-integrable kernel supplies the dimension count that shows why the periods find every missing form at the first weight."
+    },
+    {
+      "paper": "balanced-genus-two-triple",
+      "reason": "On the curve, 59 dimensions survive the passage from compactly supported to ordinary cohomology. Compare this image with the middle weight for three points on the plane."
+    }
   ]
 }

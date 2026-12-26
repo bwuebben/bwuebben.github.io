@@ -1,0 +1,65 @@
+{
+  "slug": "ordinary-classes-hilbert-schemes",
+  "catalogue_title": "Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points",
+  "catalogue_anchor": "ordinary-classes-hilbert-schemes",
+  "title": "Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-26",
+  "revision_date": "2026-12-26",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25665484",
+    "url": "https://doi.org/10.5281/zenodo.25665484",
+    "version_doi": "10.5281/zenodo.25665485",
+    "deposited_at": "2026-12-26T18:49:31.315058+00:00"
+  },
+  "citation_doi": "10.5281/zenodo.25665484",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/ordinary_classes/main.pdf"
+    },
+    {
+      "label": "LaTeX source and checks",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/ordinary_classes"
+    }
+  ],
+  "related": [
+    {
+      "label": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+      "url": "https://bwuebben.github.io/papers/dirac-hilbert-schemes/"
+    },
+    {
+      "label": "Vanishing cycles of a balanced genus-two triple",
+      "url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/"
+    },
+    {
+      "label": "Hitchin cohomology and Dirac kernels on the Hilbert scheme of three points",
+      "url": "https://bwuebben.github.io/papers/hitchin-dirac-three-points/"
+    },
+    {
+      "label": "Higher direct images under Hilbert–Chow and positivity of hook polynomials",
+      "url": "https://bwuebben.github.io/papers/hilbert-chow-hooks/"
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/752ed16ec6e63f70bbd65df44a2ec7c7089db810/ordinary_classes/abstract.tex",
+  "abstract_html": "<p>We determine the first dilation weight at which distinct square-integrable harmonic <math aria-label=\"(0,m−1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mi>m</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>-forms on the centred Hilbert scheme of <math aria-label=\"m≥3\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math> points in <math aria-label=\"ℂ²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>&#x02102;</mi><mn>2</mn></msup></mrow></math> define the same ordinary Dolbeault class. We use the hyperkähler quotient metric at positive real and zero complex parameter and take coefficients in the tensor product of <math aria-label=\"g≥2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math> exterior algebras of the holomorphic cotangent bundle. Giving each holomorphic covector an additional weight of <math aria-label=\"−1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></math>, we find that injectivity first fails <math aria-label=\"1+(g−1)(m−1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002B;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>g</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>m</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> units above the lowest harmonic weight. The class map is surjective through this weight. Its kernel there is the lowest harmonic weight space for <math aria-label=\"m−1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math> points tensored with the constant exterior tensors on the plane of relative motion. Harmonic projection of a cutoff derivative realizes this tensor product, and periods over three-spheres recover its coefficients. A Dirac character formula shows that these forms exhaust the kernel. For three points and two exterior factors we determine the map in every weight. In the middle weight it has rank eleven and nullity 48.</p>",
+  "pdf": {
+    "sha256": "559e1b79ac5e85219b2ee4088c91faac20acb0a85c4abc17cef6c6ef8c13d776",
+    "size_bytes": 415189,
+    "pages": 21,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/752ed16ec6e63f70bbd65df44a2ec7c7089db810/ordinary_classes/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/ordinary_classes/main.pdf",
+    "source_commit": "752ed16ec6e63f70bbd65df44a2ec7c7089db810",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "ordinary_classes/main.pdf"
+  }
+}

@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points</title>
+      <link>https://bwuebben.github.io/papers/ordinary-classes-hilbert-schemes/</link>
+      <guid>https://bwuebben.github.io/papers/ordinary-classes-hilbert-schemes/#update-2026-12-26</guid>
+      <description>On the centred Hilbert scheme of three points with two exterior factors and no determinant twist, 59 square-integrable harmonic forms in the middle weight give just eleven independent ordinary Dolbeault classes. Periods over large three-spheres detect the other 48 dimensions. For m ≥ 3 points and g ≥ 2 exterior factors, the map first loses injectivity 1 + (g−1)(m−1) steps above the lowest harmonic weight and remains surjective through that weight.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Threshold Contributions to Supersymmetric Matrix Elements on Eguchi–Hanson Space</title>
       <link>https://bwuebben.github.io/papers/threshold-matrix-elements/</link>
       <guid>https://bwuebben.github.io/papers/threshold-matrix-elements/#update-2026-12-26</guid>

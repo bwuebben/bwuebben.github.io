@@ -52,6 +52,7 @@ PAPER_GROUPS = [
         "hitchin-dirac-three-points",
         "witten-genus-two-double",
         "balanced-genus-two-triple",
+        "ordinary-classes-hilbert-schemes",
         "hilbert-chow-hooks",
         "spectral-cover-poles",
         "spectral-cubic-crossing-formula",

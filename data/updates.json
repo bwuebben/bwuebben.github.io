@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-26",
+    "title": "Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points",
+    "url": "/papers/ordinary-classes-hilbert-schemes/",
+    "description": "On the centred Hilbert scheme of three points with two exterior factors and no determinant twist, 59 square-integrable harmonic forms in the middle weight give just eleven independent ordinary Dolbeault classes. Periods over large three-spheres detect the other 48 dimensions. For m ≥ 3 points and g ≥ 2 exterior factors, the map first loses injectivity 1 + (g−1)(m−1) steps above the lowest harmonic weight and remains surjective through that weight."
+  },
+  {
+    "date": "2026-12-26",
     "title": "Threshold Contributions to Supersymmetric Matrix Elements on Eguchi–Hanson Space",
     "url": "/papers/threshold-matrix-elements/",
     "description": "On Eguchi–Hanson space the sum over supersymmetric ground states approaches twice the full transition amplitude as the detector range grows at fixed Euclidean time. The continuum supplies the missing contribution at energies of order the inverse squared range. For a nonincreasing radial cutoff the limiting amplitude rises strictly from one to two in units of the equal-time signal."
