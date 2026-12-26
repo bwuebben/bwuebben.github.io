@@ -21,7 +21,9 @@ async function run(browser) {
   assert.equal(page.url(), url);
   assert.equal(await page.locator('.curve-index li').count(), 7);
   assert.equal(await page.locator('.question').count(), 7);
-  assert.equal(await page.locator('h1').textContent(), 'How are new particles born?');
+  assert.equal(await page.locator('h1').textContent(), title);
+  assert.equal(await page.locator('h1 em').textContent(), 'Symmetry');
+  assert.equal(await page.locator('h1 + .big-question').textContent(), 'How are new particles born?');
   assert.ok(await page.locator('.signed-plot').isVisible());
   await page.locator('#with-direction').press('ArrowLeft');
   assert.ok(await page.locator('#speed-only').isChecked());
