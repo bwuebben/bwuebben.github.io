@@ -1,0 +1,85 @@
+{
+  "as_of": "2026-12-27",
+  "papers": [
+    {
+      "slug": "adhm-abjm-bethe-vacua",
+      "significance": "Two gauge theories can give the same sum over vacua even if their individual contributions differ. For one-flavour ADHM theory and level-one ABJM theory, a reversible map pairs the regular Bethe vacua at every rank for generic matter parameters. Each pair contributes equally to the twisted index in every genus on the common flux lattice, which has index two on the ABJM side."
+    },
+    {
+      "slug": "four-bound-states-fi-wall",
+      "significance": "Ten normalizable ground states exist at positive Fayet–Iliopoulos parameter in this framed U(2) model. As the parameter goes to zero, four neutral states converge to a basis of the entire ground space at threshold. After a sudden switch all ten preparations have the same mean energy. For the four that survive, increasingly rare events carry that mean."
+    },
+    {
+      "slug": "compact-higgs-global-constraints",
+      "significance": "A single photon can couple several five-dimensional theories at different singularities. The same matrix of intersection numbers constrains their Higgs deformations and the smoothing of the compact threefold. In two examples an identical local deformation leaves a node with unit charge under a surviving photon in one compactification and zero charge under every bulk photon in the other."
+    },
+    {
+      "slug": "page-curve-transition",
+      "significance": "How accurately can one compute the entropy of Hawking radiation by averaging over black-hole areas? In the west-coast model, for a broad area distribution, the planar entropy exceeds the level-by-level diagonal approximation by −q log q to leading order, where q is the probability that the black hole has more states than the radiation. For a symmetric distribution the excess is half a bit at the Page point and peaks later."
+    },
+    {
+      "slug": "framed-wall-scattering",
+      "significance": "Two charged spin-one triplets cease to be bound when the Fayet–Iliopoulos parameter is switched off. Their entire energy distributions agree. In the threshold limit the outgoing waves escape in opposite directions in field space. The sign of a single gauge-invariant scalar identifies the triplet with probability tending to one, uniformly in the time since release."
+    },
+    {
+      "slug": "circle-exchange-local-curves",
+      "significance": "Why does a variable that counts the Euler characteristic of a sheaf enter the topological string as a rotation? Two circles fix different threefolds inside the same Calabi–Yau fivefold. For balanced local curves of positive genus, the weights of a plane rotation in the second description reproduce the entire string partition function in each positive curve degree."
+    },
+    {
+      "slug": "heterotic-k3-enhancement",
+      "significance": "Near gauge enhancement on a smooth heterotic K3, one vector can become much lighter than two others. For two specified massless scalars the full leading Yang–Mills tree amplitude reduces to light-vector exchange with a uniform quadratic error below the heavier masses and away from the light poles. The estimate includes the whole tower of internal modes, even as the mass ratio tends to zero."
+    },
+    {
+      "slug": "all-orders-circle-exchange",
+      "significance": "The exchange of counting and rotation variables survives when the two normal rotations vary independently. For balanced local curves of positive genus the normalized indices agree in integral K-theory over the Picard variety, in every positive degree and every exchanged grading. Already in degree one a coefficient of numerical rank zero detects the theta divisor."
+    },
+    {
+      "slug": "compact-higgs-finite-planck",
+      "significance": "Does coupling to gravity change the singularity at the root of a Higgs branch? Under regularity assumptions on the effective supergravity, a single primitive relation among the contracting curves gives a cyclic quotient singularity whose order is the sum of the absolute relation coefficients. In a four-particle example the transverse space remains ℂ²/ℤ₄ at finite Planck mass."
+    },
+    {
+      "slug": "dirac-hilbert-schemes",
+      "significance": "A group of particles may bind internally while its centre moves freely away from the rest. Removing all such cluster contributions from a fixed-point count gives the character of an actual square-integrable Dirac kernel on the centred Hilbert scheme at positive resolution. The formula works for every number of points and every determinant power."
+    },
+    {
+      "slug": "compact-higgs-quantum-transition",
+      "significance": "In one compact model two conifold sectors and a strongly coupled E₂ sector can Higgs only together. Continuing all eight regular periods across the transition fixes the genus-zero prepotential of the surviving vectors, including its constant term. The shared gauging cannot remain dynamical as gravity decouples with the local Kähler scales bounded."
+    },
+    {
+      "slug": "stable-pair-bethe-families",
+      "significance": "Vary a normal line bundle of a curve. The numerical indices of individual fibres stay the same, yet the family index records the motion. In every positive degree, following each Bethe vacuum while differentiating its flux and handle operators recovers the Chern character of the index. For a very general curve of genus at least four this detects a nonzero cycle invisible in cohomology."
+    },
+    {
+      "slug": "page-curve-not-enough",
+      "significance": "One quantum channel faithfully transmits its input. Another always emits the same state. For one chosen preparation they can agree on the full radiation density matrix at every step of emission. Entangling the input with an external reference distinguishes the channels and identifies a measurement missing from the Page curve."
+    },
+    {
+      "slug": "threshold-matrix-elements",
+      "significance": "On Eguchi–Hanson space, retaining only intermediate ground states can give twice the full supersymmetric transition amplitude. For operators of range L the continuum near zero energy supplies the missing cancellation at fixed Euclidean time as L grows. Ground-state dominance sets in on a time scale proportional to L²."
+    },
+    {
+      "slug": "hilbert-vertex-mirror",
+      "significance": "Three-dimensional mirror symmetry exchanges a degree variable with a rotation weight. For points in the plane the formal series match at each partition separately. As meromorphic functions they mix, already for two points, when a pole in one contribution cancels against the other. A triangular matrix of elliptic stable envelopes gives the transformation for every number of points."
+    },
+    {
+      "slug": "page-curve-higher-dimensions",
+      "significance": "At a charged black-hole critical point the usual Gaussian estimate for the width of the Page transition fails. In a canonical random-state model with Reissner–Nordström–AdS density of states, a quartic law makes the width grow as the three-quarter power of the critical entropy in four or more bulk dimensions. The calculation also determines how large a heat reservoir preserves that behaviour."
+    },
+    {
+      "slug": "two-quaternionic-branches",
+      "significance": "Each of two branches of zero potential carries a supersymmetric vacuum for motion transverse to it, away from their intersection. Can the intersection bind a state? In this four-supercharge model the continuous spectrum reaches zero and there is no square-integrable ground state at any nonzero real coupling."
+    },
+    {
+      "slug": "witten-genus-two-double",
+      "significance": "A spin-one raising operator must vanish on its third application. On the ten geometric classes associated with a doubled genus-two curve, multiplication by the determinant class fails this test. Passing to the graded pieces of the perverse filtration changes the two nontrivial chains from lengths four and two to three and three. A Witten deformation recovers the filtration from harmonic norms."
+    },
+    {
+      "slug": "framed-vertex-exchange",
+      "significance": "The formal vertex of a framed instanton and that of a cyclic quiver describe the same weighted sum in different variables. The total height on one side becomes an equivariant weight on the other. The mirror identity holds at each fixed point for arbitrary framing rank and instanton number."
+    },
+    {
+      "slug": "compact-higgs-magnetic-sheaves",
+      "significance": "What happens to magnetic probes when the electric particles condense? In a compact transition two isolated stable sheaves each contribute one to the count on a reducible divisor. Continued periods exclude emission of the known light electric particles along a final segment of the path. The magnetic flux is nevertheless confined after Higgsing, and the physical BPS index at the endpoint remains open."
+    }
+  ]
+}

@@ -1,4 +1,5 @@
-.mathematics-ranking .edition {
+.mathematics-ranking .edition,
+.physics-ranking .edition {
   max-width: 72rem;
   padding-top: clamp(1.8rem, 4vw, 3.5rem);
 }

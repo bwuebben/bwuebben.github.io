@@ -577,7 +577,7 @@ HOME_SUBJECTS = {
     "topology": ("Topology & Floer theory", "What survives when we cut a space apart?", "Cutting a manifold turns a global question into a problem about pieces and their boundaries. The work studies knots, four-manifolds and the maps relating Floer theories."),
     "calabi-yau": ("Calabi–Yau geometry", "When can a singular space become smooth?", "Follow relations among cycles through mirror symmetry and curve counts through a transition. A fractional exponent leads back to the geometry of a single curve."),
     "geometry": ("Geometry & moduli", "What can a metric or a symmetry reveal?", "Stability walls govern metrics on bundles. Metric flows recover filtrations on quivers, and fan symmetries permute exceptional objects on toric Fano varieties."),
-    "physics": ("Theoretical physics", "How much information does a physical model retain?", "Geometry constrains Higgs transitions and relates the topological string on a curve to rotations of a plane. Black-hole research asks what an entropy curve reveals about the quantum process behind it."),
+    "physics": ("Theoretical physics", "Which states stay bound?", "Ten states absorb the same mean energy when their binding is switched off. Six escape. Four stay bound. Follow the physics from supersymmetric quantum mechanics to strings, gauge fields and black holes."),
     "ai-institutions": ("AI, institutions & power", "What changes when intelligence becomes abundant?", "Evidence, institutions and physical infrastructure still limit what can be done. The work follows those constraints through firms, machine economies and relations between states."),
 }
 
@@ -586,7 +586,8 @@ def research_cards():
     cards = []
     for p in programs:
         label, question, summary = HOME_SUBJECTS[p["slug"]]
-        cards.append(f'<article class="front-subject"><p class="kicker">{E(label)}</p><h3><a href="/research/{p["slug"]}/">{E(question)} <span class="arrow" aria-hidden="true">↗</span></a></h3><p>{E(summary)}</p></article>')
+        route = "/research/theoretical-physics/" if p["slug"] == "physics" else f'/research/{p["slug"]}/'
+        cards.append(f'<article class="front-subject"><p class="kicker">{E(label)}</p><h3><a href="{route}">{E(question)} <span class="arrow" aria-hidden="true">↗</span></a></h3><p>{E(summary)}</p></article>')
     return ''.join(cards)
 
 def curve_programme_feature(*, show_film=False):
@@ -624,11 +625,13 @@ def build_home():
     page("index.html", "Bernd Johannes Wuebben", "Research papers and essays by Bernd Wuebben in finance, mathematics, theoretical physics, AI, and international relations.", body, extra=extra, cls="front-page")
 
 
-def build_mathematics_ranking():
-    ranking = json.loads((ROOT / "data/mathematics-ranking.json").read_text())
+def build_ranking(subject, title, intro, guide_link=""):
+    ranking = json.loads((ROOT / f"data/{subject}-ranking.json").read_text())
     slugs = [entry["slug"] for entry in ranking["papers"]]
     if not slugs or len(set(slugs)) != len(slugs):
-        raise ValueError("The mathematics ranking requires a nonempty list of distinct papers")
+        raise ValueError(f"The {subject} ranking requires a nonempty list of distinct papers")
+    if any(not entry["significance"].strip() for entry in ranking["papers"]):
+        raise ValueError(f"Every paper in the {subject} selection needs an explanation")
     rows = []
     for position, entry in enumerate(ranking["papers"], start=1):
         paper = by_slug[entry["slug"]]
@@ -638,13 +641,10 @@ def build_mathematics_ranking():
   <p>{E(entry["significance"])}</p>
 </li>''')
     date = datetime.fromisoformat(ranking["as_of"]).date()
-    title = "Selected papers in mathematics"
-    intro = ("I’ve chosen these papers from my own work for the questions they address "
-             "and for what their results make it possible to prove or compute.")
     body = f'''<header class="ranking-heading">
   <div class="ranking-meta"><a href="/papers/"><span aria-hidden="true">← </span>All papers</a><time datetime="{date}">{date:%-d %B %Y}</time></div>
   <div class="ranking-intro"><h1>{title}</h1>
-  <p>{intro}</p></div>
+  <p>{E(intro)}{guide_link}</p></div>
 </header>
 <ol class="ranked-papers" role="list" aria-label="{title}">
 {chr(10).join(rows)}
@@ -652,8 +652,9 @@ def build_mathematics_ranking():
 <p class="ranking-return"><a href="/papers/">Browse all papers <span aria-hidden="true">→</span></a></p>'''
     css = "assets/mathematics-ranking.css"
     version = __import__("hashlib").sha256((ROOT / css).read_bytes()).hexdigest()[:12]
-    page("papers/mathematics-ranking/index.html", title, intro,
-         body, extra=f'<link rel="stylesheet" href="/{css}?v={version}">', cls="mathematics-ranking")
+    page(f"papers/{subject}-ranking/index.html", title, intro,
+         body, extra=f'<link rel="stylesheet" href="/{css}?v={version}">', cls=f"{subject}-ranking")
+    return slugs
 
 def build_explorers():
     body='''<header class="page-intro"><p class="kicker">Visual companions to the papers</p><h1>Constructions,<br>made explicit.</h1><p class="intro">A picture can show a relation before anyone understands its proof, and a numerical example can expose a distinction a formula hides. Each companion makes one construction from the research explicit, with the assumptions and limits of its model stated beside it.</p><p class="small"><a href="/papers/">Research papers ↗</a> · <a href="/research/">Guides to the research ↗</a></p></header><div class="visual-grid">'''
@@ -673,6 +674,8 @@ def guide_rows():
             extra=f'<a class="guide-link" href="{target}">Focused guide ↗</a>' if guide else ''
             return f'<li><a href="{target}">{E(x["title"].rstrip("."))}</a>{extra}{status_badge(x["status"])}</li>'
         items=''.join(entry(x) for x in sections) or ''.join(f'<li><span>{E(t)}</span></li>' for t,_ in p["themes"])
+        if p["slug"] == "physics":
+            items += '<li><a href="/research/theoretical-physics/">Theoretical physics by subject</a><a class="guide-link" href="/research/theoretical-physics/">Focused guide ↗</a></li>'
         art=INDEX_ART.get(p["slug"],p["image"])
         body+=f'''<article class="guide-row"><a class="guide-row-art" href="/research/{p["slug"]}/" aria-label="{E(p["name"])}"><img src="/assets/illustrations/{art}.svg" alt="" width="800" height="500" loading="lazy"></a><div><p class="kicker">0{i+1} · {E(p["name"])}</p><h2><a href="/research/{p["slug"]}/">{E(p["question"])}</a></h2><p class="guide-row-intro">{p["intro"]}</p><ul class="guide-programmes">{items}</ul>{link("/research/"+p["slug"]+"/","Open the guide")}</div></article>'''
     return body+'</section>'
@@ -701,6 +704,8 @@ def build_research():
         body=f'''<header class="program-hero"><div><p class="kicker"><a href="/research/">Research</a> / {E(p["name"])}</p><h1>{p["question"]}</h1><p class="intro">{p["intro"]}</p></div>{hero_art}</header>'''
         if focus:
             body+=GUIDE_CONTENTS
+            if p["slug"] == "physics":
+                body+='<li><a href="/research/theoretical-physics/">Theoretical physics by subject ↗</a></li><li><a href="/papers/physics-ranking/">Selected papers in theoretical physics ↗</a></li>'
             for s in focus+[dict(id="manuscripts",title="The manuscripts.",status=None)]:
                 body+=f'<li><a href="#{s["id"]}">{E(s["title"].rstrip("."))}</a>'+(status_badge(s["status"]) if s["status"] else "")+'</li>'
             body+='</ol></nav>'
@@ -874,7 +879,17 @@ def main():
     from harmonic_contours import contours
     write("assets/illustrations/harmonic-contours.svg",contours())
     build_home()
-    build_mathematics_ranking()
+    build_ranking("mathematics", "Selected papers in mathematics",
+                  "I’ve chosen these papers from my own work for the questions they address "
+                  "and for what their results make it possible to prove or compute.")
+    from physics_guide import ROUTE, build as build_physics_guide
+    selected = build_ranking("physics", "Selected papers in theoretical physics",
+                             "Can two gauge theories agree on each vacuum? Which particles stay bound "
+                             "when the continuum reaches zero energy? These are some of the questions "
+                             "behind this selection from my work.",
+                             '<br>' + link(ROUTE, "Read the guide by subject"))
+    physics = next(p for p in programs if p["slug"] == "physics")
+    build_physics_guide(page, by_slug, selected + physics["slugs"] + COMPANIONS["physics"][-1])
     build_explorers()
     build_research()
     build_subguides()

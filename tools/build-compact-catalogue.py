@@ -112,16 +112,22 @@ archive_names = sorted({p['archive'] for p in metadata['papers']}, key=str.casef
 archive_sections = ''.join(f'''<section class="catalogue-field" data-archive="{E(name)}" hidden>
 <header class="field-heading"><h2>{E(name)}</h2></header><ul class="entries"></ul></section>''' for name in archive_names)
 subject_options = ''.join(options)
+highlights = [
+    f'<a class="catalogue-ranking-link" href="{subject}-ranking/">{title}&nbsp;<span aria-hidden="true">↗</span></a>'
+    for subject, title in [('mathematics', 'Highlights of my mathematical work'),
+                           ('physics', 'Highlights of my work in theoretical physics')]
+]
 body = f'''<main id="main" class="wrap paper-browser" tabindex="-1">
   <header class="masthead"><div class="catalogue-intro"><div><p class="catalogue-kicker">The research collection</p><h1>Papers.</h1></div>
-<p>Open a title for its full abstract and manuscript.<br><a class="catalogue-ranking-link" href="mathematics-ranking/">Highlights of my mathematical work&nbsp;<span aria-hidden="true">↗</span></a></p></div></header>
+<p>Open a title for its full abstract and manuscript.<br>{'<br>'.join(highlights)}</p></div></header>
 <div class="catalogue-layout"><aside class="catalogue-sidebar"><nav aria-label="Browse papers by subject">
 <p class="catalogue-kicker">Browse by subject</p>{''.join(nav)}</nav>
 <label class="catalogue-mobile-field" for="catalogue-subject"><span class="catalogue-kicker">Browse by subject</span><select id="catalogue-subject">{subject_options}</select></label>
 <div class="catalogue-aside-note"><p>Looking for a way in?</p><a href="../research/">Read the research guides <span aria-hidden="true">↗</span></a>
 <p class="aside-detail">The questions, connections and suggested reading orders behind the collection.</p></div>
-<div class="catalogue-aside-note"><p><a href="mathematics-ranking/">Highlights of my mathematical work&nbsp;<span aria-hidden="true">↗</span></a></p>
-<p class="aside-detail">These are the papers I consider among my most significant, with a brief account of what each proves.</p></div></aside>
+<div class="catalogue-aside-note">{''.join(f'<p>{item}</p>' for item in highlights)}
+<p class="aside-detail">These are the papers I consider among my most significant, with a brief account of each result.</p>
+<a href="../research/theoretical-physics/">Theoretical physics by subject <span aria-hidden="true">↗</span></a></div></aside>
 <div class="catalogue-content"><div class="catalogue-tools" hidden>
 <div class="catalogue-search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
 <label class="visually-hidden" for="paper-search">Search titles, subjects, summaries, DOIs or archive numbers</label><input id="paper-search" type="search" placeholder="Search titles, topics or DOIs" autocomplete="off"><button type="button" id="clear-search" hidden aria-label="Clear search">×</button></div>

@@ -21,7 +21,8 @@ async function exercise(page) {
   const coordinates = selector => page.locator(selector).evaluateAll(circles => circles.map(el => {
     const point = new DOMPoint(el.cx.baseVal.value,el.cy.baseVal.value)
       .matrixTransform(el.getScreenCTM()).matrixTransform(el.ownerSVGElement.getScreenCTM().inverse());
-    return [Math.round(point.x),Math.round(point.y)];
+    // Roundoff in the inverse transform can yield -0 for a point on an axis.
+    return [Math.round(point.x) + 0, Math.round(point.y) + 0];
   }));
   const triangle = '.moving-grid circle';
   assert.deepEqual(await coordinates(triangle), [[-64,32],[0,-64],[64,32]]);

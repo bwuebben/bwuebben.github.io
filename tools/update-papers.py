@@ -126,6 +126,9 @@ def research_contexts():
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     contexts = module.paper_contexts()
+    from physics_guide import destinations
+    for slug, url in destinations().items():
+        contexts[slug]['physics_guide'] = url
     from curve_programme import FEATURED, INTRODUCTIONS, SLUG
     # Preserve the original reading routes when the featured selection changes.
     linked = {slug for slug, _ in FEATURED} | set(INTRODUCTIONS)
@@ -161,6 +164,8 @@ def context_line(c):
         link += f' · <a href="../..{esc(url)}">{esc(title)}</a>'
     if 'curve_guide' in c:
         link += f' · <a href="../..{esc(c["curve_guide"])}">Curves, Particles and Symmetry</a>'
+    if 'physics_guide' in c:
+        link += f' · <a href="../..{esc(c["physics_guide"])}">Theoretical physics</a>'
     if 'count_experiment' in c:
         anchor, title = c['count_experiment']
         link += f' · <a href="../../numerical-count/#{anchor}">{esc(title)} (interactive)</a>'
@@ -312,7 +317,7 @@ def sitemap(source, papers):
         loc = entry.find(f'{{{SITEMAP}}}loc')
         if loc is not None and loc.text.startswith(BASE + '/papers/') and loc.text != BASE + '/papers/':
             tree.remove(entry)
-    for slug in ['mathematics-ranking', *(p['slug'] for p in papers)]:
+    for slug in ['mathematics-ranking', 'physics-ranking', *(p['slug'] for p in papers)]:
         entry = ET.SubElement(tree, f'{{{SITEMAP}}}url')
         ET.SubElement(entry, f'{{{SITEMAP}}}loc').text = f'{BASE}/papers/{slug}/'
     ET.indent(tree, space='  ')

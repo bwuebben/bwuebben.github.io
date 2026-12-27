@@ -25,7 +25,7 @@ subject guides, `/explorers/`, `/gallery/`, `/writing/` and its interactive essa
 
 The Research Programs menu starts with Overview, followed by the six topic guides
 and the focused programme guides, grouped under Topic guides, Focused guides and Atlas. The Atlas subsection links Degeneration to its interactive paper atlas.
-The focused guides are Atiyah–Floer theory, Stability & Degeneration, Categorical Kähler Geometry, Open FJRW theory, Calabi–Yau smoothability, Universal curve counting, From Curve Counts to Harmonic Forms and Curves, Particles and Symmetry. Equivariant Quantum Geometry has its own section and manuscript group in Geometry & moduli. In `site.json`,
+The focused guides are Atiyah–Floer theory, Stability & Degeneration, Categorical Kähler Geometry, Open FJRW theory, Calabi–Yau smoothability, Universal curve counting, Theoretical physics, From Curve Counts to Harmonic Forms and Curves, Particles and Symmetry. Equivariant Quantum Geometry has its own section and manuscript group in Geometry & moduli. In `site.json`,
 an optional `heading` on a menu link inserts a section label before that link.
 
 Every public HTML page uses the same ∑ browser-tab icon, defined once in
@@ -225,9 +225,10 @@ with Playwright and Chromium to test search, titles, identifiers, reading
 suggestions and keyboard access to the additional links. Set
 `BROWSER_CHANNEL=chrome` for installed Chrome.
 
-The catalogue introduction links to [Selected papers in mathematics](papers/mathematics-ranking/).
-The selection, order and explanations live in
-`data/mathematics-ranking.json`. The editorial build takes the paper titles from the catalogue.
+The catalogue introduction links to [Selected papers in mathematics](papers/mathematics-ranking/)
+and [Selected papers in theoretical physics](papers/physics-ranking/).
+The selections, order and explanations live in `data/mathematics-ranking.json`
+and `data/physics-ranking.json`. The editorial build takes the titles from the catalogue.
 
 Preview the checked-in pages without installing any dependencies:
 
@@ -675,6 +676,18 @@ JavaScript. The guide uses `shared_papers` to give each manuscript a second
 reading route while preserving the existing subject catalogue and paper links.
 Test the local preview with
 `node tools/check-harmonic-forms.cjs http://127.0.0.1:8000`.
+
+### Theoretical physics
+
+The [focused guide](research/theoretical-physics/) groups papers by physical
+question across the subject guides. The [topic guide](research/physics/) keeps
+its detailed programme notes. Edit the account and figures in
+`content/theoretical-physics.html` and the reading order in `tools/physics_guide.py`.
+Each entry also links back from the paper page to the relevant question.
+The build checks coverage of the physics selection, the topic guide and its
+companion list. Run `node tools/check-theoretical-physics.cjs http://127.0.0.1:8000`
+against the local preview to check the routes, the reading lists and all seven
+positions of the six-qubit experiment.
 
 ### Curves, Particles and Symmetry
 

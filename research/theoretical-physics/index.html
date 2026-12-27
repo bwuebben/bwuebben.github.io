@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theoretical physics — Bernd Johannes Wuebben</title><meta name="description" content="A guide to my work on supersymmetric bound states, wrapped membranes, topological strings, gauge duality, compactification and black-hole information.">
+<meta name="author" content="Bernd Johannes Wuebben"><link rel="canonical" href="https://bwuebben.github.io/research/theoretical-physics/">
+<meta property="og:title" content="Theoretical physics"><meta property="og:description" content="A guide to my work on supersymmetric bound states, wrapped membranes, topological strings, gauge duality, compactification and black-hole information.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://bwuebben.github.io/research/theoretical-physics/">
+<meta property="og:image" content="https://bwuebben.github.io/assets/social-card.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Bernd Wuebben — Updates" href="/feed.xml">
+<!-- site:styles -->
+<link rel="stylesheet" href="../../assets/theme.css?v=92270714b8f4">
+<link rel="stylesheet" href="../../assets/style.css?v=4ba6ecad853f">
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)">
+<script defer src="../../assets/navigation.js?v=59a74855a451"></script>
+<script defer src="../../assets/analytics.js?v=3ebf269ec1c7" data-measurement-id="G-03YWPDZM7Z"></script>
+<!-- /site:styles -->
+<link rel="stylesheet" href="/assets/editorial.css?v=6558f421ed29">
+<link rel="stylesheet" href="/assets/theoretical-physics.css?v=ad12544663f1"><script src="/assets/theoretical-physics.js?v=398389dcb5fa" defer></script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>∑</text></svg>">
+</head><body class="editorial physics-guide">
+<!-- site:navigation -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="../../">Home</a></li>
+      <li>
+        <details class="nav-group is-current has-sections" name="site-menu">
+          <summary>Research Programs</summary>
+          <ul class="nav-submenu">
+            <li><a href="../">Overview</a></li>
+            <li class="nav-submenu-heading" role="presentation">Topic guides</li>
+            <li><a href="../markets/">Markets &amp; inference</a></li>
+            <li><a href="../topology/">Knots, four-manifolds &amp; Floer theory</a></li>
+            <li><a href="../calabi-yau/">Calabi–Yau transitions</a></li>
+            <li><a href="../geometry/">Geometry &amp; moduli</a></li>
+            <li><a href="../physics/">Geometry, gravity &amp; information</a></li>
+            <li><a href="../ai-institutions/">AI, institutions &amp; power</a></li>
+            <li class="nav-submenu-heading" role="presentation">Focused guides</li>
+            <li><a href="../curves-particles-and-symmetry/">Curves, Particles and Symmetry</a></li>
+            <li><a href="../geometry/from-curve-counts-to-harmonic-forms/">From Curve Counts to Harmonic Forms</a></li>
+            <li><a href="./" aria-current="page">Theoretical physics</a></li>
+            <li><a href="../topology/atiyah-floer/">Atiyah–Floer theory</a></li>
+            <li><a href="../geometry/quantitative-moduli/">Stability &amp; Degeneration</a></li>
+            <li><a href="../geometry/categorical-kahler-geometry/">Categorical Kähler Geometry</a></li>
+            <li><a href="../geometry/open-fjrw/">Open FJRW theory</a></li>
+            <li><a href="../calabi-yau/smoothability/">Calabi–Yau smoothability</a></li>
+            <li><a href="../calabi-yau/universal-curve-counting/">Universal curve counting</a></li>
+            <li class="nav-submenu-heading" role="presentation">Atlas</li>
+            <li><a href="../geometry/quantitative-moduli/atlas/">Degeneration</a></li>
+          </ul>
+        </details>
+      </li>
+      <li>
+        <details class="nav-group" name="site-menu">
+          <summary>Explorers</summary>
+          <ul class="nav-submenu">
+            <li><a href="../../explorers/">Visual companions</a></li>
+            <li><a href="../../pillowcase-explorer/">Pillowcase</a></li>
+            <li><a href="../../conifold-lab/">Conifold Transitions</a></li>
+            <li><a href="../../cobordism-explorer/">Atiyah–Floer Cobordism</a></li>
+            <li><a href="../../beyond-hrp-lab/">Beyond HRP</a></li>
+            <li><a href="../../at-the-wall/">At the Wall</a></li>
+            <li><a href="../../when-walls-collide/">When Walls Collide</a></li>
+            <li><a href="../../singularity-microscope/">The Singularity Microscope</a></li>
+            <li><a href="../../geometry-particles/">When Geometry Makes Particles Light</a></li>
+            <li><a href="../../numerical-count/">What a Numerical Count Forgets</a></li>
+          </ul>
+        </details>
+      </li>
+      <li>
+        <details class="nav-group" name="site-menu">
+          <summary>Writing</summary>
+          <ul class="nav-submenu">
+            <li><a href="../../writing/">Essays &amp; poem</a></li>
+            <li><a href="../../not-enough.html">Not Enough</a></li>
+            <li><a href="../../writing/institutional-knowledge/">Institutional knowledge</a></li>
+            <li><a href="../../writing/physical-limits/">Physical limits</a></li>
+            <li><a href="../../writing/one-law/">Black holes &amp; markets</a></li>
+            <li><a href="../../writing/one-year-per-year/">One year per year</a></li>
+            <li><a href="../../writing/nobody-did-it/">Nobody did it</a></li>
+            <li><a href="../../writing/broken-things/">Broken things</a></li>
+            <li><a href="../../writing/who-vouches/">Who vouches</a></li>
+            <li><a href="../../writing/two-failures/">Two ways to fail</a></li>
+            <li><a href="../../writing/balance-point/">Balance point</a></li>
+            <li><a href="../../writing/nothing-condenses-alone/">Nothing condenses alone</a></li>
+            <li><a href="../../math-and-ai/">Mathematics &amp; AI</a></li>
+            <li><a href="../../poem.html">Gradient of Mind</a></li>
+          </ul>
+        </details>
+      </li>
+      <li><a href="../../papers/">Papers</a></li>
+      <li><a href="../../gallery/">Gallery</a></li>
+      <li><a href="../../updates/">Updates</a></li>
+      <li><a href="../../about/">About</a></li>
+    </ul>
+  </nav>
+</header>
+<!-- /site:navigation -->
+<main id="main" class="edition" tabindex="-1"><header class="physics-opening">
+  <div>
+    <p class="kicker"><a href="/research/">Research</a> / Focused guide</p>
+    <h1>Theoretical physics</h1>
+    <p class="intro">Prepare any one of ten bound states. Switch off the parameter that binds them. Repeat the experiment and measure the energy. Each preparation gives exactly the same mean. Yet six states escape and four stay bound.</p>
+    <p>What else should we measure? I keep coming back to this question, whether I am trying to identify a particle in a string compactification or to decide what the radiation from a black hole tells us about what fell in.</p>
+    <div class="entry-links">
+      <a class="quiet-link" href="#contents">Browse by subject <span aria-hidden="true">↓</span></a>
+      <a class="quiet-link" href="/papers/physics-ranking/">Selected papers in theoretical physics <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <figure class="physics-wall">
+    <svg viewBox="0 0 480 274" role="img" aria-labelledby="wall-title wall-desc">
+      <title id="wall-title">Ten bound states approach the threshold</title>
+      <desc id="wall-desc">The two triplets with opposite Higgs charges escape in opposite directions along a scalar field. The four neutral states remain bound. The lines indicate the fate of each state.</desc>
+      <defs>
+        <g id="triplet" fill="currentColor">
+          <circle cx="112" cy="65" r="6"/><circle cx="133" cy="65" r="6"/><circle cx="154" cy="65" r="6"/>
+          <g fill="none" stroke="currentColor" stroke-width="1.9">
+            <path d="M112 65 C112 119 94 143 23 143 m8 -5 -8 5 8 5"/>
+            <path d="M133 65 C133 138 104 162 23 162 m8 -5 -8 5 8 5"/>
+            <path d="M154 65 C154 154 119 181 23 181 m8 -5 -8 5 8 5"/>
+          </g>
+        </g>
+        <g id="neutral" fill="currentColor">
+          <circle cy="65" r="6"/><circle cy="210" r="6"/>
+          <path d="M0 65V210" stroke="currentColor" stroke-width="1.9"/>
+        </g>
+      </defs>
+      <g class="triplets">
+        <use href="#triplet"/><use href="#triplet" transform="translate(480 0) scale(-1 1)"/>
+      </g>
+      <g class="neutral">
+        <use href="#neutral" x="208.5"/><use href="#neutral" x="229.5"/>
+        <use href="#neutral" x="250.5"/><use href="#neutral" x="271.5"/>
+      </g>
+      <g text-anchor="middle" fill="currentColor">
+        <text x="240" y="31">Ten ground states</text>
+        <text x="76" y="248">Three escape</text>
+        <text x="240" y="248">Four remain</text>
+        <text x="404" y="248">Three escape</text>
+      </g>
+    </svg>
+    <figcaption>The weak-binding limit in framed U(2) quantum mechanics. The arrows mark opposite directions in field space.</figcaption>
+  </figure>
+</header>
+
+<nav id="contents" aria-label="Physics by subject" tabindex="-1" data-return-label="Subjects">
+  <ol><li><a href="#threshold"><span>01</span>Supersymmetric quantum mechanics</a></li>
+<li><a href="#particles"><span>02</span>Wrapped membranes and spin</a></li>
+<li><a href="#circles"><span>03</span>Topological strings</a></li>
+<li><a href="#vacua"><span>04</span>Gauge duality and mirror symmetry</a></li>
+<li><a href="#photons"><span>05</span>M-theory on compact threefolds</a></li>
+<li><a href="#scattering"><span>06</span>Heterotic strings on K3</a></li>
+<li><a href="#radiation"><span>07</span>Black holes and quantum information</a></li></ol>
+</nav>
+
+<section class="physics-topic" id="threshold">
+  <div class="physics-text">
+    <p class="kicker"><span>01</span> Supersymmetric quantum mechanics</p>
+    <h2>Which states stay bound?</h2>
+    <p>Put a detector in a small ball around the origin in field space. As the binding weakens, the probability of finding any of the six escaping states there tends to zero. For the other four it stays positive. This distinction holds even at the instant of release.</p>
+    <p>In this framed U(2) model a real parameter, the Fayet–Iliopoulos parameter, controls the binding. The wall is the point where it vanishes. If we switch the parameter from <i>a</i> to zero, the mean energy after the switch is exactly <i>a</i>². The four states neutral under a global Higgs rotation converge to a basis of all the normalizable ground states at the wall. How can their mean energy after the switch match that of the six that escape? A positive reading becomes increasingly rare, but those rare readings account for the entire mean.</p>
+    <p>The six form two spin-one triplets with opposite Higgs charges. Even their full energy distributions agree. Measure the sign of the trace of the vector scalar instead. Near the wall it identifies the triplet with probability approaching one.</p>
+    <p>Two other models show what can go wrong at zero energy. On Eguchi–Hanson space, keeping only the ground states can double a transition amplitude. On two intersecting branches, each branch has a vacuum for motion across it, yet the full system has no normalizable ground state.</p>
+</div>
+  <aside aria-label="Supersymmetric quantum mechanics papers">
+    <h3>Papers in reading order</h3><ul><li><a href="/papers/four-bound-states-fi-wall/">Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics</a></li>
+<li><a href="/papers/framed-wall-scattering/">From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall</a></li>
+<li><a href="/papers/threshold-matrix-elements/">Threshold Contributions to Supersymmetric Matrix Elements on Eguchi–Hanson Space</a></li>
+<li><a href="/papers/two-quaternionic-branches/">Absence of Normalizable Ground States in a Model with Two Quaternionic Branches</a></li></ul></aside>
+</section>
+
+<section class="physics-topic" id="particles">
+  <div class="physics-text">
+    <p class="kicker"><span>02</span> Wrapped membranes and spin</p>
+    <h2>When does a curve count give a particle?</h2>
+    <p>A membrane wrapped around a curve can look like a particle in the remaining dimensions. At twice the wrapping charge, two particles moving independently can contribute to the same count as a single bound pair. How can we separate them?</p>
+    <p>In a resolved model of points in a plane, each possible separation into clusters contributes a term. After removing these terms and the free motion of the centre, the remaining expression counts square-integrable solutions of a Dirac equation, with their symmetry weights. For a general genus-two curve taken twice, with two normal lines of degree one and canonical product, the result has the spin content of two triplets and four singlets.</p>
+    <p>There is a precise way to test the proposed spin on the curve itself. Raising spin three times must give zero on a triplet. On the ten geometric classes the proposed operation, multiplication by a determinant class, can give a nonzero result. The two chains have lengths four and two. Sorting the classes by a filtration coming from the support of the sheaves and working on its successive quotients gives two chains of length three.</p>
+    <p>The agreement with the framed model is suggestive. The framing adds matter to the quantum mechanics. Whether two wrapped membranes bind in the theory without that extra matter remains open.</p>
+    <p class="physics-more"><a href="/research/curves-particles-and-symmetry/#states">Compare the ten classes and their symmetries <span aria-hidden="true">↗</span></a></p>
+</div>
+  <aside aria-label="Wrapped membranes and spin papers">
+    <h3>Papers in reading order</h3><ul><li><a href="/papers/curves-particles-and-symmetry/">Curves, Particles and Symmetry</a></li>
+<li><a href="/papers/dirac-hilbert-schemes/">Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials</a></li>
+<li><a href="/papers/witten-genus-two-double/">Witten deformation and the determinant class on a genus-two double</a></li></ul><details><summary>Further reading</summary><ul><li><a href="/papers/what-belongs-to-a-curve/">What belongs to a curve? Multiple covers, circle exchange and elementary states</a></li>
+<li><a href="/papers/genus-two-double/">Two gradings on the vanishing cycles of a genus-two double</a></li>
+<li><a href="/papers/hitchin-dirac-three-points/">Hitchin cohomology and Dirac kernels on the Hilbert scheme of three points</a></li>
+<li><a href="/papers/balanced-genus-two-triple/">Vanishing cycles of a balanced genus-two triple</a></li>
+<li><a href="/papers/ordinary-classes-hilbert-schemes/">Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points</a></li></ul></details></aside>
+</section>
+
+<section class="physics-topic" id="circles">
+  <div class="physics-text">
+    <p class="kicker"><span>03</span> Topological strings</p>
+    <h2>How can a rotation count curves?</h2>
+    <p>Hold the wrapping charge fixed. The topological string still depends on its coupling. In one geometric description a variable keeps track of the Euler characteristic of a sheaf on the curve. In another the same variable measures a rotation of a plane.</p>
+    <p>The two descriptions come from choosing different circles in one Calabi–Yau fivefold. The first circle fixes a neighbourhood of a curve with two normal line bundles of equal degree. The second fixes the curve times a plane. On this product the contributions above the minimum Euler characteristic vanish in the original comparison. The rotation weights there recover the whole series on the other side, in every positive degree for a curve of positive genus.</p>
+    <p>Now vary one normal line bundle while keeping the product of the two fixed. A term that gives zero on every individual threefold detects a divisor in the family, the locus where the varying line bundle has a section. The refined identity retains this information even when the two rotation weights vary independently.</p>
+    <p class="physics-more"><a href="/numerical-count/#family">See what a numerical count forgets <span aria-hidden="true">↗</span></a></p>
+</div>
+  <aside aria-label="Topological strings papers">
+    <h3>Papers in reading order</h3><ul><li><a href="/papers/circle-exchange-local-curves/">The topological string on balanced local curves from two circle actions on a Calabi–Yau fivefold</a></li>
+<li><a href="/papers/all-orders-circle-exchange/">Circle exchange for stable pairs on balanced local curves</a></li>
+<li><a href="/papers/circle-exchange-before-index/">Circle exchange before taking the stable-pair index</a></li></ul><details><summary>Further reading</summary><ul><li><a href="/papers/refined-circle-exchange-local-curves/">The first variation and the one-mark coefficient of circle exchange for balanced local curves</a></li>
+<li><a href="/papers/quadratic-cubic-circle-exchange/">The quadratic and cubic coefficients of circle exchange for balanced local curves</a></li>
+<li><a href="/papers/spectral-cover-poles/">Spectral covers and poles of the stable-pair index on balanced local curves</a></li>
+<li><a href="/papers/spectral-cubic-crossing-formula/">A crossing formula for the refined index of spectral cubics through length three</a></li></ul></details></aside>
+</section>
+
+<section class="physics-topic" id="vacua">
+  <div class="physics-text">
+    <p class="kicker"><span>04</span> Gauge duality and mirror symmetry</p>
+    <h2>Can two theories agree vacuum by vacuum?</h2>
+    <p>Suppose two vacua contribute weights <i>u</i> and <i>v</i> to a twisted index on a surface of genus two. Adding a handle changes the sum from <i>u</i> + <i>v</i> to <i>u</i>² + <i>v</i>². Knowing the first sum leaves the product <i>uv</i> undetermined. So a successful comparison at genus two can still fail at genus three.</p>
+    <p>The two three-dimensional gauge theories in this comparison even start with different numbers of variables. One-flavour ADHM theory has one set of gauge holonomies. Level-one ABJM theory has two. For generic matter parameters a reversible construction recovers two sets from one and pairs all regular solutions of the Bethe equations at every rank. It preserves the weight for adding a handle and the three independent flux operators. Each pair then agrees in every genus for the common fluxes. On the ABJM side the first two fluxes must have even sum.</p>
+    <p>Following the motion of each solution as a rotation weight varies gives more. Derivatives of the flux and handle operators recover the Chern character of the family index in the preceding question. How a wrapped membrane produces these operators is still open.</p>
+    <p>The last two papers test mirror symmetry at individual fixed points. There is a surprise already for two points in the plane. Two formal series can be matched separately, yet after analytic continuation a pole in one contribution cancels against the other.</p>
+</div>
+  <aside aria-label="Gauge duality and mirror symmetry papers">
+    <h3>Papers in reading order</h3><ul><li><a href="/papers/adhm-abjm-bethe-vacua/">A Correspondence between ADHM and ABJM Bethe Vacua</a></li>
+<li><a href="/papers/stable-pair-bethe-families/">A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves</a></li>
+<li><a href="/papers/framed-vertex-exchange/">Formal vertex exchange in arbitrary framing rank</a></li>
+<li><a href="/papers/hilbert-vertex-mirror/">Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane</a></li></ul></aside>
+</section>
+
+<section class="physics-topic" id="photons">
+  <div class="physics-text">
+    <p class="kicker"><span>05</span> M-theory on compact threefolds</p>
+    <h2>Which singularities share a photon?</h2>
+    <p>A singularity of a compact Calabi–Yau threefold can support a local five-dimensional field theory. A photon that travels through the bulk can couple to several such theories. Once it does, a field that could condense in isolation may have to condense together with a field at another singularity.</p>
+    <p>In two examples, smoothing thirty nodes and deforming a cone in the same local way leaves a single node. Surround it with a small linking sphere. In one compactification a surviving photon measures unit electric charge there. In the other every bulk photon measures zero. The difference comes from how the same local geometry sits inside the compact space.</p>
+    <p>In a related transition two nodes and an interacting E₂ sector can Higgs only together. Continuing the periods determines the quantum couplings of the surviving vectors. Under regularity assumptions on the effective supergravity, the transverse Higgs branch in the four-particle example retains its ℂ²/ℤ₄ singularity even at finite Planck mass. Identifying the microscopic vacuum at the strongly coupled point is a further problem.</p>
+    <p class="physics-more"><a href="/writing/nothing-condenses-alone/">Read “Nothing condenses alone” <span aria-hidden="true">↗</span></a></p>
+</div>
+  <aside aria-label="M-theory on compact threefolds papers">
+    <h3>Papers in reading order</h3><ul><li><a href="/papers/compact-higgs-global-constraints/">Global Constraints on Higgsing Localized Five-Dimensional Sectors in Compact M-Theory Vacua</a></li>
+<li><a href="/papers/compact-higgs-quantum-transition/">Bulk Gauging and Quantum Couplings across a Compact Higgs Transition</a></li>
+<li><a href="/papers/compact-higgs-finite-planck/">The Higgs Branch of a Compact Calabi–Yau Transition at Finite Planck Mass</a></li>
+<li><a href="/papers/compact-higgs-magnetic-sheaves/">Magnetic Sheaves and Stability Walls in a Compact Calabi–Yau Transition</a></li></ul><details><summary>Further reading</summary><ul><li><a href="/papers/cy-mixed-smoothing/">Smoothing Calabi–Yau threefolds with nodes and del Pezzo cone points</a></li>
+<li><a href="/papers/partial-smoothings-degree-six/">Partial smoothings of Calabi–Yau threefolds with degree-six del Pezzo cone points</a></li></ul></details></aside>
+</section>
+
+<section class="physics-topic" id="scattering">
+  <div class="physics-text">
+    <p class="kicker"><span>06</span> Heterotic strings on K3</p>
+    <h2>When must a light vector be kept?</h2>
+    <p>On a smooth K3 surface a change in the internal gauge bundle can make three vector particles light. In the heterotic compactification studied here, two deformation amplitudes <i>a</i> and <i>b</i> give squared masses proportional at leading order to <i>b</i>², <i>a</i>² and <i>a</i>² + <i>b</i>². Taking <i>b</i> much smaller than <i>a</i> opens a wide energy interval in which just one of the three vectors can be excited.</p>
+    <p>Scatter two massless bundle scalars. Far below the lightest mass, the curvature of their moduli space describes the interaction. At energies comparable to that mass the exchange of the light vector becomes visible. The calculation includes all the internal vector and scalar modes. An exact cancellation between a contact term and scalar exchange keeps the error small even as the hierarchy grows.</p>
+    <p>This gives the complete leading Yang–Mills tree amplitude up to a uniform quadratic error below the heavier masses and away from the light poles. The next heterotic tree coefficient is only partly known.</p>
+    <p class="physics-more"><a href="/geometry-particles/">Vary the two deformations and examine the scattering <span aria-hidden="true">↗</span></a></p>
+</div>
+  <aside aria-label="Heterotic strings on K3 papers">
+    <h3>Papers in reading order</h3><ul><li><a href="/papers/heterotic-k3-enhancement/">Light vectors and scalar interactions near heterotic K3 gauge enhancement</a></li></ul><details><summary>Further reading</summary><ul><li><a href="/papers/local-hym-reduction/">Quantitative local models for Hermitian–Einstein metrics</a></li>
+<li><a href="/papers/relative-metrics-reducible-yang-mills/">Relative metric estimates near reducible Yang–Mills connections</a></li></ul></details></aside>
+</section>
+
+<section class="physics-topic" id="radiation">
+  <div class="physics-text">
+    <p class="kicker"><span>07</span> Black holes and quantum information</p>
+    <h2>Has the information come out?</h2>
+    <p>Release six qubits one at a time. Pair the first with the fourth, the second with the fifth and the third with the sixth. Each pair is maximally entangled. A pair contributes one bit to the radiation entropy while only one of its members has come out.</p>
+    <figure class="emission">
+      <svg viewBox="0 0 360 120" role="img" aria-labelledby="pairs-title pairs-desc">
+        <title id="pairs-title">The six qubits in order of emission</title>
+        <desc id="pairs-desc">The three arcs connect the members of each entangled pair. At three emissions all three pairs cross the boundary.</desc>
+        <g class="bonds" fill="none" stroke-width="2">
+          <path d="M55 87 C55 -10 205 -10 205 87"/>
+          <path d="M105 87 C105 -10 255 -10 255 87"/>
+          <path d="M155 87 C155 -10 305 -10 305 87"/>
+        </g>
+        <path class="cut" d="M0 4V115" transform="translate(180 0)" stroke-dasharray="3 3"/>
+        <g class="qubits">
+          <circle cx="55" cy="87" r="13"/><circle cx="105" cy="87" r="13"/><circle cx="155" cy="87" r="13"/>
+          <circle cx="205" cy="87" r="13"/><circle cx="255" cy="87" r="13"/><circle cx="305" cy="87" r="13"/>
+        </g>
+        <g class="qubit-labels" text-anchor="middle">
+          <text x="55" y="92">1</text><text x="105" y="92">2</text><text x="155" y="92">3</text>
+          <text x="205" y="92">4</text><text x="255" y="92">5</text><text x="305" y="92">6</text>
+        </g>
+      </svg>
+      <div class="emission-control" hidden>
+        <label for="emitted">Qubits released</label><output for="emitted">3 of 6 · 3 bits</output>
+        <input id="emitted" type="range" min="0" max="6" value="3" step="1">
+      </div>
+      <figcaption>Count the pairs that cross the dashed line. As the six qubits come out, the radiation entropy rises and falls through 0, 1, 2, 3, 2, 1, 0 bits.</figcaption>
+    </figure>
+    <p>Does this Page curve tell us that the radiation carries the information that went in? Consider two quantum channels. One encodes the input reversibly. The other discards the input and always emits these three pairs. Choose an input that the first channel encodes as the same three pairs. Now the two channels agree on the complete radiation state at every step. Even a perfect measurement of the radiation from that preparation cannot distinguish them.</p>
+    <p>Change the preparation. Entangle the input with a reference that stays outside. At the end the first channel preserves all the entanglement with the reference. The second leaves the radiation and reference uncorrelated. This finite-dimensional example tells us what to ask of a model of black-hole evaporation. A calculation of recovery in such a model remains to be done.</p>
+    <p>The shape of the Page curve itself poses a different problem. In one evaporation model, averaging over a broad symmetric distribution of horizon areas misses half a bit at the Page point. In a canonical random-state model, critical fluctuations change the growth of the transition width from the square root of the entropy to its three-quarter power.</p>
+    <p class="physics-more"><a href="/not-enough.html">Read “Not Enough” on black holes and information <span aria-hidden="true">↗</span></a></p>
+</div>
+  <aside aria-label="Black holes and quantum information papers">
+    <h3>Papers in reading order</h3><ul><li><a href="/papers/page-curve-not-enough/">The Page Curve Is Not Enough: Universality, Ensemble Dependence, and Microscopic Ambiguity in Black Hole Information Recovery</a></li>
+<li><a href="/papers/page-curve-transition/">The Page Curve Through the Transition: An Order-One Correction to the Diagonal Approximation</a></li>
+<li><a href="/papers/page-curve-higher-dimensions/">The Page Curve in Higher Dimensions: Phase Transitions, Critical Phenomena, and Finite-Size Broadening</a></li></ul><details><summary>Further reading</summary><ul><li><a href="/papers/hawking-to-marchenko-pastur/">From Hawking to Marchenko–Pastur: A Guide to the Page Curve and Beyond</a></li>
+<li><a href="/papers/informational-singularities/">Informational Singularities and the Completion of Gravity: Replica Wormholes, Indeterminism, and Cosmic Censorship</a></li></ul></details></aside>
+</section>
+
+<nav class="physics-end" aria-label="More on the research">
+  <a href="/papers/physics-ranking/">Selected papers in theoretical physics <span aria-hidden="true">↗</span></a>
+  <a href="/research/physics/">Geometry, gravity &amp; information <span aria-hidden="true">↗</span></a>
+  <a href="/papers/">All papers <span aria-hidden="true">↗</span></a>
+</nav>
+<footer class="edition-footer"><span>Bernd Johannes Wuebben<br>Finance · Mathematics · Theoretical Physics</span><nav aria-label="Footer"><a href="/about/">About &amp; contact</a><a href="/updates/">Updates</a><a href="/feed.xml">RSS</a><a href="/privacy/">Privacy</a><a href="https://scholar.google.com/citations?user=uCkoy4IAAAAJ">Google Scholar ↗</a></nav></footer></main></body></html>
