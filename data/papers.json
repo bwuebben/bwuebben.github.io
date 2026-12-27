@@ -7482,6 +7482,10 @@
         {
           "label": "Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points",
           "url": "https://bwuebben.github.io/papers/ordinary-classes-hilbert-schemes/"
+        },
+        {
+          "label": "Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics",
+          "url": "https://bwuebben.github.io/papers/four-bound-states-fi-wall/"
         }
       ],
       "verified_on": "2026-12-23",
@@ -9081,6 +9085,10 @@
         {
           "label": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
           "url": "https://bwuebben.github.io/papers/framed-wall-scattering/"
+        },
+        {
+          "label": "Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics",
+          "url": "https://bwuebben.github.io/papers/four-bound-states-fi-wall/"
         }
       ],
       "verified_on": "2026-12-25",
@@ -9219,6 +9227,10 @@
         {
           "label": "Absence of Normalizable Ground States in a Model with Two Quaternionic Branches",
           "url": "https://bwuebben.github.io/papers/two-quaternionic-branches/"
+        },
+        {
+          "label": "Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics",
+          "url": "https://bwuebben.github.io/papers/four-bound-states-fi-wall/"
         }
       ],
       "verified_on": "2026-12-26",
@@ -9280,6 +9292,10 @@
         {
           "label": "Absence of Normalizable Ground States in a Model with Two Quaternionic Branches",
           "url": "https://bwuebben.github.io/papers/two-quaternionic-branches/"
+        },
+        {
+          "label": "Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics",
+          "url": "https://bwuebben.github.io/papers/four-bound-states-fi-wall/"
         }
       ],
       "verified_on": "2026-12-26",
@@ -9546,6 +9562,71 @@
         "source_commit": "f1dcf6aaa231a3fd8dc48f7bbf6a4a9b7d0bfd46",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "bethe_curve/main.pdf"
+      }
+    },
+    {
+      "slug": "four-bound-states-fi-wall",
+      "catalogue_title": "Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics",
+      "catalogue_anchor": "four-bound-states-fi-wall",
+      "title": "Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-26",
+      "revision_date": "2026-12-27",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25700163",
+        "url": "https://doi.org/10.5281/zenodo.25700163",
+        "version_doi": "10.5281/zenodo.25700164",
+        "deposited_at": "2026-12-27T22:57:36.337792+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25700163",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/neutral_wall_states/main.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/neutral_wall_states"
+        }
+      ],
+      "related": [
+        {
+          "label": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
+          "url": "https://bwuebben.github.io/papers/framed-wall-scattering/"
+        },
+        {
+          "label": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+          "url": "https://bwuebben.github.io/papers/dirac-hilbert-schemes/"
+        },
+        {
+          "label": "Threshold Contributions to Supersymmetric Matrix Elements on Eguchi–Hanson Space",
+          "url": "https://bwuebben.github.io/papers/threshold-matrix-elements/"
+        },
+        {
+          "label": "Witten deformation and the determinant class on a genus-two double",
+          "url": "https://bwuebben.github.io/papers/witten-genus-two-double/"
+        }
+      ],
+      "verified_on": "2026-12-27",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/087bf12fc8ec509b3adf60ebdb7039d48949c06f/neutral_wall_states/abstract.tex",
+      "abstract_html": "<p>We determine which supersymmetric bound states survive at zero Fayet–Iliopoulos parameter in massless <math aria-label=\"U(2)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x00055;</mi><mo stretchy=\"false\">&#x00028;</mo><mn>2</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> quantum mechanics with four real supercharges and one real vector scalar. We take one fundamental, a traceless adjoint and two twisted adjoints, with the Fermi couplings pairing the infinitesimal gauge action on ordinary matter with the twisted adjoints. With no determinant source we find exactly ten normalizable ground states at every positive real Fayet–Iliopoulos parameter <math aria-label=\"a\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi></mrow></math>. Earlier work showed that two charged spatial triplets escape along the trace of the vector scalar. We prove that the four states neutral under the global Higgs circle converge in a parallel frame to an orthonormal basis of the entire threshold kernel, with norm error <math aria-label=\"o(a^b)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>o</mi><mo stretchy=\"false\">&#x00028;</mo><msup><mi>a</mi><mi>b</mi></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math> for every <math aria-label=\"0 &lt; b &lt; 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>0</mn><mo>&#x0003C;</mo><mi>b</mi><mo>&#x0003C;</mo><mn>1</mn></mrow></math>. They form the defining representation of the <math aria-label=\"Sp(2)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mrow><mi mathvariant=\"normal\">S</mi><mi mathvariant=\"normal\">p</mi></mrow><mo stretchy=\"false\">&#x00028;</mo><mn>2</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> rotating the twisted adjoints. In the common scalar channel the central fermions force a neutral state to carry one unit of transverse Higgs weight. A dilation identity excludes this mode. To rule out escape at intermediate scales we control the current through eigenvalue collisions after two successive normalizations. A sudden switch to zero gives all ten states the same mean energy <math aria-label=\"a²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>a</mi><mn>2</mn></msup></mrow></math>. The triplets release this energy on the scale <math aria-label=\"a²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>a</mi><mn>2</mn></msup></mrow></math>. For a neutral state, positive energies occur with probability <math aria-label=\"a^(2+o(1))\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>a</mi><mrow><mn>2</mn><mo>&#x0002B;</mo><mi>o</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></msup></mrow></math> and every window shrinking to zero carries a vanishing fraction of the mean.</p>",
+      "pdf": {
+        "sha256": "c38c21cfcc341415a999a234dfd645a85fdba00b711017485d0056418dfd17d3",
+        "size_bytes": 493523,
+        "pages": 49,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/087bf12fc8ec509b3adf60ebdb7039d48949c06f/neutral_wall_states/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/neutral_wall_states/main.pdf",
+        "source_commit": "087bf12fc8ec509b3adf60ebdb7039d48949c06f",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "neutral_wall_states/main.pdf"
       }
     }
   ]

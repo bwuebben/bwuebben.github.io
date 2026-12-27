@@ -1224,5 +1224,15 @@
       "paper": "all-orders-circle-exchange",
       "reason": "Compare the calculation in rational Chow with the integral identity over the Picard variety."
     }
+  ],
+  "four-bound-states-fi-wall": [
+    {
+      "paper": "framed-wall-scattering",
+      "reason": "Follow the six escaping states. The two triplets have identical energy distributions, yet the outgoing waves remember the sign of the charge."
+    },
+    {
+      "paper": "dirac-hilbert-schemes",
+      "reason": "Where do the ten states come from? The resolved two-point space gives the character used in the positive-parameter count."
+    }
   ]
 }

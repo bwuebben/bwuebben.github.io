@@ -49,6 +49,7 @@ PAPER_GROUPS = [
         "genus-two-double",
         "dirac-hilbert-schemes",
         "framed-wall-scattering",
+        "four-bound-states-fi-wall",
         "threshold-matrix-elements",
         "two-quaternionic-branches",
         "hitchin-dirac-three-points",
