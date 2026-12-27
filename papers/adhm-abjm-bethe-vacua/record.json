@@ -1,0 +1,61 @@
+{
+  "slug": "adhm-abjm-bethe-vacua",
+  "catalogue_title": "A Correspondence between ADHM and ABJM Bethe Vacua",
+  "catalogue_anchor": "adhm-abjm-bethe-vacua",
+  "title": "A Correspondence between ADHM and ABJM Bethe Vacua",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-27",
+  "revision_date": "2026-12-27",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25692891",
+    "url": "https://doi.org/10.5281/zenodo.25692891",
+    "version_doi": "10.5281/zenodo.25692892",
+    "deposited_at": "2026-12-27T16:58:25.656771+00:00"
+  },
+  "citation_doi": "10.5281/zenodo.25692891",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/adhm_abjm/main.pdf"
+    },
+    {
+      "label": "LaTeX source and checks",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/adhm_abjm"
+    }
+  ],
+  "related": [
+    {
+      "label": "Spectral covers and poles of the stable-pair index on balanced local curves",
+      "url": "https://bwuebben.github.io/papers/spectral-cover-poles/"
+    },
+    {
+      "label": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+      "url": "https://bwuebben.github.io/papers/hilbert-vertex-mirror/"
+    },
+    {
+      "label": "Circle exchange for stable pairs on balanced local curves",
+      "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+    }
+  ],
+  "verified_on": "2026-12-27",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/3229c61a248679a923f6c4dae91613be83ce1c35/adhm_abjm/abstract.tex",
+  "abstract_html": "<p>For each rank <math aria-label=\"N\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>N</mi></mrow></math> and generic matter characters we construct a rational bijection between the Bethe vacua of one-flavour ADHM theory and level-one ABJM theory. Off the root and matter divisors each system has exactly <math aria-label=\"p(N)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi><mo stretchy=\"false\">&#x00028;</mo><mi>N</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math> solutions up to permutation, where <math aria-label=\"p(N)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi><mo stretchy=\"false\">&#x00028;</mo><mi>N</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math> counts partitions of <math aria-label=\"N\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>N</mi></mrow></math>. All are simple. With a common choice of signs the bijection preserves the handle weight and three flux operators. It identifies the regular summands of the topologically twisted index in every genus. The common flux lattice covers the integral ABJM assignments whose first two entries have even sum, an index-two condition. We recover two spectra from one by solving a rank-one inverse eigenvalue problem with Cauchy matrices. Three changes of spectrum restore the prescribed pairing of matter characters. Residues along alternating strings of poles give the two-node upper bound. A Schur polynomial expansion proves that every branch lies in the domain of the map. In rank two we identify the handle weights with the factors indexed by the two Young diagrams of size two. Their <math aria-label=\"(g−1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>g</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>st powers sum to the modified equivariant <math aria-label=\"K\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>K</mi></mrow></math>-theoretic stable-pair index in degree two on a fixed general balanced local curve of genus <math aria-label=\"g≥2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math>.</p>",
+  "pdf": {
+    "sha256": "d62e52e42459fe773437e1a31908d52eee9cfa443e2d772075aa5ddc55ec5562",
+    "size_bytes": 389441,
+    "pages": 29,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/3229c61a248679a923f6c4dae91613be83ce1c35/adhm_abjm/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/adhm_abjm/main.pdf",
+    "source_commit": "3229c61a248679a923f6c4dae91613be83ce1c35",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "adhm_abjm/main.pdf"
+  }
+}

@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>A Correspondence between ADHM and ABJM Bethe Vacua</title>
+      <link>https://bwuebben.github.io/papers/adhm-abjm-bethe-vacua/</link>
+      <guid>https://bwuebben.github.io/papers/adhm-abjm-bethe-vacua/#update-2026-12-27</guid>
+      <description>Two gauge theories of coincident membranes give the same contribution to the twisted index at each corresponding regular Bethe vacuum. For every rank and generic matter parameters, a reversible construction recovers two lists of holonomies from one and accounts for every regular vacuum. It preserves the handle weight and three flux operators on the common flux lattice. In rank two the two handle weights give the diagram factors of the degree-two modified stable-pair index on a general balanced local curve of genus at least two.</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>From Curve Counts to Harmonic Forms (new focused guide)</title>
       <link>https://bwuebben.github.io/research/geometry/from-curve-counts-to-harmonic-forms/</link>
       <guid>https://bwuebben.github.io/research/geometry/from-curve-counts-to-harmonic-forms/#update-2026-12-27</guid>

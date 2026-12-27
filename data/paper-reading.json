@@ -1204,5 +1204,15 @@
       "paper": "balanced-genus-two-triple",
       "reason": "On the curve, 59 dimensions survive the passage from compactly supported to ordinary cohomology. Compare this image with the middle weight for three points on the plane."
     }
+  ],
+  "adhm-abjm-bethe-vacua": [
+    {
+      "paper": "spectral-cover-poles",
+      "reason": "The degree-two calculation on the curve gives the sum and product that identify the two gauge weights."
+    },
+    {
+      "paper": "hilbert-vertex-mirror",
+      "reason": "Compare the change of spectrum with a mirror identity in which the fixed-point contributions mix."
+    }
   ]
 }

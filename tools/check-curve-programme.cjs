@@ -89,12 +89,18 @@ async function run(browser) {
   ]);
   const tests = page.locator('#conjectures details');
   assert.equal(await tests.count(), 3);
+  const dualityLinks = page.locator('#mirror-symmetry details p a');
+  assert.deepEqual(await dualityLinks.evaluateAll(links => links.map(link => link.pathname)), [
+    '/papers/all-orders-circle-exchange/', '/papers/adhm-abjm-bethe-vacua/'
+  ]);
   for (const test of await tests.all()) {
     const summary = test.locator('summary');
     await summary.press('Enter');
-    assert.ok(await test.locator('p a').isVisible());
+    const links = await test.locator('p a').all();
+    assert.ok(links.length > 0);
+    for (const link of links) assert.ok(await link.isVisible());
     await summary.press('Enter');
-    assert.ok(await test.locator('p').isHidden());
+    for (const paragraph of await test.locator('p').all()) assert.ok(await paragraph.isHidden());
   }
   await page.locator('#wrapped-membrane a[href="#collision"]').click();
   assert.equal(page.url(), url+'#collision');
