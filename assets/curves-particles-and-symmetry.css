@@ -1,19 +1,21 @@
 /* Curves, Particles and Symmetry */
-.curve-programme #main { padding-top:2.8rem; }
-.curve-opening { display:grid; grid-template-columns:minmax(0,1.04fr) minmax(0,1fr); gap:clamp(2rem,5.5vw,5.25rem); align-items:center; margin-bottom:3.6rem; }
-.curve-opening:has(.point-collision details[open]) { align-items:start; }
-.curve-opening h1 { font-size:clamp(2.65rem,5.45vw,4.95rem); line-height:1.01; margin:1.3rem 0 .85rem; letter-spacing:-.045em; }
-.curve-opening .big-question { font-size:clamp(1.5rem,2.55vw,2.2rem); font-style:italic; line-height:1.25; letter-spacing:-.02em; text-wrap:balance; margin:0 0 1.2rem; }
-.curve-opening .intro { font-size:1.12rem; max-width:32rem; line-height:1.53; margin-bottom:.85rem; }
-.curve-opening .birth-question { font-size:clamp(1.5rem,2.15vw,1.95rem); line-height:1.2; letter-spacing:-.025em; text-wrap:balance; margin:1.2rem 0; }
-.curve-jumps { display:flex; flex-wrap:wrap; gap:.8rem 1.35rem; }
+.curve-programme #main { padding-top:clamp(2rem,3.6vw,3.25rem); }
+.curve-opening { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:clamp(1rem,4vw,4.25rem); align-items:center; margin-bottom:clamp(2.5rem,4vw,3.5rem); }
+.curve-opening .kicker { margin-bottom:1.45rem; }
+.curve-opening h1 { font-size:clamp(2.45rem,5.44vw,4.83rem); line-height:1.035; margin:.15rem 0 1.5rem; letter-spacing:-.045em; }
+.curve-opening .big-question { font-size:clamp(1.5rem,2.4vw,2.1rem); font-style:italic; line-height:1.25; letter-spacing:-.02em; text-wrap:balance; margin:0; }
+.curve-opening img { display:block; width:100%; margin:auto; color-scheme:light dark; }
+.opening-prose { max-width:35rem; margin:1.35rem 0 0; font-size:clamp(1.04rem,1.41vw,1.155rem); line-height:1.5; color:var(--ink-soft); }
+.opening-prose p { margin:0 0 .9em; text-wrap:pretty; }
+.opening-prose p:first-child { color:var(--ink); }
+.opening-prose p:last-child { margin:0; }
+.curve-jumps { display:flex; flex-wrap:wrap; gap:.6rem 1.35rem; margin-top:1.6rem; }
 .curve-jumps .quiet-link { font-size:.85rem; }
 .curve-programme :is(summary,button):focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
-.curve-opening p:last-child { margin-bottom:0; }
 .point-collision {
   --sea:#176963; --gold:#b5731d; --disc:#ede9df;
   --sphere-light:#fbf9ee; --sphere-mid:#d4e1d9; --sphere-edge:#b4ccc0;
-  min-width:0; padding:1.6rem clamp(1.3rem,2.4vw,2.1rem) 1.15rem;
+  min-width:0; padding:1.3rem 1.5rem 1rem;
   background:var(--bg-panel); border-top:2px solid var(--accent); scroll-margin-top:1.5rem;
 }
 @media(prefers-color-scheme:dark) {
@@ -22,9 +24,9 @@
     --sphere-light:#38665e; --sphere-mid:#213e3d; --sphere-edge:#142a2a;
   }
 }
-.point-collision .kicker { color:var(--accent); margin-bottom:.55rem; }
-.point-collision h2 { font-size:clamp(1.6rem,2.6vw,2.12rem); text-wrap:balance; line-height:1.1; margin:0; }
-.point-collision svg { display:block; width:100%; max-width:23rem; height:auto; margin:.55rem auto .8rem; }
+#states .point-collision { margin:3rem 0 0; }
+#states .point-collision h3 { margin:.25rem 0 1rem; font-size:clamp(1.45rem,2.25vw,1.9rem); }
+.point-collision svg { display:block; width:100%; max-width:20rem; height:auto; margin:.55rem auto .8rem; }
 .point-collision .collision-instructions { color:var(--ink); font:1.04rem/1.45 var(--serif); margin:0; text-wrap:pretty; }
 .collision-controls:not([hidden]) { display:grid; grid-template-columns:1fr auto; margin:.85rem 0 .45rem; align-items:center; }
 .collision-controls label,.collision-controls output { font:500 .88rem/1.35 var(--sans); }
@@ -32,7 +34,6 @@
 .collision-controls output { color:var(--ink-soft); font-variant-numeric:tabular-nums; }
 .collision-controls input { grid-column:1/-1; display:block; width:100%; min-width:0; height:1.85rem; margin:0 0 .22rem; cursor:ew-resize; accent-color:var(--accent); }
 .collision-controls input:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
-.point-collision details { padding-top:.48rem; margin-top:.65rem; border-top:1px solid var(--rule); }
 .conjectures { border-bottom:1px solid var(--ink); padding:2.6rem 0 3.2rem; scroll-margin-top:1rem; }
 .conjectures h2 { margin:0 0 .85rem; }
 .conjectures .conjecture-intro { font-size:1.15rem; line-height:1.55; color:var(--ink-soft); max-width:46rem; text-wrap:pretty; }
@@ -45,9 +46,9 @@
 .conjecture-list p { font-size:1.055rem; line-height:1.55; margin:0 0 .9rem; text-wrap:pretty; }
 .conjecture-list .conjecture-name { color:var(--accent); font:550 .93rem/1.35 var(--sans); text-wrap:balance; }
 .conjecture-list details { align-self:start; }
-.conjecture-list summary,.point-collision summary { width:fit-content; color:var(--accent); cursor:pointer; font:500 .9rem/1.5 var(--sans); padding:.35rem 0; }
-.conjecture-list summary:hover,.point-collision summary:hover { text-decoration:underline; text-underline-offset:.25em; }
-.conjecture-list details p, .point-collision details p { margin:.7rem 0 0; font-size:1rem; color:var(--ink-soft); }
+.conjecture-list summary { width:fit-content; color:var(--accent); cursor:pointer; font:500 .9rem/1.5 var(--sans); padding:.35rem 0; }
+.conjecture-list summary:hover { text-decoration:underline; text-underline-offset:.25em; }
+.conjecture-list details p { margin:.7rem 0 0; font-size:1rem; color:var(--ink-soft); }
 .double-cover { min-width:0; }
 .double-cover svg { display:block; width:100%; }
 .double-cover figcaption { display:flex; gap:.6rem 1rem; flex-wrap:wrap; align-items:center; justify-content:center; color:var(--ink-soft); font:.82rem/1.5 var(--sans); }
@@ -90,7 +91,7 @@
 .curve-programme .question figure.weight-table { margin:1.7rem 0 0; scroll-margin-top:2rem; }
 .curve-programme .question .kicker { color:var(--accent); }
 .curve-programme .question p:last-child { margin-bottom:0; }
-.curve-programme .question > div { max-width:39rem; font-size:1.13rem; line-height:1.67; }
+.curve-programme .question > div:not(.states-figures) { max-width:39rem; font-size:1.13rem; line-height:1.67; }
 .curve-programme .question figure { margin:2rem 0; }
 /* Figures for the circle exchange, determinant action and limiting density. */
 .curve-sketch { --sea:#156560; --gold:#bf7a18; --grid:#65706b; }
@@ -173,8 +174,6 @@
 .curve-studies .curve-biblio-section li a::before {content:none;}
 .curve-studies .related-guides {display:flex; flex-wrap:wrap; gap:1rem 2.8rem;}
 @media(max-width:950px) {
-  .curve-opening { gap:1.5rem; }
-  .curve-opening .intro { font-size:1.04rem; }
   .question .weight-table label { padding:.52rem .6rem; }
   .weight-table th { font-size:.78rem; }
   .conjecture-list { grid-template-columns:minmax(0,1fr); gap:1.35rem; }
@@ -190,15 +189,38 @@
   .curve-studies ol { column-gap:2rem; }
   .double-cover figcaption { flex-direction:column; }
 }
-@media(max-width:740px) {
-  .curve-programme #main { padding:1.6rem 1.3rem 5rem; }
-  .curve-opening,.curve-index,.curve-programme .question,.curve-studies ol { grid-template-columns:minmax(0,1fr); }
-  .curve-jumps { display:flex; gap:.7rem 1.4rem; flex-wrap:wrap; margin-bottom:1.3rem; }
+/* Keep the table and collision together on wide screens. On phones the
+   collision follows the paragraph introducing the two-point model. */
+@media(min-width:741px) {
+  #states { grid-template-rows:auto 1fr; row-gap:1.2rem; }
+  .states-figures { grid-row:span 2; min-width:0; }
+}
+@media(max-width:1020px) {
+  .curve-jumps { gap:.8rem 1rem; }
   .curve-jumps .quiet-link { font-size:.8rem; }
-  .curve-opening .intro { font-size:1rem; }
-  .curve-opening { gap:.65rem; margin-bottom:2.2rem; }
-  .curve-opening h1 { font-size:clamp(2.25rem,10.5vw,4rem); margin:1rem 0 .75rem; }
-  .point-collision { padding:1.25rem 1.05rem .95rem; }
+}
+@media(max-width:820px) {
+  .curve-opening { grid-template-columns:minmax(0,1fr); gap:0; margin-bottom:2.5rem; }
+  .curve-opening > div { display:contents; }
+  .curve-opening .kicker { margin:0 0 .1rem; }
+  .curve-opening h1 { font-size:clamp(2.36rem,10.65vw,4rem); margin:1.15rem 0 .85rem; }
+  .curve-opening .big-question { font-size:clamp(1.3rem,6.4vw,1.9rem); }
+  .opening-prose { max-width:37rem; margin-top:1.4rem; font-size:1.13rem; line-height:1.52; }
+  .curve-opening img { max-width:15rem; margin:1.25rem auto 0; }
+  .curve-jumps { order:1; justify-content:center; margin-top:1.4rem; }
+}
+@media(max-width:520px) {
+  .opening-prose { font-size:1.045rem; }
+  .curve-jumps { gap:.8rem clamp(.6rem,3.8vw,1.3rem); }
+  .curve-jumps .quiet-link { font-size:clamp(.72rem,3.25vw,.84rem); }
+  .point-collision { padding:1.1rem; }
+}
+@media(max-width:740px) {
+  .curve-programme #main { padding-inline:1.3rem; padding-bottom:5rem; }
+  .curve-index,.curve-programme .question,.curve-studies ol { grid-template-columns:minmax(0,1fr); }
+  .states-figures { display:contents; }
+  #states .point-collision { order:1; margin:0; }
+  #states > div:last-child { order:2; }
   .collision-controls input { height:2.2rem; }
   .curve-opening .kicker { text-wrap:balance; }
   .conjecture-list p { font-size:1.03rem; }
@@ -209,7 +231,7 @@
   .curve-readings a { padding:1.55rem 1.2rem; }
   .curve-readings h2 { font-size:1.85rem; }
   .curve-index,.curve-programme .question,.curve-studies { padding:2.6rem 0; gap:1.5rem; }
-  .curve-programme .question > div { font-size:1.075rem; min-width:0; }
+  .curve-programme .question > div:not(.states-figures) { font-size:1.075rem; min-width:0; }
   .curve-programme .question .kicker { margin-bottom:.7rem; }
   .question th { font-size:.77rem; }
   .question th,.question td { padding:.5rem .22rem; }

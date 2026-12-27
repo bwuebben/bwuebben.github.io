@@ -330,6 +330,6 @@ def build(page, papers, write, subject_groups):
         return f'/{name}?v={sha256((ROOT / name).read_bytes()).hexdigest()[:12]}'
 
     page(f"research/{SLUG}/index.html", "Curves, Particles and Symmetry",
-         "How are new particles born? A genus-two curve taken twice gives ten geometric classes and a Dirac equation gives ten states. Have we been following the same ten states all along?",
+         "How are new particles born? A genus-two curve taken twice gives ten geometric classes and a Dirac equation gives ten states. How could we tell whether two wrapped membranes had bound together?",
          body, extra=f'<link rel="stylesheet" href="{asset("css")}">\n<script defer src="{asset("js")}"></script>',
          cls="curve-programme")

@@ -660,8 +660,9 @@ The determinant chains are inline SVG in the guide source. The figures remain re
 without scripting. Interactive controls are enabled by `assets/curves-particles-and-symmetry.js`.
 The torus exchanges the roles of the exponents of x⁻²y with a shift of two.
 The chains show multiplication before and after passing to the associated graded.
-The horn displays the rescaled limiting density in the framed model. In the opening figure,
-the script moves the pair along a line at angle θ. Its mark on the sphere travels
+The horn displays the rescaled limiting density in the framed model. The opening
+illustration is `assets/illustrations/genus-two-curve.svg`. In the two-point
+exhibit in section III, the script moves the pair along a line at angle θ. Its mark on the sphere travels
 through twice that angle since a half-turn gives the same line. Edit
 `FEATURED` for the eight starting papers and their short descriptions. Add each
 new research paper to one subject in `PAPER_GROUPS`. The build checks coverage against the three

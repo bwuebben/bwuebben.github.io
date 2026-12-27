@@ -25,16 +25,21 @@ async function run(browser) {
   assert.deepEqual(await page.locator('.question').evaluateAll(sections =>
     sections.map(section=>section.id)), chapters);
   const sameTen = 'Have we been following the same ten states all along?';
-  assert.equal(await page.locator('.birth-question').textContent(), sameTen);
-  assert.equal(await page.locator('.closing-question').textContent(), sameTen);
+  assert.equal(await page.getByText(sameTen, {exact:true}).count(), 1);
+  assert.equal(await page.locator('#membranes .closing-question').textContent(), sameTen);
+  const surface = page.locator('.curve-opening img');
+  assert.equal(await surface.getAttribute('alt'), 'A curve with two handles');
+  assert.ok(await surface.evaluate(img => img.complete && img.naturalWidth > 0));
+  assert.equal(await page.locator('.opening-prose a[href="#states"]').textContent(), 'ten internal states');
+  assert.equal(await page.locator('.curve-opening input').count(), 0);
   assert.equal(await page.locator('.curve-opening + #readings + .small + #conjectures + #contents').count(), 1);
   assert.deepEqual(await page.locator('.curve-jumps a').evaluateAll(links =>
-    links.map(a => a.hash)), ['#readings','#conjectures','#contents']);
+    links.map(a => a.hash)), ['#conjectures','#contents','#research-papers']);
   assert.equal(await page.locator('h1').textContent(), title);
   assert.equal(await page.locator('h1 em').textContent(), 'Symmetry');
   assert.equal(await page.locator('h1 + .big-question').textContent(), 'How are new particles born?');
-  const exhibit = page.locator('#collision');
-  assert.equal(await exhibit.locator('h2').textContent(), 'How many ways can two points meet?');
+  const exhibit = page.locator('#states #collision');
+  assert.equal(await exhibit.locator('h3').textContent(), 'How many ways can two points meet?');
   assert.equal(await page.locator('#release, #flight-law').count(), 0);
   const separation = exhibit.locator('#separation');
   const direction = exhibit.locator('#direction');
@@ -212,8 +217,18 @@ async function run(browser) {
   const rows = await page.locator('#ten .split-weights tbody tr').evaluateAll(rows =>
     rows.map(row => Array.from(row.cells).slice(1).map(cell=>Number(cell.textContent))));
   assert.deepEqual(rows,[[1,0,1,0,1],[0,0,4,0,0],[1,0,1,0,1]]);
-  for (const width of [320,375,390,620,740,741,768,950,951,960,1024,1440]) {
+  for (const width of [320,375,390,520,521,620,740,741,768,820,821,950,951,960,1024,1440]) {
     await page.setViewportSize({width,height:800});
+    const opening = await page.locator('.opening-prose').boundingBox();
+    const drawing = await surface.boundingBox();
+    assert.ok(width <= 820 ? drawing.y >= opening.y + opening.height - 1 :
+      drawing.x >= opening.x + opening.width - 1, 'Opening layout at '+width+'px');
+    const diagram = await exhibit.boundingBox();
+    const paragraph = await page.locator('#states p:has(a[href="#collision"])').boundingBox();
+    const conclusion = await page.locator('#states > div:last-child').boundingBox();
+    assert.ok(width <= 740 ?
+      diagram.y >= paragraph.y + paragraph.height - 1 && diagram.y + diagram.height <= conclusion.y + 1 :
+      diagram.x + diagram.width <= paragraph.x + 1, 'Collision layout at '+width+'px');
     assert.ok(await page.locator('.curve-sketch').evaluateAll(figures =>
       figures.every(figure => figure.scrollWidth <= figure.clientWidth + 1)), 'Figures at '+width+'px');
     const cards = await resources.evaluateAll(nodes => nodes.map(node => {
@@ -240,6 +255,7 @@ async function run(browser) {
   }
   const plain = await browser.newPage({javaScriptEnabled:false, viewport:{width:360,height:780}});
   await plain.goto(url);
+  assert.ok(await plain.locator('.curve-opening img').isVisible());
   assert.ok(await plain.locator('#collision svg').isVisible());
   assert.ok(await plain.locator('#collision input').first().isHidden());
   await plain.locator('#collision summary').click();
@@ -265,7 +281,7 @@ async function run(browser) {
     assert.ok(targets.includes(url), 'Missing programme link from '+source);
   }
   assert.deepEqual(errors,[]);
-  console.log('Five questions and ten states, two-point collision, all three conjectures, guide links, both PDFs, film, both ribbon turns, circle exchange, determinant chains, probability horn, reduced motion, twelve viewport widths, weights and script-free reading passed.');
+  console.log('Genus-two illustration, five questions and ten states, two-point collision, all three conjectures, guide links, both PDFs, film, both ribbon turns, circle exchange, determinant chains, probability horn, reduced motion, sixteen viewport widths, weights and script-free reading passed.');
 }
 
 (async () => {

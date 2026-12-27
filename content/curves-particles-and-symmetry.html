@@ -3,39 +3,21 @@
     <p class="kicker"><a href="/research/">Research Programs</a> &nbsp; / &nbsp; Focused guide</p>
     <h1>Curves, Particles <br>and <em>Symmetry</em></h1>
     <p class="big-question">How are new particles born?</p>
-    <p class="intro">In M-theory a membrane wrapped around a tiny curve looks like a particle. Can two membranes wrapped around the same curve bind to form a new particle?</p>
-    <p class="intro">Take a curve with two handles, a curve of genus two. In our example the curve cannot move. Its double can move in two different families.</p>
-    <p class="intro">Study the double and you find ten geometric classes. Start again with <a href="#collision">two points in a plane</a> and solve a Dirac equation. You find ten independent normalizable solutions. Both calculations give the same pattern of weights, <a href="#states">three, four, three</a>.</p>
-    <p class="birth-question">Have we been following the same ten states all along?</p>
-    <nav class="curve-jumps" aria-label="Explore the programme"><a class="quiet-link" href="#readings">Lecture, survey &amp; film ↓</a><a class="quiet-link" href="#conjectures">Three conjectures ↓</a><a class="quiet-link" href="#contents">Follow the ten ↓</a></nav>
+    <div class="opening-prose">
+      <p>In M-theory, a membrane wrapped around a tiny curve looks like a particle. Can two membranes wrapped around the same curve bind to form a new particle?</p>
+      <p>We might try weighing it. In the case I study, a bound pair would weigh exactly as much as the two membranes far apart and at rest.</p>
+      <p>The curve itself offers a clue. In this example it has two handles, and its geometry predicts <a href="#states">ten internal states</a> for the new particle.</p>
+    </div>
+    <nav class="curve-jumps" aria-label="Explore the programme"><a class="quiet-link" href="#conjectures">Three conjectures ↓</a><a class="quiet-link" href="#contents">Five questions ↓</a><a class="quiet-link" href="#research-papers">Papers ↓</a></nav>
   </div>
-  <figure class="point-collision" id="collision" aria-labelledby="collision-title">
-    <p class="kicker">Two points in a plane</p>
-    <h2 id="collision-title">How many ways can two points meet?</h2>
-    {{COLLISION}}
-    <figcaption>
-      <p class="collision-instructions">Bring the two red points together. Now change the direction of approach. In the plane nothing moves. On the sphere the gold mark still turns. It remembers the line along which they met.</p>
-      <div class="collision-controls" hidden>
-        <label for="separation">Separation</label>
-        <output for="separation" id="separation-value">79%</output>
-        <input type="range" id="separation" min="0" max="100" value="79">
-        <label for="direction">Direction</label>
-        <output for="direction" id="direction-value">26°</output>
-        <input type="range" id="direction" min="0" max="180" value="26">
-      </div>
-      <details>
-        <summary>Why a sphere?</summary>
-        <p>At a collision the Hilbert scheme of two points in the complex plane remembers a tangent line. All the complex lines through a point form a projective line, which is a sphere. The drawing lets you explore the real directions. They trace the gold circle. Turn the line through 180° and you have the same line again.</p>
-      </details>
-    </figcaption>
-  </figure>
+  <img src="/assets/illustrations/genus-two-curve.svg" alt="A curve with two handles" width="550" height="380">
 </header>
 
 <section class="curve-readings" id="readings" aria-label="Lecture, survey and film">
   <a href="curves-particles-and-symmetry.pdf" type="application/pdf">
     <p class="kicker">Start here &nbsp; / &nbsp; Lecture</p>
     <h2>Curves, Particles and Symmetry</h2>
-    <p>Follow one of the 27 lines on a cubic surface. Then try to follow one of the ten states on the double. How much of its identity survives the journey?</p>
+    <p>Follow one of the 27 lines on a cubic surface. Then try to follow one of the ten predicted states. How much of its identity survives the journey?</p>
     <span class="reading-link">Read the lecture <span aria-hidden="true">↗</span></span>
     <span class="reading-size">PDF · 18 pages</span>
   </a>
@@ -59,7 +41,8 @@
 
 <section class="conjectures" id="conjectures" aria-labelledby="conjecture-title">
   <h2 id="conjecture-title">Three fundamental conjectures</h2>
-  <p class="conjecture-intro">Suppose I put my finger on one of the ten classes. Could you tell me which wavefunction to prepare? To answer that question we would have to understand the agreement between two counts, identify the quantum system and explain how rotations act on its states.</p>
+  <p class="conjecture-intro">The geometry of the curve taken twice gives ten classes. In a proposed quantum model, a Dirac equation gives ten independent normalizable wavefunctions. Group each set by internal weight and in both cases you get <a href="#states">three, four and three</a>.</p>
+  <p class="conjecture-intro">We can change the basis of the four wavefunctions in the middle without changing a single count. If I put my finger on one of the four classes in that row, which wavefunction should I prepare?</p>
   <div class="conjecture-list">
     <article id="mirror-symmetry">
       <h3>Why do two circles give the same answer?</h3>
@@ -73,7 +56,7 @@
     <article id="wrapped-membrane">
       <h3>Which quantum system supplies the states?</h3>
       <p class="conjecture-name">Wrapped-membrane–<wbr>Rozansky–Witten correspondence</p>
-      <p>The <a href="#collision">gold mark on the sphere</a> records how two points met. The Hilbert scheme of points in a plane keeps this information. I conjecture that a Rozansky–Witten model on this space describes the protected states of wrapped membranes.</p>
+      <p>When <a href="#collision">two points meet</a>, the Hilbert scheme remembers the line along which they approached each other. I conjecture that a Rozansky–Witten model on this space describes the protected states of wrapped membranes.</p>
       <details>
         <summary>A test for the correspondence</summary>
         <p>Can the membrane theory specify how to prepare a state from a point on the curve? It must also fix the line bundle in the Dirac equation. For three points in genus two, changing the determinant power from zero to −1 changes the answer from <a href="what-belongs-to-a-curve.pdf#page=16">173 states to 429</a>.</p>
@@ -164,35 +147,56 @@
 </section>
 
 <section class="question" id="states">
-  <header><p class="kicker">III &nbsp; / &nbsp; Geometry</p>
-    <h2>Where do the ten come from?</h2>
-    <figure class="weight-table" id="ten">
-      <fieldset>
-        <legend>Ten classes on the genus-two double</legend>
-        <input type="radio" name="grading" id="two-weights" checked><label for="two-weights">Two degrees</label>
-        <input type="radio" name="grading" id="total-weight"><label for="total-weight">Add the degrees</label>
-      </fieldset>
-      <div class="split-weights">
-      <table>
-        <caption class="visually-hidden">Numbers of classes by first and second degree</caption>
-        <thead><tr><th scope="col">Weight</th><th scope="col">−2</th><th scope="col">−1</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">+1</th><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
-          <tr><th scope="row">0</th><td>0</td><td>0</td><td>4</td><td>0</td><td>0</td></tr>
-          <tr><th scope="row">−1</th><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
-        </tbody>
-      </table>
-      <p class="weight-note">Read spatial weights across and internal weights down. The highlighted entries lie in different triplets. Try adding the degrees.</p>
-      </div>
-      <div class="total-weights">
-        <table aria-label="Numbers of classes by total degree">
-          <thead><tr><th scope="col">Degree</th><th scope="col">−3</th><th scope="col">−2</th><th scope="col">−1</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th></tr></thead>
-          <tbody><tr><th scope="row">Classes</th><td>1</td><td>0</td><td>2</td><td>4</td><td>2</td><td>0</td><td>1</td></tr></tbody>
+  <div class="states-figures">
+    <header><p class="kicker">III &nbsp; / &nbsp; Geometry</p>
+      <h2>Where do the ten come from?</h2>
+      <figure class="weight-table" id="ten">
+        <fieldset>
+          <legend>Ten classes on the genus-two double</legend>
+          <input type="radio" name="grading" id="two-weights" checked><label for="two-weights">Two degrees</label>
+          <input type="radio" name="grading" id="total-weight"><label for="total-weight">Add the degrees</label>
+        </fieldset>
+        <div class="split-weights">
+        <table>
+          <caption class="visually-hidden">Numbers of classes by first and second degree</caption>
+          <thead><tr><th scope="col">Weight</th><th scope="col">−2</th><th scope="col">−1</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">+1</th><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+            <tr><th scope="row">0</th><td>0</td><td>0</td><td>4</td><td>0</td><td>0</td></tr>
+            <tr><th scope="row">−1</th><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+          </tbody>
         </table>
-        <p class="weight-note">Both highlighted classes now have degree −1. The total is still ten. Which of the two classes came from the upper row?</p>
-      </div>
+        <p class="weight-note">Read spatial weights across and internal weights down. The highlighted entries lie in different triplets. Try adding the degrees.</p>
+        </div>
+        <div class="total-weights">
+          <table aria-label="Numbers of classes by total degree">
+            <thead><tr><th scope="col">Degree</th><th scope="col">−3</th><th scope="col">−2</th><th scope="col">−1</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th></tr></thead>
+            <tbody><tr><th scope="row">Classes</th><td>1</td><td>0</td><td>2</td><td>4</td><td>2</td><td>0</td><td>1</td></tr></tbody>
+          </table>
+          <p class="weight-note">Both highlighted classes now have degree −1. The total is still ten. Which of the two classes came from the upper row?</p>
+        </div>
+      </figure>
+    </header>
+    <figure class="point-collision" id="collision" aria-labelledby="collision-title">
+      <h3 id="collision-title">How many ways can two points meet?</h3>
+      {{COLLISION}}
+      <figcaption>
+        <p class="collision-instructions">Bring the two red points together. Now change the direction of approach. In the plane nothing moves. On the sphere the gold mark still turns. It remembers the line along which they met.</p>
+        <div class="collision-controls" hidden>
+          <label for="separation">Separation</label>
+          <output for="separation" id="separation-value">79%</output>
+          <input type="range" id="separation" min="0" max="100" value="79">
+          <label for="direction">Direction</label>
+          <output for="direction" id="direction-value">26°</output>
+          <input type="range" id="direction" min="0" max="180" value="26">
+        </div>
+        <details>
+          <summary>Why a sphere?</summary>
+          <p>At a collision the Hilbert scheme of two points in the complex plane remembers a tangent line. All the complex lines through a point form a projective line, which is a sphere. The drawing lets you explore the real directions. They trace the gold circle. Turn the line through 180° and you have the same line again.</p>
+        </details>
+      </figcaption>
     </figure>
-  </header>
+  </div>
   <div>
     <p>Return to the double and set aside everything that charge one already predicts, including two independent particles. Remove the freedom to translate the system as a whole and the common contribution of line bundles on the curve. What remains is a prediction for the internal states of a new particle.</p>
     <p>Read the table by rows. The top row has one class at each of the weights −2, 0 and 2. These are the three weights of spin one in our convention, a <em>triplet</em>. The bottom row gives a second triplet with the opposite internal weight. Between them are four spin-zero <em>singlets</em>. That makes ten.</p>
@@ -201,7 +205,9 @@
     <p>Follow just one family of moving doubles. How can we get both triplets? One contribution extends along the family we follow. The other reaches us from the second family at the one point where the two meet. This is why we must study the map sending a sheaf to its supporting curve <em>before</em> restricting to either family.</p>
     <p>On a smooth fibre there are six candidates for the middle member of a triplet. Just one survives the gluing at the crossing. The four singlets come from the third cohomology of the space of stable bundles with fixed determinant. With the Calabi–Yau choice of signs we obtain <a href="/papers/genus-two-double/">all ten classes in the predicted places</a>.</p>
     <h3>Start with two points</h3>
-    <p>Bring the <a href="#collision">two points in the plane</a> together, remembering the line of approach. Remove their common translation. On the resulting smooth space we can solve a <a href="/papers/dirac-hilbert-schemes/">Dirac equation</a>. The genus enters through the choice of coefficients. The points can separate arbitrarily far, so we require the integral of the squared size of each solution to be finite.</p>
+    <p>Bring <a href="#collision">two points in a plane</a> together, remembering the line of approach. Remove their common translation. On the resulting smooth space we can solve a <a href="/papers/dirac-hilbert-schemes/">Dirac equation</a>. The genus enters through the choice of coefficients. The points can separate arbitrarily far, so we require the integral of the squared size of each solution to be finite.</p>
+  </div>
+  <div>
     <p>At positive resolution the solutions reproduce the entire table. The method gives the elementary character in every charge.</p>
     <p>Now change the basis of the four solutions in the centre. Every entry in the table stays the same. How could we tell which solution corresponds to a particular class on the curve?</p>
     <details id="reduction">
@@ -310,7 +316,7 @@
     </figure>
   </header>
   <div>
-    <p>We could try weighing them. A hydrogen atom weighs a little less than a free proton and electron together. For our membranes the scales would tell us nothing.</p>
+    <p>Let’s return to the scales. A hydrogen atom weighs a little less than a free proton and electron together. Why would a bound pair of membranes weigh exactly as much as two free ones?</p>
     <p>Suppose a membrane wrapped around the curve is as light as supersymmetry allows for its charge. Such a state is called BPS. Wrap two identical membranes in the same direction. A BPS particle carrying twice the charge would weigh exactly as much as the two at rest, far apart.</p>
     <p>We have to look at the motion of one membrane relative to the other. Can we find a <a href="what-belongs-to-a-curve.pdf#page=22">normalizable state</a> at the very energy at which the two can separate?</p>
     <h3 id="framed-model">What becomes of the six charged states?</h3>
