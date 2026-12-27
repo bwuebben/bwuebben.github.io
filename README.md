@@ -616,6 +616,10 @@ using `/papers/<slug>/`. With `inline_archives` enabled, the editorial build che
 coverage and turns these links into arXiv links or direct Zenodo records for the
 catalogued editions. The numbered reading list keeps the local paper pages.
 The parent guide keeps the transition examples at `#universal-curve-counting`.
+The nine margin figures are in the section headers. For the quartics, torus,
+order-four graph and four-node lift table, `tools/curve_figures.py` generates
+the SVG geometry at build time. Test the guide with
+`node tools/check-universal-curve-counting.cjs http://127.0.0.1:8000`.
 The two-circle introduction belongs to
 Physics. The mathematical papers in `CIRCLE_MATH` in `tools/build-editorial.py`
 share the `#circle-exchange` reading route, the Physics companion list and a
@@ -623,6 +627,18 @@ catalogue series with a direct link to the section. The two spectral papers
 link directly to `#spectral-covers` and `#spectral-cubics` in that section.
 
 ## Focused guides
+
+Use [From Curve Counts to Harmonic Forms](research/geometry/from-curve-counts-to-harmonic-forms/)
+as the starting template for new focused guides. Keep the opening to a question,
+a concrete example and a quiet illustration. In each main section put the
+question and one small mathematical figure together in the header, with the
+explanation in the following div. Start from `content/harmonic-forms-guide.html`
+and set `illustrated=True` in `SUBGUIDES`. This loads `assets/illustrated-guide.css`
+before the guide's own stylesheet. The header stays alongside its argument
+on larger screens and precedes it on a phone. Give each figure a caption,
+accessible description and, where it clarifies the argument, a keyboard
+control that also works without JavaScript. Check both colour schemes.
+Announce a new guide in `data/updates.json` for Updates, the homepage and RSS.
 
 A programme that has outgrown its section of a subject guide gets a focused guide
 nested below that guide, such as

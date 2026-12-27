@@ -400,7 +400,7 @@ SUBGUIDES={
                      "The fraction came from a choice of how to rotate two lines. Keep the same threefold, the same curves and all their multiples. Reverse the rotation of the second line, and every exponent in the new product is an integer.",
                      "Why should that work? What is the very same rotation doing in the topological string? And where, on an actual curve, do we find the two lines we want to rotate?"],
    entry_links=[("#the-fraction","Start with two thirds"),("#normal-geometry","Try the two degrees"),("#manuscripts","Find a paper")],
-   image="conifold",hero_fragment="universal-curve-weights",stylesheet="assets/universal-curve-counting.css",
+   image="conifold",hero_fragment="universal-curve-weights",illustrated=True,stylesheet="assets/universal-curve-counting.css",
    stem="universal-curve-counting-guide",section="universal-curve-counting",
    inline_archives=True,
    companion_slugs={"circle-exchange-local-curves"},
@@ -450,7 +450,7 @@ SUBGUIDES={
    question="From Curve Counts <br>to <em>Harmonic Forms</em>",
    intro="Which square-integrable harmonic form corresponds to a class on a Hitchin system? Follow a relation among eight candidates from a curve to the Hilbert scheme of three points.",
    image="harmonic-contours",hero_fragment="harmonic-forms-hero",intro_fragment="harmonic-forms-intro",
-   stem="harmonic-forms-guide",section="harmonic-forms",stylesheet="assets/harmonic-forms.css",
+   stem="harmonic-forms-guide",section="harmonic-forms",illustrated=True,stylesheet="assets/harmonic-forms.css",
    overview="For more on bundles, metrics and moduli spaces, see the",
    shared_papers=True,
    groups=[("Hitchin systems and the seven copies","seven-copies",["hitchin-dirac-three-points"]),
@@ -778,6 +778,9 @@ def build_subguides():
             missing=[s for s in slugs if s not in by_slug and s not in FORTHCOMING]
             assert not missing,"Unknown manuscripts in focused guide: "+", ".join(missing)
             assert all(s in roles for s in slugs if s in by_slug),"Every catalogue paper in a focused guide needs a role"
+            if sg["slug"]=="universal-curve-counting":
+                from curve_figures import draw_figures
+                text=draw_figures(text)
             if sg.get("inline_archives"):
                 text=inline_archive_links(text,slugs)
             hero_art=(ROOT/f'content/{sg["hero_fragment"]}.html').read_text() if sg.get("hero_fragment") else f'<img src="/assets/illustrations/{sg["image"]}.svg" width="800" height="500" alt="Schematic illustration of {E(sg["short"])}">'
@@ -811,9 +814,12 @@ def build_subguides():
             overview=sg.get("overview","The subject overview, with the knot papers and the four-manifold problems, is the")
             body+=f'<p class="small">{E(overview)} <a href="/research/{p["slug"]}/">{E(p["name"])}</a> guide.</p></section>'
             extra=""
+            styles=["assets/illustrated-guide.css"] if sg.get("illustrated") else []
             if sg.get("stylesheet"):
-                version=__import__("hashlib").sha256((ROOT/sg["stylesheet"]).read_bytes()).hexdigest()[:12]
-                extra=f'<link rel="stylesheet" href="/{sg["stylesheet"]}?v={version}">'
+                styles.append(sg["stylesheet"])
+            for style in styles:
+                version=__import__("hashlib").sha256((ROOT/style).read_bytes()).hexdigest()[:12]
+                extra+=f'<link rel="stylesheet" href="/{style}?v={version}">'
             page(f'research/{p["slug"]}/{sg["slug"]}/index.html',sg["name"],sg["intro"],body,image=sg["image"],extra=extra)
 
 def build_about():

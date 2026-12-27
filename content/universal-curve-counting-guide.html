@@ -1,6 +1,15 @@
 <section class="section-block focus" id="the-fraction">
   <header><p class="kicker">01 &nbsp; The conjecture</p>
-    <h2>Where did the two thirds come from?</h2></header>
+    <h2>Where did the two thirds come from?</h2>
+    <figure class="calculation quartics">
+      <svg viewBox="0 0 310 194" role="img" aria-label="A family of real plane quartics, all passing through the marked point P.">
+        <g transform="translate(32 97)" stroke="currentColor" fill="none">{{QUARTICS}}</g>
+        <circle cx="32" cy="97" r="4.6" fill="var(--accent)"/>
+        <text x="8" y="103" font-style="italic" fill="var(--ink)">P</text>
+      </svg>
+      <figcaption>The quartics behind the fraction all pass through <i>P</i>. That is one linear condition on fifteen coefficients.</figcaption>
+    </figure>
+  </header>
   <div>
     <p class="focus-lede">A plane conic can be smooth. It can also be a pair of lines, or a single line counted twice. All three have degree two. If we have already counted the lines, what is new in degree two?</p>
     <p>On a threefold this question arises in every curve class. One approach is to study a single curve in a model neighbourhood and collect the contributions of all its multiples into one series, a <em>local factor</em>. Multiplying factors accounts for combinations of curves. If the exponents are integers, we can read them as multiplicities, with signs.</p>
@@ -25,7 +34,24 @@
 
 <section class="section-block focus" id="integral-generators">
   <header><p class="kicker">02 &nbsp; Balanced curves</p>
-    <h2>Why the integers return</h2></header>
+    <h2>Why the integers return</h2>
+    <figure class="calculation cover">
+      <svg viewBox="-160 -76 320 152" role="img" aria-label="Two sheets meet at two branch points. As the sheets come together their common image is counted twice.">
+        <path d="M-154 0H154" stroke="var(--ink-soft)" stroke-dasharray="3 4"/>
+        <path d="M-84 -66V66M0 -66V66M84 -66V66" stroke="currentColor" opacity=".26"/>
+        <g class="sheets">
+          <path d="M-130 0A130 56 0 0 1 130 0" stroke="currentColor" stroke-width="2" fill="none"/>
+          <path d="M-130 0A130 56 0 0 0 130 0" stroke="var(--accent)" stroke-width="2" fill="none"/>
+        </g>
+        <g class="upper" fill="currentColor"><circle cx="-84" cy="-42.74" r="4"/><circle cy="-56" r="4"/><circle cx="84" cy="-42.74" r="4"/></g>
+        <g class="lower" fill="var(--accent)"><circle cx="-84" cy="42.74" r="4"/><circle cy="56" r="4"/><circle cx="84" cy="42.74" r="4"/></g>
+        <g class="doubled" fill="var(--accent)"><path d="M-130 0H130" stroke="var(--accent)" stroke-width="2.5"/><text x="10" y="-12">×2</text></g>
+        <circle cx="-130" r="4" fill="var(--ink)"/><circle cx="130" r="4" fill="var(--ink)"/>
+      </svg>
+      <label><input type="checkbox"> Bring the sheets together</label>
+      <figcaption>The two sheets meet at the ends of this real slice. When they coincide everywhere, we see one curve of multiplicity two.</figcaption>
+    </figure>
+  </header>
   <div>
     <p class="focus-lede">A curve can be isolated while its double moves. Two sheets can separate in one of the normal directions, meet again at branch points, and collapse back onto the original curve.</p>
     <p>On the curve itself, the two rotations give the same class. Already on the double of a general genus-two model they disagree. We can trace the difference to <a href="/papers/geometric-universal-curve-product/">two families of branched covers</a>, one in each normal direction.</p>
@@ -50,7 +76,15 @@
 
 <section class="section-block focus" id="circle-exchange">
   <header><p class="kicker">03 &nbsp; Circle exchange</p>
-    <h2>When counting becomes rotation</h2></header>
+    <h2>When counting becomes rotation</h2>
+    <figure class="calculation circles">
+      <svg viewBox="-154 -98 308 196" role="img" aria-label="The two circle actions form a torus. One circle runs around the central hole and the other around the tube.">
+        <g transform="rotate(-8)" fill="none" stroke="currentColor">{{TORUS}}</g>
+      </svg>
+      <label><input type="checkbox"> Exchange the circles</label>
+      <figcaption aria-live="polite"><span>The long circle rotates the added plane. The original threefold stays fixed.</span><span>The short circle rotates the two normal lines in opposite directions. The curve times a plane stays fixed.</span></figcaption>
+    </figure>
+  </header>
   <div>
     <p class="focus-lede">The next clue came from the physics of the topological string. In the picture proposed by <a href="https://arxiv.org/abs/1404.2323" title="Membranes and Sheaves (arXiv)">Nikita Nekrasov and Andrei Okounkov</a>, a threefold is the part of a Calabi–Yau fivefold that stays still when a circle acts. What if we <a href="https://arxiv.org/abs/2609.03152" title="Experiments with membranes, maps and sheaves, Conjecture 1.7 (arXiv)">choose a different circle</a>?</p>
     <p>Add two more complex directions to our local curve. Rotate just these two in opposite directions. The original threefold stays fixed. Now rotate the original pair instead. What stays fixed is the curve times a plane.</p>
@@ -96,36 +130,28 @@
 
 <section class="section-block focus" id="hilbert-curves">
   <header><p class="kicker">04 &nbsp; Collisions</p>
-    <h2>What do collisions reveal about a singular curve?</h2></header>
+    <h2>What do collisions reveal about a singular curve?</h2>
+    <figure class="calculation spectral-crossing">
+      <svg viewBox="0 0 300 164" role="img" aria-labelledby="double-cover-title spectral-cubic-title">
+        <title id="double-cover-title">The two sheets of y squared equals x are exchanged by reflection.</title>
+        <desc id="spectral-cubic-title">Adding the fixed sheet y equals zero gives a cubic. The three sheets meet at the branch point.</desc>
+        <path d="M207 10V154" stroke="var(--ink-soft)" stroke-dasharray="2 4"/>
+        <path d="M268 19Q-156 82 268 145" stroke="currentColor" fill="none" stroke-width="2"/>
+        <g fill="currentColor"><circle cx="207" cy="28.83" r="4.5"/><circle cx="207" cy="135.17" r="4.5"/></g>
+        <g fill="var(--ink)" font-style="italic"><text x="224" y="46">y</text><text x="224" y="127">−y</text><text x="103" y="66">y² = x</text></g>
+        <g class="fixed-sheet" fill="var(--accent)">
+          <path d="M20 82H277" stroke="var(--accent)" stroke-width="2"/>
+          <circle cx="207" cy="82" r="4.5"/><circle cx="56" cy="82" r="10" fill="none" stroke="var(--ink)"/>
+          <text x="103" y="106" font-style="italic">y = 0</text>
+        </g>
+      </svg>
+      <label><input type="checkbox" checked> Include the fixed sheet</label>
+      <figcaption aria-live="polite">A half-turn exchanges the two points off the horizontal axis in this real slice. <span class="with-sheet">The third point stays fixed. The ring marks where all three sheets meet.</span><span class="without-sheet">The two sheets meet at the branch point.</span></figcaption>
+    </figure>
+  </header>
   <div>
     <p class="focus-lede" id="spectral-covers">A rotation can preserve a curve while exchanging its sheets. A half-turn can exchange the two sheets of a <a href="/papers/spectral-cover-poles/">spectral double cover</a>. If it preserves a set of three, it must fix at least one.</p>
     <p id="spectral-cubics">In the <a href="/papers/spectral-cubic-crossing-formula/">spectral cubic</a> the fixed sheet is the original curve. The other two form a double cover. At the branch points all three meet. Even the numerical index carries a trace of these collisions.</p>
-    <figure class="spectral-crossing">
-      <div class="spectral-panels">
-        <svg viewBox="0 0 300 178" role="img" aria-labelledby="double-cover-title">
-          <title id="double-cover-title">The smooth double cover y squared equals x. Reflection exchanges the two points over a positive real x.</title>
-          <text x="150" y="21">Degree two</text>
-          <path class="spectral-fibre" d="M207 34V160"/>
-          <path class="spectral-cover" d="M268 34Q-156 97 268 160"/>
-          <g class="spectral-points"><circle cx="207" cy="43.83" r="4"/><circle cx="207" cy="150.17" r="4"/></g>
-          <text x="231" y="63" class="sheet-label">y</text><text x="231" y="138" class="sheet-label">−y</text>
-          <text x="114" y="102" class="sheet-label">y² = x</text>
-        </svg>
-        <svg viewBox="0 0 300 178" role="img" aria-labelledby="spectral-cubic-title">
-          <title id="spectral-cubic-title">In degree three the zero section crosses the double cover at the origin. Reflection fixes the third point of a general fibre.</title>
-          <text x="150" y="21">Degree three</text>
-          <path class="spectral-fibre" d="M207 34V160"/>
-          <path class="spectral-cover" d="M268 34Q-156 97 268 160"/>
-          <g class="spectral-points"><circle cx="207" cy="43.83" r="4"/><circle cx="207" cy="150.17" r="4"/></g>
-          <path class="spectral-zero" d="M22 97H276"/>
-          <circle cx="207" cy="97" r="4" fill="var(--accent)"/>
-          <circle cx="56" cy="97" r="10" fill="none" stroke="var(--ink)"/>
-          <text x="134" y="87" class="sheet-label">y = 0</text>
-          <text x="231" y="63" class="sheet-label">y</text><text x="231" y="138" class="sheet-label">−y</text>
-        </svg>
-      </div>
-      <figcaption>The dots on each vertical line show the sheets over one point. In these real slices the half-turn acts by reflection in the horizontal axis. The circle marks where the fixed sheet meets the double cover.</figcaption>
-    </figure>
     <p><a class="quiet-link" href="/numerical-count/#sheets">Rotate the sheets <span aria-hidden="true">↗</span></a></p>
     <details><summary>What the poles of the index detect</summary>
       <p>Take the numerical index for a general line bundle <i>L</i> of degree <i>g</i> − 1 in genus <i>g</i> ≥ 2. Hold the product κ of the two fibre weights fixed and vary one fibre weight <i>t</i>. The support of a stable pair can move away from the zero section as a cover of <i>C</i>. A rotation can preserve that cover while permuting its sheets.</p>
@@ -163,7 +189,26 @@
 
 <section class="section-block focus" id="triple-curve">
   <header><p class="kicker">05 &nbsp; A triple curve</p>
-    <h2>Can we separate what we can count?</h2></header>
+    <h2>Can we separate what we can count?</h2>
+    <figure class="calculation monomials">
+      <svg viewBox="0 0 300 170" role="img" aria-label="The monomials in x and y through degree three. On the triple curve only 1, x and y survive.">
+        <g fill="none" stroke="currentColor" opacity=".36">
+          <path d="M50 106V147H118"/>
+          <path class="higher" d="M50 24V106M50 65H118V147M50 106H186V147M118 147H254"/>
+        </g>
+        <g fill="var(--accent)" text-anchor="middle" font-style="italic">
+          <text x="50" y="154" font-style="normal">1</text>
+          <text x="118" y="154">x</text><text x="50" y="113">y</text>
+          <g class="higher" fill="currentColor">
+            <text x="50" y="72">y²</text><text x="118" y="113">xy</text><text x="186" y="154">x²</text>
+            <text x="50" y="31">y³</text><text x="118" y="72">xy²</text><text x="186" y="113">x²y</text><text x="254" y="154">x³</text>
+          </g>
+        </g>
+      </svg>
+      <label><input type="checkbox"> Discard degree two and higher</label>
+      <figcaption>Move right to multiply by <i>x</i> and up to multiply by <i>y</i>. On the triple curve every product of two normal coordinates vanishes.</figcaption>
+    </figure>
+  </header>
   <div>
     <p class="focus-lede">Return to a compact Calabi–Yau threefold. This time, instead of three distinct branches, take a smooth curve of genus two and thicken it in both normal directions. Keep only terms of first order. A transverse slice has room for exactly three independent functions, 1, <i>x</i> and <i>y</i>. This is a triple curve.</p>
     <p>For one contribution the <a href="https://arxiv.org/abs/2108.10827" title="Double nested Hilbert schemes and the local stable pairs theory of curves (arXiv)">balanced local formula</a> predicts a count of four when we raise the Euler characteristic by one. The natural way to raise it is to add a point. Yet on the <a href="/papers/stable-pairs-triple-curve/">exceptional locus in this compact example</a>, that gives −2 at each of 24 special points and zero everywhere else. We are at −48.</p>
@@ -183,7 +228,34 @@
 
 <section class="section-block focus" id="normal-geometry">
   <header><p class="kicker">06 &nbsp; Super-rigidity</p>
-    <h2>Does super-rigidity distinguish the two degrees?</h2></header>
+    <h2>Does <span>super-rigidity</span> distinguish the two degrees?</h2>
+    <fieldset class="calculation degree-test">
+      <legend>Choose the normal degrees in genus three</legend>
+      <svg viewBox="0 0 316 116" role="img" aria-label="The two normal line bundles share four units of degree. Moving one or two units to the first changes the Euler number.">
+        <g fill="none" stroke-width="1.45">
+          <path d="M12 30H304" stroke="currentColor"/>
+          <path d="M12 86H304" stroke="var(--accent)"/>
+        </g>
+        <g stroke="var(--bg)" stroke-width="3" fill="currentColor">
+          <circle cx="60" cy="30" r="9"/><circle cx="124" cy="30" r="9"/>
+          <circle class="unit-three" cx="188" cy="86" r="9"/><circle class="unit-four" cx="252" cy="86" r="9"/>
+        </g>
+      </svg>
+      <div class="degree-options">
+        <input type="radio" id="degrees-22" name="degrees" checked><label for="degrees-22">2 and 2</label>
+        <input type="radio" id="degrees-31" name="degrees"><label for="degrees-31">3 and 1</label>
+        <input type="radio" id="degrees-40" name="degrees"><label for="degrees-40">4 and 0</label>
+        <div class="degree-outcome" aria-live="polite" aria-atomic="true">
+          <div class="pair-22"><p>Euler number &nbsp; <strong>0 → 0</strong></p>
+            <p>The curve can stay isolated. Start with two acyclic lines and turn on the coupling.</p></div>
+          <div class="pair-31"><p>Euler number &nbsp; <strong>0 → −2</strong></p>
+            <p>Moving just one unit forces another image to approach during the deformation.</p></div>
+          <div class="pair-40"><p>Euler number &nbsp; <strong>0 → −24</strong></p>
+            <p>The discrepancy is twelve times that for 3 and 1. It forces loss of isolation. The number 24 does not count distinct curves.</p></div>
+        </div>
+      </div>
+    </fieldset>
+  </header>
   <div>
     <p class="focus-lede">I want to go back to a choice we made almost in passing. We reversed a rotation. We also gave the two lines the same degree. What would go wrong if we moved two units of degree from one line to the other?</p>
     <p>Take a curve of genus three. Its canonical bundle has degree four. We can write it as the product of two lines of degrees 2 and 2, or of degrees 4 and 0. Either way, opposite rotations preserve the volume form.</p>
@@ -191,24 +263,7 @@
     <h3 id="nearby-images">Watch the curve on the way there</h3>
     <p>Start with a holomorphic curve in a threefold with trivial canonical bundle. Suppose its normal bundle has no nonzero holomorphic sections. By Riemann–Roch it has no first cohomology either. We call such a bundle <em>acyclic</em>. Change the almost complex structure around the curve, keeping it fixed along the curve itself, until we arrive at a positive coupling of the two lines. In this equation each line feeds into the other by complex conjugation and a positive metric. Follow the <em>images</em>. A map that simply goes round the same curve twice still gives us one image.</p>
     <p>With degrees 2 and 2 the curve can stay alone. With 4 and 0, <a href="/papers/isolated-curves-normal-degrees/">other images must come arbitrarily close</a> somewhere along the way. We need only look at maps of degree at most two and genus at most eight. The final equation gives no infinitesimal warning of what had to happen earlier.</p>
-    <p>Here is the calculation behind that distinction. Let the six branch values of a double cover move. The part of the normal equation that changes sign when we exchange sheets has an obstruction space. Those spaces fit together into a bundle at each end of the deformation. At the start its signed Euler number is zero. Try changing the degrees at the other end.</p>
-    <fieldset class="degree-test">
-      <legend>Choose the two normal degrees in genus three</legend>
-      <input type="radio" id="degrees-22" name="degrees" checked><label for="degrees-22">2 and 2</label>
-      <input type="radio" id="degrees-31" name="degrees"><label for="degrees-31">3 and 1</label>
-      <input type="radio" id="degrees-40" name="degrees"><label for="degrees-40">4 and 0</label>
-      <div class="degree-outcome" aria-live="polite" aria-atomic="true">
-        <div class="pair-22"><div class="degree-bars" aria-hidden="true"><i></i><i></i><b></b><b></b></div>
-          <p>Euler number &nbsp; <strong>0 → 0</strong></p>
-          <p>This test allows isolation. We can achieve it by starting with a split bundle of two acyclic lines and turning on the coupling.</p></div>
-        <div class="pair-31"><div class="degree-bars" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
-          <p>Euler number &nbsp; <strong>0 → −2</strong></p>
-          <p>Moving just one unit already forces another image to approach the curve during the deformation.</p></div>
-        <div class="pair-40"><div class="degree-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-          <p>Euler number &nbsp; <strong>0 → −24</strong></p>
-          <p>The discrepancy is twelve times as large as for 3 and 1. It forces loss of isolation. The number 24 does not count distinct nearby curves.</p></div>
-      </div>
-    </fieldset>
+    <p>Here is the calculation behind that distinction. Let the six branch values of a double cover move. The part of the normal equation that changes sign when we exchange sheets has an obstruction space. Those spaces fit together into a bundle at each end of the deformation. At the start its signed Euler number is zero. Try changing the degrees at the other end. Each dot in the drawing represents one unit of degree.</p>
     <details><summary>Why six branch values? Where does −24 come from?</summary>
       <p>By Riemann–Hurwitz these doubles have genus eight. With six branch values, acyclicity on the base guarantees injectivity for the initial family. At the positive end write the degrees as 2 + <i>a</i> and 2 − <i>a</i>. The <a href="/papers/isolated-curves-normal-degrees/">signed Euler number</a> is minus the coefficient of <i>z</i>⁶ in ((1 + <i>z</i>)/(1 − <i>z</i>))<sup><i>a</i></sup>, without dividing by the order of the deck group. For <i>a</i> = 2 the coefficient is 7 + 2 × 6 + 5.</p>
       <p>While the image stays locally uniformly isolated at positive parameters in the indicated range, a degree on a neighbourhood of the covers cannot change. Kernels may appear along the way. A difference between the endpoint numbers forces other images to approach at an interior parameter. In genus <i>g</i> ≥ 2 the argument uses degrees one and two through genus 3<i>g</i> − 1.</p>
@@ -226,7 +281,18 @@
 
 <section class="section-block focus" id="splitting">
   <header><p class="kicker">07 &nbsp; Splitting</p>
-    <h2>Where is the second line?</h2></header>
+    <h2>Where is the second line?</h2>
+    <figure class="calculation orders">
+      <svg viewBox="0 0 310 184" role="img" aria-label="As t approaches zero, the fourth power drops faster than the square. The curves show the two orders of the area bound.">
+        <path d="M24 9V158H287" stroke="var(--ink-soft)" opacity=".65" fill="none"/>
+        <path d="M24 158Q146 158 268 18" stroke="currentColor" stroke-width="2" fill="none"/>
+        <path d="{{FOURTH}}" stroke="var(--accent)" stroke-width="2" fill="none"/>
+        <g font-style="italic"><text x="158" y="92" fill="currentColor">t²</text><text x="227" y="121" fill="var(--accent)">t⁴</text><text x="287" y="176" fill="var(--ink)">t</text></g>
+        <text x="8" y="176" font-size="15" fill="var(--ink-soft)">0</text>
+      </svg>
+      <figcaption>Near zero, the area bound falls like <i>t</i>² for the split bundle and like <i>t</i>⁴ for the nonsplit extension. The curves show the orders of vanishing.</figcaption>
+    </figure>
+  </header>
   <div>
     <p class="focus-lede">On a smooth quintic threefold there is a genus-two curve with just one normal line of degree one. Take the quotient by that line. It has degree one too. Try to lift the quotient back into the bundle as a second holomorphic line. It cannot be done.</p>
     <p>This curve can stay isolated through the deformation in the range we just tested, even with the determinant fixed. The <a href="/papers/isolated-curves-normal-degrees/">quintic example</a> shows exactly where the argument stops. It gives a line and a quotient of equal degree. To rotate them independently in the original holomorphic bundle we still need a splitting.</p>
@@ -248,7 +314,17 @@
 
 <section class="section-block focus" id="conifold-specialization">
   <header><p class="kicker">Further reading &nbsp; / &nbsp; Transitions</p>
-    <h2>When several curve classes become one</h2></header>
+    <h2>When several curve classes become one</h2>
+    <figure class="calculation lifts">
+      <svg viewBox="0 0 320 134" role="img" aria-label="The 37 possible lifts in the four-node example. Three contribute in each of the first two groups and two in the last.">
+        <path d="M104 6V102M214 6V102" stroke="var(--rule)"/>
+        <g fill="currentColor">{{LIFTS}}</g>
+        <g font-size="16" fill="var(--ink-soft)" text-anchor="middle"><text x="50" y="125">a = 0</text><text x="160" y="125">a = 1</text><text x="270" y="125">a = 2</text></g>
+      </svg>
+      <label><input type="checkbox"> Keep only the contributing lifts</label>
+      <figcaption>Each dot represents a possible lift (<i>a</i>, 1, 1, 0, <i>b</i>, <i>c</i>). Read <i>b</i> across and <i>c</i> upwards. Of the 37 candidates, eight contribute.</figcaption>
+    </figure>
+  </header>
   <div>
     <p class="focus-lede">A curve class on one side of a change of topology can have many possible origins on the other. In a compact example with four nodes there are 37 candidates. Only eight contribute. Their integer exponents add up to three.</p>
     <p>In a conifold transition, small rational curves disappear. First <a href="/papers/universal-conifold-counting/">remove their factors from the product</a>. Then <a href="/papers/integral-generators-threefold-curves/">add the exponents</a> of the classes that come together, genus by genus. This explains how a local choice of factors lets us follow the count through a change in the whole space.</p>
@@ -274,7 +350,18 @@
 
 <section class="section-block focus" id="local-walls">
   <header><p class="kicker">Further reading &nbsp; / &nbsp; Wall crossing</p>
-    <h2>What changes when we prescribe the cycle?</h2></header>
+    <h2>What changes when we prescribe the cycle?</h2>
+    <figure class="calculation cycles">
+      <figcaption>The first three stable-pair coefficients</figcaption>
+      <table>
+        <thead><tr><th scope="col">Count</th><th scope="col">First</th><th scope="col">Second</th><th scope="col">Third</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Full class</th><td>5</td><td>−52</td><td>322</td></tr>
+          <tr><th scope="row">Doubles</th><td>2</td><td>−15</td><td>2</td></tr>
+        </tbody>
+      </table>
+    </figure>
+  </header>
   <div>
     <p class="focus-lede" id="prescribed-cycles">How can a count of 322 become a count of 2? Blow up the plane at ten very general points and work in the total space of the canonical bundle of that surface. The answer depends on what we ask the curves to have in common.</p>
     <p>Fix a homology class and the first three stable-pair coefficients are 5, −52 and 322. Now keep only doubles of members of a particular genus-two pencil. The corresponding coefficients are 2, −15 and 2. A class alone cannot tell us which cycles were doubles of members of that pencil.</p>

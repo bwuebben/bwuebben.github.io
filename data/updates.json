@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "From Curve Counts to Harmonic Forms (new focused guide)",
+    "url": "/research/geometry/from-curve-counts-to-harmonic-forms/",
+    "description": "Why should three points in a plane know anything about a curve? In a genus-two example, the same relation among eight candidates leaves seven copies of a representation in Hitchin cohomology and seven among square-integrable harmonic forms. The guide follows the correspondence through circle exchange and the Dirac equation to a different twist, where ordinary cohomology loses 48 forms and periods at infinity recover them."
+  },
+  {
     "date": "2026-12-26",
     "title": "Curves, Particles and Symmetry (revised lecture)",
     "url": "/papers/curves-particles-and-symmetry/",
