@@ -156,6 +156,9 @@ def context_line(c):
         number = c['atlas_id']
         link += (f' · <a href="../../research/geometry/quantitative-moduli/atlas/#paper-guide-{number:02}">'
                  f'Paper {number} in the Stability &amp; Degeneration atlas</a>')
+    if 'companion_guide' in c:
+        url, title = c['companion_guide']
+        link += f' · <a href="../..{esc(url)}">{esc(title)}</a>'
     if 'curve_guide' in c:
         link += f' · <a href="../..{esc(c["curve_guide"])}">Curves, Particles and Symmetry</a>'
     if 'count_experiment' in c:

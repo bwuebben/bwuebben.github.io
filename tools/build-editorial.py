@@ -340,7 +340,7 @@ FOCUS={
  "markets":["markets-evidence-allocation"],
  "topology":["topology-knots","topology-atiyah-floer","topology-wider-problems"],
  "calabi-yau":["calabi-yau-reading-guide","calabi-yau-universal-counting","calabi-yau-physics-companions"],
- "geometry":["geometry-stability-degeneration","geometry-categorical-kahler","geometry-equivariant-quantum","geometry-fjrw-scattering","geometry-inverse-moduli"],
+ "geometry":["geometry-stability-degeneration","geometry-categorical-kahler","geometry-harmonic-forms","geometry-equivariant-quantum","geometry-fjrw-scattering","geometry-inverse-moduli"],
  "physics":["physics-compact-higgs","physics-heterotic-k3","physics-topological-strings","physics-black-hole-information"],
 }
 STATUS_ORDER=[
@@ -404,7 +404,9 @@ SUBGUIDES={
    stem="universal-curve-counting-guide",section="universal-curve-counting",
    inline_archives=True,
    companion_slugs={"circle-exchange-local-curves"},
-   paper_anchors={"area-recovery-normal-bundles":"area-recovery",
+   paper_anchors={"derived-indecomposables-planar-curves":"singularities",
+                  "proper-subcurves-plane-curve":"three-branches",
+                  "area-recovery-normal-bundles":"area-recovery",
                   "homology-super-rigid-operators":"moving-covers",
                   "normal-degrees-area":"area-gap",
                   "isolated-curves-normal-degrees":"nearby-images",
@@ -434,13 +436,29 @@ SUBGUIDES={
    overview="For smoothability, mirror relations and the geometry of the transition, see the",
    groups=[("Lecture and mathematical survey","the-fraction",["curves-particles-and-symmetry","what-belongs-to-a-curve"]),
            ("Integral generators and local factors","integral-generators",["integral-generators-threefold-curves","universal-integrality-counterexample","antidiagonal-universal-curve-counting","geometric-universal-curve-product","one-mark-specialization","triple-curves-unbounded-denominators","integral-local-series"]),
-           ("Circle exchange and spectral curves","circle-exchange",["circle-exchange-local-curves"]+CIRCLE_MATH+["elementary-characters","genus-two-double","dirac-hilbert-schemes","framed-wall-scattering","threshold-matrix-elements","two-quaternionic-branches","hitchin-dirac-three-points","witten-genus-two-double","balanced-genus-two-triple","ordinary-classes-hilbert-schemes","hilbert-chow-hooks"]),
+           ("Circle exchange and mirror symmetry","circle-exchange",["circle-exchange-local-curves"]+CIRCLE_MATH[:6]),
+           ("Hitchin systems and harmonic forms","hitchin-dirac-three-points",["hitchin-dirac-three-points","dirac-hilbert-schemes","ordinary-classes-hilbert-schemes","hilbert-chow-hooks"]),
+           ("Nilpotent fields, doubles and triples","elementary-characters",["elementary-characters","genus-two-double","witten-genus-two-double","balanced-genus-two-triple"]),
+           ("Binding and the continuum","framed-wall-scattering",["framed-wall-scattering","threshold-matrix-elements","two-quaternionic-branches"]),
+           ("Spectral covers and crossings","spectral-covers",CIRCLE_MATH[6:]),
            ("Hilbert schemes of curves","hilbert-curves",HILBERT_CURVES),
-           ("The two normal degrees","normal-geometry",NORMAL_GEOMETRY[:3]),
+           ("Super-rigidity and the two normal degrees","normal-geometry",NORMAL_GEOMETRY[:3]),
            ("Splitting and area","splitting",NORMAL_GEOMETRY[3:]),
            ("Specialization across a conifold","conifold-specialization",["universal-conifold-counting"]),
-           ("The contribution of a marked curve","local-walls",["quintic-double-covers","behrend-four-quintics","branch-zero-cycles","prescribed-cycles","rigid-elliptic-node","unramified-local-gw-wall-crossing","branched-triples-local-wall-crossing","spin-local-gw-of-curves"])])],
- "geometry":[dict(slug="quantitative-moduli",name="Stability and Geometric Degeneration",short="Stability & Degeneration",
+           ("Prescribed cycles and local wall crossing","local-walls",["prescribed-cycles","quintic-double-covers","behrend-four-quintics","branch-zero-cycles","rigid-elliptic-node","unramified-local-gw-wall-crossing","branched-triples-local-wall-crossing","spin-local-gw-of-curves"])])],
+ "geometry":[dict(slug="from-curve-counts-to-harmonic-forms",name="From Curve Counts to Harmonic Forms",short="Hitchin systems",
+   question="From Curve Counts <br>to <em>Harmonic Forms</em>",
+   intro="Which square-integrable harmonic form corresponds to a class on a Hitchin system? Follow a relation among eight candidates from a curve to the Hilbert scheme of three points.",
+   image="harmonic-contours",hero_fragment="harmonic-forms-hero",intro_fragment="harmonic-forms-intro",
+   stem="harmonic-forms-guide",section="harmonic-forms",stylesheet="assets/harmonic-forms.css",
+   overview="For more on bundles, metrics and moduli spaces, see the",
+   shared_papers=True,
+   groups=[("Hitchin systems and the seven copies","seven-copies",["hitchin-dirac-three-points"]),
+           ("Circle exchange and mirror symmetry","circle-exchange",["all-orders-circle-exchange","circle-exchange-before-index","hilbert-vertex-mirror"]),
+           ("Dirac kernels and positivity","clusters",["dirac-hilbert-schemes"]),
+           ("Nilpotent fields and local curves","higgs-fields",["elementary-characters","genus-two-double"]),
+           ("Ordinary classes and periods","periods",["ordinary-classes-hilbert-schemes","balanced-genus-two-triple","hilbert-chow-hooks","what-belongs-to-a-curve"])]),
+  dict(slug="quantitative-moduli",name="Stability and Geometric Degeneration",short="Stability & Degeneration",
    question="How does geometry change near a singular limit?",
    subtitle="Canonical metrics, weak directions and slow motion",
    intro="Near a stability wall, a bundle can split, a canonical metric can lose rigidity, and motion towards equilibrium can become very slow. This programme studies those changes through finite models, then follows their consequences for moduli spaces and for bundles on degenerating curves and threefolds.",
@@ -512,6 +530,7 @@ def focus_sections(stems):
 def paper_contexts():
     """Map each paper to its home guide and programme section; tools/update-papers.py links paper pages to it."""
     result={}
+    companions={}
     for p in programs:
         sections={s["id"]:s for s in focus_sections(FOCUS.get(p["slug"],[]))}
         default=next((s["id"] for s in sections.values() if s["status"]),None)
@@ -527,8 +546,14 @@ def paper_contexts():
                     if slug in by_slug and slug not in sg.get("companion_slugs", ()):
                         target=sg.get("paper_anchors",{}).get(slug,anchor)
                         url=f'/research/{p["slug"]}/{sg["slug"]}/#{target}'
-                        result[slug]=dict(guide=p["name"],url=url,section=sg["name"],status=sections[sg["section"]]["status"])
+                        if sg.get("shared_papers"):
+                            # Keep the existing subject home and add the new reading route.
+                            companions[slug]=(url,sg["name"])
+                        else:
+                            result[slug]=dict(guide=p["name"],url=url,section=sg["name"],status=sections[sg["section"]]["status"])
     assert set(result)=={x["slug"] for x in papers},"Every paper needs one home guide"
+    for slug,companion in companions.items():
+        result[slug]["companion_guide"]=companion
     return result
 
 def status_badge(status):
@@ -834,6 +859,8 @@ def build_writing_updates():
 
 def main():
     artworks()
+    from harmonic_contours import contours
+    write("assets/illustrations/harmonic-contours.svg",contours())
     build_home()
     build_mathematics_ranking()
     build_explorers()

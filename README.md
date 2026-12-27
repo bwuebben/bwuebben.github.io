@@ -25,7 +25,7 @@ subject guides, `/explorers/`, `/gallery/`, `/writing/` and its interactive essa
 
 The Research Programs menu starts with Overview, followed by the six topic guides
 and the focused programme guides, grouped under Topic guides, Focused guides and Atlas. The Atlas subsection links Degeneration to its interactive paper atlas.
-The focused guides are Atiyah–Floer theory, Stability & Degeneration, Categorical Kähler Geometry, Open FJRW theory, Calabi–Yau smoothability, Universal curve counting and Curves, Particles and Symmetry. Equivariant Quantum Geometry has its own section and manuscript group in Geometry & moduli. In `site.json`,
+The focused guides are Atiyah–Floer theory, Stability & Degeneration, Categorical Kähler Geometry, Open FJRW theory, Calabi–Yau smoothability, Universal curve counting, From Curve Counts to Harmonic Forms and Curves, Particles and Symmetry. Equivariant Quantum Geometry has its own section and manuscript group in Geometry & moduli. In `site.json`,
 an optional `heading` on a menu link inserts a section label before that link.
 
 Every public HTML page uses the same ∑ browser-tab icon, defined once in
@@ -646,6 +646,19 @@ has two programmes,
 "Knots and the pillowcase" (`content/topology-knots.html`, developing) and
 "Atiyah–Floer functoriality" (`content/topology-atiyah-floer.html`, integrated:
 Paper III joins the signed comparison to the usual framed instanton maps).
+
+### From Curve Counts to Harmonic Forms
+
+The [mathematical guide](research/geometry/from-curve-counts-to-harmonic-forms/)
+starts with the seven copies in Hitchin cohomology and ends with the open
+class comparison for the balanced triple. Edit `content/harmonic-forms-*.html`
+and `assets/harmonic-forms.css`. The parent section is
+`content/geometry-harmonic-forms.html`. The build draws the three-point
+contours with `tools/harmonic_contours.py`. The four controls work without
+JavaScript. The guide uses `shared_papers` to give each manuscript a second
+reading route while preserving the existing subject catalogue and paper links.
+Test the local preview with
+`node tools/check-harmonic-forms.cjs http://127.0.0.1:8000`.
 
 ### Curves, Particles and Symmetry
 

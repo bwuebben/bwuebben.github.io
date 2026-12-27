@@ -1,0 +1,174 @@
+<section class="section-block focus" id="seven-copies">
+  <header>
+    <p class="kicker">I &nbsp; Hitchin systems</p>
+    <h2>Which of the seven?</h2>
+    <figure class="calculation">
+      <figcaption>Three coefficients of the relation</figcaption>
+      <table>
+        <thead><tr><th scope="col">Source</th><th scope="col">PRU</th><th scope="col">PVW</th><th scope="col">SRW</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Curve</th><td>½</td><td>−1</td><td>3⁄2</td></tr>
+          <tr class="plane-row"><th scope="row">Plane</th><td><span>3</span><span>½</span></td><td><span>−6</span><span>−1</span></td><td><span>9</span><span>3⁄2</span></td></tr>
+        </tbody>
+      </table>
+      <label><input type="checkbox"> Divide the plane row by six</label>
+    </figure>
+  </header>
+  <div>
+    <p>Imagine changing the basis among the seven copies. Every symmetry acts as before. Every trace gives the same answer. Even if you knew the full character, you could mix the copies in infinitely many ways.</p>
+    <p>To get further we need to know how the copies were made. On the curve we vary a rank-three bundle together with a matrix of differentials, its <em>Higgs field</em>. At the marked point we allow a simple pole whose residue squares to zero. The bundle that varies with these choices supplies cohomology classes. Multiply them together in the right degrees and we get our eight candidates.</p>
+    <p>In the two-dimensional complex plane ℂ², allow three points to move while keeping their centre fixed. When points collide we remember how they came together. The resulting space is the <em>centred Hilbert scheme</em>. Here we can write down eight candidates as fractions in coordinates. The question is which combination of these fractions represents zero in cohomology.</p>
+    <p>I calculated the relation twice. On the curve I restricted the classes to fourteen families fixed by scaling the Higgs field. On the plane I expanded a boundary. The table gives three terms in the two calculations. Divide by six. The agreement continues through every term of the polynomial. After passing to the eight candidates it gives the <a href="/papers/hitchin-dirac-three-points/">same line of relations</a>.</p>
+    <p>What turns this calculation into a correspondence? The construction pairs the operations used to make classes on the curve with operations on the plane. If we write a class two ways, their difference is a multiple of the relation. On the plane that difference becomes a boundary. Both expressions therefore give the same class. For the twists in the rank-three theorem, each resulting cohomology class on the plane has exactly one square-integrable harmonic representative. That is how we can pick out one of the seven.</p>
+    <details>
+      <summary>Which representation? How do we get eight?</summary>
+      <p>Take H¹ of the curve with its symplectic action and tensor it with the three-dimensional representation of relative Lefschetz. In cohomological degree 13 and perverse degree 8 there are eleven copies of H¹. Four come by raising from weight −4. The other seven begin new strings at weight −2.</p>
+      <p>In the formal calculation there are fifteen copies. Remove the three from the zero-residue summand and divide by the four incoming copies. This leaves eight. The table samples the polynomials M₈ and 6M₈ before this quotient. PRU, PVW and SRW denote ordered products of odd generators, not names for three of the eight copies.</p>
+    </details>
+    <details>
+      <summary>How far does the comparison go?</summary>
+      <p>In rank three the theorem works in every genus, with fixed determinant of degree −1, trace-free fields and prescribed nilpotent residue closures. Take invariants under tensoring by three-torsion line bundles. The Hitchin map records the coefficients of the characteristic polynomial. Its fibres determine a filtration, the perverse filtration, on intersection cohomology. We compare the associated graded space.</p>
+      <p>On the centred Hilbert scheme at positive resolution level, use the tautological determinant to the power 1 − <i>g</i>, one exterior algebra of holomorphic forms per handle and the factors for the marked points. Taking ordinary classes identifies the full square-integrable Dirac kernel with second coherent cohomology. The map from there to the curve respects the symplectic and Lefschetz actions. It is a comparison of graded spaces with operators.</p>
+      <p>The drawing at the top shows the level curves of the harmonic function log|<i>z</i>³ − 1| on a complex line away from three points. Its red level passes through the origin. The harmonic forms in the theorem live on the space in which the three points themselves move in ℂ².</p>
+    </details>
+    <p class="turn">How did a problem about counting curves lead to this particular space of three points?</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="circle-exchange">
+  <header>
+    <p class="kicker">II &nbsp; Circle exchange</p>
+    <h2>How can counting become rotation?</h2>
+    <figure class="calculation shear">
+      <svg viewBox="-158 -92 316 184" role="img" aria-label="A grid and three points centred at the origin. A horizontal shear moves each point in proportion to its height.">
+        <g fill="none" stroke="currentColor" stroke-width=".8">
+          <path opacity=".5" d="M-152 0H152M0 -88V88"/>
+          <g class="moving-grid">
+            <path opacity=".42" d="M-96 -80V80M-64 -80V80M-32 -80V80M0 -80V80M32 -80V80M64 -80V80M96 -80V80M-112 -64H112M-112 -32H112M-112 32H112M-112 64H112"/>
+            <path d="M-64 32L0 -64L64 32Z" stroke-width="1.4"/>
+            <g fill="var(--accent)" stroke="none"><circle cx="-64" cy="32" r="4.8"/><circle cy="-64" r="4.8"/><circle cx="64" cy="32" r="4.8"/></g>
+          </g>
+        </g>
+        <circle r="3" fill="currentColor"/>
+      </svg>
+      <label><input type="checkbox"> Shear the plane</label>
+      <figcaption>The upper point moves twice as far as each lower point. Their centre stays put.</figcaption>
+    </figure>
+  </header>
+  <div>
+    <p>My starting point was a fraction, <a href="/research/calabi-yau/universal-curve-counting/#the-fraction">two thirds</a>, in a proposed formula for counting curves. The way back to integers was to rotate the two directions normal to a curve in opposite senses. Then the very same rotation turned up as a way to count something else.</p>
+    <p>Give the curve two more normal directions, a trivial plane. Rotate that plane and the original threefold stays fixed. Rotate the original two directions instead and the fixed threefold is the curve times the plane.</p>
+    <p>On the first threefold, sort stable pairs by an integer, the Euler characteristic of the sheaf. Write this integer as an exponent. On the second threefold you can read that exponent as the weight of a rotation of the plane. The two normalized indices agree <a href="/papers/all-orders-circle-exchange/">in every positive curve degree</a> for a balanced local curve of positive genus.</p>
+    <p>Now look across a fibre of the second threefold. A curve of degree three cuts the plane in three points, counted with multiplicities. Two points can collide and separate again. This is how the Hilbert scheme entered the story.</p>
+    <p>Slide each point horizontally by an amount proportional to its height. In the rank-three comparison this infinitesimal shear acts on coherent classes by the Lie derivative along the shear field. On the curve it becomes the operation that raises the Lefschetz weight by two. This is how we can recognize, on the plane, the copies that arose by raising the weight on the curve.</p>
+    <details>
+      <summary>How does the shear come from a class on the curve?</summary>
+      <p>Following an idea of Mellit, take the quadratic characteristic class given by half the sum of the squares of the trace-free Chern roots. Restrict it to a point of the curve. On the plane this acts by multiplication by half the sum of the squared heights of the three points. Integrate the same class over the curve and it acts by the Hamiltonian vector field of that function. Each point moves horizontally with velocity equal to its height.</p>
+    </details>
+    <p>The exchange of the two counts suggested two more questions. Can we see the symmetry before the cancellations in an index? In degree one, <a href="/papers/circle-exchange-before-index/">two projections of one complex</a> give both sides. And what happens if we sum the coefficients to obtain functions? Even for two points, <a href="/papers/hilbert-vertex-mirror/">mirror symmetry</a> must combine two diagrams to cancel a pole.</p>
+    <details>
+      <summary>What survives when the normal lines vary?</summary>
+      <p>Take a line <i>L</i> of degree <i>g</i> − 1 and its complement in the canonical bundle. The two lines have equal numbers of sections. When one acquires a section, so does the other. Their difference in dimensions stays zero. Yet the determinant of the family of cohomology of <i>L</i> records the very divisor where the jump occurs. <a href="/numerical-count/#family">Move the line onto the theta divisor</a>.</p>
+      <p>The normalized indices agree coefficient by coefficient in integral K-theory over the Picard variety. In the reverse exchange the Euler grading shifts by <i>m</i>(<i>g</i> − 1) in curve degree <i>m</i>. The common complex in degree one lives on a product of symmetric powers. The comparison requires an even shift, invisible in the alternating sum. In a genus-two, degree-two calculation, forgetting one determinant kills two nonzero extensions. Equality of indices alone cannot recover them.</p>
+    </details>
+    <details>
+      <summary>Why does mirror symmetry mix diagrams?</summary>
+      <p>On a formal disk the coefficient identity holds for each Young diagram separately. We can sum the resulting table of coefficients by rows or by columns. The functions obtained by these two operations can have different poles.</p>
+      <p>For two points the diagrams are a row and a column. In the <a href="/papers/hilbert-vertex-mirror/">meromorphic mirror identity</a> one vertex picks up a term from the other. This cancels a pole. In general a triangular matrix of elliptic stable envelopes specifies which vertices to combine.</p>
+    </details>
+    <p class="turn">The Hilbert scheme contains all configurations of three points, including a close pair with the third point arbitrarily far away. How do we count what stays together?</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="clusters">
+  <header>
+    <p class="kicker">III &nbsp; The Dirac equation</p>
+    <h2>Why does a logarithm count harmonic forms?</h2>
+    <figure class="calculation clusters">
+      <svg viewBox="-158 -59 316 118" role="img" aria-label="A pair of points on the left and a single point on the right move apart. The single point travels twice as far, keeping the common centre fixed.">
+        <path d="M-149 0H149M0 -7V7" stroke="currentColor" opacity=".5"/>
+        <g fill="var(--accent)">
+          <g class="pair"><circle cx="-15" cy="-13" r="5"/><circle cx="-15" cy="13" r="5"/><circle cx="-15" r="30" fill="none" stroke="currentColor" stroke-dasharray="3 4"/></g>
+          <circle class="single" cx="30" r="5"/>
+        </g>
+      </svg>
+      <label><input type="checkbox"> Move the third point away</label>
+      <figcaption>Fix the centre of all three points. The distance between the two on the left stays constant.</figcaption>
+    </figure>
+  </header>
+  <div>
+    <p>Try it first with two points. Put them opposite each other. You have fixed their centre of mass, yet they are free to move apart. In the simplest example the fixed-point formula gives a nonzero answer. The untwisted Dirac operator has <em>no</em> square-integrable zero modes. Free motion accounts for the whole answer.</p>
+    <p>A square-integrable form has finite total squared norm. This condition matters at infinity. With three points a new way to escape appears. Two points can carry a square-integrable form of their own and travel together. You must still account for the free motion of the pair relative to the third point.</p>
+    <p>The proof of the <a href="/papers/dirac-hilbert-schemes/">Dirac character formula</a> looks at one trace at two scales. At small scales the answer is a sum over fixed points, one for each partition of the number of points. At large scales it is a sum over groups that move freely relative to one another.</p>
+    <p>Why are two scales enough? Put the third point a million units away and the pair a thousand units apart. From the distant point the pair looks tight, even though its members are also escaping each other. A compactness estimate rules out any contribution lost at such intermediate scales.</p>
+    <p>To build the second sum, take all collections of groups, allowing identical groups to exchange places. The operation that does this is called the <em>plethystic exponential</em>. Its inverse, the logarithm, takes those collections apart. Remove the overall translation factor and adjust the gradings. What remains counts the square-integrable harmonic forms.</p>
+    <p>Now a formula of Carlsson and Rodriguez-Villegas comes into view. It sums over diagrams of boxes and takes just such a logarithm. The number of boxes gives the rank of a Higgs bundle on the curve and the number of points on the plane. Each handle of the curve supplies an exterior algebra of forms on the Hilbert scheme. This is how the plane calculation knows the genus.</p>
+    <details>
+      <summary>Why are the coefficients positive?</summary>
+      <p>An index subtracts odd dimensions from even ones. For <i>m</i> points at positive resolution level, every square-integrable zero mode has antiholomorphic degree <i>m</i> − 1. Every contribution therefore has the same sign. After the common sign and weight shift, the coefficients are dimensions of actual weight spaces.</p>
+      <p>For each box in a Young diagram count the boxes to its right and those below it. These two numbers, the arm and leg lengths, determine the weights in the hook series. This character formula works for every integral power of the tautological determinant and <i>g</i> separately graded exterior factors. Power 1 − <i>g</i> gives the unpunctured positivity conjecture of Carlsson and Rodriguez-Villegas with independent Laurent variables. The <a href="/papers/hitchin-dirac-three-points/">rank-three theorem</a> gives positivity with arbitrary punctures. Every partition of three is a hook. At four the square (2, 2) is already an exception to that argument.</p>
+    </details>
+    <p class="turn">Put in two exterior factors for genus two. With two points and determinant power zero, the answer now has dimension ten. Can we see these ten dimensions on the curve?</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="higgs-fields">
+  <header>
+    <p class="kicker">IV &nbsp; A count over finite fields</p>
+    <h2>What does a Higgs field remember?</h2>
+    <figure class="calculation double">
+      <div aria-label="The constant generator 1 maps to the normal coordinate ε, which maps to zero.">1 <span>⟶</span> ε <span>⟶</span> 0</div>
+      <figcaption>Functions on a doubled curve look locally like <i>a</i> + <i>b</i>ε. Multiplication by ε remembers how the two layers fit together.</figcaption>
+    </figure>
+  </header>
+  <div>
+    <p>Double a genus-two curve inside a line bundle of degree one. A function on the double has two terms. The constant term lives on the curve. The coefficient of the normal coordinate lives in a line of degree −1.</p>
+    <p>Here is a trap. To get a manageable count of bundles over a finite field, one might discard every bundle with a quotient of negative degree. We have just discarded the functions on the double we wanted to count.</p>
+    <p>But we knew one more thing. Multiplying the constant generator by the normal coordinate produces the entire second layer. It costs us no new generator. The multiplication is a nilpotent Higgs field. Apply the degree test to the <em>generators</em> and the double is back.</p>
+    <p>With this rule the normalized logarithmic count stabilizes in large bundle degree. Its value and the normalized logarithm of the refined stable-pair count come from <a href="/papers/elementary-characters/">one integral Laurent polynomial</a>. Different substitutions give the two answers.</p>
+    <details>
+      <summary>How does one reach every degree of the twisting line?</summary>
+      <p>For a field θ from <i>E</i> to <i>E</i> ⊗ <i>M</i>, test the quotients of <i>E</i> modulo the image of θ on <i>E</i> ⊗ <i>M</i><sup>−1</sup>. Fix the ranks of the successive layers of the image filtration. Changing the twist then multiplies the contribution by a power.</p>
+      <p>Write <i>p</i> for minus the degree of <i>M</i>, <i>T</i> for the square root of the field size and <i>z</i> for the degree variable. In rank two the zero field gives the factor <i>T</i><sup>4<i>p</i></sup>. The two successive layers of rank one give <i>T</i><sup>2<i>p</i></sup><i>z</i><sup><i>p</i></sup>. For our double, <i>p</i> = −1. At fixed rank a finite sum of powers satisfies a recurrence. This continues the large-twist formula of Mozgovoy and O’Gorman to every twist.</p>
+    </details>
+    <p>Return to complex geometry. Give the curve two general normal lines of degree one whose product is the canonical bundle. A double cover can move in either line. Two classes of the same total degree arise in quite different ways. One comes from the middle cohomology of a nearby fibre. The other arrives from the top cohomology of a fibre on the opposite branch.</p>
+    <p>The <a href="/papers/genus-two-double/">perverse filtration</a> separates these classes. For odd Euler characteristic and the Calabi–Yau orientation, removing the Jacobian factor leaves ten dimensions. The <a href="/research/curves-particles-and-symmetry/#states">two graded counts agree</a>. To follow individual classes, we might try the step that worked for the seven copies. Take the ordinary class of a harmonic form.</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="periods">
+  <header>
+    <p class="kicker">V &nbsp; Ordinary cohomology</p>
+    <h2>Where did the other 48 forms go?</h2>
+    <figure class="calculation periods">
+      <svg viewBox="0 0 320 91" role="img" aria-label="Eleven forms survive in ordinary cohomology. Three rows of sixteen more are detected by periods at infinity.">
+        <defs>
+          <g id="four-dots"><circle r="5"/><circle cx="20" r="5"/><circle cx="40" r="5"/><circle cx="60" r="5"/></g>
+          <g id="sixteen-dots"><use href="#four-dots"/><use href="#four-dots" x="80"/><use href="#four-dots" x="160"/><use href="#four-dots" x="240"/></g>
+        </defs>
+        <g fill="currentColor" transform="translate(10 9)"><use href="#four-dots"/><use href="#four-dots" x="80"/><circle cx="160" r="5"/><circle cx="180" r="5"/><circle cx="200" r="5"/></g>
+        <g fill="var(--accent)" class="lost"><use href="#sixteen-dots" x="10" y="33"/><use href="#sixteen-dots" x="10" y="57"/><use href="#sixteen-dots" x="10" y="81"/></g>
+      </svg>
+      <label><input type="checkbox"> Take ordinary classes</label>
+      <figcaption>One weight, 59 forms. Eleven give independent ordinary classes. The three rows of sixteen span the kernel.</figcaption>
+    </figure>
+  </header>
+  <div>
+    <p>Take three points again, in genus two, now without a marked point. Change the power of the determinant line in the Dirac equation from −1 to zero. In the middle weight there are 59 independent square-integrable harmonic forms. Their ordinary Dolbeault classes span a space of dimension eleven.</p>
+    <p>How can a nonzero harmonic form represent zero? On a compact space an integration by parts would rule this out. Here the primitive can have infinite norm. The missing information is at infinity.</p>
+    <p>Send the third point far away. The pair has three lowest-weight harmonic forms. On the plane of relative motion there are sixteen constant exterior tensors. Multiply the two. Each of the resulting 48 products has infinite norm because of the constant factor.</p>
+    <p>Cut the products off near collisions, sum over the choices of the single point and take the Dolbeault derivative. Project onto harmonic forms. Now all 48 have finite norm. To recover their coefficients, integrate against suitable test forms over large three-spheres in the relative plane. In dual bases the <a href="/papers/ordinary-classes-hilbert-schemes/">matrix of periods</a> is the identity.</p>
+    <details>
+      <summary>Does this happen for more points?</summary>
+      <p>At determinant power zero, for <i>m</i> ≥ 3 points and <i>g</i> ≥ 2 exterior factors, injectivity first fails 1 + (<i>g</i> − 1)(<i>m</i> − 1) steps above the lowest weight, in the shifted dilation grading. At that weight the same construction with one point escaping gives the entire kernel.</p>
+      <p>There is a related question at a collision. Which products on separated configurations extend across the locus where all points coincide? If extension holds at every smaller length, the <a href="/papers/hilbert-chow-hooks/">Hilbert–Chow calculation</a> measures the defect by classes supported on the punctual fibre that vanish on forgetting support. Here the information lost is support at the collision. In the calculation with 48 forms it is decay at infinity.</p>
+    </details>
+    <h3>Two different comparisons in genus two</h3>
+    <p>With determinant power −1, the unmarked Hitchin comparison gives <strong>429</strong> dimensions. We can follow a class through ordinary cohomology all the way to its harmonic representative.</p>
+    <p>With determinant power zero, the answer is <strong>173</strong>. The same character occurs on the curve for the <a href="/papers/balanced-genus-two-triple/">balanced triple</a>. There, 59 dimensions lie on the diagonal where the total and perverse degrees agree, with 57 more on either side.</p>
+    <p>There are two maps here. On the full fixed-determinant moduli space on the curve we forget compact support and keep the three-torsion invariants. On the plane we forget the square-integrability condition. The first map has image of dimension 59. The second starts with 59 forms in the middle weight and sees only eleven independent classes there.</p>
+    <p>We have come back to the question about the seven copies. The <a href="/papers/what-belongs-to-a-curve/">matching characters</a> tell us how many classes to look for. This time the map through ordinary cohomology loses information.</p>
+    <p class="turn">Given one of the 173 classes on the curve, can we read off the periods at infinity of the harmonic form that belongs to it?</p>
+    <aside class="further"><a href="/research/calabi-yau/universal-curve-counting/">How the integers returned ↗</a><a href="/research/curves-particles-and-symmetry/">When is a class a particle? ↗</a></aside>
+  </div>
+</section>
