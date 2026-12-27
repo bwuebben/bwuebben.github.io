@@ -61,6 +61,7 @@ async function run(browser) {
     await page.goto(root.href);
     await page.locator('.site-nav summary',{hasText:'Research Programs'}).press('Enter');
     await page.locator('.site-nav a',{hasText:'From Curve Counts to Harmonic Forms'}).click();
+    await page.waitForLoadState('load');
     assert.equal(page.url(),guide.href);
     assert.equal(await page.locator('h1').textContent(), 'From Curve Counts to Harmonic Forms');
     assert.ok(await page.locator('.harmonic-contours').evaluate(img=>img.complete && img.naturalWidth > 0));
