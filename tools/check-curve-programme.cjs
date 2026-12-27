@@ -91,7 +91,8 @@ async function run(browser) {
   assert.equal(await tests.count(), 3);
   const dualityLinks = page.locator('#mirror-symmetry details p a');
   assert.deepEqual(await dualityLinks.evaluateAll(links => links.map(link => link.pathname)), [
-    '/papers/all-orders-circle-exchange/', '/papers/adhm-abjm-bethe-vacua/'
+    '/papers/all-orders-circle-exchange/', '/papers/adhm-abjm-bethe-vacua/',
+    '/papers/stable-pair-bethe-families/'
   ]);
   for (const test of await tests.all()) {
     const summary = test.locator('summary');

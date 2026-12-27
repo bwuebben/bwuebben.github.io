@@ -1214,5 +1214,15 @@
       "paper": "hilbert-vertex-mirror",
       "reason": "Compare the change of spectrum with a mirror identity in which the fixed-point contributions mix."
     }
+  ],
+  "stable-pair-bethe-families": [
+    {
+      "paper": "adhm-abjm-bethe-vacua",
+      "reason": "The correspondence matches individual regular vacua and fixes the normalization of the two operators used in the family formula."
+    },
+    {
+      "paper": "all-orders-circle-exchange",
+      "reason": "Compare the calculation in rational Chow with the integral identity over the Picard variety."
+    }
   ]
 }

@@ -43,6 +43,10 @@
     {
       "label": "Circle exchange for stable pairs on balanced local curves",
       "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+    },
+    {
+      "label": "A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves",
+      "url": "https://bwuebben.github.io/papers/stable-pair-bethe-families/"
     }
   ],
   "verified_on": "2026-12-27",

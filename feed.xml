@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves</title>
+      <link>https://bwuebben.github.io/papers/stable-pair-bethe-families/</link>
+      <guid>https://bwuebben.github.io/papers/stable-pair-bethe-families/#update-2026-12-27</guid>
+      <description>Varying a balanced normal line on a fixed curve of positive genus leaves the numerical stable-pair index unchanged. In every positive degree, derivatives of the Bethe flux and handle operators recover the Chern character over the base. For a very general curve of genus at least four, the sum over all diagrams detects the homologically trivial Faber–Pandharipande cycle in every degree at least two.</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>A Correspondence between ADHM and ABJM Bethe Vacua</title>
       <link>https://bwuebben.github.io/papers/adhm-abjm-bethe-vacua/</link>
       <guid>https://bwuebben.github.io/papers/adhm-abjm-bethe-vacua/#update-2026-12-27</guid>

@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-27",
+    "title": "A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves",
+    "url": "/papers/stable-pair-bethe-families/",
+    "description": "Varying a balanced normal line on a fixed curve of positive genus leaves the numerical stable-pair index unchanged. In every positive degree, derivatives of the Bethe flux and handle operators recover the Chern character over the base. For a very general curve of genus at least four, the sum over all diagrams detects the homologically trivial Faber–Pandharipande cycle in every degree at least two."
+  },
+  {
+    "date": "2026-12-27",
     "title": "A Correspondence between ADHM and ABJM Bethe Vacua",
     "url": "/papers/adhm-abjm-bethe-vacua/",
     "description": "Two gauge theories of coincident membranes give the same contribution to the twisted index at each corresponding regular Bethe vacuum. For every rank and generic matter parameters, a reversible construction recovers two lists of holonomies from one and accounts for every regular vacuum. It preserves the handle weight and three flux operators on the common flux lattice. In rank two the two handle weights give the diagram factors of the degree-two modified stable-pair index on a general balanced local curve of genus at least two."

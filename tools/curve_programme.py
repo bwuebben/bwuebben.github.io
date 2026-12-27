@@ -38,6 +38,7 @@ PAPER_GROUPS = [
         "framed-vertex-exchange",
         "hilbert-vertex-mirror",
         "adhm-abjm-bethe-vacua",
+        "stable-pair-bethe-families",
     ]),
     ("Fan symmetries and mirror periods", [
         "fan-symmetries-exceptional-collections",
