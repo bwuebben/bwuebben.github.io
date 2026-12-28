@@ -128,12 +128,27 @@ def artworks():
         for i in range(6):
             x=270+i*57; y=140+j*76
             energy+=f'<rect x="{x}" y="{y}" width="35" height="50" fill="#7a2e2e" fill-opacity="{.07+.025*i}"/><path d="M{x+8} {y+12}h19m-19 8h19m-19 8h19" opacity=".5"/>'
-    energy+='<path d="M180 110L120 260H175L145 390L240 215H185Z" fill="#a17b44" fill-opacity=".12" stroke="#a17b44" stroke-width="2"/><path d="M235 250H260M640 250H700" stroke-width="2"/>'
-    art("energy",energy,"Electricity feeds an array of computing machines")
+    energy+='<path class="bolt" d="M180 110L120 260H175L145 390L240 215H185Z" fill="#a17b44" fill-opacity=".12" stroke="#a17b44" stroke-width="2"/><path class="feed" d="M235 250H260M640 250H700" stroke-width="2"/>'
+    art("energy",energy,"Electricity feeds an array of computing machines",
+        defs="""<defs><linearGradient id="charge" x2=".25" y2="1">
+          <stop stop-color="#ffb658"/><stop offset=".55" stop-color="#ffe5a2"/>
+          <stop offset="1" stop-color="#ff9365"/>
+        </linearGradient></defs>""",
+        dark_css="""
+          g rect { fill: #74d7ce; stroke: #a0eee4; stroke-width: 2.8; }
+          path { stroke: #a5e3e2; stroke-width: 2.3; opacity: .94; }
+          .bolt, .feed { stroke: #ffd18a; stroke-width: 3; opacity: 1; }
+          .bolt { fill: url(#charge); fill-opacity: .88; }
+        """)
     circles=""
     for k in range(17):
         circles+=f'<ellipse cx="400" cy="250" rx="{35+k*10}" ry="{35+k*6}" transform="rotate({k*11} 400 250)" opacity=".45"/>'
-    art("geometry",circles,"Intersecting families of curves, a schematic image of a space of possibilities")
+    art("geometry",circles,"Intersecting families of curves, a schematic image of a space of possibilities",
+        defs="""<defs><linearGradient id="orbit" x2="1" y2="1">
+          <stop stop-color="#ffda9d"/><stop offset=".44" stop-color="#ffaca4"/>
+          <stop offset="1" stop-color="#86e4de"/>
+        </linearGradient></defs>""",
+        dark_css="ellipse { stroke: url(#orbit); stroke-width: 2.6; opacity: .98; }")
 
 def page(path, title, desc, body, extra="", image="drums", cls="", social_image=None):
     route="/"+path.removesuffix("index.html")
@@ -567,11 +582,14 @@ def paper_contexts():
 def status_badge(status):
     return f'<span class="status {status.split()[0].lower()}">{status}</span>'
 
-def explorer_card(x):
-    route,img,kicker,title,desc,meta=x
+def illustration_url(img):
     asset = f"assets/illustrations/{img}.svg"
     version = __import__("hashlib").sha256((ROOT / asset).read_bytes()).hexdigest()[:12]
-    return f'''<a class="visual-link" href="/{route}/"><div class="art-panel"><img src="/{asset}?v={version}" alt="" width="800" height="500" loading="lazy"></div><p class="kicker">{kicker}</p><h3>{title} <span class="arrow" aria-hidden="true">↗</span></h3><p>{desc}</p><p class="small">{meta}</p></a>'''
+    return f"/{asset}?v={version}"
+
+def explorer_card(x):
+    route,img,kicker,title,desc,meta=x
+    return f'''<a class="visual-link" href="/{route}/"><div class="art-panel"><img src="{illustration_url(img)}" alt="" width="800" height="500" loading="lazy"></div><p class="kicker">{kicker}</p><h3>{title} <span class="arrow" aria-hidden="true">↗</span></h3><p>{desc}</p><p class="small">{meta}</p></a>'''
 
 # The homepage offers short entry points; full scope lives in the research guides.
 HOME_SUBJECTS = {
@@ -679,7 +697,7 @@ def guide_rows():
         if p["slug"] == "physics":
             items += '<li><a href="/research/theoretical-physics/">Theoretical physics by subject</a><a class="guide-link" href="/research/theoretical-physics/">Focused guide ↗</a></li>'
         art=INDEX_ART.get(p["slug"],p["image"])
-        body+=f'''<article class="guide-row"><a class="guide-row-art" href="/research/{p["slug"]}/" aria-label="{E(p["name"])}"><img src="/assets/illustrations/{art}.svg" alt="" width="800" height="500" loading="lazy"></a><div><p class="kicker">0{i+1} · {E(p["name"])}</p><h2><a href="/research/{p["slug"]}/">{E(p["question"])}</a></h2><p class="guide-row-intro">{p["intro"]}</p><ul class="guide-programmes">{items}</ul>{link("/research/"+p["slug"]+"/","Open the guide")}</div></article>'''
+        body+=f'''<article class="guide-row"><a class="guide-row-art" href="/research/{p["slug"]}/" aria-label="{E(p["name"])}"><img src="{illustration_url(art)}" alt="" width="800" height="500" loading="lazy"></a><div><p class="kicker">0{i+1} · {E(p["name"])}</p><h2><a href="/research/{p["slug"]}/">{E(p["question"])}</a></h2><p class="guide-row-intro">{p["intro"]}</p><ul class="guide-programmes">{items}</ul>{link("/research/"+p["slug"]+"/","Open the guide")}</div></article>'''
     return body+'</section>'
 
 def stage_table():
@@ -702,7 +720,7 @@ def build_research():
     assert not missing,"Every paper in a guide needs a one-line role in roles: "+", ".join(missing)
     for p in programs:
         focus=focus_sections(FOCUS.get(p["slug"],[]))
-        hero_art=(ROOT/f'content/{p["hero_fragment"]}.html').read_text() if p.get("hero_fragment") else f'<img src="/assets/illustrations/{p["image"]}.svg" width="800" height="500" alt="Schematic illustration of {E(p["name"])}">'
+        hero_art=(ROOT/f'content/{p["hero_fragment"]}.html').read_text() if p.get("hero_fragment") else f'<img src="{illustration_url(p["image"])}" width="800" height="500" alt="Schematic illustration of {E(p["name"])}">'
         body=f'''<header class="program-hero"><div><p class="kicker"><a href="/research/">Research</a> / {E(p["name"])}</p><h1>{p["question"]}</h1><p class="intro">{p["intro"]}</p></div>{hero_art}</header>'''
         if focus:
             body+=GUIDE_CONTENTS

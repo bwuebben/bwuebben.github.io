@@ -8,9 +8,18 @@
     </div>
   </fieldset>
   <div class="cycle-art">
-    <img class="cycle-smoothing" src="/assets/illustrations/conifold-cycle-smoothing.webp" width="1200" height="1200" fetchpriority="high" alt="Gold, copper and green circles sweep through one another in a stereographic view of Hopf fibres.">
-    <img class="cycle-node" src="/assets/illustrations/conifold-cycle-node.webp" width="1200" height="1200" loading="lazy" alt="Two wire cones in gold and green meet at a single vertex.">
-    <img class="cycle-resolution" src="/assets/illustrations/conifold-cycle-resolution.webp" width="1200" height="1200" loading="lazy" alt="A green two-sphere with a gold equator, marked with meridians and parallels.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="/assets/illustrations/conifold-cycle-smoothing-dark.webp">
+      <img class="cycle-smoothing" src="/assets/illustrations/conifold-cycle-smoothing.webp" width="1200" height="1200" fetchpriority="high" alt="Gold, copper and green circles sweep through one another in a stereographic view of Hopf fibres.">
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="/assets/illustrations/conifold-cycle-node-dark.webp">
+      <img class="cycle-node" src="/assets/illustrations/conifold-cycle-node.webp" width="1200" height="1200" loading="lazy" alt="Two wire cones in gold and green meet at a single vertex.">
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="/assets/illustrations/conifold-cycle-resolution-dark.webp">
+      <img class="cycle-resolution" src="/assets/illustrations/conifold-cycle-resolution.webp" width="1200" height="1200" loading="lazy" alt="A green two-sphere with a gold equator, marked with meridians and parallels.">
+    </picture>
   </div>
   <figcaption aria-live="polite" aria-atomic="true">
     <span class="cycle-smoothing"><b>The vanishing three-sphere.</b> Each loop is a Hopf circle on <i>S³</i>. Stereographic projection lets us see in three dimensions how each pair links once.</span>

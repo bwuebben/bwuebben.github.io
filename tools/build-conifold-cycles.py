@@ -4,9 +4,11 @@
 # ///
 """Render the three local models for the smoothability guide.
 
-Run with uv run tools/build-conifold-cycles.py. The smoothing uses the Hopf
-coordinates of conifold-lab/model.js and stereographic projection from S³.
+Run with uv run tools/build-conifold-cycles.py and add --night for dark mode.
+The smoothing uses the Hopf coordinates of conifold-lab/model.js and
+stereographic projection from S³.
 """
+import argparse
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -93,11 +95,13 @@ def node():
     return groups, {}
 
 
-def curve_file(path, curves, radius, closed):
-    # Cubic B-splines need periodic end controls or extrapolated end tangents.
+def curve_file(path, curves, radius, closed, curve_type):
     with path.open("w", encoding="ascii") as stream:
         for points in curves:
-            if closed:
+            if curve_type == "linearcurve":
+                controls = np.vstack((points, points[:1])) if closed else points
+            # Cubic B-splines need periodic end controls or extrapolated end tangents.
+            elif closed:
                 controls = np.vstack((points[-1], points, points[:2]))
             else:
                 controls = np.vstack((2 * points[0] - points[1], points,
@@ -130,29 +134,42 @@ def camera(points):
                      "rfilter": {"type": "tent"}}}
 
 
-def render(name, groups, surfaces):
+def render(name, groups, surfaces, *, night=False):
     points = np.concatenate([curve for curves, _, _, _ in groups for curve in curves])
     floor = TRANSFORM.translate([0, 0, points[:, 2].min() - .08]) @ TRANSFORM.scale(200)
+    # Mitsuba's B-spline renderer can crash on Apple Silicon. The night plates
+    # join the same samples directly. Keep the original daylight recipe intact.
+    curve_type = "linearcurve" if night else "bsplinecurve"
+    if night:
+        floor_color, sky = (.006, .010, .019), (.24, .34, .48)
+        key, rim, fill = [8.8, 6.5, 4.5], [4.8, 7.3, 9.9], [2.2, 4.3, 6.2]
+    else:
+        floor_color, sky = (.015, .031, .04), (.48, .53, .55)
+        key, rim, fill = [7.4, 6.6, 5.6], [7., 6., 4.8], [3.7, 4.2, 4.6]
     scene = {"type": "scene", "integrator": {"type": "path", "max_depth": 6},
              "camera": camera(points), **surfaces,
              "floor": {"type": "rectangle", "to_world": floor,
-                       "bsdf": {"type": "diffuse", "reflectance": rgb((.015, .031, .04))}},
-             "world": {"type": "constant", "radiance": rgb((.48, .53, .55))},
-             "key": softbox([-8, -5, 10], 5, 3, [7.4, 6.6, 5.6]),
-             "rim": softbox([5, 7, 9], 4, 5, [7., 6., 4.8]),
-             "fill": softbox([9, 2, 3], 1, 4, [3.7, 4.2, 4.6])}
+                       "bsdf": {"type": "diffuse", "reflectance": rgb(floor_color)}},
+             "world": {"type": "constant", "radiance": rgb(sky)},
+             "key": softbox([-8, -5, 10], 5, 3, key),
+             "rim": softbox([5, 7, 9], 4, 5, rim),
+             "fill": softbox([9, 2, 3], 1, 4, fill)}
     with TemporaryDirectory() as scratch:
         for i, (curves, color, radius, closed) in enumerate(groups):
             path = Path(scratch) / f"group-{i}.txt"
-            curve_file(path, curves, radius, closed)
-            scene[f"curves-{i}"] = {"type": "bsplinecurve", "filename": str(path), "bsdf": metal(color)}
+            curve_file(path, curves, radius, closed, curve_type)
+            scene[f"curves-{i}"] = {"type": curve_type, "filename": str(path), "bsdf": metal(color)}
         image = mi.render(mi.load_dict(scene), seed=11)
         pixels = mi.Bitmap(image).convert(mi.Bitmap.PixelFormat.RGB, mi.Struct.Type.UInt8, True)
-        result = OUTPUT / f"conifold-cycle-{name}.webp"
+        suffix = "-dark" if night else ""
+        result = OUTPUT / f"conifold-cycle-{name}{suffix}.webp"
         Image.fromarray(np.array(pixels)).save(result, quality=92, method=6)
         print(result.name, flush=True)
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--night", action="store_true", help="Render the dark-mode lighting setup")
+    args = parser.parse_args()
     for name, model in [("smoothing", smoothing), ("node", node), ("resolution", resolution)]:
-        render(name, *model())
+        render(name, *model(), night=args.night)

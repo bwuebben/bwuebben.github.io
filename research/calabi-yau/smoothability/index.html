@@ -15,7 +15,7 @@
 <script defer src="../../../assets/analytics.js?v=3ebf269ec1c7" data-measurement-id="G-03YWPDZM7Z"></script>
 <!-- /site:styles -->
 <link rel="stylesheet" href="/assets/editorial.css?v=6558f421ed29">
-<link rel="stylesheet" href="/assets/smoothability.css?v=e6343cf9ca13">
+<link rel="stylesheet" href="/assets/smoothability.css?v=e1968020910b">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>∑</text></svg>">
 </head><body class="editorial ">
 <!-- site:navigation -->
@@ -112,9 +112,18 @@
     </div>
   </fieldset>
   <div class="cycle-art">
-    <img class="cycle-smoothing" src="/assets/illustrations/conifold-cycle-smoothing.webp" width="1200" height="1200" fetchpriority="high" alt="Gold, copper and green circles sweep through one another in a stereographic view of Hopf fibres.">
-    <img class="cycle-node" src="/assets/illustrations/conifold-cycle-node.webp" width="1200" height="1200" loading="lazy" alt="Two wire cones in gold and green meet at a single vertex.">
-    <img class="cycle-resolution" src="/assets/illustrations/conifold-cycle-resolution.webp" width="1200" height="1200" loading="lazy" alt="A green two-sphere with a gold equator, marked with meridians and parallels.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="/assets/illustrations/conifold-cycle-smoothing-dark.webp">
+      <img class="cycle-smoothing" src="/assets/illustrations/conifold-cycle-smoothing.webp" width="1200" height="1200" fetchpriority="high" alt="Gold, copper and green circles sweep through one another in a stereographic view of Hopf fibres.">
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="/assets/illustrations/conifold-cycle-node-dark.webp">
+      <img class="cycle-node" src="/assets/illustrations/conifold-cycle-node.webp" width="1200" height="1200" loading="lazy" alt="Two wire cones in gold and green meet at a single vertex.">
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="/assets/illustrations/conifold-cycle-resolution-dark.webp">
+      <img class="cycle-resolution" src="/assets/illustrations/conifold-cycle-resolution.webp" width="1200" height="1200" loading="lazy" alt="A green two-sphere with a gold equator, marked with meridians and parallels.">
+    </picture>
   </div>
   <figcaption aria-live="polite" aria-atomic="true">
     <span class="cycle-smoothing"><b>The vanishing three-sphere.</b> Each loop is a Hopf circle on <i>S³</i>. Stereographic projection lets us see in three dimensions how each pair links once.</span>
@@ -135,7 +144,10 @@
   <div class="section-copy">
     <p>The example in the opening comes from looking for mirror pairs. A reflexive polytope has a polar dual, and the two polytopes specify mirror families of hypersurfaces. Among the 590 polytopes for which both generic hypersurfaces have at most isolated singularities, a unique mirror pair contains the cone over the first Hirzebruch surface. That cone rules out a smoothing on one side. The <a href="/papers/cy-mirror-pairs/">classification of doubly isolated mirrors</a> gives a complete local inventory on the other side. All twenty-six nodes and four del Pezzo cone points pass the local test.</p>
     <figure class="face-plate" id="singularity-polygons">
-      <img src="/assets/illustrations/smoothability-faces.png" width="1200" height="358" loading="lazy" alt="A unit square with no interior lattice point, a pentagon with one interior point, and a hexagon with one interior point.">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="/assets/illustrations/smoothability-faces-dark.png">
+        <img src="/assets/illustrations/smoothability-faces.png" width="1200" height="358" loading="lazy" alt="A unit square with no interior lattice point, a pentagon with one interior point, and a hexagon with one interior point.">
+      </picture>
       <div class="face-key">
         <span><b>26</b>nodes</span>
         <span><b>2</b>degree-seven cones</span>

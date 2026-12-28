@@ -46,6 +46,10 @@
 .cycle-choices label:has(:checked) { background: var(--ink); color: var(--bg); }
 .cycle-choices label:has(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; z-index: 1; }
 .cycle-art { aspect-ratio: 1; background: #213139; }
+@media (prefers-color-scheme: dark) {
+  .cycle-art { background: #111a24; }
+}
+.cycle-art picture, .face-plate picture { display: block; }
 .program-hero .cycle-art img { display: none; width: 100%; height: auto; filter: none; }
 .conifold-plate figcaption {
   padding: .75rem 0 .9rem;
