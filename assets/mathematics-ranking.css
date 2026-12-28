@@ -5,12 +5,20 @@
 }
 
 .ranking-meta {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  justify-items: start;
+  gap: .35rem 1rem;
   align-items: baseline;
   font: .86rem/1.5 var(--sans);
   color: var(--ink-soft);
+}
+
+.ranking-link {
+  grid-column: 1 / -1;
+  justify-self: end;
+  text-align: right;
+  text-wrap: balance;
 }
 
 .ranking-intro {

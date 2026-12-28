@@ -114,8 +114,7 @@ archive_sections = ''.join(f'''<section class="catalogue-field" data-archive="{E
 subject_options = ''.join(options)
 highlights = [
     f'<a class="catalogue-ranking-link" href="{subject}-ranking/">{title}&nbsp;<span aria-hidden="true">↗</span></a>'
-    for subject, title in [('mathematics', 'Highlights of my mathematical work'),
-                           ('physics', 'Highlights of my work in theoretical physics')]
+    for subject, title in editorial['RANKING_LINKS']
 ]
 body = f'''<main id="main" class="wrap paper-browser" tabindex="-1">
   <header class="masthead"><div class="catalogue-intro"><div><p class="catalogue-kicker">The research collection</p><h1>Papers.</h1></div>

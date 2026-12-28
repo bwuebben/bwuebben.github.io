@@ -645,6 +645,12 @@ def build_home():
     page("index.html", "Bernd Johannes Wuebben", "Research papers and essays by Bernd Wuebben in finance, mathematics, theoretical physics, AI, and international relations.", body, extra=extra, cls="front-page")
 
 
+RANKING_LINKS = [
+    ("mathematics", "Highlights of my mathematical work"),
+    ("physics", "Highlights of my work in theoretical physics"),
+]
+
+
 def build_ranking(subject, title, intro, guide_link=""):
     ranking = json.loads((ROOT / f"data/{subject}-ranking.json").read_text())
     slugs = [entry["slug"] for entry in ranking["papers"]]
@@ -661,8 +667,14 @@ def build_ranking(subject, title, intro, guide_link=""):
   <p>{E(entry["significance"])}</p>
 </li>''')
     date = datetime.fromisoformat(ranking["as_of"]).date()
+    related = "".join(link(f"/papers/{other}-ranking/", label, "ranking-link")
+                      for other, label in RANKING_LINKS if other != subject)
     body = f'''<header class="ranking-heading">
-  <div class="ranking-meta"><a href="/papers/"><span aria-hidden="true">← </span>All papers</a><time datetime="{date}">{date:%-d %B %Y}</time></div>
+  <div class="ranking-meta">
+    <a href="/papers/"><span aria-hidden="true">← </span>All papers</a>
+    <time datetime="{date}">{date:%-d %B %Y}</time>
+    {related}
+  </div>
   <div class="ranking-intro"><h1>{title}</h1>
   <p>{E(intro)}{guide_link}</p></div>
 </header>
