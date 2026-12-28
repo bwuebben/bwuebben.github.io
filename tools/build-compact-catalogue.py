@@ -11,7 +11,7 @@ import runpy
 import subprocess
 import sys
 
-from catalogue_subjects import SERIES_GUIDES, catalogue_subjects
+from catalogue_subjects import SERIES_GUIDES, catalogue_subjects, curve_counting_subjects
 
 ROOT = Path(__file__).resolve().parents[1]
 E = html.escape
@@ -26,10 +26,13 @@ programs = editorial['programs']
 entries = {m[1]: m[0] for m in re.finditer(r'<li id="([^"]+)">\s*<span class="entry-title">.*?</li>', source, re.S)}
 assert set(entries) == {p['catalogue_anchor'] for p in papers.values()}
 
-subjects = catalogue_subjects(programs, editorial['GROUPS'], editorial['CIRCLE_MATH'])
+curve_guide = next(g for g in editorial['SUBGUIDES']['calabi-yau'] if g['slug'] == 'universal-curve-counting')
+curve_subjects = curve_counting_subjects(curve_guide['groups'])
+subjects = catalogue_subjects(programs, editorial['GROUPS'], curve_subjects)
 home_program = {slug: p['slug'] for p in programs for slug in p['slugs']}
-legacy_fields = {'calabi-yau': 'Calabi–Yau geometry', 'geometry': 'Geometry & moduli', 'physics': 'Theoretical physics'}
-metadata = {'fields': [], 'papers': [], 'legacyFields': legacy_fields}
+legacy_fields = {'calabi-yau': 'Calabi–Yau geometry', 'geometry': 'Geometry & moduli', 'physics': 'Theoretical physics',
+                 'curve-counting': 'Curves, Particles and Symmetry'}
+metadata = {'fields': [], 'papers': [], 'legacyFields': legacy_fields, 'curveSubjects': [s.key for s in curve_subjects]}
 nav = [f'<a href="#catalogue-results" data-field="all" aria-current="true"><span>All papers</span><span>{len(papers)}</span></a>']
 options = [f'<option value="all">All papers ({len(papers)})</option>']
 sections = []
@@ -121,7 +124,8 @@ body = f'''<main id="main" class="wrap paper-browser" tabindex="-1">
 <p>Open a title for its full abstract and manuscript.<br>{'<br>'.join(highlights)}</p></div></header>
 <div class="catalogue-layout"><aside class="catalogue-sidebar"><nav aria-label="Browse papers by subject">
 <p class="catalogue-kicker">Browse by subject</p>{''.join(nav)}</nav>
-<label class="catalogue-mobile-field" for="catalogue-subject"><span class="catalogue-kicker">Browse by subject</span><select id="catalogue-subject">{subject_options}</select></label>
+<label class="catalogue-mobile-field" for="catalogue-subject"><span class="catalogue-kicker">Browse by subject</span>
+<span id="catalogue-selection" aria-hidden="true"></span><select id="catalogue-subject">{subject_options}</select></label>
 <div class="catalogue-aside-note"><p>Looking for a way in?</p><a href="../research/">Read the research guides <span aria-hidden="true">↗</span></a>
 <p class="aside-detail">The questions, connections and suggested reading orders behind the collection.</p></div>
 <div class="catalogue-aside-note">{''.join(f'<p>{item}</p>' for item in highlights)}
@@ -133,6 +137,11 @@ body = f'''<main id="main" class="wrap paper-browser" tabindex="-1">
 <div class="catalogue-toolbar"><p id="catalogue-count" role="status" aria-live="polite">All subjects · {len(papers)} papers</p>
 <div class="catalogue-options"><label class="catalogue-summary-toggle"><input type="checkbox" id="show-summaries"> Show summaries</label>
 <label class="visually-hidden" for="catalogue-sort">Sort papers</label><select id="catalogue-sort"><option value="programme">By subject</option><option value="original">Original publication date</option><option value="archive">By archive</option><option value="newest">Newest version</option><option value="title">Title A–Z</option></select></div></div></div>
+<nav id="curve-reading" aria-label="Curves, Particles and Symmetry" hidden>
+<a href="?subject=curve-counting" data-field="curve-counting">All six subjects</a>
+<a href="../research/curves-particles-and-symmetry/">Programme guide <span aria-hidden="true">↗</span></a>
+<a href="../research/curves-particles-and-symmetry/#conjectures">Three conjectures <span aria-hidden="true">↗</span></a>
+</nav>
 <div id="catalogue-results">{''.join(sections)}{archive_sections}</div>
 <div id="catalogue-empty" hidden><h2>No papers found.</h2><p>Try a broader term or search across all subjects.</p><button type="button" id="reset-catalogue">Reset search and subjects</button></div>
 </div></div><footer class="catalogue-footer"><span>Bernd Johannes Wuebben</span><a href="../research/">Research programmes ↗</a><a href="../about/">About &amp; contact</a><a href="../privacy/">Privacy</a></footer>

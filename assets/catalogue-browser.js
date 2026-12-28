@@ -13,6 +13,8 @@
   const sections = Array.from(results.querySelectorAll('[data-field-section]'));
   const archiveSections = Array.from(results.querySelectorAll('[data-archive]'));
   const fieldNames = {...data.legacyFields, ...Object.fromEntries(data.fields.map(f => [f.id, f.label]))};
+  const curveSubjects = new Set(data.curveSubjects);
+  const curveReading = document.getElementById('curve-reading');
   // These older links can span several of today's subjects.
   const legacyOption = new Option();
   const monthFormat = new Intl.DateTimeFormat('en-GB', {month: 'short', year: 'numeric', timeZone: 'UTC'});
@@ -130,7 +132,11 @@
       return text => text.includes(token);
     });
     const doi = reference(search.value);
-    const visible = records.filter(p => (field === 'all' || p.field === field || p.program === field)
+    // The original curve-counting view includes papers from both Calabi–Yau and Physics.
+    const allCurves = field === 'curve-counting';
+    curveReading.hidden = !allCurves && !curveSubjects.has(field);
+    const visible = records.filter(p => (field === 'all' || p.field === field || p.program === field
+      || (allCurves && curveSubjects.has(p.field)))
       && (doi ? p.dois.includes(doi) : matches.every(match => match(p.text))));
     const shown = new Set(visible);
     for (const paper of records) {
@@ -178,6 +184,7 @@
       legacyOption.remove();
     }
     subjectSelect.value = field;
+    document.getElementById('catalogue-selection').textContent = subjectSelect.selectedOptions[0].textContent;
     document.getElementById('catalogue-count').textContent = `${scope} · ${visible.length} ${visible.length === 1 ? 'paper' : 'papers'}${tokens.length ? ' matching your search' : ''}`;
     document.getElementById('catalogue-empty').hidden = !!visible.length;
     clear.hidden = !search.value;

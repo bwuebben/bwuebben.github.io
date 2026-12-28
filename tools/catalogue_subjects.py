@@ -15,13 +15,69 @@ class Subject(NamedTuple):
 SERIES_GUIDES = {
     'equivariant-quantum-geometry': 'geometry/#equivariant-quantum-geometry',
     'topological-strings': 'calabi-yau/universal-curve-counting/#circle-exchange',
+    'spectral-covers': 'calabi-yau/universal-curve-counting/#spectral-covers',
+    'harmonic-forms': 'geometry/from-curve-counts-to-harmonic-forms/',
+    'binding': 'theoretical-physics/#threshold',
 }
 
 
-def catalogue_subjects(programs, guide_groups, circle_math):
+def curve_counting_subjects(guide_groups):
+    """Reuse the focused guide's reading lists, keeping a single home for each paper."""
+    groups = {anchor: slugs for _, anchor, slugs in guide_groups}
+    guide = 'calabi-yau/universal-curve-counting/'
+    # The guide introduces both examples with the general integrality question.
+    normal = 'integral-local-series'
+    specialization = 'one-mark-specialization'
+    generators = [s for s in groups['integral-generators'] if s not in (normal, specialization)]
+    exchange = ['circle-exchange-local-curves', 'refined-circle-exchange-local-curves',
+                'quadratic-cubic-circle-exchange', 'all-orders-circle-exchange', 'circle-exchange-before-index']
+    mirrors = [s for s in groups['circle-exchange'] if s not in exchange]
+    walls = ['unramified-local-gw-wall-crossing', 'branched-triples-local-wall-crossing', 'spin-local-gw-of-curves']
+    covers = [s for s in groups['local-walls'] if s not in walls]
+    return [
+        Subject('universal-curve-counting', 'Universal curve counting & integrality',
+                'Which local factors give integral exponents in threefold curve counting?',
+                guide + '#the-fraction', [
+                    ('Lecture & mathematical survey', 'universal-curve-counting', groups['the-fraction']),
+                    ('Integral generators, products & transitions', None, generators + groups['conifold-specialization']),
+                ], ('field-curve-counting',)),
+        Subject('circle-exchange', 'Circle exchange & topological strings',
+                'Why does exchanging two circles preserve the index?',
+                guide + '#circle-exchange', [
+                    ('Circle exchange on balanced local curves', 'topological-strings', exchange),
+                    ('Vertex functions, Bethe vacua & mirror symmetry', None, mirrors),
+                    ('Spectral covers & crossings', 'spectral-covers', groups['spectral-covers']),
+                ]),
+        Subject('bps-states', 'BPS states & supersymmetric quantum mechanics',
+                'Which geometric classes correspond to normalizable states, and what happens when binding disappears?',
+                'curves-particles-and-symmetry/#states', [
+                    ('Vanishing cycles & Higgs fields', None, groups['elementary-characters']),
+                    ('Hitchin systems, harmonic forms & hook polynomials', 'harmonic-forms', groups['hitchin-dirac-three-points']),
+                    ('Binding, scattering & the continuum', 'binding', groups['framed-wall-scattering']),
+                ]),
+        Subject('normal-bundles', 'Normal bundles & rigidity',
+                'What selects opposite weights and equal normal degrees?',
+                guide + '#normal-geometry', [
+                    ('Normal weights, degrees & rigidity', None, [normal] + groups['normal-geometry']),
+                    ('Splitting & area on covers', None, groups['splitting']),
+                ]),
+        Subject('singular-curves', 'Hilbert schemes & singular curves',
+                'What does the Hilbert scheme remember when branches meet?',
+                guide + '#hilbert-curves', [
+                    ('Hilbert schemes & specialization', None, groups['hilbert-curves'] + [specialization]),
+                ]),
+        Subject('multiple-covers', 'Multiple covers & wall crossing',
+                'How do moving covers and intersecting curves contribute to a global count?',
+                guide + '#local-walls', [
+                    ('Prescribed cycles, quintics & double covers', None, covers),
+                    ('Local Gromov–Witten invariants, wall crossing & spin', None, walls),
+                ]),
+    ]
+
+
+def catalogue_subjects(programs, guide_groups, curve_subjects):
     program = {p['slug']: p['slugs'] for p in programs}
     series = {anchor: slugs for groups in guide_groups.values() for _, anchor, slugs in groups}
-    curve_counts = [s for s in series['universal-curve-counting'] if s not in circle_math]
     return [
         Subject('markets', 'Markets & inference',
                 'Evidence, investment models and portfolio construction.', 'markets/',
@@ -36,13 +92,7 @@ def catalogue_subjects(programs, guide_groups, circle_math):
                 'Local deformations, global smoothing obstructions and mirror conifold relations.',
                 'calabi-yau/smoothability/', [(None, None, series['six-paper-guide'])],
                 ('field-calabi-yau', 'calabi-yau-smoothability')),
-        Subject('curve-counting', 'Universal curve counting & topological strings',
-                'Integral curve counts, conifold transitions, circle exchange, spectral curves and the geometry of normal bundles.',
-                'calabi-yau/universal-curve-counting/', [
-                    ('Universal curve counting', 'universal-curve-counting', curve_counts),
-                    ('Circle exchange & topological strings', 'topological-strings',
-                     series['topological-strings'] + circle_math),
-                ]),
+        *curve_subjects,
         Subject('bundle-stability', 'Bundle stability & Hermitian–Yang–Mills flow',
                 'Hermitian–Einstein metrics, small eigenvalues and the evolution of bundle metrics near stability walls.',
                 'geometry/quantitative-moduli/', [(None, None, [

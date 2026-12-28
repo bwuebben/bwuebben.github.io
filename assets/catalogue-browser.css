@@ -28,6 +28,8 @@
 .paper-browser #clear-search { color:var(--ink-soft); font:1.3rem/1 var(--sans); border:0; background:transparent; cursor:pointer; padding:.3rem; }
 .paper-browser .catalogue-toolbar { display:flex; justify-content:space-between; align-items:center; gap:1rem; margin:1.05rem 0 1.9rem; font:.73rem/1.6 var(--sans); color:var(--ink-soft); }
 .paper-browser #catalogue-count { margin:0; }
+.paper-browser #curve-reading { display:flex; flex-wrap:wrap; gap:.4rem 1.25rem; margin:-.75rem 0 1.9rem; font:.8rem/1.5 var(--sans); }
+.paper-browser #curve-reading a[aria-current=true] { display:none; }
 .paper-browser .catalogue-options { display:flex; gap:1rem; align-items:center; }
 .paper-browser .catalogue-summary-toggle { display:flex; align-items:center; gap:.4rem; cursor:pointer; }
 .paper-browser .catalogue-summary-toggle input { accent-color:var(--accent); }
@@ -80,9 +82,12 @@
   .paper-browser .catalogue-sidebar { position:static; max-height:none; overflow:visible; margin-bottom:1.5rem; }
   .paper-browser .catalogue-sidebar nav { display:grid; grid-template-columns:1fr 1fr; gap:.2rem .5rem; }
   .paper-browser.is-enhanced .catalogue-sidebar nav { display:none; }
-  .paper-browser.is-enhanced .catalogue-mobile-field { display:block; }
-  .paper-browser .catalogue-mobile-field>span { display:block; }
-  .paper-browser .catalogue-mobile-field select { width:100%; padding:.75rem .65rem; border:1px solid var(--rule); border-radius:0; background:var(--bg); color:var(--ink); font:.86rem/1.5 var(--sans); }
+  /* Keep the native picker over a label that can wrap long subject names. */
+  .paper-browser.is-enhanced .catalogue-mobile-field { display:grid; grid-template-columns:minmax(0,1fr); }
+  .paper-browser #catalogue-selection { grid-area:2/1; display:flex; align-items:center; justify-content:space-between; gap:.6rem; padding:.75rem .65rem; border:1px solid var(--rule); font:.86rem/1.5 var(--sans); }
+  .paper-browser #catalogue-selection::after { content:""; width:.4rem; height:.4rem; flex:none; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(45deg); margin:0 .2rem .2rem 0; }
+  .paper-browser .catalogue-mobile-field select { grid-area:2/1; width:100%; height:100%; opacity:0; font-size:1rem; }
+  .paper-browser .catalogue-mobile-field:focus-within #catalogue-selection { outline:2px solid var(--accent); outline-offset:2px; }
   .paper-browser .catalogue-sidebar .catalogue-kicker { grid-column:1/-1; }
   .paper-browser .catalogue-sidebar nav>a { padding:.65rem .7rem; font-size:.78rem; }
   .paper-browser .catalogue-aside-note { display:none; }

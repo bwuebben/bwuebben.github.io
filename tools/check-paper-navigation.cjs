@@ -74,6 +74,36 @@ async function checkSearch(page) {
   assert.equal(await results.count(), papers.length);
 }
 
+async function checkCurveSubjects(page) {
+  // The programme crosses the Physics and Calabi–Yau guides. Its focused
+  // reading list is an independent check on which papers the old URL returns.
+  await page.goto(new URL('/research/calabi-yau/universal-curve-counting/', base).href);
+  const expected = await page.locator('#manuscripts h3 a').evaluateAll(links => links.map(a => a.pathname).sort());
+  assert.ok(expected.length);
+  await page.goto(base.href + '?subject=curve-counting');
+  const titles = page.locator('#catalogue-results .entry-title a:visible');
+  const paths = () => titles.evaluateAll(links => links.map(a => a.pathname).sort());
+  assert.deepEqual(await paths(), expected);
+  const fields = await page.locator('[data-field-section]:visible').evaluateAll(
+    sections => sections.map(section => section.dataset.fieldSection));
+  assert.equal(fields.length, 6);
+  const individual = [];
+  for (const field of fields) {
+    await page.locator('nav a[data-field="' + field + '"]').click();
+    assert.equal(new URL(page.url()).searchParams.get('subject'), field);
+    individual.push(...await paths());
+  }
+  assert.deepEqual(individual.sort(), expected);
+  await page.locator('#curve-reading a[data-field="curve-counting"]').click();
+  assert.deepEqual(await paths(), expected);
+  await page.setViewportSize({width: 320, height: 680});
+  await page.selectOption('#catalogue-subject', 'bps-states');
+  const selection = page.locator('#catalogue-selection');
+  assert.match(await selection.innerText(), /supersymmetric quantum mechanics/);
+  assert.ok(await selection.evaluate(el => el.scrollWidth <= el.clientWidth && el.scrollHeight <= el.clientHeight));
+  console.log(expected.length + ' curve-counting papers across six subjects and the combined view passed.');
+}
+
 async function checkReading(page) {
   const path = url => new URL(url).pathname + new URL(url).hash;
   let count = 0;
@@ -100,7 +130,9 @@ async function checkReading(page) {
 (async () => {
   const browser = await chromium.launch(process.env.BROWSER_CHANNEL ? {channel: process.env.BROWSER_CHANNEL} : {});
   try {
-    await checkSearch(await browser.newPage());
+    const catalogue = await browser.newPage();
+    await checkSearch(catalogue);
+    await checkCurveSubjects(catalogue);
     const phone = await browser.newPage({javaScriptEnabled: false, viewport: {width: 320, height: 660}});
     await phone.goto(base.href);
     assert.equal(await phone.locator('#catalogue-results .entry-title a:visible').count(), papers.length);

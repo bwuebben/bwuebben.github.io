@@ -17,7 +17,7 @@ navigation and stylesheet links when the site's configuration changes.
 ## Site structure
 
 The top navigation is Home, Research Programs, Explorers, Writing, Papers, Gallery,
-Updates, and About. The catalogue has thirteen subject views, title and date
+Updates, and About. The catalogue has eighteen subject views, title and date
 rows, search, sorting, direct manuscript links, and expandable descriptions.
 Individual paper pages retain their full abstracts. Its routes include `/research/` and six
 subject guides, `/explorers/`, `/gallery/`, `/writing/` and its interactive essays,
@@ -203,9 +203,13 @@ Run the complete rebuild above after changes.
 The compact Papers catalogue's layout and controls live in
 `assets/catalogue-browser.css` and `assets/catalogue-browser.js`. The normal
 paper build refreshes its layout and asset versions; `--check` also checks the
-catalogue. The thirteen subjects and their reading groups are defined in
+catalogue. The eighteen subjects and their reading groups are defined in
 `tools/catalogue_subjects.py`. The build checks that every paper belongs to exactly
 one subject. The six research guides retain their own reading orders.
+The [combined curve-counting view](papers/?subject=curve-counting) covers six
+subjects drawn from the Universal curve counting guide in `SUBGUIDES`.
+The catalogue keeps the original `#field-curve-counting` link for the combined
+view and links each subject to its reading guide and the three conjectures.
 For catalogue-only edits, run `python3 tools/build-compact-catalogue.py`.
 It reuses every existing
 catalogue entry, paper record, manuscript link, and paper anchor. Without
@@ -623,8 +627,8 @@ the SVG geometry at build time. Test the guide with
 `node tools/check-universal-curve-counting.cjs http://127.0.0.1:8000`.
 The two-circle introduction belongs to
 Physics. The mathematical papers in `CIRCLE_MATH` in `tools/build-editorial.py`
-share the `#circle-exchange` reading route, the Physics companion list and a
-catalogue series with a direct link to the section. The two spectral papers
+share the `#circle-exchange` reading route, the Physics companion list and the
+Circle exchange & topological strings subject. The two spectral papers
 link directly to `#spectral-covers` and `#spectral-cubics` in that section.
 
 ## Focused guides
