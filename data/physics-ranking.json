@@ -3,7 +3,7 @@
   "papers": [
     {
       "slug": "adhm-abjm-bethe-vacua",
-      "significance": "Two gauge theories can give the same sum over vacua even if their individual contributions differ. For one-flavour ADHM theory and level-one ABJM theory, a reversible map pairs the regular Bethe vacua at every rank for generic matter parameters. Each pair contributes equally to the twisted index in every genus on the common flux lattice, which has index two on the ABJM side."
+      "significance": "How do the Bethe vacua of ADHM and ABJM theory match? Peng, Zhang and Zhang posed this question, as did Faedo and collaborators. For one-flavour ADHM and level-one ABJM, a reversible map pairs all regular vacua at every rank for generic matter parameters. Each pair contributes equally to the twisted index in every genus on the common flux lattice, which has index two on the ABJM side."
     },
     {
       "slug": "four-bound-states-fi-wall",
@@ -12,6 +12,10 @@
     {
       "slug": "compact-higgs-global-constraints",
       "significance": "A single photon can couple several five-dimensional theories at different singularities. The same matrix of intersection numbers constrains their Higgs deformations and the smoothing of the compact threefold. In two examples an identical local deformation leaves a node with unit charge under a surviving photon in one compactification and zero charge under every bulk photon in the other."
+    },
+    {
+      "slug": "exterior-sphere-correlators",
+      "significance": "Komatsu, Lee and Patel proposed that a monopole carrying one unit of flux in each of k colours corresponds to the trace of the mirror winding matrix in its kth exterior power. We prove the predicted equality of normalized two-point functions for every rank and necklace length on the round three-sphere at zero masses and Fayet–Iliopoulos parameters. For one link the equality extends to all ordered products in both orientations."
     },
     {
       "slug": "page-curve-transition",
@@ -23,7 +27,7 @@
     },
     {
       "slug": "circle-exchange-local-curves",
-      "significance": "Why does a variable that counts the Euler characteristic of a sheaf enter the topological string as a rotation? Two circles fix different threefolds inside the same Calabi–Yau fivefold. For balanced local curves of positive genus, the weights of a plane rotation in the second description reproduce the entire string partition function in each positive curve degree."
+      "significance": "Why can a rotation count curves? We prove a case of the Holmes–Schuler conjecture on independence of the choice of circle in a Calabi–Yau fivefold. For two circles over a balanced local curve of positive genus, the weights of a plane rotation in one description reproduce the entire topological string partition function in the other, in every positive curve degree."
     },
     {
       "slug": "heterotic-k3-enhancement",
@@ -31,15 +35,15 @@
     },
     {
       "slug": "all-orders-circle-exchange",
-      "significance": "The exchange of counting and rotation variables survives when the two normal rotations vary independently. For balanced local curves of positive genus the normalized indices agree in integral K-theory over the Picard variety, in every positive degree and every exchanged grading. Already in degree one a coefficient of numerical rank zero detects the theta divisor."
+      "significance": "The circle exchange predicted by Holmes and Schuler survives independent rotations of the two normal lines. For balanced local curves of positive genus the normalized indices agree in integral K-theory over the Picard variety, in every positive degree and every exchanged grading. Already in degree one a coefficient of numerical rank zero detects the theta divisor."
     },
     {
       "slug": "compact-higgs-finite-planck",
-      "significance": "Does coupling to gravity change the singularity at the root of a Higgs branch? Under regularity assumptions on the effective supergravity, a single primitive relation among the contracting curves gives a cyclic quotient singularity whose order is the sum of the absolute relation coefficients. In a four-particle example the transverse space remains ℂ²/ℤ₄ at finite Planck mass."
+      "significance": "Does coupling to gravity change the singularity at the root of a Higgs branch? Under regularity assumptions on the effective supergravity, a single primitive relation among the contracting curves gives a cyclic quotient singularity whose order is the sum of the absolute relation coefficients. In a four-particle example the transverse space remains ℂ²/ℤ₄ at finite Planck mass. For semi-free circle actions the quotient theorem establishes Fang’s proposed product structure near each fixed point at zero moment map."
     },
     {
       "slug": "dirac-hilbert-schemes",
-      "significance": "A group of particles may bind internally while its centre moves freely away from the rest. Removing all such cluster contributions from a fixed-point count gives the character of an actual square-integrable Dirac kernel on the centred Hilbert scheme at positive resolution. The formula works for every number of points and every determinant power."
+      "significance": "Removing the contributions of freely separating clusters from a fixed-point count gives the character of a square-integrable Dirac kernel on the centred Hilbert scheme at positive resolution. The formula holds for every number of points and every determinant power. At exponent 1 − g it proves the positivity conjecture of Carlsson and Rodriguez-Villegas for genus g without punctures. Setting the extra variables to one gives the hook polynomial conjecture of Hausel and Rodriguez-Villegas."
     },
     {
       "slug": "compact-higgs-quantum-transition",
@@ -76,10 +80,6 @@
     {
       "slug": "framed-vertex-exchange",
       "significance": "The formal vertex of a framed instanton and that of a cyclic quiver describe the same weighted sum in different variables. The total height on one side becomes an equivariant weight on the other. The mirror identity holds at each fixed point for arbitrary framing rank and instanton number."
-    },
-    {
-      "slug": "compact-higgs-magnetic-sheaves",
-      "significance": "What happens to magnetic probes when the electric particles condense? In a compact transition two isolated stable sheaves each contribute one to the count on a reducible divisor. Continued periods exclude emission of the known light electric particles along a final segment of the path. The magnetic flux is nevertheless confined after Higgsing, and the physical BPS index at the endpoint remains open."
     }
   ]
 }
