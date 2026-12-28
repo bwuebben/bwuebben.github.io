@@ -46,6 +46,7 @@ TOPICS = (
     Topic("vacua", "Gauge duality and mirror symmetry", (
         "adhm-abjm-bethe-vacua",
         "stable-pair-bethe-families",
+        "exterior-sphere-correlators",
         "framed-vertex-exchange",
         "hilbert-vertex-mirror",
     )),

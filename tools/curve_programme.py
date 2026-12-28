@@ -39,6 +39,7 @@ PAPER_GROUPS = [
         "hilbert-vertex-mirror",
         "adhm-abjm-bethe-vacua",
         "stable-pair-bethe-families",
+        "exterior-sphere-correlators",
     ]),
     ("Fan symmetries and mirror periods", [
         "fan-symmetries-exceptional-collections",

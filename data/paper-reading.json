@@ -1234,5 +1234,15 @@
       "paper": "dirac-hilbert-schemes",
       "reason": "Where do the ten states come from? The resolved two-point space gives the character used in the positive-parameter count."
     }
+  ],
+  "exterior-sphere-correlators": [
+    {
+      "paper": "adhm-abjm-bethe-vacua",
+      "reason": "On a surface times a circle, the comparison pairs individual Bethe vacua and their contributions to the twisted index."
+    },
+    {
+      "paper": "hilbert-vertex-mirror",
+      "reason": "For two points in the plane, follow how analytic continuation mixes the contributions of the fixed points in a mirror identity."
+    }
   ]
 }

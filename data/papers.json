@@ -7401,6 +7401,10 @@
         {
           "label": "A Correspondence between ADHM and ABJM Bethe Vacua",
           "url": "https://bwuebben.github.io/papers/adhm-abjm-bethe-vacua/"
+        },
+        {
+          "label": "Exterior Powers and Ordered Sphere Correlators in Three-Dimensional Mirror Symmetry",
+          "url": "https://bwuebben.github.io/papers/exterior-sphere-correlators/"
         }
       ],
       "verified_on": "2026-12-19",
@@ -9487,6 +9491,10 @@
         {
           "label": "A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves",
           "url": "https://bwuebben.github.io/papers/stable-pair-bethe-families/"
+        },
+        {
+          "label": "Exterior Powers and Ordered Sphere Correlators in Three-Dimensional Mirror Symmetry",
+          "url": "https://bwuebben.github.io/papers/exterior-sphere-correlators/"
         }
       ],
       "verified_on": "2026-12-27",
@@ -9562,6 +9570,63 @@
         "source_commit": "f1dcf6aaa231a3fd8dc48f7bbf6a4a9b7d0bfd46",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "bethe_curve/main.pdf"
+      }
+    },
+    {
+      "slug": "exterior-sphere-correlators",
+      "catalogue_title": "Exterior Powers and Ordered Sphere Correlators in Three-Dimensional Mirror Symmetry",
+      "catalogue_anchor": "exterior-sphere-correlators",
+      "title": "Exterior Powers and Ordered Sphere Correlators in Three-Dimensional Mirror Symmetry",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-27",
+      "revision_date": null,
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25700959",
+        "url": "https://doi.org/10.5281/zenodo.25700959",
+        "version_doi": "10.5281/zenodo.25700960",
+        "deposited_at": "2026-12-28T00:01:43.168612+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25700959",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/exterior_sphere/main.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/exterior_sphere"
+        }
+      ],
+      "related": [
+        {
+          "label": "A Correspondence between ADHM and ABJM Bethe Vacua",
+          "url": "https://bwuebben.github.io/papers/adhm-abjm-bethe-vacua/"
+        },
+        {
+          "label": "Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane",
+          "url": "https://bwuebben.github.io/papers/hilbert-vertex-mirror/"
+        }
+      ],
+      "verified_on": "2026-12-27",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/f7101951e37667ea268dfe893d3fe9b41e48dfab/exterior_sphere/abstract.tex",
+      "abstract_html": "<p>We prove two identities for localized correlation functions in three-dimensional <math aria-label=\"𝒩 = 4\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>𝒩</mi><mo>=</mo><mn>4</mn></mrow></math> gauge theories on the round sphere at zero masses and Fayet–Iliopoulos parameters. For the <math aria-label=\"U(n)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi mathvariant=\"normal\">U</mi><mo>(</mo><mi>n</mi><mo>)</mo></mrow></math> ADHM theory with <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi></mrow></math> flavours, the normalized two-point function of a monopole carrying one unit of flux in each of <math aria-label=\"k\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>k</mi></mrow></math> distinct colours equals that of the <math aria-label=\"k\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>k</mi></mrow></math>th exterior character of the winding matrix in the mirror necklace. This proves the two-point comparison proposed by Komatsu, Lee and Patel for all <math aria-label=\"n, L ≥ 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi><mo>,</mo><mi>L</mi><mo>≥</mo><mn>1</mn></mrow></math> and <math aria-label=\"0 ≤ k ≤ n\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>0</mn><mo>≤</mo><mi>k</mi><mo>≤</mo><mi>n</mi></mrow></math>. In the principal series of <math aria-label=\"GLₙ(ℂ)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>GL</mi><mi>n</mi></msub><mo>(</mo><mi>ℂ</mi><mo>)</mo></mrow></math> the exterior type selects the charged colours. In the integral over two flags and a vector, projecting the marked columns shifts their Mellin parameters by one half. A spherical Rankin–Selberg integral then gives their interaction with the uncharged colours. For one link the same correspondence preserves all normalized ordered correlators of exterior characters in both orientations. We compute the moments of the centre of the row action on the matrix and recover the remaining correlators by commutation with a quadratic polynomial and positivity.</p>",
+      "pdf": {
+        "sha256": "b36dd1ac3d1e69224de489d797d01c92ac383ebe5c2807b4b0fc178862f7bd82",
+        "size_bytes": 344843,
+        "pages": 19,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/f7101951e37667ea268dfe893d3fe9b41e48dfab/exterior_sphere/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/exterior_sphere/main.pdf",
+        "source_commit": "f7101951e37667ea268dfe893d3fe9b41e48dfab",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "exterior_sphere/main.pdf"
       }
     },
     {

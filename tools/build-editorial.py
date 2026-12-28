@@ -168,7 +168,7 @@ explorers=[
 ]
 
 # The original two-circle calculation has its primary entry in Physics.
-CIRCLE_MATH=["refined-circle-exchange-local-curves","quadratic-cubic-circle-exchange","all-orders-circle-exchange","framed-vertex-exchange","hilbert-vertex-mirror","adhm-abjm-bethe-vacua","stable-pair-bethe-families","circle-exchange-before-index","spectral-cover-poles","spectral-cubic-crossing-formula"]
+CIRCLE_MATH=["refined-circle-exchange-local-curves","quadratic-cubic-circle-exchange","all-orders-circle-exchange","framed-vertex-exchange","hilbert-vertex-mirror","adhm-abjm-bethe-vacua","stable-pair-bethe-families","exterior-sphere-correlators","circle-exchange-before-index","spectral-cover-poles","spectral-cubic-crossing-formula"]
 
 HILBERT_CURVES=["derived-indecomposables-planar-curves", "proper-subcurves-plane-curve", "integral-hilbert-chow-multiple-curves", "length-exterior-degree-plane-curves", "integral-relations-nodal-curves", "stable-pairs-triple-curve"]
 NORMAL_GEOMETRY=["isolated-curves-normal-degrees", "homology-super-rigid-operators", "normal-degrees-area", "area-recovery-normal-bundles", "least-second-variation-covers"]
@@ -248,6 +248,7 @@ roles={
  "homology-super-rigid-operators":"Letting two branch values collide detects loops of equations that are injective on every cover. Reciprocal flat twists give higher cycles.",
  "normal-degrees-area":"The gap between two eigenvalues of the area potential measures a difference of degrees when the full second variation is complex linear.",
  "framed-vertex-exchange":"The partition quotient identifies the normalized formal vertices of framed instantons and cyclic quivers in arbitrary framing rank.",
+ "exterior-sphere-correlators":"Magnetic flux in k colours corresponds to the kth exterior power of a winding matrix. For a single link the two sphere calculations agree even when the answer depends on the order of insertion.",
  "stable-pair-bethe-families":"Derivatives of the flux and handle weight recover the family class. In every degree at least two, its sum over diagrams can detect a zero-cycle invisible in cohomology.",
  "adhm-abjm-bethe-vacua":"One list of holonomies determines two. The map pairs every regular Bethe vacuum of the two theories at generic parameters and preserves its contribution to the twisted index on the common flux lattice.",
  "hilbert-vertex-mirror":"The meromorphic mirror identity for Hilbert schemes mixes partitions through elliptic stable envelopes, starting with two points.",
@@ -418,6 +419,7 @@ SUBGUIDES={
                   "framed-vertex-exchange":"framed-vertex-exchange",
                   "hilbert-vertex-mirror":"hilbert-vertex-mirror",
                   "adhm-abjm-bethe-vacua":"adhm-abjm-bethe-vacua",
+                  "exterior-sphere-correlators":"exterior-sphere-correlators",
                   "stable-pair-bethe-families":"stable-pair-bethe-families",
                   "integral-local-series":"integral-local-series",
                   "elementary-characters":"elementary-characters",
@@ -442,11 +444,11 @@ SUBGUIDES={
    overview="For smoothability, mirror relations and the geometry of the transition, see the",
    groups=[("Lecture and mathematical survey","the-fraction",["curves-particles-and-symmetry","what-belongs-to-a-curve"]),
            ("Integral generators and local factors","integral-generators",["integral-generators-threefold-curves","universal-integrality-counterexample","antidiagonal-universal-curve-counting","geometric-universal-curve-product","one-mark-specialization","triple-curves-unbounded-denominators","integral-local-series"]),
-           ("Circle exchange and mirror symmetry","circle-exchange",["circle-exchange-local-curves"]+CIRCLE_MATH[:8]),
+           ("Circle exchange and mirror symmetry","circle-exchange",["circle-exchange-local-curves"]+CIRCLE_MATH[:9]),
            ("Hitchin systems and harmonic forms","hitchin-dirac-three-points",["hitchin-dirac-three-points","dirac-hilbert-schemes","ordinary-classes-hilbert-schemes","hilbert-chow-hooks"]),
            ("Nilpotent fields, doubles and triples","elementary-characters",["elementary-characters","genus-two-double","witten-genus-two-double","balanced-genus-two-triple"]),
            ("Binding and the continuum","framed-wall-scattering",["framed-wall-scattering","four-bound-states-fi-wall","threshold-matrix-elements","two-quaternionic-branches"]),
-           ("Spectral covers and crossings","spectral-covers",CIRCLE_MATH[8:]),
+           ("Spectral covers and crossings","spectral-covers",CIRCLE_MATH[9:]),
            ("Hilbert schemes of curves","hilbert-curves",HILBERT_CURVES),
            ("Super-rigidity and the two normal degrees","normal-geometry",NORMAL_GEOMETRY[:3]),
            ("Splitting and area","splitting",NORMAL_GEOMETRY[3:]),

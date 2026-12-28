@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Exterior Powers and Ordered Sphere Correlators in Three-Dimensional Mirror Symmetry</title>
+      <link>https://bwuebben.github.io/papers/exterior-sphere-correlators/</link>
+      <guid>https://bwuebben.github.io/papers/exterior-sphere-correlators/#update-2026-12-27</guid>
+      <description>On the three-sphere, a monopole carrying flux in k colours has the same two-point function as the trace of the mirror winding matrix in its kth exterior power. The equality holds at every rank and for any positive number of links on the round sphere at zero masses and Fayet–Iliopoulos parameters. With one link, mirror symmetry preserves every ordered product of these operators in either orientation. At rank two, moving a determinant past a trace changes one such correlator from ½ to −½.</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics</title>
       <link>https://bwuebben.github.io/papers/four-bound-states-fi-wall/</link>
       <guid>https://bwuebben.github.io/papers/four-bound-states-fi-wall/#update-2026-12-27</guid>
