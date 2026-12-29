@@ -675,8 +675,12 @@ starts with the seven copies in Hitchin cohomology and ends with the open
 class comparison for the balanced triple. Edit `content/harmonic-forms-*.html`
 and `assets/harmonic-forms.css`. The parent section is
 `content/geometry-harmonic-forms.html`. The build draws the three-point
-contours with `tools/harmonic_contours.py`. The four controls work without
-JavaScript. The guide uses `shared_papers` to give each manuscript a second
+contours with `tools/harmonic_contours.py`. The first four controls work without
+JavaScript. In the sixth section, `assets/harmonic-forms.js` reads the seven
+dimensions and ranks from the table in the HTML. The interactive groups are
+dimensions at determinant power zero. The dial shows candidate lines in the
+span of two scalars. No candidate has been identified on the curve. The
+weight table and argument remain available without scripting. The guide uses `shared_papers` to give each manuscript a second
 reading route while preserving the existing subject catalogue and paper links.
 Test the local preview with
 `node tools/check-harmonic-forms.cjs http://127.0.0.1:8000`.
@@ -720,7 +724,10 @@ The horn displays the rescaled limiting density in the framed model. The opening
 illustration is `assets/illustrations/genus-two-curve.svg`. In the two-point
 exhibit in section III, the script moves the pair along a line at angle θ. Its mark on the sphere travels
 through twice that angle since a half-turn gives the same line. Edit
-`FEATURED` for the eight starting papers and their short descriptions. Add each
+`READING_PAIRS` for the four questions and eight papers. The derived
+`FEATURED` list also supplies the return links on their paper pages.
+The separate three-guide table below the homepage feature is in
+`content/home.html` with styles in `assets/home.css`. Add each
 new research paper to one subject in `PAPER_GROUPS`. The build checks coverage against the three
 subject guides and takes paper titles from the catalogue. Keep the expandable
 list heading free of a paper count.

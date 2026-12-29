@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
 const root = new URL(process.argv[2] || 'http://127.0.0.1:8000');
 const guide = new URL('/research/geometry/from-curve-counts-to-harmonic-forms/', root);
-const sections = ['seven-copies','circle-exchange','clusters','higgs-fields','periods'];
+const sections = ['seven-copies','circle-exchange','clusters','higgs-fields','periods','singlets'];
 const universal = '/research/calabi-yau/universal-curve-counting/';
 const physics = '/research/curves-particles-and-symmetry/';
 
@@ -52,6 +52,75 @@ async function exercise(page) {
   assert.equal(await opacity(),1);
 }
 
+async function checkTriple(page, scripted) {
+  const triple=page.locator('#singlets');
+  assert.ok(await triple.locator('.singlet-question').isVisible());
+  await triple.locator('summary').press('Enter');
+  const table=await triple.locator('tbody tr').evaluateAll(rows =>
+    rows.map(row=>Array.from(row.cells).slice(1).map(cell=>Number(cell.innerText))));
+  assert.deepEqual(table, [[6,6,0],[19,19,0],[32,32,0],[59,11,48],[32,0,32],[19,0,19],[6,0,6]]);
+  assert.deepEqual(await triple.locator('tfoot td').allTextContents(), ['173','68','105']);
+  await triple.locator('summary').press('Enter');
+  assert.equal(await triple.locator('.form-plate').isVisible(),scripted);
+  if (!scripted) return;
+  const tabs=triple.locator('.form-steps button'), next=triple.locator('.form-next');
+  const weight=triple.locator('#form-weight'), angle=triple.locator('#line-angle');
+  const counts=async()=>triple.locator('.form-dot').evaluateAll(dots=>{
+    const active=dots.filter(d=>d.r.baseVal.value>0);
+    const centers=active.map(dot=>new DOMPoint(0,0).matrixTransform(dot.getCTM()));
+    // No two dimensions should be drawn on top of one another.
+    const unique=new Set(centers.map(p=>[p.x,p.y].join(',')));
+    return [active.length,unique.size,active.filter(d=>d.classList.contains('outline')).length];
+  });
+  assert.deepEqual(await counts(),[173,173,0]);
+  for (let i=0;i<7;i++) {
+    await weight.fill(String(i-3));
+    assert.equal(await triple.locator('.form-dot.ochre').count(),table[i][0]);
+    assert.ok((await weight.getAttribute('aria-valuetext')).endsWith('rank '+table[i][1]));
+  }
+  const svg=triple.locator('.form-scene svg');
+  await svg.click();
+  assert.equal(await weight.inputValue(),'0');
+  await next.hover();
+  assert.ok(await next.evaluate(button => {
+    const style=getComputedStyle(button);
+    const ink=getComputedStyle(document.body).backgroundColor;
+    return style.color===ink && style.color!==style.backgroundColor;
+  }), 'Next stays legible on hover');
+  await next.press('Enter');
+  assert.deepEqual(await counts(),[59,59,0]);
+  assert.equal(await triple.locator('.form-dot.ochre').count(),12);
+  await next.press('Space');
+  assert.deepEqual(await counts(),[59,59,48]);
+  await triple.locator('.form-filter input').press('Space');
+  assert.deepEqual(await counts(),[59,59,11]);
+  await next.click();
+  assert.deepEqual(await counts(),[12,12,1]);
+  await next.click();
+  await angle.press('Home');
+  const formula=triple.locator('.form-ink .ink-title.ochre').first();
+  assert.equal(await formula.textContent(),'A');
+  await angle.fill('90');
+  assert.equal(await formula.textContent(),'B');
+  await angle.press('End');
+  assert.equal(await formula.textContent(),'A');
+  await svg.scrollIntoViewIfNeeded();
+  const point=await svg.evaluate(el=>{
+    const p=new DOMPoint(276,110).matrixTransform(el.getScreenCTM());
+    return [p.x,p.y];
+  });
+  await page.mouse.click(...point);
+  assert.ok(Math.abs(Number(await angle.inputValue())-45)<=1);
+  await triple.locator('.form-back').click();
+  assert.equal(await tabs.nth(3).getAttribute('aria-pressed'),'true');
+  await tabs.last().click();
+  await next.click();
+  assert.deepEqual(await counts(),[173,173,0]);
+  assert.equal(await angle.inputValue(),'30');
+  assert.equal(await tabs.first().getAttribute('aria-pressed'),'true');
+  assert.ok(await triple.locator('.form-back').isDisabled());
+}
+
 async function run(browser) {
   const errors = [];
   for (const javaScriptEnabled of [true,false]) {
@@ -69,6 +138,7 @@ async function run(browser) {
     assert.deepEqual(await page.locator('.page-contents a').evaluateAll(links =>
       links.map(a=>a.hash.slice(1))), [...sections,'manuscripts']);
     await exercise(page);
+    await checkTriple(page,javaScriptEnabled);
     const firstSummary = page.locator('.focus summary').first();
     await firstSummary.press('Enter');
     assert.ok(await page.locator('.focus details p').first().isVisible());
@@ -76,6 +146,19 @@ async function run(browser) {
     await page.locator('main details').evaluateAll(items => items.forEach(item => item.open=true));
     for (const width of [1440,1120,900,821,820,768,621,620,390,375,320]) {
       await page.setViewportSize({width,height:840});
+      if (javaScriptEnabled) {
+        for (const tab of await page.locator('.form-steps button').all()) {
+          await tab.click();
+          assert.ok(await page.locator('.form-plate, .form-buttons, .form-steps button').evaluateAll(nodes =>
+            nodes.every(el=>el.scrollWidth <= el.clientWidth+1)), 'Triple controls at '+width+'px');
+          assert.ok(await page.locator('.form-scene svg').evaluate(svg=>
+            Array.from(svg.querySelectorAll('text')).every(text=>{
+              const r=text.getBoundingClientRect(), plot=svg.getBoundingClientRect();
+              return r.left>=plot.left-1 && r.right<=plot.right+1 &&
+                r.top>=plot.top-1 && r.bottom<=plot.bottom+1;
+            })), 'Labels within plot at '+width+'px');
+        }
+      }
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
       assert.ok(overflow <= 1, 'Horizontal overflow at '+width+'px by '+overflow+'px');
     }
@@ -99,7 +182,7 @@ async function run(browser) {
     await page.close();
   }
   assert.deepEqual(errors,[]);
-  console.log('Harmonic forms guide passed. Checked all five sections, four controls, eleven widths, both colour schemes, script-free use, incoming links and manuscript round trips.');
+  console.log('Harmonic forms guide passed. Checked all six sections, the first four controls, all seven weights, the 48 periods, the singlet line, eleven widths, both colour schemes, script-free use, incoming links and manuscript round trips.');
 }
 
 (async()=>{

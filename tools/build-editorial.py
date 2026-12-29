@@ -473,7 +473,7 @@ SUBGUIDES={
    question="From Curve Counts <br>to <em>Harmonic Forms</em>",
    intro="Which square-integrable harmonic form corresponds to a class on a Hitchin system? Follow a relation among eight candidates from a curve to the Hilbert scheme of three points.",
    image="harmonic-contours",hero_fragment="harmonic-forms-hero",intro_fragment="harmonic-forms-intro",
-   stem="harmonic-forms-guide",section="harmonic-forms",illustrated=True,stylesheet="assets/harmonic-forms.css",
+   stem="harmonic-forms-guide",section="harmonic-forms",illustrated=True,stylesheet="assets/harmonic-forms.css",script="assets/harmonic-forms.js",
    overview="For more on bundles, metrics and moduli spaces, see the",
    shared_papers=True,
    groups=[("Hitchin systems and the seven copies","seven-copies",["hitchin-dirac-three-points"]),
@@ -863,6 +863,10 @@ def build_subguides():
             for style in styles:
                 version=__import__("hashlib").sha256((ROOT/style).read_bytes()).hexdigest()[:12]
                 extra+=f'<link rel="stylesheet" href="/{style}?v={version}">'
+            if sg.get("script"):
+                script=sg["script"]
+                version=__import__("hashlib").sha256((ROOT/script).read_bytes()).hexdigest()[:12]
+                extra+=f'<script defer src="/{script}?v={version}"></script>'
             page(f'research/{p["slug"]}/{sg["slug"]}/index.html',sg["name"],sg["intro"],body,image=sg["image"],extra=extra)
 
 def build_about():

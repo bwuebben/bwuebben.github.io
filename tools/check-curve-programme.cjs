@@ -95,6 +95,21 @@ async function run(browser) {
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto(origin);
+  const guides = page.locator('.feature[aria-labelledby="curve-programme"] + .curve-guides');
+  const harmonicRoute = '/research/geometry/from-curve-counts-to-harmonic-forms/';
+  assert.deepEqual(await guides.locator('a').evaluateAll(list=>list.map(a=>a.pathname)),
+    ['/research/calabi-yau/universal-curve-counting/',route,harmonicRoute]);
+  assert.deepEqual(await guides.locator('td').allTextContents(),[
+    'Why are these numbers integers?',
+    'What do these integers count, and when do the particles actually exist?',
+    'Can we follow an individual geometric object into the quantum theory?'
+  ]);
+  for (const width of [320,390,760,761,1024,1440,1280]) {
+    await page.setViewportSize({width,height:800});
+    assert.ok(await guides.evaluate(el=>el.scrollWidth<=el.clientWidth+1),'Homepage guides at '+width+'px');
+    assert.equal(await guides.locator('tbody td').first().evaluate(td=>getComputedStyle(td).display),
+      width<=760?'block':'table-cell');
+  }
   await page.locator('.site-nav summary', {hasText:'Research Programs'}).press('Enter');
   const focus = page.locator('.nav-submenu-heading', {hasText:'Focused guides'});
   const entry = focus.locator('+ li a');
@@ -212,10 +227,16 @@ async function run(browser) {
   const starters = page.locator('.curve-studies ol a');
   const studies = await starters.evaluateAll(links => links.map(link => link.href));
   assert.equal(studies.length, 8);
-  assert.deepEqual(studies.slice(0,2).map(href=>new URL(href).pathname),
-    ['/papers/genus-two-double/', '/papers/dirac-hilbert-schemes/']);
-  assert.deepEqual(studies.slice(3,5).map(href=>new URL(href).pathname),
-    ['/papers/framed-wall-scattering/','/papers/four-bound-states-fi-wall/']);
+  assert.deepEqual(studies.map(href=>new URL(href).pathname),[
+    'integral-generators-threefold-curves','all-orders-circle-exchange',
+    'genus-two-double','dirac-hilbert-schemes',
+    'witten-genus-two-double','threshold-matrix-elements',
+    'framed-wall-scattering','four-bound-states-fi-wall'
+  ].map(slug=>'/papers/'+slug+'/'));
+  assert.deepEqual(await page.locator('.reading-pair ol').evaluateAll(lists=>
+    lists.map(el=>[el.start,el.children.length])), [[1,2],[3,2],[5,2],[7,2]]);
+  assert.deepEqual(await page.locator('.reading-pair + .curve-next a').evaluateAll(links=>
+    links.map(a=>a.pathname+a.hash)),[harmonicRoute,harmonicRoute+'#singlets']);
   assert.equal(new Set(studies).size, studies.length);
   assert.ok(await starters.evaluateAll(links => links.every(link => link.firstElementChild.textContent.trim())));
   const catalogue = page.locator('#complete-list');
@@ -324,6 +345,8 @@ async function run(browser) {
   assert.ok(await page.locator('#ten-from-gauge-theory p:last-child').isVisible());
   for (const width of [320,375,390,520,521,620,740,741,768,820,821,950,951,960,1024,1440]) {
     await page.setViewportSize({width,height:800});
+    assert.ok(await page.locator('.reading-pair, .curve-next').evaluateAll(nodes=>
+      nodes.every(el=>el.scrollWidth<=el.clientWidth+1)), 'Paired papers at '+width+'px');
     const centered = await page.locator('#membranes .curve-coda p').evaluateAll(paragraphs =>
       paragraphs.length === 3 && paragraphs.every(p => {
         // The site reserves a scrollbar gutter outside the page body.
@@ -403,14 +426,14 @@ async function run(browser) {
   assert.ok(await plain.locator('.split-weights').isVisible());
   await plain.locator('label[for=total-weight]').click();
   assert.ok(await plain.locator('.total-weights').isVisible());
-  for (const source of [...studies, '/papers/two-quaternionic-branches/', '/papers/elementary-characters/', '/papers/del-pezzo-periods/',
+  for (const source of [...studies, '/papers/ordinary-classes-hilbert-schemes/', '/papers/two-quaternionic-branches/', '/papers/elementary-characters/', '/papers/del-pezzo-periods/',
       '/', '/research/', '/research/calabi-yau/', '/research/calabi-yau/universal-curve-counting/', '/research/geometry/', '/research/physics/']) {
     await plain.goto(new URL(source,origin).href);
     const targets = await plain.locator('main a').evaluateAll(links => links.map(link=>link.href.split('#')[0]));
     assert.ok(targets.includes(url), 'Missing programme link from '+source);
   }
   assert.deepEqual(errors,[]);
-  console.log('Genus-two illustration, detector readings, dragging and both limit orders, five questions and ten states, two-point collision, all three conjectures, guide links, both PDFs, film, both ribbon turns, circle exchange, determinant chains, probability horn, reduced motion, sixteen viewport widths, weights and script-free reading passed.');
+  console.log('Homepage guide box, eight papers in four pairs, genus-two illustration, detector readings, dragging and both limit orders, five questions and ten states, two-point collision, all three conjectures, guide links, both PDFs, film, both ribbon turns, circle exchange, determinant chains, probability horn, reduced motion, sixteen viewport widths, weights and script-free reading passed.');
 }
 
 (async () => {

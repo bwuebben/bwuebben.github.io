@@ -102,3 +102,26 @@
 @media(prefers-reduced-motion:reduce) {
   .front-page .front-route,.front-page .arrow { transition:none; }
 }
+
+/* Three routes into the featured programme, separate from the feature itself. */
+.front-page .feature[aria-labelledby="curve-programme"] { margin-bottom:1.3rem; }
+.curve-guides { border:1px solid var(--rule); padding:.7rem clamp(1.25rem,3.4vw,3rem); margin-bottom:4.5rem; }
+.curve-guides table { width:100%; border-collapse:collapse; }
+.curve-guides :is(th,td) { text-align:left; font-weight:400; line-height:1.4; padding:1.08rem 0; vertical-align:baseline; text-wrap:pretty; }
+.curve-guides th:first-child { width:40%; padding-right:1.6rem; }
+.curve-guides thead th { font:550 .72rem/1.4 var(--sans); letter-spacing:.15em; text-transform:uppercase; color:var(--ink-soft); }
+.curve-guides tbody tr { border-top:1px solid var(--rule); }
+.curve-guides tbody th { font-size:clamp(1.12rem,1.58vw,1.32rem); letter-spacing:-.02em; }
+.curve-guides th a { border:0; }
+.curve-guides a span { font:500 .85rem var(--sans); }
+.curve-guides a:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:.2em; }
+.curve-guides td { font-size:1.13rem; }
+@media(max-width:760px) {
+  .curve-guides { padding-block:0; margin-bottom:3rem; }
+  .curve-guides table,.curve-guides tbody,.curve-guides tr,.curve-guides td,.curve-guides th { display:block; }
+  .curve-guides thead { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; }
+  .curve-guides tbody tr { padding:1rem 0; }
+  .curve-guides tbody tr:first-child { border:0; }
+  .curve-guides tbody th:first-child { padding:0 0 .35rem; width:auto; font-size:1.24rem; }
+  .curve-guides td { padding:0; font-size:1.06rem; }
+}

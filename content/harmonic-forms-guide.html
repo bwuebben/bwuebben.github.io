@@ -167,8 +167,87 @@
     <p>With determinant power −1, the unmarked Hitchin comparison gives <strong>429</strong> dimensions. We can follow a class through ordinary cohomology all the way to its harmonic representative.</p>
     <p>With determinant power zero, the answer is <strong>173</strong>. The same character occurs on the curve for the <a href="/papers/balanced-genus-two-triple/">balanced triple</a>. There, 59 dimensions lie on the diagonal where the total and perverse degrees agree, with 57 more on either side.</p>
     <p>There are two maps here. On the full fixed-determinant moduli space on the curve we forget compact support and keep the three-torsion invariants. On the plane we forget the square-integrability condition. The first map has image of dimension 59. The second starts with 59 forms in the middle weight and sees only eleven independent classes there.</p>
-    <p>We have come back to the question about the seven copies. The <a href="/papers/what-belongs-to-a-curve/">matching characters</a> tell us how many classes to look for. This time the map through ordinary cohomology loses information.</p>
-    <p class="turn">Given one of the 173 classes on the curve, can we read off the periods at infinity of the harmonic form that belongs to it?</p>
-    <aside class="further"><a href="/research/calabi-yau/universal-curve-counting/">How the integers returned ↗</a><a href="/research/curves-particles-and-symmetry/">When is a class a particle? ↗</a></aside>
+    <p>The <a href="/papers/what-belongs-to-a-curve/">matching characters</a> tell us how many classes to look for in each weight.</p>
+    <p class="turn">For the seven copies in the opening example, we could compare two relations. Here ordinary cohomology loses 48 dimensions. Could a measurement at infinity tell us which classes they came from?</p>
   </div>
+</section>
+
+<section class="section-block singlet-study" id="singlets" aria-labelledby="singlet-title">
+  <p class="kicker">VI &nbsp; The genus-two triple</p>
+  <h2 id="singlet-title">Which of the twelve singlets?</h2>
+  <p class="singlet-lead">Take a curve with two handles and count it three times. The geometry of the curve and a Dirac equation on the space of three points agree in all 173 dimensions, weight for weight. How far can we follow one class using that agreement?</p>
+
+  <figure class="form-plate" hidden aria-labelledby="singlet-title">
+    <div class="form-steps" role="group" aria-label="Choose a stage">
+      <button type="button" aria-pressed="true"><b>173</b> <span>Harmonic forms</span></button>
+      <button type="button" aria-pressed="false"><b>59</b> <span>Middle weight</span></button>
+      <button type="button" aria-pressed="false"><b>11 + 48</b> <span>Ordinary classes</span></button>
+      <button type="button" aria-pressed="false"><b>12</b> <span>Singlets</span></button>
+      <button type="button" aria-pressed="false"><b>1</b> <span>Missing line</span></button>
+    </div>
+    <div class="form-scene">
+      <svg viewBox="0 0 660 380" role="img" aria-labelledby="forms-title forms-description">
+        <title id="forms-title">The 173 harmonic forms</title>
+        <desc id="forms-description"></desc>
+        <g class="form-ink"></g>
+        <g class="form-dots"></g>
+      </svg>
+      <div class="form-explainer">
+        <div class="form-observation" role="status" aria-atomic="true">
+          <h3></h3>
+          <p></p>
+        </div>
+        <div class="line-tools weight-tools">
+          <label for="form-weight">Choose a weight <output id="weight-value" for="form-weight">0</output></label>
+          <input id="form-weight" type="range" min="-3" max="3" value="0" step="1">
+        </div>
+        <div class="form-filter" hidden>
+          <label><input type="checkbox"> Measure periods at infinity</label>
+        </div>
+        <div class="line-tools angle-tools" hidden>
+          <label for="line-angle">Turn the line <output id="line-degrees" for="line-angle">30°</output></label>
+          <input id="line-angle" type="range" min="0" max="180" step="1" value="30" aria-describedby="line-note">
+          <p id="line-note">Drag the gold line or use the slider. A half-turn gives the same line.</p>
+        </div>
+        <div class="form-buttons">
+          <button type="button" class="form-back">← Back</button>
+          <button type="button" class="form-next">Find the 59 →</button>
+        </div>
+      </div>
+    </div>
+    <figcaption>Each dot represents one dimension. How to match individual classes on the curve with harmonic forms on the plane is still open.</figcaption>
+  </figure>
+
+  <div class="singlet-proof">
+    <div>
+      <h3>How many stand alone?</h3>
+      <p>At the middle weight, rotations of the plane group the 59 forms into strings. One string has length five, four have length four, six have length three and four have length two. That accounts for 47 dimensions. The remaining twelve stand alone. These are the <em>singlets</em>.</p>
+      <p>The <a href="/papers/ordinary-classes-hilbert-schemes/">48 forms with zero ordinary class</a> account for all 47 dimensions in the longer strings and just one line of singlets. A period at infinity detects that line. The other eleven singlet dimensions account for the entire ordinary image at this weight.</p>
+      <details>
+        <summary>See all seven weights</summary>
+        <table class="form-table">
+          <caption>Dimensions on the centred Hilbert scheme of three points, with determinant power zero</caption>
+          <thead><tr><th scope="col">Weight</th><th scope="col">Harmonic forms</th><th scope="col">Ordinary image</th><th scope="col">Kernel</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">−3</th><td>6</td><td>6</td><td>0</td></tr>
+            <tr><th scope="row">−2</th><td>19</td><td>19</td><td>0</td></tr>
+            <tr><th scope="row">−1</th><td>32</td><td>32</td><td>0</td></tr>
+            <tr class="weight-zero"><th scope="row">0</th><td>59</td><td>11</td><td>48</td></tr>
+            <tr><th scope="row">1</th><td>32</td><td>0</td><td>32</td></tr>
+            <tr><th scope="row">2</th><td>19</td><td>0</td><td>19</td></tr>
+            <tr><th scope="row">3</th><td>6</td><td>0</td><td>6</td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row">Total</th><td>173</td><td>68</td><td>105</td></tr></tfoot>
+        </table>
+      </details>
+    </div>
+    <div>
+      <h3>Which line on the curve?</h3>
+      <p>On the <a href="/papers/balanced-genus-two-triple/">balanced triple</a>, we can use one more symmetry. It acts on the cycles of the two handles and preserves their intersection pairing. Ten of the twelve singlet dimensions transform together. The other two are fixed. Their symmetry labels agree.</p>
+      <p>Call two independent classes in this last plane <i>A</i> and <i>B</i>. Suppose a comparison respects these symmetries. Any line in the plane is still a candidate for the line we detected at infinity. Even a rotation through a real angle changes the candidate while preserving every count.</p>
+      <p class="form-source"><a href="/research/curves-particles-and-symmetry/what-belongs-to-a-curve.pdf#page=22">The calculation in <em>What Belongs to a Curve?</em> ↗</a></p>
+    </div>
+  </div>
+  <p class="singlet-question">Can the geometry of the curve pick out that one line before we solve the Dirac equation?</p>
+  <aside class="further"><a href="/research/calabi-yau/universal-curve-counting/">How the integers returned ↗</a><a href="/research/curves-particles-and-symmetry/#research-papers">Back to the eight papers ↗</a></aside>
 </section>

@@ -8,16 +8,21 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = "curves-particles-and-symmetry"
 INTRODUCTIONS = (SLUG, "what-belongs-to-a-curve")
-FEATURED = [
-    ("genus-two-double", "Ten geometric classes on a double curve"),
-    ("dirac-hilbert-schemes", "Normalizable states on the resolved space"),
-    ("witten-genus-two-double", "Why spin raising needs a filtration"),
-    ("framed-wall-scattering", "What a disappearing particle leaves behind"),
-    ("four-bound-states-fi-wall", "Why four states stay bound"),
-    ("integral-generators-threefold-curves", "Why the elementary contributions are integral"),
-    ("all-orders-circle-exchange", "The identity a mirror duality must explain"),
-    ("ordinary-classes-hilbert-schemes", "The singlet detected at infinity"),
+READING_PAIRS = [
+    ("Why are there integers, and where does symmetry enter?",
+     ("integral-generators-threefold-curves", "Why the exponents are integers"),
+     ("all-orders-circle-exchange", "When a counting variable becomes a rotation weight")),
+    ("What do the integers count?",
+     ("genus-two-double", "Ten classes on a curve counted twice"),
+     ("dirac-hilbert-schemes", "Ten normalizable solutions with the same weights")),
+    ("What does the agreement conceal?",
+     ("witten-genus-two-double", "Why spin raising needs a filtration"),
+     ("threshold-matrix-elements", "How the continuum changes a measurement between bound states")),
+    ("What becomes of the particles?",
+     ("framed-wall-scattering", "The six that escape and what their waves remember"),
+     ("four-bound-states-fi-wall", "The four that stay bound and how to tell them apart")),
 ]
+FEATURED = [paper for _, *pair in READING_PAIRS for paper in pair]
 
 # Reading order across subject guides. Keep the lecture and survey at the top of the page.
 PAPER_GROUPS = [
@@ -395,11 +400,17 @@ def build(page, papers, write, subject_groups):
     questions = re.findall(r'<section class="question" id="([^"]+)">.*?<h2>(.*?)</h2>', source, re.S)
     assert [anchor for anchor, _ in questions] == ["integers", "circles", "states", "spin", "membranes"]
     contents = "".join(f'<li><a href="#{anchor}">{title}</a></li>' for anchor, title in questions)
-    studies = "".join(
-        f'<li><a href="/papers/{slug}/"><span>{escape(role)}</span>'
-        f'{escape(papers[slug]["title"])}&nbsp;<span aria-hidden="true">↗</span></a></li>'
-        for slug, role in FEATURED
-    )
+    def reading_pair(i, question, pair):
+        items = "".join(
+            f'<li><a href="/papers/{slug}/"><span>{escape(role)}</span>'
+            f'{escape(papers[slug]["title"])}&nbsp;<span aria-hidden="true">↗</span></a></li>'
+            for slug, role in pair
+        )
+        return (f'<div class="reading-pair"><h3 id="pair-{i}">{escape(question)}</h3>'
+                f'<ol aria-labelledby="pair-{i}" start="{2*i-1}">{items}</ol></div>')
+
+    studies = "\n".join(reading_pair(i, question, pair)
+                         for i, (question, *pair) in enumerate(READING_PAIRS, 1))
     body = source.replace("{{RIBBON}}", art).replace("{{QUESTIONS}}", contents).replace("{{STUDIES}}", studies)
     body = body.replace("{{BOUND}}", heat_plot(True)).replace("{{CONTINUUM}}", heat_plot(False))
     body = body.replace("{{COLLISION}}", collision())
