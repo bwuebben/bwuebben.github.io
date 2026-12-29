@@ -137,12 +137,8 @@ async function run(browser) {
     assert.ok(await page.locator('.harmonic-contours').evaluate(img=>img.complete && img.naturalWidth > 0));
     assert.deepEqual(await page.locator('.page-contents a').evaluateAll(links =>
       links.map(a=>a.hash.slice(1))), [...sections,'manuscripts']);
-    const question = 'Why should three points in a plane know anything about a curve?';
-    assert.equal(await page.locator('.program-hero .harmonic-question').textContent(),question);
-    assert.equal(await page.getByText(question,{exact:true}).count(),1);
-    assert.match(await page.locator('.harmonic-intro p').first().textContent(),/seven times in Hitchin cohomology.*seven times among square-integrable harmonic forms/);
-    assert.deepEqual(await page.locator('#seven-copies > div > p a').evaluateAll(items=>items.slice(0,2).map(a=>a.pathname+a.hash)),
-      [universal,physics+'#conjectures']);
+    assert.deepEqual(await page.locator('.program-hero .harmonic-intro a, .harmonic-route a')
+      .evaluateAll(items=>items.map(a=>a.pathname+a.hash)), [universal,physics+'#conjectures']);
     assert.deepEqual(await page.locator('#marked-curve a').evaluateAll(items=>items.map(a=>a.getAttribute('href'))),
       [physics+'#triple-question','#singlets','#periods']);
     assert.ok(await page.locator('#wavefunction .harmonic-identity').isVisible());

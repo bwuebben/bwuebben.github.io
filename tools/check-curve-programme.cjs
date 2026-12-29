@@ -97,7 +97,12 @@ async function run(browser) {
   await page.goto(origin);
   const story = page.locator('.feature[aria-labelledby="curve-programme"]');
   assert.equal(await story.locator('.curve-subtitle').textContent(),'From two thirds to a wavefunction');
-  assert.match(await story.locator('.curve-reflection p').textContent(),/You follow the mathematics wherever it takes you/);
+  const paragraphs = await story.locator('.feature-copy .curve-subtitle ~ p').allTextContents();
+  assert.equal(paragraphs.length,2);
+  assert.match(paragraphs[0],/^I began with a fraction\. Two thirds/);
+  assert.match(paragraphs[1],/^In M-theory, two membranes can wrap the same tiny curve\./);
+  const finalQuestion = 'How much of the identity of a geometric object survives its passage into physics?';
+  assert.equal(await story.locator('.curve-reflection p').textContent(),finalQuestion);
   assert.deepEqual(await story.locator('.entry-links a').evaluateAll(items=>items.map(a=>a.getAttribute('href'))),
     [route,'https://www.youtube.com/watch?v=dx637lcOiAw']);
   const guides = page.locator('.feature[aria-labelledby="curve-programme"] + .curve-guides');
@@ -127,7 +132,6 @@ async function run(browser) {
     links.map(a=>a.hash.slice(1))), chapters);
   assert.deepEqual(await page.locator('.question').evaluateAll(sections =>
     sections.map(section=>section.id)), chapters);
-  const finalQuestion = 'How much of the identity of a geometric object survives its passage into physics?';
   assert.equal(await page.getByText(finalQuestion, {exact:true}).count(), 1);
   assert.equal(await page.locator('#membranes .closing-question').textContent(), finalQuestion);
   const surface = page.locator('.curve-opening img');
