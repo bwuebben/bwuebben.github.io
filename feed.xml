@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>The tautological ring of a Jacobian from one zero in stable-pair theory</title>
+      <link>https://bwuebben.github.io/papers/jacobian-stable-pair-zero/</link>
+      <guid>https://bwuebben.github.io/papers/jacobian-stable-pair-zero/#update-2026-12-29</guid>
+      <description>One zero of a stable-pair polynomial and its image under inversion recover the pointed tautological ring of a Jacobian. The zero records where two counts agree as the normal bundle varies. For a very general curve of genus at least three, the same component of the Ceresa cycle that survives this cancellation prevents the intersection weight from being the Chern character of a torsion-free sheaf.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Can different physical mechanisms give the same protected count?</title>
       <link>https://bwuebben.github.io/papers/what-belongs-to-a-curve/</link>
       <guid>https://bwuebben.github.io/papers/what-belongs-to-a-curve/#update-2026-12-28</guid>

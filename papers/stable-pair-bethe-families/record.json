@@ -43,6 +43,10 @@
     {
       "label": "Circle exchange for stable pairs on balanced local curves",
       "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+    },
+    {
+      "label": "The tautological ring of a Jacobian from one zero in stable-pair theory",
+      "url": "https://bwuebben.github.io/papers/jacobian-stable-pair-zero/"
     }
   ],
   "verified_on": "2026-12-27",

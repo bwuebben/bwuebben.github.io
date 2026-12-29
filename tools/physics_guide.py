@@ -40,6 +40,7 @@ TOPICS = (
     ), (
         "refined-circle-exchange-local-curves",
         "quadratic-cubic-circle-exchange",
+        "jacobian-stable-pair-zero",
         "spectral-cover-poles",
         "spectral-cubic-crossing-formula",
     )),

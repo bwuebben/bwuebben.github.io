@@ -7222,6 +7222,10 @@
         {
           "label": "A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves",
           "url": "https://bwuebben.github.io/papers/stable-pair-bethe-families/"
+        },
+        {
+          "label": "The tautological ring of a Jacobian from one zero in stable-pair theory",
+          "url": "https://bwuebben.github.io/papers/jacobian-stable-pair-zero/"
         }
       ],
       "verified_on": "2026-12-12",
@@ -7874,6 +7878,10 @@
         {
           "label": "Universal curve counting programme",
           "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+        },
+        {
+          "label": "The tautological ring of a Jacobian from one zero in stable-pair theory",
+          "url": "https://bwuebben.github.io/papers/jacobian-stable-pair-zero/"
         }
       ],
       "verified_on": "2026-12-13",
@@ -9599,6 +9607,10 @@
         {
           "label": "Circle exchange for stable pairs on balanced local curves",
           "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+        },
+        {
+          "label": "The tautological ring of a Jacobian from one zero in stable-pair theory",
+          "url": "https://bwuebben.github.io/papers/jacobian-stable-pair-zero/"
         }
       ],
       "verified_on": "2026-12-27",
@@ -9735,6 +9747,67 @@
         "source_commit": "087bf12fc8ec509b3adf60ebdb7039d48949c06f",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "neutral_wall_states/main.pdf"
+      }
+    },
+    {
+      "slug": "jacobian-stable-pair-zero",
+      "catalogue_title": "The tautological ring of a Jacobian from one zero in stable-pair theory",
+      "catalogue_anchor": "jacobian-stable-pair-zero",
+      "title": "The tautological ring of a Jacobian from one zero in stable-pair theory",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-29",
+      "revision_date": "2026-12-29",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25766668",
+        "url": "https://doi.org/10.5281/zenodo.25766668",
+        "version_doi": "10.5281/zenodo.25766669",
+        "deposited_at": "2026-12-29T19:17:54.595754+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25766668",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/jacobian_zero/main.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/jacobian_zero"
+        }
+      ],
+      "related": [
+        {
+          "label": "A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves",
+          "url": "https://bwuebben.github.io/papers/stable-pair-bethe-families/"
+        },
+        {
+          "label": "What the proper subcurves of a plane curve do not determine",
+          "url": "https://bwuebben.github.io/papers/proper-subcurves-plane-curve/"
+        },
+        {
+          "label": "Circle exchange for stable pairs on balanced local curves",
+          "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+        }
+      ],
+      "verified_on": "2026-12-29",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/067120e4768099bcfdd8e7cf320ecc88e2f0f0e7/jacobian_zero/abstract.tex",
+      "abstract_html": "<p>We recover the pointed tautological ring of a Jacobian from one zero of a stable-pair polynomial. Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth pointed complex projective curve of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math> with Jacobian <math aria-label=\"J\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>J</mi></mrow></math>. We count stable pairs on <math aria-label=\"Tot_C(L ⊕ K_C L⁻¹)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mrow><mi mathvariant=\"normal\">T</mi><mi mathvariant=\"normal\">o</mi><mi mathvariant=\"normal\">t</mi></mrow><mi>C</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>L</mi><mo>&#x02295;</mo><msub><mi>K</mi><mi>C</mi></msub><msup><mi>L</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math> as <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi></mrow></math> varies in <math aria-label=\"Pic^(g−1) C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">c</mi></mrow><mrow><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mi>C</mi></mrow></math>, with fibre weights <math aria-label=\"t\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi></mrow></math> and <math aria-label=\"eʳ/t\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>e</mi><mi>r</mi></msup><mo>&#x0002F;</mo><mi>t</mi></mrow></math>. From the modified index in degree three we subtract the product of the modified indices in degrees one and two. We take the Chern character of the difference and normalize its principal part at <math aria-label=\"t = −1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi><mo>&#x0003D;</mo><mo>&#x02212;</mo><mn>1</mn></mrow></math>. The result is a polynomial in <math aria-label=\"Q + Q⁻¹\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>Q</mi><mo>&#x0002B;</mo><msup><mi>Q</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math>, where <math aria-label=\"Q = e^(r/2) q\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>Q</mi><mo>&#x0003D;</mo><msup><mi>e</mi><mrow><mi>r</mi><mo>&#x0002F;</mo><mn>2</mn></mrow></msup><mi>q</mi></mrow></math> and <math aria-label=\"q\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>q</mi></mrow></math> records Euler characteristic.</p><p>With Laurent coefficients in <math aria-label=\"r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi></mrow></math> over rational Chow modulo top codimension, the polynomial has a unique zero whose codimension-zero part vanishes at <math aria-label=\"r = 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi><mo>&#x0003D;</mo><mn>0</mn></mrow></math>. This zero is simple. Its coefficients of <math aria-label=\"r^(2−h)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>r</mi><mrow><mn>2</mn><mo>&#x02212;</mo><mi>h</mi></mrow></msup></mrow></math> in codimensions <math aria-label=\"1 ≤ h ≤ ⌈g/2⌉\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x02264;</mo><mi>h</mi><mo>&#x02264;</mo><mi>&#x02308;</mi><mi>g</mi><mo>&#x0002F;</mo><mn>2</mn><mi>&#x02309;</mi></mrow></math>, together with their images under inversion through <math aria-label=\"⌊g/2⌋\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x0230A;</mi><mi>g</mi><mo>&#x0002F;</mo><mn>2</mn><mi>&#x0230B;</mi></mrow></math>, generate the pointed tautological ring under intersection in full rational Chow.</p><p>At the limiting zero the rescaled degree-three contribution agrees with the lower-degree product. We express the difference of their logarithmic slopes as a weighted intersection of the zero section with its double in <math aria-label=\"Tot_C L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mrow><mi mathvariant=\"normal\">T</mi><mi mathvariant=\"normal\">o</mi><mi mathvariant=\"normal\">t</mi></mrow><mi>C</mi></msub><mi>L</mi></mrow></math>. In genus at least three the zero detects the first Beauville component of the Ceresa cycle modulo algebraic equivalence. For a very general such curve this component prevents the weight from being the Chern character of a torsion-free sheaf on <math aria-label=\"C × J\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi><mo>&#x000D7;</mo><mi>J</mi></mrow></math>.</p>",
+      "pdf": {
+        "sha256": "076f38cebfb2d3e7cf6a8414ea1903050ae83a61e9ea294f183ee2b8f360494f",
+        "size_bytes": 443048,
+        "pages": 28,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/067120e4768099bcfdd8e7cf320ecc88e2f0f0e7/jacobian_zero/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/jacobian_zero/main.pdf",
+        "source_commit": "067120e4768099bcfdd8e7cf320ecc88e2f0f0e7",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "jacobian_zero/main.pdf"
       }
     }
   ]

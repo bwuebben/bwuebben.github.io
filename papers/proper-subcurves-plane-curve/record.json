@@ -51,6 +51,10 @@
     {
       "label": "Universal curve counting programme",
       "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+    },
+    {
+      "label": "The tautological ring of a Jacobian from one zero in stable-pair theory",
+      "url": "https://bwuebben.github.io/papers/jacobian-stable-pair-zero/"
     }
   ],
   "verified_on": "2026-12-13",

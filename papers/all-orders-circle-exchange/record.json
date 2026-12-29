@@ -97,6 +97,10 @@
     {
       "label": "A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves",
       "url": "https://bwuebben.github.io/papers/stable-pair-bethe-families/"
+    },
+    {
+      "label": "The tautological ring of a Jacobian from one zero in stable-pair theory",
+      "url": "https://bwuebben.github.io/papers/jacobian-stable-pair-zero/"
     }
   ],
   "verified_on": "2026-12-12",

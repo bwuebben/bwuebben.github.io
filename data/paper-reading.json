@@ -1244,5 +1244,15 @@
       "paper": "hilbert-vertex-mirror",
       "reason": "For two points in the plane, follow how analytic continuation mixes the contributions of the fixed points in a mirror identity."
     }
+  ],
+  "jacobian-stable-pair-zero": [
+    {
+      "paper": "stable-pair-bethe-families",
+      "reason": "Compare what the full family index remembers about the normal bundle with what survives in a single zero."
+    },
+    {
+      "paper": "proper-subcurves-plane-curve",
+      "reason": "A point on the intersection gives a direct way to see why the count on a union differs from the two separate counts."
+    }
   ]
 }
