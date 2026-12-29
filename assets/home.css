@@ -116,8 +116,14 @@
 .curve-guides a span { font:500 .85rem var(--sans); }
 .curve-guides a:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:.2em; }
 .curve-guides td { font-size:1.13rem; }
+.curve-guides .guide-note {
+  margin:0; padding:1rem 0 .3rem; border-top:1px solid var(--rule);
+  text-align:center; text-wrap:balance; font:.92rem/1.55 var(--sans); color:var(--ink-soft);
+}
+.curve-guides .guide-note strong { color:var(--ink); font-weight:600; white-space:nowrap; }
 @media(max-width:760px) {
   .curve-guides { padding-block:0; margin-bottom:3rem; }
+  .curve-guides .guide-note { padding-bottom:1rem; }
   .curve-guides table,.curve-guides tbody,.curve-guides tr,.curve-guides td,.curve-guides th { display:block; }
   .curve-guides thead { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; }
   .curve-guides tbody tr { padding:1rem 0; }
