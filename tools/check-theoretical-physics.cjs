@@ -52,9 +52,18 @@ async function run(browser) {
   assert.equal(new URL(page.url()).pathname,guide);
   assert.equal(await page.locator('main a[href="'+highlights+'"]').count(),2);
   const targets = await page.locator('#contents a').evaluateAll(links=>links.map(a=>a.hash.slice(1)));
+  assert.deepEqual(targets,['geometry','curves','duality','black-holes']);
   assert.deepEqual(targets,await page.locator('.physics-topic').evaluateAll(items=>items.map(s=>s.id)));
+  const subjects = await page.locator('.physics-reading').evaluateAll(groups=>groups.map(group=>{
+    const id = group.dataset.subject;
+    const target = document.getElementById(id);
+    return [id, target?.closest('.physics-topic')?.id, group.closest('.physics-topic').id];
+  }));
+  assert.deepEqual(subjects.map(([id])=>id),['photons','scattering','particles','circles','threshold','vacua','radiation']);
+  for (const [id,actual,expected] of subjects) assert.equal(actual,expected,id);
+  assert.equal(await page.locator('#curves .physics-wall').count(),1);
   const routes = await page.locator('.physics-topic aside a').evaluateAll(links=>links.map(a=>
-    [a.pathname,a.textContent,a.closest('section').id]));
+    [a.pathname,a.textContent,a.closest('.physics-reading').dataset.subject]));
   const byPath = new Map(routes.map(([path,,id])=>[path,id]));
   assert.equal(byPath.size,routes.length);
   for (const [,path] of rows) assert.ok(byPath.has(path),path);
@@ -65,7 +74,7 @@ async function run(browser) {
   await page.locator('.back-to-contents').click();
   assert.equal(new URL(page.url()).hash, '#contents');
   await page.emulateMedia({colorScheme:'dark'});
-  await page.locator('#contents a[href="#radiation"]').click();
+  await page.locator('#contents a[href="#black-holes"]').click();
   await checkEmission(page);
 
   const plain = await browser.newPage({javaScriptEnabled:false,viewport:{width:320,height:720}});
@@ -85,7 +94,7 @@ async function run(browser) {
     assert.ok(await plain.evaluate(()=>document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1),path);
   }
   assert.deepEqual(errors,[]);
-  console.log(rows.length+' selections, '+targets.length+' subjects, '+routes.length+' paper routes, '+widths.length+' widths, all six emissions, keyboard and script-free reading passed.');
+  console.log(rows.length+' selections, '+targets.length+' themes, '+subjects.length+' subjects, '+routes.length+' paper routes, '+widths.length+' widths, all six emissions, keyboard and script-free reading passed.');
 }
 
 (async () => {

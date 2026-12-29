@@ -1,111 +1,186 @@
 <header class="physics-opening">
   <div>
-    <p class="kicker"><a href="/research/">Research</a> / Focused guide</p>
+    <p class="kicker"><a href="/research/">Research Programs</a> &nbsp; / &nbsp; Focused guide</p>
     <h1>Theoretical physics</h1>
-    <p class="intro">Prepare any one of ten bound states. Switch off the parameter that binds them. Repeat the experiment and measure the energy. Each preparation gives exactly the same mean. Yet six states escape and four stay bound.</p>
-    <p>What else should we measure? I keep coming back to this question, whether I am trying to identify a particle in a string compactification or to decide what the radiation from a black hole tells us about what fell in.</p>
+    <p class="intro">One of the great attractions of string theory is the possibility that the particles and forces of nature have a geometric origin. In some of the models I study, the area of a surface in the extra dimensions determines a particle’s mass. How that surface meets another determines the particle’s electric charge.</p>
+    <p class="physics-question"><em>How much of physics can we recover from geometry?</em></p>
+    <p>In string theory and M-theory I start with the shape of the extra dimensions and ask which particles can exist, which forces they feel and how they scatter. In quantum field theory I study duality. When two very different theories describe the same physics, how can we recognise the same state in both?</p>
+    <p>I also work on the black hole information problem. When a black hole evaporates, what happens to the quantum information carried by the matter that fell in? I want to know what a calculation of Hawking radiation would have to show to establish that the information survived.</p>
     <div class="entry-links">
-      <a class="quiet-link" href="#contents">Browse by subject <span aria-hidden="true">↓</span></a>
       <a class="quiet-link" href="/papers/physics-ranking/">Selected papers in theoretical physics <span aria-hidden="true">↗</span></a>
     </div>
   </div>
-  <figure class="physics-wall">
-    <svg viewBox="0 0 480 274" role="img" aria-labelledby="wall-title wall-desc">
-      <title id="wall-title">Ten bound states approach the threshold</title>
-      <desc id="wall-desc">The two triplets with opposite Higgs charges escape in opposite directions along a scalar field. The four neutral states remain bound. The lines indicate the fate of each state.</desc>
-      <defs>
-        <g id="triplet" fill="currentColor">
-          <circle cx="112" cy="65" r="6"/><circle cx="133" cy="65" r="6"/><circle cx="154" cy="65" r="6"/>
-          <g fill="none" stroke="currentColor" stroke-width="1.9">
-            <path d="M112 65 C112 119 94 143 23 143 m8 -5 -8 5 8 5"/>
-            <path d="M133 65 C133 138 104 162 23 162 m8 -5 -8 5 8 5"/>
-            <path d="M154 65 C154 154 119 181 23 181 m8 -5 -8 5 8 5"/>
-          </g>
-        </g>
-        <g id="neutral" fill="currentColor">
-          <circle cy="65" r="6"/><circle cy="210" r="6"/>
-          <path d="M0 65V210" stroke="currentColor" stroke-width="1.9"/>
-        </g>
-      </defs>
-      <g class="triplets">
-        <use href="#triplet"/><use href="#triplet" transform="translate(480 0) scale(-1 1)"/>
-      </g>
-      <g class="neutral">
-        <use href="#neutral" x="208.5"/><use href="#neutral" x="229.5"/>
-        <use href="#neutral" x="250.5"/><use href="#neutral" x="271.5"/>
-      </g>
-      <g text-anchor="middle" fill="currentColor">
-        <text x="240" y="31">Ten ground states</text>
-        <text x="76" y="248">Three escape</text>
-        <text x="240" y="248">Four remain</text>
-        <text x="404" y="248">Three escape</text>
-      </g>
-    </svg>
-    <figcaption>The weak-binding limit in framed U(2) quantum mechanics. The arrows mark opposite directions in field space.</figcaption>
-  </figure>
+  <nav id="contents" aria-label="Four themes in theoretical physics" tabindex="-1" data-return-label="Themes">
+    <p class="kicker">Four themes</p>
+    <ol>{{contents}}</ol>
+  </nav>
 </header>
 
-<nav id="contents" aria-label="Physics by subject" tabindex="-1" data-return-label="Subjects">
-  <ol>{{contents}}</ol>
-</nav>
+{{geometry}}
+    <p class="focus-lede">In general relativity, the curvature of spacetime tells a freely falling particle how to move. In string theory, geometry enters a step earlier. It can determine whether the particle exists in the first place.</p>
+    <p>Consider a world in which five dimensions of spacetime are large and six more curl up into a tiny space called a Calabi–Yau threefold. This is one way of passing from eleven-dimensional M-theory to a theory of particles and fields in five dimensions. Physicists call the procedure <i>compactification</i>.</p>
+    <p>A membrane has two spatial dimensions. It can wrap a surface in the tiny space and occupy a single point in the large spatial dimensions. To a five-dimensional observer it is a particle. For the supersymmetric configurations I study, the particle’s mass is the membrane tension times the area of the surface. Shrink the surface to zero area and a new massless particle can appear.</p>
+    <figure class="physics-collapse">
+      <div>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/illustrations/conifold-cycle-resolution-dark.webp">
+          <img src="/assets/illustrations/conifold-cycle-resolution.webp" width="1200" height="1200" loading="lazy" alt="The spherical surface a membrane can wrap.">
+        </picture>
+        <span aria-hidden="true">→</span>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/illustrations/conifold-cycle-node-dark.webp">
+          <img src="/assets/illustrations/conifold-cycle-node.webp" width="1200" height="1200" loading="lazy" alt="A slice through the pinched space after the sphere has shrunk to a point.">
+        </picture>
+      </div>
+      <figcaption>As the sphere shrinks, the particle gets lighter. At zero area the space develops a singular point, shown here in cross section. <a href="/research/calabi-yau/smoothability/#conifold-transition-figure">Explore the transition ↗</a></figcaption>
+    </figure>
 
-{{threshold}}
-    <h2>Which states stay bound?</h2>
-    <p>Put a detector in a small ball around the origin in field space. As the binding weakens, the probability of finding any of the six escaping states there tends to zero. For the other four it stays positive. This distinction holds even at the instant of release.</p>
-    <p>In this framed U(2) model a real parameter, the Fayet–Iliopoulos parameter, controls the binding. The wall is the point where it vanishes. If we switch the parameter from <i>a</i> to zero, the mean energy after the switch is exactly <i>a</i>². The four states neutral under a global Higgs rotation converge to a basis of all the normalizable ground states at the wall. How can their mean energy after the switch match that of the six that escape? A positive reading becomes increasingly rare, but those rare readings account for the entire mean.</p>
-    <p>The six form two spin-one triplets with opposite Higgs charges. Even their full energy distributions agree. Measure the sign of the trace of the vector scalar instead. Near the wall it identifies the triplet with probability approaching one.</p>
-    <p>Two other models show what can go wrong at zero energy. On Eguchi–Hanson space, keeping only the ground states can double a transition amplitude. On two intersecting branches, each branch has a vacuum for motion across it, yet the full system has no normalizable ground state.</p>
-{{/threshold}}
+    <h3 id="photons">Which particles feel the same force?</h3>
+    <p>The area of that little sphere is enough to tell us the mass once we know the tension. To find the electric charge we may need the whole Calabi–Yau space. A single electromagnetic field can extend across it and couple to particles at several distinct singular points. In the language of quantum field theory, those particles share a photon.</p>
+    <p>Each photon in this description has an associated four-dimensional surface. Count, with signs, the points where the membrane’s two-dimensional surface meets it. That intersection number gives the electric charge.</p>
+    <p>I used this rule to compare two compact spaces. In both I made the same local deformation, leaving behind the same kind of singular point. In one example a surviving photon measures one unit of charge there. In the other, every surviving bulk photon measures zero.</p>
+    <p>Sharing a photon also constrains how the vacuum can change. In isolation each region might allow a field to acquire a nonzero value in the vacuum, a process called condensation. In one compact model I found three regions where the fields can condense only together. The same relation among surfaces explains why a geometer must smooth all three singularities together.</p>
+    <details class="physics-detail">
+      <summary>What changes when we include gravity?</summary>
+      <p>In a four-particle example the space of possible vacua has a singularity. A parameter that could smooth it in the theory without gravity is unavailable at finite Planck mass. Under regularity assumptions on the effective supergravity, I find that the transverse singularity retains the form ℂ²/ℤ₄. The local quotient theorem also gives the product description <a href="https://arxiv.org/pdf/math/0402124#page=6">proposed by Fang</a> near a fixed component at zero moment map for a circle action free off the fixed set.</p>
+      <p>Following the geometric transition determines the couplings of the surviving vector fields. Identifying the corresponding microscopic vacuum at the strongly interacting singularity remains open.</p>
+    </details>
+    <p class="physics-more"><a href="/writing/nothing-condenses-alone/">Try to make the fields condense independently in “Nothing condenses alone” ↗</a></p>
 
-{{particles}}
-    <h2>When does a curve count give a particle?</h2>
-    <p>A membrane wrapped around a curve can look like a particle in the remaining dimensions. At twice the wrapping charge, two particles moving independently can contribute to the same count as a single bound pair. How can we separate them?</p>
-    <p>In a resolved model of points in a plane, each possible separation into clusters contributes a term. After removing these terms and the free motion of the centre, the remaining expression counts square-integrable solutions of a Dirac equation, with their symmetry weights. At determinant exponent 1 − <i>g</i> these multiplicities prove the <a href="https://arxiv.org/pdf/1603.09267#page=3">positivity conjecture of Carlsson and Rodriguez-Villegas</a> for genus <i>g</i> without punctures. Setting the extra variables to one gives the <a href="https://arxiv.org/pdf/math/0612668#page=37">hook polynomial conjecture of Hausel and Rodriguez-Villegas</a>.</p>
-    <p>For a general genus-two curve taken twice, with two normal lines of degree one and canonical product, the result has the spin content of two triplets and four singlets.</p>
-    <p>There is a precise way to test the proposed spin on the curve itself. Raising spin three times must give zero on a triplet. On the ten geometric classes the proposed operation, multiplication by a determinant class, can give a nonzero result. The two chains have lengths four and two. Sorting the classes by a filtration coming from the support of the sheaves and working on its successive quotients gives two chains of length three.</p>
-    <p>The agreement with the framed model is suggestive. The framing adds matter to the quantum mechanics. Whether two wrapped membranes bind in the theory without that extra matter remains open.</p>
-    <p class="physics-more"><a href="/research/curves-particles-and-symmetry/#states">Compare the ten classes and their symmetries <span aria-hidden="true">↗</span></a></p>
-{{/particles}}
+    <h3 id="scattering">Can we predict a collision?</h3>
+    <p>A more demanding test of compactification is to calculate what happens when two particles scatter. In heterotic string theory I study a different way to produce light particles. We can keep the internal space, a four-dimensional surface called K3, perfectly smooth and change the configuration of gauge fields on it. A small change can make three force carriers light, with one much lighter than the other two.</p>
+    <p>At very low energies the curvature of the space of gauge field configurations describes how two massless particles scatter. Raise the energy towards the mass of the lightest force carrier and its exchange becomes visible. When is it safe to keep just this one particle in the calculation?</p>
+    <p>For two particular scalar particles I calculated the leading Yang–Mills scattering amplitude, including the entire tower of internal excitations. A direct interaction cancels a contribution from the exchange of scalar particles. That cancellation explains why the light vector alone gives such a good approximation even as the lighter mass becomes a tiny fraction of the other two.</p>
+    <details class="physics-detail">
+      <summary>How far does the approximation hold?</summary>
+      <p>Two deformations of sizes <i>a</i> and <i>b</i> give three squared masses proportional at leading order to <i>b</i>², <i>a</i>² and <i>a</i>² + <i>b</i>². The tree-level error is quadratic in the deformations, uniformly as <i>b</i>/<i>a</i> tends to zero, below the heavier masses and away from the light poles. The full coefficient at the next order in the string calculation is still unknown.</p>
+    </details>
+    <p class="physics-more"><a href="/geometry-particles/">Vary the internal fields and see how the scattering changes ↗</a></p>
+{{/geometry}}
 
-{{circles}}
-    <h2>How can a rotation count curves?</h2>
-    <p>Hold the wrapping charge fixed. The topological string still depends on its coupling. In one geometric description a variable keeps track of the Euler characteristic of a sheaf on the curve. In another the same variable measures a rotation of a plane.</p>
-    <p>The two descriptions come from choosing different circles in one Calabi–Yau fivefold. <a href="https://arxiv.org/pdf/2609.03152#page=15">Holmes and Schuler conjectured</a> that the stable-pair series is independent of that choice after matching the variables, restricting curve classes if necessary and analytically continuing the series. We prove the prediction for two circles over a balanced local curve. The first circle fixes a neighbourhood of a curve with two normal line bundles of equal degree. The second fixes the curve times a plane. On this product the contributions above the minimum Euler characteristic vanish in the original comparison. The rotation weights there recover the whole series on the other side, in every positive degree for a curve of positive genus.</p>
-    <p>Now vary one normal line bundle while keeping the product of the two fixed. A term that gives zero on every individual threefold detects a divisor in the family, the locus where the varying line bundle has a section. The refined identity retains this information even when the two rotation weights vary independently.</p>
-    <p class="physics-more"><a href="/numerical-count/#family">See what a numerical count forgets <span aria-hidden="true">↗</span></a></p>
-{{/circles}}
+{{curves}}
+    <p class="focus-lede">If a membrane wrapped around a surface gives a particle, can we work out the spectrum of particles by counting the surfaces they wrap? There is an immediate puzzle. How can a fraction be a count of particles?</p>
+    <p>The surfaces in question are called curves because they have one complex dimension, or two real dimensions. Mathematicians have long studied how many curves of a given kind lie in a space. Some of the most useful counts in string theory are fractions. For example, when a map covers a curve several times, we divide its contribution by the number of symmetries of the map.</p>
+    <p><a href="https://arxiv.org/abs/hep-th/9812127">Rajesh Gopakumar and Cumrun Vafa</a> gave these numbers a physical interpretation. The topological string organises the curve counts into a sum over particles in M-theory. Once we account for repeated contributions of the same particle, we expect integers that record the particles’ spins, with signs fixed by supersymmetry. My research asks how to get from those integers to the individual quantum states.</p>
 
-{{vacua}}
-    <h2>Can two theories agree vacuum by vacuum?</h2>
-    <p>Suppose two vacua contribute weights <i>u</i> and <i>v</i> to a twisted index on a surface of genus two. Adding a handle changes the sum from <i>u</i> + <i>v</i> to <i>u</i>² + <i>v</i>². Knowing the first sum leaves the product <i>uv</i> undetermined. So a successful comparison at genus two can still fail at genus three.</p>
-    <p>The two three-dimensional gauge theories in this comparison even start with different numbers of variables. One-flavour ADHM theory has one set of gauge holonomies. Level-one ABJM theory has two. How can we match their Bethe vacua? <a href="https://arxiv.org/pdf/2610.27097v2#page=102">Peng, Zhang and Zhang</a> and <a href="https://arxiv.org/pdf/2612.24878v1#page=33">Faedo and collaborators</a> posed this question. For generic matter parameters a reversible construction recovers two sets from one and pairs all regular solutions of the Bethe equations at every rank. It preserves the weight for adding a handle and the three independent flux operators. Each pair then agrees in every genus for the common fluxes. On the ABJM side the first two fluxes must have even sum.</p>
-    <p>Following the motion of each solution as a rotation weight varies gives more. Derivatives of the flux and handle operators recover the Chern character of the family index in the preceding question. How a wrapped membrane produces these operators is still open.</p>
-    <p>On the round three-sphere we can ask a different question. Can mirror symmetry detect a change in the order of three operators? Take U(2) ADHM theory with one flavour. Along a circle, insert the trace of a matrix twice and the determinant of its conjugate once. Putting the determinant last gives ½. Moving it between the traces gives −½ because one of the two contractions changes sign.</p>
-    <p>How do magnetic charges reproduce both values? Each trace shifts the flux in one colour. The determinant shifts both colours in the opposite direction. If the two traces choose the same colour, the total flux returns to zero, but one colour has gained a unit and the other has lost one. We must discard this term. Requiring each colour to return to zero gives the two signs in the mirror calculation.</p>
-    <p><a href="https://arxiv.org/pdf/2611.06999#page=40">Komatsu, Lee and Patel</a> proposed that a monopole carrying one unit of flux in each of <i>k</i> colours corresponds to the trace of the winding matrix in its <i>k</i>th exterior power. They proved the two-point identity for the determinant and tested intermediate powers numerically. We prove equality of the normalized two-point functions for every exterior power, rank and necklace length at zero masses and Fayet–Iliopoulos parameters. With one flavour the mirror necklace has a single link. In that case the proof extends to every ordered product of exterior characters in both orientations.</p>
-    <p>The last two papers test mirror symmetry at individual fixed points. There is a surprise already for two points in the plane. Two formal series can be matched separately, yet after analytic continuation a pole in one contribution cancels against the other.</p>
-{{/vacua}}
+    <h3 id="particles">One particle or two?</h3>
+    <p>Two membranes can wrap the same curve and move far apart in the large dimensions. They can also come together. If they form a supersymmetric bound pair in the case I study, it weighs exactly as much as the two separate particles at rest. Even a perfect measurement of the mass would leave us wondering how many particles we had.</p>
+    <p>The difference lies in the wave function for their relative position. For a bound pair, the integral of its squared magnitude over all separations must be finite. Only then can we normalise it to give a total probability of one.</p>
+    <p>I can make the link between counting and binding precise in a geometric model of points moving in a plane. I subtract the contributions of clusters that move apart and remove the free motion of their common centre. What remains counts square-integrable solutions of a Dirac equation, including their symmetry weights.</p>
+    <details class="physics-detail">
+      <summary>How counting solutions proves two positivity conjectures</summary>
+      <p>In a signed count, states with opposite signs can cancel. In this model the solutions all occur in one degree. After removing the common sign and grading shift, the coefficients are dimensions of spaces of solutions. For determinant exponent 1 − <i>g</i> this proves the <a href="https://arxiv.org/pdf/1603.09267#page=3">positivity conjecture of Carlsson and Rodriguez-Villegas</a> for genus <i>g</i> without punctures. Setting the extra variables to one gives the <a href="https://arxiv.org/pdf/math/0612668#page=37">hook polynomial conjecture of Hausel and Rodriguez-Villegas</a>.</p>
+    </details>
+    <p class="physics-more"><a href="/research/geometry/from-curve-counts-to-harmonic-forms/">From Curve Counts to Harmonic Forms ↗</a></p>
 
-{{photons}}
-    <h2>Which singularities share a photon?</h2>
-    <p>A singularity of a compact Calabi–Yau threefold can support a local five-dimensional field theory. A photon that travels through the bulk can couple to several such theories. Once it does, a field that could condense in isolation may have to condense together with a field at another singularity.</p>
-    <p>In two examples, smoothing thirty nodes and deforming a cone in the same local way leaves a single node. Surround it with a small linking sphere. In one compactification a surviving photon measures unit electric charge there. In the other every bulk photon measures zero. The difference comes from how the same local geometry sits inside the compact space.</p>
-    <p>In a related transition two nodes and an interacting E₂ sector can Higgs only together. Continuing the periods determines the quantum couplings of the surviving vectors. Under regularity assumptions on the effective supergravity, the transverse Higgs branch in the four-particle example retains its ℂ²/ℤ₄ singularity even at finite Planck mass. Identifying the microscopic vacuum at the strongly coupled point is a further problem.</p>
-    <p>What is the geometry near a fixed point? For a circle action that is free away from its fixed points, <a href="https://arxiv.org/pdf/math/0402124#page=6">Fang proposed a description of the quotient</a> along a fixed component at zero moment map. The quotient theorem gives the local statement. Near each such point the space is homeomorphic to a neighbourhood in the product of the fixed component and the hyperkähler quotient of its normal space.</p>
-    <p class="physics-more"><a href="/writing/nothing-condenses-alone/">Read “Nothing condenses alone” <span aria-hidden="true">↗</span></a></p>
-{{/photons}}
+    <h3 id="circles">Why can a rotation count curves?</h3>
+    <p>Spin tells us how a state transforms when we rotate it. Where is a rotation hiding in a formula that counts curves? <a href="https://arxiv.org/abs/1404.2323">Nekrasov and Okounkov</a> proposed looking at a larger space in which we can rotate in several different ways.</p>
+    <p>Choose one circle of rotations and look at the part of the space that stays fixed. In my examples this gives a neighbourhood of the curve. Choose a second circle and the fixed part is the curve times a plane. A variable that keeps track of the Euler characteristic in the first count now measures a rotation of that plane.</p>
+    <p>I proved that the rotation weights recover the entire series of curve counts. In the language of topological strings they reproduce the partition function. This establishes a case of the <a href="https://arxiv.org/pdf/2609.03152#page=15">circle independence conjecture of Holmes and Schuler</a>. The proof applies to smooth curves with at least one handle and two normal line bundles of equal degree. It works for every positive wrapping number, even as we vary the bundles in a family.</p>
+    <details class="physics-detail">
+      <summary>What does the family tell us?</summary>
+      <p>Both circles act on the same Calabi–Yau fivefold. The refined comparison identifies the normalised stable-pair indices in integral K-theory over the Picard variety, the space parametrising the choice of a normal line bundle. Already for a single wrapping, a coefficient that gives zero numerically for every choice detects the theta divisor in the family. This is the locus where the varying line bundle has a nonzero section.</p>
+    </details>
+    <p class="physics-more"><a href="/numerical-count/#family">See what a family of curves remembers that a single count forgets ↗</a></p>
 
-{{scattering}}
-    <h2>When must a light vector be kept?</h2>
-    <p>On a smooth K3 surface a change in the internal gauge bundle can make three vector particles light. In the heterotic compactification studied here, two deformation amplitudes <i>a</i> and <i>b</i> give squared masses proportional at leading order to <i>b</i>², <i>a</i>² and <i>a</i>² + <i>b</i>². Taking <i>b</i> much smaller than <i>a</i> opens a wide energy interval in which just one of the three vectors can be excited.</p>
-    <p>Scatter two massless bundle scalars. Far below the lightest mass, the curvature of their moduli space describes the interaction. At energies comparable to that mass the exchange of the light vector becomes visible. The calculation includes all the internal vector and scalar modes. An exact cancellation between a contact term and scalar exchange keeps the error small even as the hierarchy grows.</p>
-    <p>This gives the complete leading Yang–Mills tree amplitude up to a uniform quadratic error below the heavier masses and away from the light poles. The next heterotic tree coefficient is only partly known.</p>
-    <p class="physics-more"><a href="/geometry-particles/">Vary the two deformations and examine the scattering <span aria-hidden="true">↗</span></a></p>
-{{/scattering}}
+    <h3 id="threshold">Which states stay bound?</h3>
+    <p>Take a curve with two handles and count it twice. In the example I study, the geometry suggests ten states. Six come in two groups of three, as we would expect for spin one. The other four have spin zero. But to obtain this pattern I had to sort the geometric classes in a particular way. Would the physics make the same choice?</p>
+    <details class="physics-detail">
+      <summary>How to test the proposed spin</summary>
+      <p>For a general pair of degree-one normal lines with canonical product, ten classes remain after removing the Jacobian contribution. A spin-one triplet has three rungs. Raising the spin component three times must give zero. On the original classes the proposed raising operator, multiplication by a determinant class, gives chains of lengths four and two. On the successive quotients of the perverse filtration, which comes from recording the support of each sheaf, the lengths become three and three. The operator now passes the test.</p>
+    </details>
+    <p>Even if the spins agree, the question of binding remains. To study it I turned to a model of supersymmetric quantum mechanics with the same pattern of spins. We can prepare each of its ten ground states in turn, suddenly switch off the parameter that binds them and measure the energy.</p>
+    <p>For any given initial binding strength, all ten preparations give exactly the same mean energy. Now repeat the experiment with weaker and weaker initial binding. In the limit six states escape and four remain bound.</p>
+    <figure class="physics-wall">
+      <svg viewBox="0 0 480 274" role="img" aria-labelledby="wall-title wall-desc">
+        <title id="wall-title">Ten bound states approach the threshold</title>
+        <desc id="wall-desc">The two triplets with opposite Higgs charges escape in opposite directions along a scalar field. The four neutral states remain bound. The lines indicate the fate of each state.</desc>
+        <defs>
+          <g id="triplet" fill="currentColor">
+            <circle cx="112" cy="65" r="6"/><circle cx="133" cy="65" r="6"/><circle cx="154" cy="65" r="6"/>
+            <g fill="none" stroke="currentColor" stroke-width="1.9">
+              <path d="M112 65 C112 119 94 143 23 143 m8 -5 -8 5 8 5"/>
+              <path d="M133 65 C133 138 104 162 23 162 m8 -5 -8 5 8 5"/>
+              <path d="M154 65 C154 154 119 181 23 181 m8 -5 -8 5 8 5"/>
+            </g>
+          </g>
+          <g id="neutral" fill="currentColor">
+            <circle cy="65" r="6"/><circle cy="210" r="6"/>
+            <path d="M0 65V210" stroke="currentColor" stroke-width="1.9"/>
+          </g>
+        </defs>
+        <g class="triplets">
+          <use href="#triplet"/><use href="#triplet" transform="translate(480 0) scale(-1 1)"/>
+        </g>
+        <g class="neutral">
+          <use href="#neutral" x="208.5"/><use href="#neutral" x="229.5"/>
+          <use href="#neutral" x="250.5"/><use href="#neutral" x="271.5"/>
+        </g>
+        <g text-anchor="middle" fill="currentColor">
+          <text x="240" y="31">Ten ground states</text>
+          <text x="76" y="248">Three escape</text>
+          <text x="240" y="248">Four remain</text>
+          <text x="404" y="248">Three escape</text>
+        </g>
+      </svg>
+      <figcaption>In framed U(2) quantum mechanics the two triplets escape in opposite directions. The four neutral states account for every normalisable ground state at zero binding.</figcaption>
+    </figure>
+    <p>For the four survivors, a positive energy reading becomes increasingly rare. Those rare events account for the entire mean. The two escaping triplets agree even in their full energy distributions, but the waves travel in opposite directions in the space of fields.</p>
+    <details class="physics-detail">
+      <summary>What else can happen at zero energy?</summary>
+      <p>When unbound states can have arbitrarily low energy, leaving them out can change the answer even for a transition between bound states. In a model on Eguchi–Hanson space, at fixed Euclidean time and as the range of the operators grows, the ground states alone give twice the full transition amplitude.</p>
+      <p>In a second model the potential vanishes along two intersecting branches. Motion transverse to either branch has a supersymmetric ground state away from the crossing. I proved that the full system has no normalisable ground state at any nonzero coupling.</p>
+    </details>
+    <p>The ten-state model includes extra matter, called a framing, which changes the dynamics. It shows how states with precisely the expected spins can disappear at the threshold. I still want to know what happens in the theory of the wrapped membranes themselves. Without that extra matter, does a new particle form?</p>
+    <p class="physics-more"><a href="/research/curves-particles-and-symmetry/#states">Follow the ten classes from the curve to the spin calculation ↗</a></p>
+{{/curves}}
 
-{{radiation}}
-    <h2>Has the information come out?</h2>
-    <p>Release six qubits one at a time. Pair the first with the fourth, the second with the fifth and the third with the sixth. Each pair is maximally entangled. A pair contributes one bit to the radiation entropy while only one of its members has come out.</p>
+{{duality}}
+    <p class="focus-lede">How can two physicists disagree about which fields are elementary and still make the same predictions? In quantum field theory the answer can depend on the energy at which we do the experiment. Two theories with different microscopic ingredients can become equivalent at long distances.</p>
+    <p>Such a duality is particularly valuable when the interactions in one theory are so strong that we cannot calculate with them directly. A difficult quantum effect may have a simple geometric explanation in the other theory. <a href="https://arxiv.org/abs/hep-th/9607207">Three-dimensional mirror symmetry</a> gives examples of just this kind.</p>
+    <p>To use a duality we need a dictionary. Given a state, or an operation we can perform on it, what do we use in the other theory? My work tests proposed dictionaries in cases where we can calculate both sides exactly.</p>
+
+    <h3 id="vacua">Can we match the vacua one by one?</h3>
+    <p>Even empty space can have several possible states of lowest energy. In the three-dimensional supersymmetric theories I study, putting one direction on a circle leads to equations for the vacua of an effective two-dimensional theory. The solutions are called Bethe vacua. Adding up their contributions gives a quantity called the twisted index. Two theories can give the same sum even if the individual contributions differ.</p>
+    <p>To see why this matters, put the two-dimensional theory on a surface with two handles and turn off the background fluxes. Suppose two vacua contribute 1 and 4 in one calculation, 2 and 3 in another. Both totals are 5. Adding a third handle squares each contribution. Now we get 1² + 4² = 17 in the first calculation and 2² + 3² = 13 in the second.</p>
+    <p>In the two gauge theories I compare, known as ADHM and ABJM, we face a difficulty even before we calculate the weights. A vacuum in the first theory is specified by one set of variables, a vacuum in the second by two. <a href="https://arxiv.org/pdf/2610.27097v2#page=102">Peng, Zhang and Zhang</a> and <a href="https://arxiv.org/pdf/2612.24878v1#page=33">Faedo and collaborators</a> asked how to pair the solutions. I found a reversible construction that recovers two sets of variables from one. For generic parameters it matches every regular vacuum and preserves the weight for adding a handle. The paired contributions agree on surfaces of every genus for the fluxes common to both theories.</p>
+    <details class="physics-detail">
+      <summary>Which theories and which magnetic fluxes?</summary>
+      <p>The correspondence holds at every rank for one-flavour ADHM and level-one ABJM with generic matter parameters. It preserves three independent flux operators. On the ABJM side the common fluxes are those for which the first two entries have even sum. This is a comparison of the regular contributions to the twisted index. The full physical equivalence would require more.</p>
+    </details>
+    <p>There is a link here to the <a href="#circles">two rotations in curve counting</a>. The weights for adding a handle and turning on magnetic flux tell us how the curve count changes as we vary the geometry around the curve. By following each vacuum as a rotation weight varies, I recovered the Chern character of the family index in every positive degree. How a wrapped membrane produces these weights remains open.</p>
+
+    <h3>Can a mirror tell in which order we acted?</h3>
+    <p>In quantum mechanics the order of two operations can change the answer. Mirror symmetry makes a particularly sharp prediction here. In one description we multiply fields. In the other we insert magnetic flux. The two calculations must reproduce even the effect of changing the order.</p>
+    <p>Take three insertions along a circle in the one-flavour U(2) ADHM theory. Two are identical, the trace of a matrix field, denoted by <i>T</i>. The third is the determinant of its conjugate, denoted by <i>D</i>. Moving the determinant by one place reverses the sign of the correlation.</p>
+    <figure class="physics-order">
+      <div aria-hidden="true">
+        <span><i>T</i><i>T</i><i class="det">D</i></span><b>+½</b>
+        <span><i>T</i><i class="det">D</i><i>T</i></span><b>−½</b>
+      </div>
+      <figcaption>The normalised correlation is +½ in the order <i>T T D</i> and −½ in the order <i>T D T</i>. The magnetic description gives both signs.</figcaption>
+    </figure>
+    <p>On the magnetic side there are two independent fluxes. Each trace adds one unit to either of them. The determinant subtracts one unit from each. If both traces add to the same flux, the total returns to zero but the two entries are +1 and −1. That term must be left out. Requiring each entry to return to zero reproduces the result.</p>
+    <p>The trace and determinant are the first and last members of a family of operations on matrices. <a href="https://arxiv.org/pdf/2611.06999#page=40">Komatsu, Lee and Patel</a> proposed a magnetic counterpart for each member. I proved their two-point prediction for the entire family. In the simplest mirror geometry the agreement extends to products of any length, in any order.</p>
+    <details class="physics-detail">
+      <summary>Which operators does the mirror exchange?</summary>
+      <p>The trace of the <i>k</i>th exterior power of the winding matrix corresponds to a monopole carrying one unit of flux in each of <i>k</i> distinct colours. On the round three-sphere, at zero masses and zero Fayet–Iliopoulos parameters, the normalised two-point functions agree for every rank and every length of the mirror necklace of gauge groups. For a single link the comparison extends to all ordered products of exterior characters in both orientations.</p>
+    </details>
+    <details class="physics-detail">
+      <summary>Where a one-to-one comparison breaks down</summary>
+      <p>In another test of mirror symmetry the contributions are labelled by configurations of points in a plane that stay fixed under rotations. As formal series the two descriptions agree separately for each label. Continue the series to functions and the labels can mix. Already for two points a pole in one contribution cancels against a pole in the other. The mirror transformation then acts on the pair.</p>
+    </details>
+{{/duality}}
+
+{{black-holes}}
+    <p class="focus-lede">Imagine making two black holes of the same mass, electric charge and angular momentum. One forms from a cloud of gas, the other from a collection of stars. After both have evaporated, could anyone with access to all the radiation tell which was which?</p>
+    <p>Stephen Hawking’s calculation showed that black holes radiate. To a first approximation the radiation is thermal and reveals very little about the matter that formed the hole. If the hole disappears and all record of the initial quantum state disappears with it, we have a conflict with a basic principle of quantum mechanics. In an isolated system, the final quantum state should determine the initial one.</p>
+    <p>The information could be hidden in correlations among the emitted particles. One way to look for it is to track the entropy of the radiation. My work asks how accurately we can calculate that entropy and how much its evolution tells us about the fate of the original state.</p>
+
+    <h3 id="radiation">Why should the entropy come back down?</h3>
+    <p>Collect the radiation one particle at a time. Even if the complete system starts in a pure quantum state, the part we have collected can be entangled with what remains inside. Its entropy measures this entanglement. If the evolution is reversible and only radiation remains at the end, the radiation as a whole must be in a pure state. Its entropy must return to zero.</p>
+    <p>The expected rise and fall is called the <a href="https://arxiv.org/abs/hep-th/9306083">Page curve</a>, after Don Page. Here is a small quantum system in which you can see why the entropy falls even as more particles arrive.</p>
+    <p>Release six quantum bits, or qubits, one at a time. The first forms a maximally entangled pair with the fourth, the second with the fifth and the third with the sixth. Collect one member of a pair and it contributes one bit of entropy. Collect its partner and you have the complete pair in a pure state. Its contribution drops to zero.</p>
     <figure class="emission">
       <svg viewBox="0 0 360 120" role="img" aria-labelledby="pairs-title pairs-desc">
         <title id="pairs-title">The six qubits in order of emission</title>
@@ -129,13 +204,21 @@
         <label for="emitted">Qubits released</label><output for="emitted">3 of 6 · 3 bits</output>
         <input id="emitted" type="range" min="0" max="6" value="3" step="1">
       </div>
-      <figcaption>Count the pairs that cross the dashed line. As the six qubits come out, the radiation entropy rises and falls through 0, 1, 2, 3, 2, 1, 0 bits.</figcaption>
+      <figcaption>The dashed line separates the qubits that have come out from those still inside. Count the arcs it crosses. The entropy rises and falls through 0, 1, 2, 3, 2, 1, 0 bits.</figcaption>
     </figure>
-    <p>Does this Page curve tell us that the radiation carries the information that went in? Consider two quantum channels. One encodes the input reversibly. The other discards the input and always emits these three pairs. Choose an input that the first channel encodes as the same three pairs. Now the two channels agree on the complete radiation state at every step. Even a perfect measurement of the radiation from that preparation cannot distinguish them.</p>
-    <p>Change the preparation. Entangle the input with a reference that stays outside. At the end the first channel preserves all the entanglement with the reference. The second leaves the radiation and reference uncorrelated. This finite-dimensional example tells us what to ask of a model of black-hole evaporation. A calculation of recovery in such a model remains to be done.</p>
-    <p>The shape of the Page curve itself poses a different problem. In one evaporation model, averaging over a broad symmetric distribution of horizon areas misses half a bit at the Page point. In a canonical random-state model, critical fluctuations change the growth of the transition width from the square root of the entropy to its three-quarter power.</p>
-    <p class="physics-more"><a href="/not-enough.html">Read “Not Enough” on black holes and information <span aria-hidden="true">↗</span></a></p>
-{{/radiation}}
+
+    <h3>What does the shape of the turn tell us?</h3>
+    <p>In the six-qubit example the entropy turns sharply at the third emission. In a model of black hole evaporation the transition can spread out because the area of the horizon fluctuates. One might calculate the entropy for each possible area and then average the answers. That procedure assumes the radiation can distinguish contributions that it may have no way of telling apart.</p>
+    <p>I calculated the size of the effect in the west-coast model of evaporation. For a broad, symmetric distribution of areas the average underestimates the entropy at the Page point by half a bit to leading order. The largest discrepancy comes a little later.</p>
+    <p>In a separate calculation I used a random-state model with the thermodynamics of a charged black hole. Near the critical point, fluctuations broaden the turn. Its width grows as the three-quarter power of the critical entropy, faster than the usual square-root law.</p>
+
+    <h3>Would an exact Page curve settle the information problem?</h3>
+    <p>I constructed two simple quantum systems that give exactly the same Page curve and handle information in opposite ways. Think of them as two devices that emit the six qubits above. One encodes its input reversibly in the outgoing qubits. The other throws the input away and always emits the three pairs in the picture.</p>
+    <p>Choose an input that the first device encodes as precisely those three pairs. Now the two devices agree at every stage of emission. They give the same entropy and even the same complete quantum state of the radiation. For this preparation, every measurement on the radiation alone gives identical statistics. Yet one device has erased the input.</p>
+    <p>We can tell them apart by changing the experiment. Entangle the input with a reference system and keep the reference outside. The reversible device transfers the entanglement to the outgoing radiation. The other leaves the radiation and the reference entirely uncorrelated.</p>
+    <p>For these finite quantum systems we can do the calculation exactly. The challenge is to do it in a gravitational model of evaporation. If I keep one member of an entangled pair and drop the other into a black hole, can I recover its partner from the Hawking radiation?</p>
+    <p class="physics-more"><a href="/papers/hawking-to-marchenko-pastur/">Begin with the tutorial on Hawking radiation and entanglement ↗</a><a href="/not-enough.html">Read the interactive essay “Not Enough” ↗</a></p>
+{{/black-holes}}
 
 <nav class="physics-end" aria-label="More on the research">
   <a href="/papers/physics-ranking/">Selected papers in theoretical physics <span aria-hidden="true">↗</span></a>

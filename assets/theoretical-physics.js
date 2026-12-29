@@ -28,3 +28,13 @@
   measure();
   figure.querySelector('.emission-control').hidden = false;
 })();
+
+// Let a long reading list scroll up until its last paper clears the return bar.
+if ('ResizeObserver' in window) {
+  const measureLists = new ResizeObserver(entries => {
+    for (const {target, contentRect} of entries) {
+      target.style.setProperty('--reading-height', contentRect.height + 'px');
+    }
+  });
+  document.querySelectorAll('.physics-topic aside').forEach(list => measureLists.observe(list));
+}

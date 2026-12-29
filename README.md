@@ -697,8 +697,10 @@ Test the local preview with
 
 ### Theoretical physics
 
-The [focused guide](research/theoretical-physics/) groups papers by physical
-question across the subject guides. The [topic guide](research/physics/) keeps
+The [focused guide](research/theoretical-physics/) introduces four themes.
+Each theme groups one or more of the seven subject reading lists. Keep the
+subject anchors on their questions in the text so that the paper pages link
+directly to the relevant discussion. The [topic guide](research/physics/) keeps
 its detailed programme notes. Edit the account and figures in
 `content/theoretical-physics.html` and the reading order in `tools/physics_guide.py`.
 Each entry also links back from the paper page to the relevant question.

@@ -601,7 +601,7 @@ HOME_SUBJECTS = {
     "topology": ("Topology & Floer theory", "What survives when we cut a space apart?", "Cutting a manifold turns a global question into a problem about pieces and their boundaries. The work studies knots, four-manifolds and the maps relating Floer theories."),
     "calabi-yau": ("Calabi–Yau geometry", "When can a singular space become smooth?", "Follow relations among cycles through mirror symmetry and curve counts through a transition. A fractional exponent leads back to the geometry of a single curve."),
     "geometry": ("Geometry & moduli", "What can a metric or a symmetry reveal?", "Stability walls govern metrics on bundles. Metric flows recover filtrations on quivers, and fan symmetries permute exceptional objects on toric Fano varieties."),
-    "physics": ("Theoretical physics", "Which states stay bound?", "Ten states absorb the same mean energy when their binding is switched off. Six escape. Four stay bound. Follow the physics from supersymmetric quantum mechanics to strings, gauge fields and black holes."),
+    "physics": ("Theoretical physics", "How much of physics can we recover from geometry?", "How does the shape of the extra dimensions determine a particle’s mass and charge? My work also explores duality in quantum field theory and the fate of information in black holes."),
     "ai-institutions": ("AI, institutions & power", "What changes when intelligence becomes abundant?", "Evidence, institutions and physical infrastructure still limit what can be done. The work follows those constraints through firms, machine economies and relations between states."),
 }
 
