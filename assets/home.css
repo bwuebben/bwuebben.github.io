@@ -103,8 +103,45 @@
   .front-page .front-route,.front-page .arrow { transition:none; }
 }
 
+/* The programme story and the reflection beneath the ribbon. */
+.front-page .curve-story {
+  --inset:clamp(1.45rem,3.65vw,2.9rem);
+  grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);
+  padding:var(--inset); column-gap:var(--inset); margin-bottom:1.3rem;
+}
+.curve-story .feature-copy { padding:0; line-height:1.52; text-wrap:pretty; }
+.curve-story .feature-copy h2 { margin-bottom:.52rem; }
+.curve-story .curve-subtitle {
+  font:italic clamp(1.3rem,2vw,1.6rem)/1.28 var(--serif);
+  color:var(--green); letter-spacing:-.015em; text-wrap:balance; margin-bottom:1.55rem;
+}
+.curve-story .feature-copy p:last-child { margin:0; }
+.curve-reflection { grid-column:2; grid-row:1 / 3; align-self:center; }
+.curve-story .feature-art { min-height:0; border:0; }
+.curve-reflection p {
+  font:italic clamp(1.25rem,1.84vw,1.55rem)/1.42 var(--serif);
+  text-align:center; text-wrap:balance; color:var(--accent);
+  margin:1rem auto 0; max-width:19em;
+}
+.curve-story .entry-links { gap:.9rem 1.4rem; }
+@media(max-width:820px) {
+  .front-page .curve-story { grid-template-columns:minmax(0,1fr); }
+  .curve-story .feature-copy { font-size:1.065rem; }
+  .curve-reflection { grid-area:auto; }
+  .curve-reflection .feature-art img { max-width:21rem; margin:1rem auto 0; }
+  .curve-reflection p { max-width:24em; margin-top:.35rem; }
+  .curve-story .entry-links { justify-content:center; }
+}
+
+@media(max-width:420px) {
+  .front-page .curve-story { --inset:1.05rem; }
+  .curve-story .feature-copy h2 { font-size:clamp(1.9rem,9.6vw,2.3rem); }
+  .curve-story .kicker { font-size:.6rem; }
+  .curve-story .curve-subtitle { font-size:clamp(1.1rem,5.2vw,1.3rem); }
+  .curve-reflection p { font-size:1.16rem; }
+}
+
 /* Three routes into the featured programme, separate from the feature itself. */
-.front-page .feature[aria-labelledby="curve-programme"] { margin-bottom:1.3rem; }
 .curve-guides { border:1px solid var(--rule); padding:.7rem clamp(1.25rem,3.4vw,3rem); margin-bottom:4.5rem; }
 .curve-guides table { width:100%; border-collapse:collapse; }
 .curve-guides :is(th,td) { text-align:left; font-weight:400; line-height:1.4; padding:1.08rem 0; vertical-align:baseline; text-wrap:pretty; }

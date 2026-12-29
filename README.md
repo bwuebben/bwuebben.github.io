@@ -714,7 +714,8 @@ Calabi–Yau, Geometry and Physics guides. Each paper keeps its existing catalog
 home. Edit the detector experiment, two-point collision, three conjectures and
 five questions about the genus-two double in
 `content/curves-particles-and-symmetry.html`
-and the shared homepage and Research feature in `content/curve-programme-feature.html`.
+and the homepage feature in `content/home-curve-programme.html`. The Research
+overview uses the shorter `content/curve-programme-feature.html`.
 The editorial build calls `tools/curve_programme.py` to draw the heat profiles, collision,
 Möbius strip, torus and probability horn and to assemble the contents and reading lists.
 The determinant chains are inline SVG in the guide source. The figures remain readable

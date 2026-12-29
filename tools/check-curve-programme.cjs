@@ -95,6 +95,11 @@ async function run(browser) {
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto(origin);
+  const story = page.locator('.feature[aria-labelledby="curve-programme"]');
+  assert.equal(await story.locator('.curve-subtitle').textContent(),'From two thirds to a wavefunction');
+  assert.match(await story.locator('.curve-reflection p').textContent(),/You follow the mathematics wherever it takes you/);
+  assert.deepEqual(await story.locator('.entry-links a').evaluateAll(items=>items.map(a=>a.getAttribute('href'))),
+    [route,'https://www.youtube.com/watch?v=dx637lcOiAw']);
   const guides = page.locator('.feature[aria-labelledby="curve-programme"] + .curve-guides');
   const harmonicRoute = '/research/geometry/from-curve-counts-to-harmonic-forms/';
   assert.deepEqual(await guides.locator('a').evaluateAll(list=>list.map(a=>a.pathname)),
@@ -104,8 +109,9 @@ async function run(browser) {
     'What do these integers count, and when do the particles actually exist?',
     'Can we follow an individual geometric object into the quantum theory?'
   ]);
-  for (const width of [320,390,760,761,1024,1440,1280]) {
+  for (const width of [320,390,760,761,820,821,1024,1440,1280]) {
     await page.setViewportSize({width,height:800});
+    assert.ok(await story.evaluate(el=>el.scrollWidth<=el.clientWidth+1),'Homepage feature at '+width+'px');
     assert.ok(await guides.evaluate(el=>el.scrollWidth<=el.clientWidth+1),'Homepage guides at '+width+'px');
     assert.equal(await guides.locator('tbody td').first().evaluate(td=>getComputedStyle(td).display),
       width<=760?'block':'table-cell');

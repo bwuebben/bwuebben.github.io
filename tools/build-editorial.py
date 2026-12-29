@@ -610,10 +610,11 @@ def research_cards():
         cards.append(f'<article class="front-subject"><p class="kicker">{E(label)}</p><h3><a href="{route}">{E(question)} <span class="arrow" aria-hidden="true">↗</span></a></h3><p>{E(summary)}</p></article>')
     return ''.join(cards)
 
-def curve_programme_feature(*, show_film=False):
-    feature = (ROOT/"content/curve-programme-feature.html").read_text()
+def curve_programme_feature(*, homepage=False):
+    template = "home-curve-programme.html" if homepage else "curve-programme-feature.html"
+    feature = (ROOT/"content"/template).read_text()
     links = link("/research/curves-particles-and-symmetry/", "Explore the programme ")
-    if show_film:
+    if homepage:
         film = link("https://www.youtube.com/watch?v=dx637lcOiAw", "Watch on YouTube ")
         links = f'<div class="entry-links">{links}{film}</div>'
     return feature.replace("{{PROGRAMME_LINKS}}", links)
@@ -638,7 +639,7 @@ def build_home():
         summary = re.split(r'(?<=[.!?])\s+(?=[A-Z])', u["description"])[0]
         date = datetime.fromisoformat(u["date"]).strftime("%-d %B %Y")
         updates.append(f'<article class="front-update"><time datetime="{u["date"]}">{date}</time><h3><a href="{E(u["url"],quote=True)}">{E(u["title"])}</a></h3><p>{E(summary)}</p></article>')
-    body = (ROOT/"content/home.html").read_text().replace("{{CURVE_PROGRAMME}}", curve_programme_feature(show_film=True)).replace("{{SELECTED_PAPERS}}", ''.join(paper_cards)).replace("{{RESEARCH_AREAS}}", research_cards()).replace("{{UPDATES}}", ''.join(updates))
+    body = (ROOT/"content/home.html").read_text().replace("{{CURVE_PROGRAMME}}", curve_programme_feature(homepage=True)).replace("{{SELECTED_PAPERS}}", ''.join(paper_cards)).replace("{{RESEARCH_AREAS}}", research_cards()).replace("{{UPDATES}}", ''.join(updates))
     person = '<script type="application/ld+json">'+(ROOT/"data/person.json").read_text()+'</script>'
     version = __import__("hashlib").sha256((ROOT/"assets/home.css").read_bytes()).hexdigest()[:12]
     extra = f'<link rel="stylesheet" href="/assets/home.css?v={version}">'+person
