@@ -471,7 +471,7 @@ SUBGUIDES={
            ("Prescribed cycles and local wall crossing","local-walls",["prescribed-cycles","quintic-double-covers","behrend-four-quintics","branch-zero-cycles","rigid-elliptic-node","unramified-local-gw-wall-crossing","branched-triples-local-wall-crossing","spin-local-gw-of-curves"])])],
  "geometry":[dict(slug="from-curve-counts-to-harmonic-forms",name="From Curve Counts to Harmonic Forms",short="Hitchin systems",
    question="From Curve Counts <br>to <em>Harmonic Forms</em>",
-   intro="Which square-integrable harmonic form corresponds to a class on a Hitchin system? Follow a relation among eight candidates from a curve to the Hilbert scheme of three points.",
+   intro="Can we follow a geometric class into quantum theory? From the two thirds in a curve count to a harmonic form on the space of three points in a plane.",
    image="harmonic-contours",hero_fragment="harmonic-forms-hero",intro_fragment="harmonic-forms-intro",
    stem="harmonic-forms-guide",section="harmonic-forms",illustrated=True,stylesheet="assets/harmonic-forms.css",script="assets/harmonic-forms.js",
    overview="For more on bundles, metrics and moduli spaces, see the",

@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
 const root = new URL(process.argv[2] || 'http://127.0.0.1:8000');
 const guide = new URL('/research/geometry/from-curve-counts-to-harmonic-forms/', root);
-const sections = ['seven-copies','circle-exchange','clusters','higgs-fields','periods','singlets'];
+const sections = ['seven-copies','circle-exchange','clusters','higgs-fields','periods','singlets','wavefunction'];
 const universal = '/research/calabi-yau/universal-curve-counting/';
 const physics = '/research/curves-particles-and-symmetry/';
 
@@ -137,6 +137,11 @@ async function run(browser) {
     assert.ok(await page.locator('.harmonic-contours').evaluate(img=>img.complete && img.naturalWidth > 0));
     assert.deepEqual(await page.locator('.page-contents a').evaluateAll(links =>
       links.map(a=>a.hash.slice(1))), [...sections,'manuscripts']);
+    assert.deepEqual(await page.locator('.program-hero .harmonic-intro a, .harmonic-route a')
+      .evaluateAll(items=>items.map(a=>a.pathname+a.hash)), [universal,physics+'#conjectures']);
+    assert.deepEqual(await page.locator('#marked-curve a').evaluateAll(items=>items.map(a=>a.getAttribute('href'))),
+      [physics+'#triple-question','#singlets','#periods']);
+    assert.ok(await page.locator('#wavefunction .harmonic-identity').isVisible());
     await exercise(page);
     await checkTriple(page,javaScriptEnabled);
     const firstSummary = page.locator('.focus summary').first();
@@ -182,7 +187,7 @@ async function run(browser) {
     await page.close();
   }
   assert.deepEqual(errors,[]);
-  console.log('Harmonic forms guide passed. Checked all six sections, the first four controls, all seven weights, the 48 periods, the singlet line, eleven widths, both colour schemes, script-free use, incoming links and manuscript round trips.');
+  console.log('Harmonic forms guide passed. Checked the introduction, six sections and closing reflection, the first four controls, all seven weights, the 48 periods, the singlet line, eleven widths, both colour schemes, script-free use, incoming links and manuscript round trips.');
 }
 
 (async()=>{
