@@ -1,5 +1,33 @@
+<section class="section-block focus" id="what-counts-as-one">
+  <header><p class="kicker">01 &nbsp; Multiple covers</p>
+    <h2>What counts as one?</h2>
+    <figure class="calculation">
+      <svg viewBox="0 0 320 132" role="img" aria-label="Three real pictures of conics. A smooth ellipse, two crossing lines, and one line taken twice.">
+        <g fill="none" stroke="currentColor" stroke-width="2.2">
+          <ellipse cx="51" cy="55" rx="45" ry="31" transform="rotate(-32 51 55)"/>
+          <path d="M120 22L200 88M120 88L200 22"/>
+          <path d="M226 88L306 22" stroke="var(--accent)" stroke-width="4"/>
+        </g>
+        <g text-anchor="middle" fill="var(--ink)"><text x="51" y="120">Smooth</text><text x="160" y="120">Two lines</text><text x="264" y="120">Double line</text></g>
+      </svg>
+      <figcaption>Each equation has degree two. Only the middle picture has two distinct components.</figcaption>
+    </figure>
+  </header>
+  <div>
+    <p class="focus-lede">A plane conic can be smooth. It can also be a pair of lines, or a single line counted twice. All three have degree two. If we have already counted the lines, what is new in degree two?</p>
+    <p>Before we can ask why the answer is a whole number, we have to decide what counts as <em>one</em>.</p>
+    <p>A line can occur twice in an equation. A map can also trace out the same curve twice. Take a single isolated rational curve in a Calabi–Yau threefold, with both normal degrees equal to −1. A sphere can cover it once, twice, three times. The genus-zero Gromov–Witten count begins with these four contributions.</p>
+    <figure class="count-line">
+      <div>1 &ensp; <em>⅛</em> &ensp; 1⁄27 &ensp; 1⁄64 &ensp; …</div>
+      <figcaption>In covering degree <i>d</i> the contribution is 1/<i>d</i>³. All these maps have the same image.</figcaption>
+    </figure>
+    <p>Gopakumar and Vafa gave us a physical reason to put the terms together. In their interpretation a membrane wrapped on the curve gives a particle. Its worldline can wind repeatedly around a circle. One particle can account for the whole sequence, fractions and all.</p>
+    <p class="turn">Suppose we had never heard of that particle. Could we discover from the geometry alone which terms belong together?</p>
+  </div>
+</section>
+
 <section class="section-block focus" id="the-fraction">
-  <header><p class="kicker">01 &nbsp; The conjecture</p>
+  <header><p class="kicker">02 &nbsp; The conjecture</p>
     <h2>Where did the two thirds come from?</h2>
     <figure class="calculation quartics">
       <svg viewBox="0 0 310 194" role="img" aria-label="A family of real plane quartics, all passing through the marked point P.">
@@ -11,10 +39,9 @@
     </figure>
   </header>
   <div>
-    <p class="focus-lede">A plane conic can be smooth. It can also be a pair of lines, or a single line counted twice. All three have degree two. If we have already counted the lines, what is new in degree two?</p>
-    <p>On a threefold this question arises in every curve class. One approach is to study a single curve in a model neighbourhood and collect the contributions of all its multiples into one series, a <em>local factor</em>. Multiplying factors accounts for combinations of curves. If the exponents are integers, we can read them as multiplicities, with signs.</p>
+    <p>Study a single curve in a model neighbourhood and collect the contributions of all its multiples into one series, a <em>local factor</em>. Multiplying factors accounts for combinations of curves. If the exponents are integers, we can read them as multiplicities, with signs.</p>
+    <p>There is a reason to attempt this <em>universally</em>. We can work with the geometry of families of cycles before deciding which numerical invariant to extract. A single product identity then passes to every counting theory that respects it.</p>
     <p>In <a href="https://arxiv.org/pdf/2308.02948#page=5" title="Universally counting curves in Calabi–Yau threefolds, Conjecture 1.4 (arXiv)">John Pardon’s formulation</a> the universal count records the space of effective cycles in each homology class. His Conjecture 1.4 asks for integer exponents in a particular product. Its local model rotates both directions normal to the curve together.</p>
-    <p>To follow the integers into geometry, see <a href="/research/geometry/from-curve-counts-to-harmonic-forms/">From Curve Counts to Harmonic Forms</a> and the <a href="/papers/what-belongs-to-a-curve/">mathematical survey</a>. The <a href="/papers/curves-particles-and-symmetry/">lecture</a> and <a href="/research/curves-particles-and-symmetry/">Curves, Particles and Symmetry</a> ask when the integers count particles.</p>
     <h3>Quartics through a point</h3>
     <p>My example contains a familiar family of curves. Take all the quartics through a fixed point in the projective plane. A homogeneous quartic in three variables has fifteen coefficients. Passing through the point imposes one condition. Rescaling the equation leaves the curve unchanged. That leaves a projective space of dimension thirteen.</p>
     <p>Blow up the plane at that point. The resulting surface sits inside a smooth projective Calabi–Yau threefold. The hard part is to prove that the quartic family accounts for the entire stable-pair space in its class at the lowest possible Euler characteristic of the sheaf. Even curves thickened off the surface have to be ruled out.</p>
@@ -23,7 +50,9 @@
       <div>(−4720/3) × (−14) = 22,026 + <em>⅔</em></div>
       <figcaption>Whatever the missing integer is, it cannot cancel the two thirds.</figcaption>
     </figure>
+    <p>Look where the fraction has appeared. The eighth belonged <em>inside</em> the contribution of a single curve. Here the two thirds survive in the exponent, where we were supposed to read off how many times to use a factor.</p>
     <p>That gives the <a href="/papers/universal-integrality-counterexample/">counterexample</a>. Could we repair the conjecture by allowing thirds? Even if we look only at triples of primitive classes on one smooth projective Calabi–Yau threefold, the <a href="/papers/triple-curves-unbounded-denominators/">denominators are unbounded</a>.</p>
+    <p>The counterexample concerns the choice of factors in Conjecture 1.4. Both Pardon’s theorem on integral generators and ordinary Gopakumar–Vafa integrality survive it.</p>
     <details><summary>The comparison formula and the limits of the counterexample</summary>
       <p>Write α for the primitive class, <i>e</i> for the scalar exponents and <i>c</i> for the <a href="https://arxiv.org/abs/1306.1516" title="The Gopakumar–Vafa formula for symplectic manifolds (arXiv)">elementary exponents of Ionel and Parker</a>. The genus-three count is <i>c</i><sub>α,3</sub> = −14. The local calculation in degree three gives <i>e</i><sub>3α,10</sub> = <i>c</i><sub>3α,10</sub> − (4720/3)<i>c</i><sub>α,3</sub>. The fraction occurs in the product with scalar weights in Conjecture 1.4. Pardon’s integral geometric generators and ordinary Gopakumar–Vafa integrality are compatible with the example.</p>
       <p>In the local algebra the scalar class of the tripled zero section has <a href="/papers/triple-curves-unbounded-denominators/">exact denominator 3<sup><i>k</i></sup></a> in odd genus <i>g</i> = 2<i>k</i> + 1. In the compact problem scalar exponents are <a href="/papers/universal-integrality-counterexample/">integral in classes of divisibility one and two</a> on smooth projective Calabi–Yau threefolds with torsion-free second homology.</p>
@@ -33,7 +62,7 @@
 </section>
 
 <section class="section-block focus" id="integral-generators">
-  <header><p class="kicker">02 &nbsp; Balanced curves</p>
+  <header><p class="kicker">03 &nbsp; Balanced curves</p>
     <h2>Why the integers return</h2>
     <figure class="calculation cover">
       <svg viewBox="-160 -76 320 152" role="img" aria-label="Two sheets meet at two branch points. As the sheets come together their common image is counted twice.">
@@ -56,26 +85,77 @@
     <p class="focus-lede">A curve can be isolated while its double moves. Two sheets can separate in one of the normal directions, meet again at branch points, and collapse back onto the original curve.</p>
     <p>On the curve itself, the two rotations give the same class. Already on the double of a general genus-two model they disagree. We can trace the difference to <a href="/papers/geometric-universal-curve-product/">two families of branched covers</a>, one in each normal direction.</p>
     <p>The degree of a line bundle measures how it twists over the curve. In the <em>balanced</em> model the two normal lines have equal degree, each <i>g</i> − 1 for a curve of genus <i>g</i>. The <a href="/papers/antidiagonal-universal-curve-counting/"><em>antidiagonal</em> action</a> rotates the lines in opposite directions. The opposite rotations preserve the volume form even when the degrees are unequal. So we have two choices to explain.</p>
-    <h3 id="integral-local-series">Which choice do the integers force?</h3>
-    <p>Keep the product of the lines equal to the canonical bundle and vary their degrees. In genus at least two the local Gromov–Witten series has integral exponents in the balanced factors precisely when the two nonzero circle weights are opposite. Any split of the degrees then works. To detect equal degrees, keep the refined weights. At any single multiplicity greater than one, <a href="/papers/integral-local-series/">reflection symmetry of the partition formula</a> detects exactly that equality.</p>
-    <h3>A rotation that survives a deformation</h3>
-    <p>Equal degrees let us make a particularly useful choice. Take two copies of the same line bundle. Rotate the copies into one another like the two coordinates of a plane. In suitable complex coordinates that familiar motion gives precisely the two opposite rotations.</p>
-    <p>Now deform the geometry around the curve, following <a href="https://arxiv.org/abs/1306.1516" title="The Gopakumar–Vafa formula for symplectic manifolds (arXiv)">Eleny Ionel and Thomas Parker</a>. The moving curves disappear. Only the original curve and its multiples remain in the neighbourhood. The rotation survives, so we can follow the local contribution all the way to this isolated configuration, an elementary cluster.</p>
-    <p>In the compact Calabi–Yau setting of the <a href="/papers/geometric-universal-curve-product/">geometric product formula</a>, the exponents count these clusters with signs. The <a href="/papers/integral-generators-threefold-curves/">integral generators theorem</a> gives a single model in each genus that works for every multiplicity. With these factors the integer exponents are unique.</p>
+    <p>With balanced degrees and opposite rotations, one local model in each genus works at <em>every</em> multiplicity. Its classes freely generate the part of the integral universal cycle algebra in first Chern number and virtual dimension zero. On a smooth projective Calabi–Yau threefold, the whole series of effective cycles now has a product expansion with integer exponents.</p>
     <h3>Why can we change generators without dividing?</h3>
     <p>Start with an isolated holomorphic multiple of multiplicity <i>m</i>. In the comparison with the balanced model, the term of multiplicity <i>m</i> occurs with coefficient <em>+1</em>. The complex orientation fixes its sign. Every correction uses generators of smaller multiplicity.</p>
     <p>Now solve for the new generator. We need only subtract terms we already know how to write. Had the leading coefficient been two, we might have had to divide by two at every stage. The <a href="/papers/integral-generators-threefold-curves/">triangular comparison</a> works over the integers all the way up.</p>
     <details><summary>The threefold hypotheses and the integral algebra</summary>
       <p>For a smooth projective complex curve <i>C</i>, take <i>L</i> of degree <i>g</i> − 1 and the normal bundle <i>L</i> ⊕ (<i>K</i><sub><i>C</i></sub> ⊗ <i>L</i><sup>−1</sup>). The special choice <i>L</i>² = <i>K</i><sub><i>C</i></sub> gives the two identical copies. The resulting universal class is independent of the balanced splitting.</p>
       <p>With opposite circle weights, the classes of the multiple zero sections freely generate the integral part of Pardon’s cycle algebra in first Chern number and virtual dimension zero. On a smooth compact Kähler threefold whose first Chern class is nonnegative on every irreducible curve, the series of effective cycles of first Chern number zero has a unique product in these factors. Its integer exponents retain the full integral homology class, including torsion.</p>
+    </details>
+    <p class="turn">We can now read off a unique set of integers for these factors. Where can we see them on the threefold?</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="elementary-clusters">
+  <header><p class="kicker">04 &nbsp; Elementary clusters</p>
+    <h2>What do the integers count?</h2>
+    <figure class="calculation">
+      <svg viewBox="0 0 320 165" role="img" aria-label="A schematic signed count. Three disjoint neighbourhoods each contain one core and its multiples. Two have positive sign, one has negative sign.">
+        <g fill="none" stroke="currentColor">
+          <g stroke-dasharray="3 4" opacity=".7">
+            <ellipse cx="53" cy="69" rx="43" ry="53" transform="rotate(23 53 69)"/>
+            <ellipse cx="160" cy="68" rx="42" ry="59" transform="rotate(-22 160 68)"/>
+            <ellipse cx="267" cy="69" rx="43" ry="53" transform="rotate(23 267 69)"/>
+          </g>
+          <g stroke-width="2.3">
+            <path d="M32 77C24 42 73 20 79 62S42 117 32 77Z"/>
+            <path d="M136 49C143 11 183 68 181 92S127 98 136 49Z"/>
+            <path d="M244 58C241 35 295 26 291 58S256 127 244 58Z" stroke="var(--accent)"/>
+          </g>
+        </g>
+        <g text-anchor="middle" fill="currentColor" font-size="22"><text x="53" y="154">+1</text><text x="160" y="154">+1</text><text x="267" y="154" fill="var(--accent)">−1</text></g>
+      </svg>
+      <figcaption>A schematic example. Three elementary clusters of the same class and genus give an exponent of one if their signs are +, + and −.</figcaption>
+    </figure>
+  </header>
+  <div>
+    <p class="focus-lede">Imagine drawing a small boundary around a curve in the space of cycles. Can we follow everything inside as we change the equation for a curve to be holomorphic?</p>
+    <h3>A rotation that survives a deformation</h3>
+    <p>Equal degrees let us make a particularly useful choice. Take two copies of the same line bundle. Rotate the copies into one another like the two coordinates of a plane. In suitable complex coordinates that familiar motion gives precisely the two opposite rotations.</p>
+    <p>Now deform the geometry around the curve, following <a href="https://arxiv.org/abs/1306.1516" title="The Gopakumar–Vafa formula for symplectic manifolds (arXiv)">Eleny Ionel and Thomas Parker</a>. The moving curves disappear. Only the original curve and its multiples remain in the neighbourhood. The rotation survives, so we can follow the local contribution all the way to this isolated configuration, an elementary cluster.</p>
+    <p>In the compact Calabi–Yau setting of the <a href="/papers/geometric-universal-curve-product/">geometric product formula</a>, the exponents count these clusters with signs. The <a href="/papers/integral-generators-threefold-curves/">integral generators theorem</a> gives a single model in each genus that works for every multiplicity. With these factors the integer exponents are unique.</p>
+    <p>There is information in the grouping that even a correct numerical answer can lose. Three clusters can give the same signed count as one. The proof has to follow their neighbourhoods before adding the signs.</p>
+    <details><summary>The compact geometric product and its hypotheses</summary>
       <p>For a smooth projective threefold with trivial canonical bundle and <i>H</i><sup>1</sup>(𝒪) = <i>H</i><sup>2</sup>(𝒪) = 0, the balanced exponent of class β and genus <i>h</i> is the signed multiplicity of Ionel–Parker elementary clusters of that class and genus. An <a href="/papers/antidiagonal-universal-curve-counting/">earlier proof</a> recovered these integers by evaluating the universal series, assuming Gromov–Witten evaluation for analytic families. The <a href="/papers/geometric-universal-curve-product/">geometric proof</a> deforms the normal geometry near an elementary curve and separates disjoint clusters at bounded energy. Fixed-genus counts distinguish the multiplicity-one classes and recover the product in the rational algebra.</p>
     </details>
-    <p class="turn">We now know what the integers count. But more than one choice of factors can give integers. What else distinguishes this choice?</p>
+    <p class="turn">Once we choose the factors, the exponents are unique. How much freedom did we have in choosing the factors?</p>
+  </div>
+</section>
+
+<section class="section-block focus" id="integral-local-series">
+  <header><p class="kicker">05 &nbsp; The two choices</p>
+    <h2>How much geometry can an integer determine?</h2>
+    <figure class="calculation">
+      <svg viewBox="0 0 320 158" role="img" aria-label="In genus two with opposite rotations, degrees one and one or two and zero both give integral expansions. Only the first has the reflection symmetry.">
+        <g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M105 42H302M105 116H302"/><path d="M105 65H302M105 139H302" stroke="var(--accent)"/></g>
+        <g fill="currentColor"><circle cx="173" cy="42" r="7"/><circle cx="232" cy="65" r="7" fill="var(--accent)"/><circle cx="173" cy="116" r="7"/><circle cx="232" cy="116" r="7"/></g>
+        <g fill="var(--ink)"><text x="7" y="60">1 and 1</text><text x="7" y="134">2 and 0</text></g>
+      </svg>
+      <figcaption>Each dot is one unit of degree. Both choices pass the integrality test. Only the first passes the reflection test.</figcaption>
+    </figure>
+  </header>
+  <div>
+    <p class="focus-lede">We made two choices. We rotated the lines in opposite directions and gave them equal degrees. I wanted to know whether the integers could have told us to do both.</p>
+    <p>Keep the product of the two normal lines equal to the canonical bundle. For a curve of genus at least two, test whether the local Gromov–Witten series has integral exponents in the balanced factors. For nonzero circle weights the answer is yes precisely when the weights are opposite. <em>Any</em> split of the degrees then works.</p>
+    <p>There is a way to see the missing information. Retain a second variable in the partition formula. Its powers place the terms at points on a line. Can we find a single centre about which all the coefficients look the same in a mirror?</p>
+    <p>At any one multiplicity greater than one, this <a href="/papers/integral-local-series/">reflection symmetry</a> holds exactly when the degrees are equal. Even a test on the double suffices.</p>
+    <p class="turn">The integers picked out a rotation. A symmetry picked out the degrees. Then the same rotation appeared in a place where I had expected to find a number.</p>
   </div>
 </section>
 
 <section class="section-block focus" id="circle-exchange">
-  <header><p class="kicker">03 &nbsp; Circle exchange</p>
+  <header><p class="kicker">06 &nbsp; Circle exchange</p>
     <h2>When counting becomes rotation</h2>
     <figure class="calculation circles">
       <svg viewBox="-154 -98 308 196" role="img" aria-label="The two circle actions form a torus. One circle runs around the central hole and the other around the tube.">
@@ -97,314 +177,72 @@
       <p>As <i>L</i> varies over the Picard variety, the <a href="/papers/all-orders-circle-exchange/">all-orders theorem</a> identifies the normalized indices coefficient by coefficient in integral K-theory, for every positive curve degree. The product κ of the two fibre weights remains free. On a formal disk the identity holds separately for every Young diagram.</p>
       <p>The <a href="/papers/refined-circle-exchange-local-curves/">first variation</a> compares every pair of gradings to first order at κ = 1. With κ unrestricted, the first exchanged coefficient is a sum over removable boxes of a Young diagram. For the <a href="/papers/quadratic-cubic-circle-exchange/">quadratic and cubic coefficients</a>, two or three modifications of the plane quotient give an identity between a Macdonald expectation and a sum over reverse plane partitions.</p>
     </details>
-    <h3 id="theta-divisor">How can zero detect a divisor?</h3>
-    <p>One term compares the numbers of independent holomorphic sections of the two normal lines. Typically neither has a section other than zero. Vary the lines until one acquires a section. The other acquires one at exactly the same time.</p>
-    <p>At a general crossing the difference goes from 0 − 0 to 1 − 1. Taken point by point, it is zero everywhere. Taken over the family, the calculation detects the locus of the jump, the theta divisor.</p>
-    <p><a class="quiet-link" href="/numerical-count/#family">Move a line bundle onto the theta divisor <span aria-hidden="true">↗</span></a></p>
-    <details><summary>The determinant of a rank-zero class</summary>
-      <p>Already in curve degree one, the difference between the dimensions of the spaces of sections of <i>L</i> and <i>K</i><sub><i>C</i></sub> ⊗ <i>L</i><sup>−1</sup> is zero by Riemann–Roch. Both dimensions can jump. The line bundles with a nonzero section form the theta divisor Θ on the Picard variety.</p>
-      <p>Across the family the cohomology of <i>L</i> gives a virtual bundle of rank zero whose determinant is 𝒪(−Θ). In the <a href="https://arxiv.org/pdf/2612.13019#page=3" title="Circle exchange for stable pairs on balanced local curves, p. 3 (arXiv)">degree-one formula</a> the linear term of the exterior-power quotient is this virtual bundle multiplied by 1 − κ<sup>−1</sup>. Taking ranks on individual fibres loses the divisor.</p>
-    </details>
-    <h3 id="circle-complexes">Before taking the index</h3>
-    <p>An index adds the even terms and subtracts the odd ones. How much of the symmetry can we see before the cancellations? In curve degree one, <a href="/papers/circle-exchange-before-index/">two projections of a single complex</a> give both sides. They agree over the Picard variety after a change of grading. Shifting by an even number of places leaves every sign alone, so the index cannot tell us how far to shift.</p>
-    <details><summary>The shift and a degree-two example</summary>
-      <p>In degree one the common complex lives on a product of symmetric powers. With counting signs lifted to shifts, the comparison over the Picard variety involves the shift 2(<i>w</i> − <i>j</i> + <i>k</i>), where <i>w</i> is the volume weight and <i>j</i> and <i>k</i> are the exchanged gradings.</p>
-      <p>In genus and curve degree two at (<i>j</i>, <i>k</i>) = (−2, 1), the same shift works over the Picard surface. But forgetting the determinant of the rank-two direct image kills <a href="/papers/circle-exchange-before-index/">two nonzero extension classes</a>. A comparison retaining both determinants remains open.</p>
-    </details>
-    <h3 id="framed-vertex-exchange">What do the diagrams count?</h3>
-    <p>The <a href="/papers/framed-vertex-exchange/">formal exchange</a> even allows several diagrams to interact. Interleave their boundary steps and two single boxes become a square of four. <span id="hilbert-vertex-mirror">Pass from formal coefficients to functions and <a href="/papers/hilbert-vertex-mirror/">mirror symmetry</a> has to combine diagrams to cancel poles.</span></p>
-    <h3 id="adhm-abjm-bethe-vacua">Can one vacuum determine another?</h3>
-    <p>Two descriptions of coincident membranes assign different data to a vacuum. In the one-flavour ADHM theory we have one list of holonomies around a circle. In the level-one ABJM theory we need two such lists. A <a href="/papers/adhm-abjm-bethe-vacua/">change of spectrum</a> recovers both lists from the first. For generic parameters it reaches every regular Bethe vacuum, as many as there are partitions of the rank.</p>
-    <p>Why compare the terms separately? At rank two and genus two we see the sum of two weights. Add a handle to the surface and we need the sum of their squares. The two theories agree on each weight and on the effects of the allowed background fluxes. In degree two the same two weights give the contributions of the row and column diagrams to the modified stable-pair index of a general balanced local curve.</p>
-    <h3 id="stable-pair-bethe-families">What changes when the count stays fixed?</h3>
-    <p>Move a normal line of degree <i>g</i> − 1 on a fixed curve of genus <i>g</i>. In degree one the numerical index has even lost the variable measuring rotation of the line. Yet we saw a theta divisor over the family of lines. Where is it in the gauge calculation?</p>
-    <p>Follow the vacuum as the rotation weight changes. The logarithmic derivative of its flux operator gives the coefficient of the negative theta class after division by the rank. The <a href="/papers/stable-pair-bethe-families/">formula in every degree</a> also involves derivatives of the handle weight. It holds in the Chow ring of the base with rational and equivariant coefficients.</p>
-    <p>For a sharper test, move two points on the curve and use their difference to vary the line. On a very general curve of genus at least four, the resulting family detects the Faber–Pandharipande zero-cycle. Its cohomology class vanishes. Even after we add all the diagrams, the cycle can be read from a double pole in every degree at least two.</p>
-    <h3 id="exterior-sphere-correlators">How many colours carry flux?</h3>
-    <p>Multiply the matrices around a circle of gauge groups to obtain a winding matrix <i>W</i>. The coefficient of <i>t</i><sup><i>k</i></sup> in det(1 + <i>tW</i>) is a sum of principal minors. In the mirror theory the integer <i>k</i> counts the colours in which a monopole inserts one unit of flux. On the round three-sphere at zero masses and Fayet–Iliopoulos parameters the two <a href="/papers/exterior-sphere-correlators/">normalized two-point functions</a> agree for any number of links. With one link we can also compare the effect of exchanging adjacent operators.</p>
-    <h3>What do the diagrams tell us about states?</h3>
-    <p id="elementary-characters">Over finite fields the diagrams describe the layers of <a href="/papers/elementary-characters/">nilpotent Higgs fields</a>. <span id="dirac-hilbert-schemes">On a plane they label fixed configurations of points. Remove the contributions of groups moving apart and the formula counts <a href="/papers/dirac-hilbert-schemes/">square-integrable harmonic forms</a>.</span></p>
-    <p id="hitchin-dirac-three-points">Can we follow one class from the curve to the plane? In <a href="/papers/hitchin-dirac-three-points/">rank three</a>, one relation among eight candidates gives a test. <span id="ordinary-classes-hilbert-schemes">Change the determinant power and <a href="/papers/ordinary-classes-hilbert-schemes/">48 forms disappear</a> on taking ordinary classes.</span> <span id="hilbert-chow-hooks">At a collision a different test asks <a href="/papers/hilbert-chow-hooks/">which products extend</a>.</span></p>
-    <p><a class="quiet-link" href="/research/geometry/from-curve-counts-to-harmonic-forms/">From Curve Counts to Harmonic Forms ↗</a></p>
-    <h3 id="genus-two-double">What survives on the curve?</h3>
-    <p>The <a href="/papers/genus-two-double/">genus-two double</a> gives ten classes after removing the Jacobian. <span id="witten-genus-two-double">A <a href="/papers/witten-genus-two-double/">third multiplication</a> by the determinant class can be nonzero even when it vanishes on the associated graded.</span> <span id="balanced-genus-two-triple">The <a href="/papers/balanced-genus-two-triple/">balanced triple</a> gives 173 dimensions. Their character agrees with the harmonic calculation. Matching individual classes remains open.</span></p>
-    <p id="framed-wall-scattering">Should these classes describe particles? In a <a href="/papers/framed-wall-scattering/">framed model</a> two triplets lose their binding. <span id="four-bound-states-fi-wall">The <a href="/papers/four-bound-states-fi-wall/">four neutral states</a> stay bound and exhaust the ground states at the wall. A detector in any fixed ball can tell the difference as the parameter tends to zero.</span></p>
-    <p><span id="threshold-matrix-elements">On Eguchi–Hanson space <a href="/papers/threshold-matrix-elements/">continuum states</a> change a measurement between ground states.</span> <span id="two-quaternionic-branches">In a <a href="/papers/two-quaternionic-branches/">model of two intersecting branches</a> there is no normalizable ground state at all.</span></p>
-    <p><a class="quiet-link" href="/research/curves-particles-and-symmetry/#states">Curves, Particles and Symmetry ↗</a></p>
     <aside class="guide-aside">
       <h3>Does the symmetry extend to compact threefolds?</h3>
       <p>The same circle that records the shifted Euler characteristic defines the positive-genus factors of the <a href="/papers/geometric-universal-curve-product/">compact product formula</a>. Does circle exchange characterize these balanced factors? Can one refine the compact formula so that it retains the symmetry? Both questions remain open.</p>
       <p class="small">The <a href="/research/physics/#topological-strings">physics guide</a> asks when a connected index describes a normalizable particle.</p>
+      <p class="small"><a href="#exchange-families">Follow the calculation into families, mirror symmetry and quantum states →</a></p>
     </aside>
-  </div>
-</section>
-
-<section class="section-block focus" id="hilbert-curves">
-  <header><p class="kicker">04 &nbsp; Collisions</p>
-    <h2>What do collisions reveal about a singular curve?</h2>
-    <figure class="calculation spectral-crossing">
-      <svg viewBox="0 0 300 164" role="img" aria-labelledby="double-cover-title spectral-cubic-title">
-        <title id="double-cover-title">The two sheets of y squared equals x are exchanged by reflection.</title>
-        <desc id="spectral-cubic-title">Adding the fixed sheet y equals zero gives a cubic. The three sheets meet at the branch point.</desc>
-        <path d="M207 10V154" stroke="var(--ink-soft)" stroke-dasharray="2 4"/>
-        <path d="M268 19Q-156 82 268 145" stroke="currentColor" fill="none" stroke-width="2"/>
-        <g fill="currentColor"><circle cx="207" cy="28.83" r="4.5"/><circle cx="207" cy="135.17" r="4.5"/></g>
-        <g fill="var(--ink)" font-style="italic"><text x="224" y="46">y</text><text x="224" y="127">−y</text><text x="103" y="66">y² = x</text></g>
-        <g class="fixed-sheet" fill="var(--accent)">
-          <path d="M20 82H277" stroke="var(--accent)" stroke-width="2"/>
-          <circle cx="207" cy="82" r="4.5"/><circle cx="56" cy="82" r="10" fill="none" stroke="var(--ink)"/>
-          <text x="103" y="106" font-style="italic">y = 0</text>
-        </g>
-      </svg>
-      <label><input type="checkbox" checked> Include the fixed sheet</label>
-      <figcaption aria-live="polite">A half-turn exchanges the two points off the horizontal axis in this real slice. <span class="with-sheet">The third point stays fixed. The ring marks where all three sheets meet.</span><span class="without-sheet">The two sheets meet at the branch point.</span></figcaption>
-    </figure>
-  </header>
-  <div>
-    <p class="focus-lede" id="spectral-covers">A rotation can preserve a curve while exchanging its sheets. A half-turn can exchange the two sheets of a <a href="/papers/spectral-cover-poles/">spectral double cover</a>. If it preserves a set of three, it must fix at least one.</p>
-    <p id="spectral-cubics">In the <a href="/papers/spectral-cubic-crossing-formula/">spectral cubic</a> the fixed sheet is the original curve. The other two form a double cover. At the branch points all three meet. Even the numerical index carries a trace of these collisions.</p>
-    <p><a class="quiet-link" href="/numerical-count/#sheets">Rotate the sheets <span aria-hidden="true">↗</span></a></p>
-    <details><summary>What the poles of the index detect</summary>
-      <p>Take the numerical index for a general line bundle <i>L</i> of degree <i>g</i> − 1 in genus <i>g</i> ≥ 2. Hold the product κ of the two fibre weights fixed and vary one fibre weight <i>t</i>. The support of a stable pair can move away from the zero section as a cover of <i>C</i>. A rotation can preserve that cover while permuting its sheets.</p>
-      <p>For <i>m</i> ≥ 2 and a root of unity whose order divides <i>m</i>, the <a href="/papers/spectral-cover-poles/">spectral-cover formula</a> gives the coefficient of the highest possible pole at that root in each Euler grading. It uses the trace of a deck transformation on a symmetric product of a smooth cover. The coefficient can vanish. In degree two and genus two the four principal parts, together with <a href="https://arxiv.org/abs/2506.14359" title="The refined local Donaldson–Thomas theory of curves (arXiv)">Monavari’s refined limit</a>, recover the numerical index. In the cohomological count in degree two, varying the fibre weights separates the contributions of the two spectral families, one for each normal line.</p>
-      <p>The involution <i>y</i> ↦ −<i>y</i> exchanges the two sheets of a double cover. Its order, two, does not divide three. On a fibre with three distinct points it must fix one. The invariant spectral cubic has equation <i>y</i>(<i>y</i>² + <i>a</i>) = 0, where <i>a</i> is a section of <i>L</i>². The fixed sheet is the zero section. It meets the double cover at the zeros of <i>a</i>.</p>
-      <p>The <a href="/papers/spectral-cubic-crossing-formula/">crossing formula</a> separates the contribution of these intersections. Divide the virtual Hilbert-scheme series by the smooth symmetric-product Hodge series and take the logarithm. Its first three coefficients are pushforwards from the universal zero divisor of <i>a</i>. For a general line bundle of degree three in genus four, this determines the principal parts of the numerical stable-pair index at <i>t</i> = −1 in Euler characteristics −18 through −15.</p>
-      <p>Expand at the involution in powers of 1 − <i>t</i><sup>−2</sup>, and write <i>q</i> for the length variable. In the Hilbert-scheme quotient, the coefficient of (1 − <i>t</i><sup>−2</sup>)²<i>q</i>³ has leading term 24/(κ − 1)² at κ = 1. This pole in κ comes from the component where a vertical double meets a third point on the zero section.</p>
-    </details>
-    <h3 id="three-branches">Keep every pair of branches. Can you recover the whole?</h3>
-    <p>Here is a different collision, this time on a plane curve. I can give you three smooth branches, every union of two of them, and all the maps restricting functions from those unions to their branches. I can then change the singularity of the whole curve while leaving that entire diagram unchanged up to isomorphism.</p>
-    <p>To find what is missing, let points on the curve collide. Even at an ordinary node, with just two branches, the ways of putting two points at the node fill a whole projective line. Only two of those directions run along the branches. The Hilbert scheme records them all.</p>
-    <p>The <a href="/papers/derived-indecomposables-planar-curves/">derived indecomposables</a> measure what products of smaller configurations leave unexplained. On a reduced locally planar curve, from two points onwards they can occur only when all the points coincide at a singularity. In the <a href="/papers/proper-subcurves-plane-curve/">three-branch example</a> the two-point calculation gives a space of dimension fourteen for each singularity. How functions act on that space tells the singularities apart.</p>
-    <details><summary>Two modules of dimension fourteen</summary>
-      <p>With ζ a primitive cube root of unity, take branches <i>y</i> = ζ<i>x</i>³, <i>y</i> = ζ²<i>x</i>³ and <i>y</i> = <i>x</i>³ + λ<i>x</i>⁴. At λ = 0 and λ = 1 the Tjurina numbers are 16 and 15. The length-two modules both have dimension 14. In sufficiently large length a single cohomology module <a href="/papers/proper-subcurves-plane-curve/">recovers the analytic germ</a>.</p>
-    </details>
-    <h3 id="singularities">Can a collision detect a scaling symmetry?</h3>
-    <p>A node has a simple equation, <i>xy</i> = 0. Rescale both coordinates and the equation just picks up a factor. For a cusp, <i>y</i>² = <i>x</i>³, give <i>x</i> weight two and <i>y</i> weight three. Both terms now have weight six. A singularity that admits such a choice of coordinates and positive weights is called <em>quasihomogeneous</em>.</p>
-    <p>The collision calculation detects exactly this property. On a fixed reduced locally planar curve, take the derived indecomposables in exterior degree one. Do they split into their cohomology sheaves near the singularity for every sufficiently large number of points? <a href="/papers/derived-indecomposables-planar-curves/">They do precisely when the germ is quasihomogeneous</a>. Splitting off from the Hilbert–Chow direct image is a different question. Even at a node that splitting fails in every length at least two.</p>
-    <p>Put two groups of points on a plane curve. The number of points in one group tells us the degree of a form on the space of the other. We can <a href="/papers/length-exterior-degree-plane-curves/">exchange length and exterior degree</a> by reversing the roles of the two groups.</p>
-    <details id="two-lengths"><summary>How can the degree of a form count points?</summary>
-      <p>Put two finite subschemes on a plane curve. Their <a href="/papers/length-exterior-degree-plane-curves/">incidence complex</a> has two projections. In each projection the other length becomes the exterior degree, with a shift and a line bundle twist. The projections work for arbitrary lengths. For curves of degree <i>D</i>, a common multiplication is constructed through length <i>D</i> + 1 in both variables. This interchange has different gradings from the two circle reductions.</p>
-    </details>
-    <p>Now let the curve itself change. Which contributions can we separate over the integers when <a href="/papers/integral-relations-nodal-curves/">two components exchange places</a>, or when <a href="/papers/integral-hilbert-chow-multiple-curves/">a smooth curve thickens</a>? Even <a href="/papers/one-mark-specialization/">one moving point</a> can distinguish a smooth elliptic curve from its nodal limit.</p>
-    <details id="nodal-relations"><summary>Interchangeable components and multiple curves</summary>
-      <p>Let two curves meet transversely in two points. To split off a contribution we need two maps, one in and one out, whose composite is the identity. In a family on a quadric in which the components can exchange places, the smallest positive multiple of the identity these maps can give over the integers is four. The integral calculation gives a <a href="/papers/integral-relations-nodal-curves/">squared factorial</a> in a compact stable-pair example. For four components and length twelve a relation of order two survives ordered products from smaller unions. Counting identical inputs only once removes it. The order of such a relation alone does not determine a signed curve count.</p>
-      <p>A multiple curve gives a different test. Thicken a smooth curve to multiplicity two and take two points. Besides the partition 1 + 1 there is a partition 2, supported on the diagonal. The <a href="/papers/integral-hilbert-chow-multiple-curves/">integral Hilbert–Chow decomposition</a> separates these two contributions for constant sheaves and gives the corresponding summands in every length and thickness. How these summands enter the stable-pair theory of a compact threefold remains open.</p>
-    </details>
-    <details id="one-mark"><summary>What can one moving point tell us about a degeneration?</summary>
-      <p>An elliptic curve has Euler characteristic zero. Pinch a loop to form a node and the resulting curve has Euler characteristic one. Both ways of counting one point respect products of independent markings. The intersection pairing distinguishes them.</p>
-      <p>On the smooth curve the cup pairing on first cohomology is symplectic. On the nodal curve it vanishes. The <a href="/papers/one-mark-specialization/">one-mark criterion</a> uses this distinction in a smoothing with independent node parameters. A nondegenerate rational pairing forces a tensor functor to kill boundary contributions. For integral unipotent monodromy the comparison with a smooth fibre even retains torsion.</p>
-      <p>The criterion still needs the smooth configurations. For a split local curve, taking the signed configurations once per monomial ideal recovers the balanced series. Deriving these inputs directly in compact geometry remains open.</p>
-    </details>
-  </div>
-</section>
-
-<section class="section-block focus" id="triple-curve">
-  <header><p class="kicker">05 &nbsp; A triple curve</p>
-    <h2>Can we separate what we can count?</h2>
-    <figure class="calculation monomials">
-      <svg viewBox="0 0 300 170" role="img" aria-label="The monomials in x and y through degree three. On the triple curve only 1, x and y survive.">
-        <g fill="none" stroke="currentColor" opacity=".36">
-          <path d="M50 106V147H118"/>
-          <path class="higher" d="M50 24V106M50 65H118V147M50 106H186V147M118 147H254"/>
-        </g>
-        <g fill="var(--accent)" text-anchor="middle" font-style="italic">
-          <text x="50" y="154" font-style="normal">1</text>
-          <text x="118" y="154">x</text><text x="50" y="113">y</text>
-          <g class="higher" fill="currentColor">
-            <text x="50" y="72">y²</text><text x="118" y="113">xy</text><text x="186" y="154">x²</text>
-            <text x="50" y="31">y³</text><text x="118" y="72">xy²</text><text x="186" y="113">x²y</text><text x="254" y="154">x³</text>
-          </g>
-        </g>
-      </svg>
-      <label><input type="checkbox"> Discard degree two and higher</label>
-      <figcaption>Move right to multiply by <i>x</i> and up to multiply by <i>y</i>. On the triple curve every product of two normal coordinates vanishes.</figcaption>
-    </figure>
-  </header>
-  <div>
-    <p class="focus-lede">Return to a compact Calabi–Yau threefold. This time, instead of three distinct branches, take a smooth curve of genus two and thicken it in both normal directions. Keep only terms of first order. A transverse slice has room for exactly three independent functions, 1, <i>x</i> and <i>y</i>. This is a triple curve.</p>
-    <p>For one contribution the <a href="https://arxiv.org/abs/2108.10827" title="Double nested Hilbert schemes and the local stable pairs theory of curves (arXiv)">balanced local formula</a> predicts a count of four when we raise the Euler characteristic by one. The natural way to raise it is to add a point. Yet on the <a href="/papers/stable-pairs-triple-curve/">exceptional locus in this compact example</a>, that gives −2 at each of 24 special points and zero everywhere else. We are at −48.</p>
-    <p>What happens over the rest of the curve? A different family appears, described by meromorphic sections whose pole moves along the curve. It supplies exactly the missing contribution of −2 at every remaining point.</p>
-    <figure class="count-line">
-      <div>−48 + 52 = <em>4</em></div>
-      <figcaption>Removing 24 points changes the Euler characteristic of the curve from −2 to −26. Each remaining point carries weight −2, giving (−2) × (−26) = 52.</figcaption>
-    </figure>
-    <p>There is the predicted four. Can we now split off the part of the geometry that produced it? An <a href="/papers/stable-pairs-triple-curve/">attachment of order three</a> prevents that integral splitting. Three times the attaching map is zero, but the map itself is nonzero. Checking it point by point misses it. Working over the rational numbers erases it.</p>
-    <details><summary>Exactly what the obstruction rules out</summary>
-      <p>Take a smooth connected curve of bidegree (2, <i>g</i> + 1), <i>g</i> ≥ 2, on the quadric section of a general Weierstrass Calabi–Yau threefold. With the transported orientation and general auxiliary choices of the calculation, the exceptional restriction gives Euler weight −2 over every point of the curve. Its integral is 4(<i>g</i> − 1). This recovers the first two terms of the contribution labelled by the partition (2, 1).</p>
-      <p>On a surface germ meeting the exceptional locus along a line, a localization boundary has exact order three, although its maps on stalks vanish. No integral direct summand of the iterated vanishing cycles supported on this exceptional locus can realize the entire restriction there. The calculation leaves the full series open.</p>
-    </details>
-    <p class="turn">We started with an exponent that refused to be an integer. Here we have an integer, and even know where every contribution comes from. What resists separation now is the geometry itself.</p>
-  </div>
-</section>
-
-<section class="section-block focus" id="normal-geometry">
-  <header><p class="kicker">06 &nbsp; Super-rigidity</p>
-    <h2>Does <span>super-rigidity</span> distinguish the two degrees?</h2>
-    <fieldset class="calculation degree-test">
-      <legend>Choose the normal degrees in genus three</legend>
-      <svg viewBox="0 0 316 116" role="img" aria-label="The two normal line bundles share four units of degree. Moving one or two units to the first changes the Euler number.">
-        <g fill="none" stroke-width="1.45">
-          <path d="M12 30H304" stroke="currentColor"/>
-          <path d="M12 86H304" stroke="var(--accent)"/>
-        </g>
-        <g stroke="var(--bg)" stroke-width="3" fill="currentColor">
-          <circle cx="60" cy="30" r="9"/><circle cx="124" cy="30" r="9"/>
-          <circle class="unit-three" cx="188" cy="86" r="9"/><circle class="unit-four" cx="252" cy="86" r="9"/>
-        </g>
-      </svg>
-      <div class="degree-options">
-        <input type="radio" id="degrees-22" name="degrees" checked><label for="degrees-22">2 and 2</label>
-        <input type="radio" id="degrees-31" name="degrees"><label for="degrees-31">3 and 1</label>
-        <input type="radio" id="degrees-40" name="degrees"><label for="degrees-40">4 and 0</label>
-        <div class="degree-outcome" aria-live="polite" aria-atomic="true">
-          <div class="pair-22"><p>Euler number &nbsp; <strong>0 → 0</strong></p>
-            <p>The curve can stay isolated. Start with two acyclic lines and turn on the coupling.</p></div>
-          <div class="pair-31"><p>Euler number &nbsp; <strong>0 → −2</strong></p>
-            <p>Moving just one unit forces another image to approach during the deformation.</p></div>
-          <div class="pair-40"><p>Euler number &nbsp; <strong>0 → −24</strong></p>
-            <p>The discrepancy is twelve times that for 3 and 1. It forces loss of isolation. The number 24 does not count distinct curves.</p></div>
-        </div>
-      </div>
-    </fieldset>
-  </header>
-  <div>
-    <p class="focus-lede">I want to go back to a choice we made almost in passing. We reversed a rotation. We also gave the two lines the same degree. What would go wrong if we moved two units of degree from one line to the other?</p>
-    <p>Take a curve of genus three. Its canonical bundle has degree four. We can write it as the product of two lines of degrees 2 and 2, or of degrees 4 and 0. Either way, opposite rotations preserve the volume form.</p>
-    <p>Try to move the curve a little in the normal directions. The linear equation for this motion can couple the two lines so that the only solution is zero. Try again on a double cover, on a triple cover, on any branched cover you like. Still zero. This is <em>super-rigidity</em>. Both pairs of degrees pass every one of these tests. Even the signs of the equations on the original curve agree.</p>
-    <h3 id="nearby-images">Watch the curve on the way there</h3>
-    <p>Start with a holomorphic curve in a threefold with trivial canonical bundle. Suppose its normal bundle has no nonzero holomorphic sections. By Riemann–Roch it has no first cohomology either. We call such a bundle <em>acyclic</em>. Change the almost complex structure around the curve, keeping it fixed along the curve itself, until we arrive at a positive coupling of the two lines. In this equation each line feeds into the other by complex conjugation and a positive metric. Follow the <em>images</em>. A map that simply goes round the same curve twice still gives us one image.</p>
-    <p>With degrees 2 and 2 the curve can stay alone. With 4 and 0, <a href="/papers/isolated-curves-normal-degrees/">other images must come arbitrarily close</a> somewhere along the way. We need only look at maps of degree at most two and genus at most eight. The final equation gives no infinitesimal warning of what had to happen earlier.</p>
-    <p>Here is the calculation behind that distinction. Let the six branch values of a double cover move. The part of the normal equation that changes sign when we exchange sheets has an obstruction space. Those spaces fit together into a bundle at each end of the deformation. At the start its signed Euler number is zero. Try changing the degrees at the other end. Each dot in the drawing represents one unit of degree.</p>
-    <details><summary>Why six branch values? Where does −24 come from?</summary>
-      <p>By Riemann–Hurwitz these doubles have genus eight. With six branch values, acyclicity on the base guarantees injectivity for the initial family. At the positive end write the degrees as 2 + <i>a</i> and 2 − <i>a</i>. The <a href="/papers/isolated-curves-normal-degrees/">signed Euler number</a> is minus the coefficient of <i>z</i>⁶ in ((1 + <i>z</i>)/(1 − <i>z</i>))<sup><i>a</i></sup>, without dividing by the order of the deck group. For <i>a</i> = 2 the coefficient is 7 + 2 × 6 + 5.</p>
-      <p>While the image stays locally uniformly isolated at positive parameters in the indicated range, a degree on a neighbourhood of the covers cannot change. Kernels may appear along the way. A difference between the endpoint numbers forces other images to approach at an interior parameter. In genus <i>g</i> ≥ 2 the argument uses degrees one and two through genus 3<i>g</i> − 1.</p>
-    </details>
-    <h3 id="moving-covers">How many components does the space of super-rigid operators have?</h3>
-    <p>We can also keep every equation injective on every cover and ask how much room there is to move among such equations. Now let just <em>two</em> branch values move. The topology of the obstruction spaces separates the models with different degree gaps. On any fixed complex rank-two bundle of degree 2<i>g</i> − 2 in genus <i>g</i> ≥ 2, the space of <a href="/papers/homology-super-rigid-operators/">super-rigid real Cauchy–Riemann operators</a> has infinitely many path components. Here we keep the operators themselves, before passing to a gauge quotient.</p>
-    <p>In genus four, twist one line by a flat line and the other by its inverse. For degrees 4 and 2 this gives at least eight independent loops in rational homology. The term that detects them lives exactly where the branch values collide. For two copies of the same square root of the canonical bundle, the corresponding loops vanish in rational homology. Yet the tori made from them still give at least 27 independent two-dimensional classes and 42 four-dimensional ones.</p>
-    <h3 id="area-gap">Can we measure the difference in area?</h3>
-    <p>On a hyperbolic curve of genus three we can even arrange that the potential in the second variation of area is exactly the same for 2 and 2 as for 4 and 0. In both examples it is 223/64 times the identity. The missing information is in the connection, which tells us how to compare normal vectors at neighbouring points.</p>
-    <p>Require the <em>whole</em> second variation to be unchanged when we rotate a normal field through a right angle. With canonical determinant and positive potential, integrate half the difference of the two eigenvalues of the potential over the curve. The <a href="/papers/normal-degrees-area/">sharp lower bounds</a> for our three choices of degrees are 0, 2π and 4π. Each is attained on a compact target.</p>
-    <p>Look back at the family with two moving branch values. Its <a href="/papers/homology-super-rigid-operators/">normalized Pontryagin number</a>, a topological invariant of the obstruction bundle, takes the values 0, 1 and 4. Take the square root and multiply by 2π. We have just recovered the three minima. In each component this formula gives the minimum over all representatives with canonical determinant and complex-linear area Hessian.</p>
-    <p class="turn">If we insist that the curve stay alone on the way to the positive model, we have our equal degrees. Have we earned the right to rotate two lines?</p>
   </div>
 </section>
 
 <section class="section-block focus" id="splitting">
   <header><p class="kicker">07 &nbsp; Splitting</p>
     <h2>Where is the second line?</h2>
-    <figure class="calculation orders">
-      <svg viewBox="0 0 310 184" role="img" aria-label="As t approaches zero, the fourth power drops faster than the square. The curves show the two orders of the area bound.">
-        <path d="M24 9V158H287" stroke="var(--ink-soft)" opacity=".65" fill="none"/>
-        <path d="M24 158Q146 158 268 18" stroke="currentColor" stroke-width="2" fill="none"/>
-        <path d="{{FOURTH}}" stroke="var(--accent)" stroke-width="2" fill="none"/>
-        <g font-style="italic"><text x="158" y="92" fill="currentColor">t²</text><text x="227" y="121" fill="var(--accent)">t⁴</text><text x="287" y="176" fill="var(--ink)">t</text></g>
-        <text x="8" y="176" font-size="15" fill="var(--ink-soft)">0</text>
+    <figure class="calculation">
+      <svg viewBox="0 0 320 156" role="img" aria-label="Two local lifts of a quotient vector can differ by a vector along the first line. The dashed segment measures this difference.">
+        <path d="M12 126H308" stroke="currentColor" stroke-width="2"/>
+        <path d="M114 126V26M114 126L220 26" fill="none" stroke="var(--accent)" stroke-width="2.3"/>
+        <path d="M114 27H221" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+        <path d="M108 34L114 17L120 34ZM210 26L228 18L219 35Z" fill="var(--accent)"/>
+        <circle cx="114" cy="126" r="4" fill="currentColor"/>
+        <g fill="var(--ink)"><text x="8" y="27">One lift</text><text x="235" y="25">Another</text><text x="192" y="149">First line</text></g>
       </svg>
-      <figcaption>Near zero, the area bound falls like <i>t</i>² for the split bundle and like <i>t</i>⁴ for the nonsplit extension. The curves show the orders of vanishing.</figcaption>
+      <figcaption>Two local choices of a lift differ by a vector in the first line. Can we adjust all the choices to agree on overlaps?</figcaption>
     </figure>
   </header>
   <div>
-    <p class="focus-lede">On a smooth quintic threefold there is a genus-two curve with just one normal line of degree one. Take the quotient by that line. It has degree one too. Try to lift the quotient back into the bundle as a second holomorphic line. It cannot be done.</p>
-    <p>This curve can stay isolated through the deformation in the range we just tested, even with the determinant fixed. The <a href="/papers/isolated-curves-normal-degrees/">quintic example</a> shows exactly where the argument stops. It gives a line and a quotient of equal degree. To rotate them independently in the original holomorphic bundle we still need a splitting.</p>
-    <h3 id="area-recovery">Assemble the curve from small pieces</h3>
-    <p>Cut the curve into patches. Over each patch draw one nearby graph solving either the original holomorphic equation or a perturbed one. Keep the graphs in a fixed compact part of a small tube. As we make the pieces finer, ask only that the oriented edges cancel in the limit when integrated against smooth one-forms. Must the sum of the areas converge to the area of the original curve?</p>
-    <p>A nonsplit bundle can pass this test. Now make a second experiment. Rotate the output of the perturbation locally and repeat. For a semistable rank-two bundle with canonical determinant, the existence of a perturbation passing <a href="/papers/area-recovery-normal-bundles/">both area tests</a>, with the prescribed rotation and invertibility at one point, is equivalent to holomorphic splitting.</p>
-    <p>There is a way back to counting. For an acyclic bundle, look at <a href="/papers/area-recovery-normal-bundles/">stable pairs supported on twice the curve</a>, with sheaf Euler characteristic −3(<i>g</i> − 1). The compactly supported Euler characteristic of this space is two exactly when the bundle splits.</p>
-    <h3 id="least-variation">How easily can a cover move?</h3>
-    <p>Take an acyclic square root of the canonical bundle. Compare two copies side by side with a nonsplit extension of the line by itself. In the first case the lines of maximal degree form a projective line. In the second there is a single doubled point. Their Euler characteristics are two and one. Can we detect that doubled point by measuring area?</p>
-    <p>Let <i>t</i> measure a smooth deformation away from the original complex structure. Ask for the strongest lower bound we can maintain on <em>every</em> branched cover at once. For the split bundle we can achieve order <i>t</i>². For the nonsplit extension the <a href="/papers/least-second-variation-covers/">best possible order</a> is <i>t</i>⁴. A measurement of area distinguishes two ways of putting exactly the same lines together.</p>
-    <details><summary>Which deformations and which covers?</summary>
-      <p>The estimate on all covers starts with an acyclic normal bundle of canonical determinant in a compact Kähler threefold. The compatible deformations fix the almost complex structure along the curve, preserve holomorphic adjunction and keep the area Hessian complex linear. The Rayleigh quotient uses the pullback area measure.</p>
-      <p>Its infimum over all covers is comparable to the square of the minimum least singular value of the antilinear term. Covers of degree at most 45 suffice for the upper bound. Outside the split and nonsplit theta self-extension cases, at each sufficiently small positive parameter some cover of degree at most eight has a kernel.</p>
-    </details>
+    <p class="focus-lede">I had been rotating two lines in a model neighbourhood. Now take an actual curve. Where do we get the lines?</p>
+    <p>One might try to recognise the right model by requiring that the curve and all its covers have no infinitesimal motion away from it. Even unequal degrees can pass this test. What matters is <em>how we get there</em>.</p>
+    <p>In the <a href="#normal-geometry">deformation to a positive coupling</a>, we start with a holomorphic normal bundle with no cohomology. If the curve stays isolated from other images throughout the prescribed deformation, the degrees at the positive end must be equal. With unequal degrees, other images have to approach the curve along the way, even when the final equation looks perfectly rigid.</p>
+    <p>On a smooth quintic threefold there is a genus-two curve with just one normal line of degree one. Take the quotient by that line. It has degree one too. Try to lift the quotient back into the bundle as a second holomorphic line. It cannot be done.</p>
+    <p>Even with the determinant fixed, this curve can remain the only nearby image throughout the deformation for maps of degrees one and two with source genus at most five. The <a href="/papers/isolated-curves-normal-degrees/">quintic example</a> shows exactly where the argument stops. It gives a line and a quotient of equal degree. To rotate them independently in the original holomorphic bundle we still need a splitting.</p>
+    <p>We can even detect splitting by measuring <a href="#area-tests">how easily a cover moves</a>. For two copies of an acyclic square root of the canonical bundle, the optimal lower bound on the second variation of area vanishes quadratically in the deformation parameter. For the nonsplit extension it vanishes to fourth order.</p>
     <p class="turn">Two thirds sent me looking for the right rotation. Following that rotation led to a curve on a quintic with only one of the two lines I wanted to rotate.</p>
     <p>We now know geometric conditions that force balance and others that force splitting. What would make nature impose them? The <a href="#circle-exchange">exchange of the two circles</a> explains how the rotation enters the topological string. Whether the physics itself picks out this geometry is the question I most want to answer.</p>
   </div>
 </section>
 
-<section class="section-block focus" id="conifold-specialization">
-  <header><p class="kicker">Further reading &nbsp; / &nbsp; Transitions</p>
-    <h2>When several curve classes become one</h2>
-    <figure class="calculation lifts">
-      <svg viewBox="0 0 320 134" role="img" aria-label="The 37 possible lifts in the four-node example. Three contribute in each of the first two groups and two in the last.">
-        <path d="M104 6V102M214 6V102" stroke="var(--rule)"/>
-        <g fill="currentColor">{{LIFTS}}</g>
-        <g font-size="16" fill="var(--ink-soft)" text-anchor="middle"><text x="50" y="125">a = 0</text><text x="160" y="125">a = 1</text><text x="270" y="125">a = 2</text></g>
-      </svg>
-      <label><input type="checkbox"> Keep only the contributing lifts</label>
-      <figcaption>Each dot represents a possible lift (<i>a</i>, 1, 1, 0, <i>b</i>, <i>c</i>). Read <i>b</i> across and <i>c</i> upwards. Of the 37 candidates, eight contribute.</figcaption>
-    </figure>
-  </header>
-  <div>
-    <p class="focus-lede">A curve class on one side of a change of topology can have many possible origins on the other. In a compact example with four nodes there are 37 candidates. Only eight contribute. Their integer exponents add up to three.</p>
-    <p>In a conifold transition, small rational curves disappear. First <a href="/papers/universal-conifold-counting/">remove their factors from the product</a>. Then <a href="/papers/integral-generators-threefold-curves/">add the exponents</a> of the classes that come together, genus by genus. This explains how a local choice of factors lets us follow the count through a change in the whole space.</p>
-    <details><summary>The specialization formula, its hypotheses and the quintic</summary>
-      <p class="focus-lede">A small resolution <i>Y</i> replaces each node by a rational curve. On the smoothing <i>S</i> those exceptional classes disappear. The map π from the second homology of <i>Y</i> to that of <i>S</i> can therefore send several effective classes to a single class β.</p>
-      <p>Divide the universal series of <i>Y</i> by the genus-zero factor of each exceptional curve, keeping its actual homology class. Write ñ for the balanced exponents of this normalized series. For each nonzero effective smoothing class β and each genus <i>h</i>, the specialization law is</p>
-      <div class="curve-identity"><math display="block" aria-label="The balanced exponent of beta and genus h on the smoothing is the sum of the normalized exponents of genus h on the resolution over all supported lifts gamma of beta."><mrow>
-        <msub><mi>n</mi><mrow><mi>β</mi><mo>,</mo><mi>h</mi></mrow></msub><mo stretchy="false">(</mo><mi>S</mi><mo stretchy="false">)</mo><mo>=</mo>
-        <munder><mo>∑</mo><mrow><mi>π</mi><mi>γ</mi><mo>=</mo><mi>β</mi></mrow></munder>
-        <msub><mover accent="true"><mi>n</mi><mo>~</mo></mover><mrow><mi>γ</mi><mo>,</mo><mi>h</mi></mrow></msub><mo stretchy="false">(</mo><mi>Y</mi><mo stretchy="false">)</mo><mo>.</mo>
-      </mrow></math></div>
-      <p>Only classes whose lifts to the common blowup are effective can contribute. This makes the sum finite in bounded target degree. In scalar factors one also has a <a href="/papers/universal-conifold-counting/">finite sum, now of rational exponents</a>. It preserves integrality when the resolution exponents are integral.</p>
-      <p>The hypotheses are a projective smoothing with smooth algebraic total space, ordinary double points, a projective small resolution, and smooth endpoints with trivial canonical bundles and torsion-free second homology. When <i>H</i><sup>1</sup>(𝒪) and <i>H</i><sup>2</sup>(𝒪) vanish at both endpoints, <a href="/papers/integral-generators-threefold-curves/">§6 of <cite>Integral generators</cite></a> proves the balanced formula using only fixed-target Gromov–Witten counts. In the broader setting the reconstruction assumes that connected Gromov–Witten evaluations descend to the relations from analytic families.</p>
-      <div class="prose-columns">
-        <div><h3>The coefficients in a four-node transition</h3>
-          <p>Over the primitive line class of a plane on the smoothing, there are <a href="/papers/universal-conifold-counting/">37 candidate lifts</a>. Eight contribute. Their sum agrees with a stable-pair calculation on the plane and gives balanced exponent 3 for the line in genus zero. The smoothing calculation also gives exponent −6 for its double. The reconstruction of the individual source coefficients uses stable-pair evaluation on geometric local classes.</p></div>
-        <div><h3>The support on a sixteen-node quintic</h3>
-          <p>For the quintic containing a plane, write a resolution class as (<i>a</i>, <i>d</i>), where <i>d</i> is its degree on the smoothing. After the sixteen exceptional factors are removed, the candidate lifts satisfy the <a href="/papers/integral-generators-threefold-curves/">bound 0 ≤ <i>a</i> ≤ 4<i>d</i></a>. A line in the plane realizes the upper edge at (4, 1). Which candidates have nonzero coefficients, and with what values? The support bound leaves that calculation open.</p></div>
-      </div>
-    </details>
-  </div>
+{{EXPERIMENT}}
+
+<section class="ucc-identity" id="identity">
+  <p class="kicker">From geometry to physics</p>
+  <h2>The question of identity</h2>
+  <p>I began by looking for integers. Only much later did I realise that the question of identity had been there from the very beginning.</p>
+  <p>When we asked which contributions belonged to a single curve, we were asking how to recognise the same object in many different counts.</p>
+  <p>When we asked whether two membranes wrapped around that curve could bind to form a new particle, we were asking when a new identity comes into existence.</p>
+  <p>And when we tried to recognise a particular geometric class among the <a href="/research/geometry/from-curve-counts-to-harmonic-forms/#singlets">59 middle-weight states</a> at charge three, we were asking how much of that identity survives its passage into quantum theory. We still do not know how to make that identification.</p>
+  <p class="ucc-question"><em>If geometry tells us which contributions belong together, what makes them stay together in nature?</em></p>
+  <a class="ucc-next" href="/research/curves-particles-and-symmetry/">Continue to Curves, Particles and Symmetry&nbsp;<span aria-hidden="true">→</span></a>
 </section>
 
-<section class="section-block focus" id="local-walls">
-  <header><p class="kicker">Further reading &nbsp; / &nbsp; Wall crossing</p>
-    <h2>What changes when we prescribe the cycle?</h2>
-    <figure class="calculation cycles">
-      <figcaption>The first three stable-pair coefficients</figcaption>
-      <table>
-        <thead><tr><th scope="col">Count</th><th scope="col">First</th><th scope="col">Second</th><th scope="col">Third</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Full class</th><td>5</td><td>−52</td><td>322</td></tr>
-          <tr><th scope="row">Doubles</th><td>2</td><td>−15</td><td>2</td></tr>
-        </tbody>
-      </table>
-    </figure>
-  </header>
-  <div>
-    <p class="focus-lede" id="prescribed-cycles">How can a count of 322 become a count of 2? Blow up the plane at ten very general points and work in the total space of the canonical bundle of that surface. The answer depends on what we ask the curves to have in common.</p>
-    <p>Fix a homology class and the first three stable-pair coefficients are 5, −52 and 322. Now keep only doubles of members of a particular genus-two pencil. The corresponding coefficients are 2, −15 and 2. A class alone cannot tell us which cycles were doubles of members of that pencil.</p>
-    <p>When a member breaks into two elliptic curves meeting at a point, one can double the first in the surface and the second in the normal direction. The choices interact where the curves meet. The <a href="/papers/prescribed-cycles/">formula for a prescribed cycle</a> records that interaction by a factor at each node.</p>
-    <p>Now keep one embedded curve fixed and vary the geometry around it. Its contribution can jump while the total stays constant. Which covers warn us that a jump is coming?</p>
-    <h3 id="quintic-double-covers">Which of two covers counts twice?</h3>
-    <p>Fix a smooth genus-two curve of degree five. Moving two branch points gives a surface of double covers of arithmetic genus four, including nodal covers when the points coincide. For every such curve on a general quintic the virtual class of this component vanishes. On four specially chosen quintics containing the same curve, exactly two covers can move off the curve to first order. Call them <i>P</i> and <i>Q</i>.</p>
-    <p>Keep the equation of the quintic fixed through second order along the curve. Changing its cubic terms can double the multiplicity at either point independently. The <a href="/papers/quintic-double-covers/">four virtual cycles</a> on the common surface are <i>P</i> + <i>Q</i>, 2<i>P</i> + <i>Q</i>, <i>P</i> + 2<i>Q</i> and 2<i>P</i> + 2<i>Q</i>. The middle two both count to three. They can still differ in the rational Chow group, which remembers where the multiplicity went.</p>
-    <p>These degrees measure the contribution of a single component. Other stable maps must make up the difference, since the total Gromov–Witten invariant stays fixed. The calculation leaves open how to identify a physical state space or deduce a signed exponent in the universal product.</p>
-    <h3 id="behrend-four-quintics">Can one sheaf tell the quintics apart?</h3>
-    <p>On the same genus-two curve choose a stable bundle of rank two and degree three. Push it forward to each quintic. In projective space we see exactly the same sheaf in all four cases. To count it on a threefold we also need to know how far its infinitesimal deformations extend. The Behrend function records a local weight in the moduli space of sheaves.</p>
-    <p>For one bundle the weights are 7, 9, 9 and 11. The two middle cases look identical because the weight sees only the sum of two lengths. Each length measures the multiplicity of a double structure on the curve in the Hilbert scheme. Choose a second bundle for which one of the two normal fields squares to zero. Its weights are 3, 5, 3 and 5. Now the two middle cases separate. <a href="/papers/behrend-four-quintics/">The two measurements recover both lengths.</a></p>
-    <p>Even identical weights can hide different cohomology. At a crossing, groups of dimensions four and five give the same alternating sum as a single class at a smooth point. When both lengths are two, six local directions form a summand on the compact component. With the Calabi–Yau orientation its cohomology has dimension 768. How the remaining eigenspaces extend across the component is open.</p>
-    <h3 id="branch-zero-cycles">Where on the surface is the number −4?</h3>
-    <p>Choose one of the six Weierstrass points of a genus-two curve and bring both branch points there. Sixteen singular covers lie over this divisor. One joins two copies of the curve at the chosen point. The other fifteen come from connected unramified double covers by identifying the two points above it.</p>
-    <p>Give each cover weight −¼. The sum is −4, but we have kept something the number forgets. We have sixteen specified points on the surface of covers. Choose another Weierstrass point and we get sixteen different covers. The <a href="/papers/branch-zero-cycles/">signature formula</a> shows that the weighted sum stays the same up to rational equivalence with rational coefficients.</p>
-    <p>The signature of the surface gives this cycle. So does a normalized trace of the operation that switches the sheets, computed using a rank-two bundle with canonical determinant. The equality extends to higher genus and any even branch order. An extra twist by a degree-zero line bundle can preserve the number and change the cycle.</p>
-    <h3 id="rigid-elliptic-node">Can an elliptic family contribute four?</h3>
-    <p>Double one component of a pair of elliptic curves meeting at one point. In a <a href="/papers/rigid-elliptic-node/">rigid local example</a> the reduced parameter space of stable pairs of minimum Euler characteristic is an elliptic curve. The ambient moduli space has two embedded points. At each, an extra tangent direction is obstructed at second order and the Behrend weight changes from −1 to +1. Each point adds two to a count that would otherwise vanish.</p>
-    <h3>What do unramified covers miss?</h3>
-    <p>Take <a href="/papers/unramified-local-gw-wall-crossing/">two independent unramified double covers</a>. We can arrange for their walls to cross. Cross the first wall on either side of the second. How much does the jump change? The difference is a count on the fourfold cover they share.</p>
-    <p>Can unramified covers warn us of every jump? In one example every sign from unramified covers through degree seven stays the same. A <a href="/papers/branched-triples-local-wall-crossing/">branched triple cover</a> still changes a genus-five multiplicity by two. On a compact six-torus other curves make up the difference.</p>
-    <p>To recover a count from its jumps we need a starting value. For certain flat normal bundles a <a href="/papers/spin-local-gw-of-curves/">calculation with spin structures</a> gives the entire local series.</p>
-    <details><summary>Unramified walls, branched covers and spin structures</summary>
-      <p class="focus-lede">Keep an embedded curve fixed and vary its normal Cauchy–Riemann operator. When the pullback operator on a cover acquires a kernel, that cover has an infinitesimal deformation away from the curve. Crossing such a wall can change the local count even when the total count on the compact target stays fixed.</p>
-      <h3>Two unramified double covers</h3>
-      <p>Two independent double covers of a curve of genus at least two have a common fourfold cover. When their two walls meet transversely in the constructed family, the <a href="/papers/unramified-local-gw-wall-crossing/">alternating sum of the connected counts</a> in the four chambers, in degree 4<i>m</i> downstairs, is the degree-<i>m</i> local invariant on the common cover. This holds in every source genus at each fixed degree cutoff. The terms surviving the alternating sum come from maps that lift to both double covers.</p>
-      <h3>A branched cover changes what the signs can see</h3>
-      <p>A triple cover of a genus-two curve, simply branched at two values, has genus five. At a crossing realized on this cover, the genus-five elementary multiplicity in degree three changes by two in absolute value. Every determinant sign on connected unramified covers through degree seven stays the same. On a fixed symplectic six-torus, the <a href="/papers/branched-triples-local-wall-crossing/">other curves compensate</a> in the same integral class and elementary genus. How to allocate that compensation along an arbitrary compact deformation, and how to combine simultaneous ramified crossings, remain open.</p>
-      <h3>An absolute count from spin structures</h3>
-      <p>There are also settings in which one can compute the <a href="/papers/spin-local-gw-of-curves/">full local series at a single endpoint</a>. For a curve of genus at least two with positive maximal flat symplectic normal holonomy, the harmonic reduction determines an orthogonal bundle. When it is orientable, the answer is the <a href="https://arxiv.org/abs/math/0411037" title="The local Gromov–Witten theory of curves (arXiv)">Bryan–Pandharipande antidiagonal series</a> for the corresponding splitting degrees. When it is nonorientable only self-conjugate partitions contribute, with the degree variable multiplied by the determinant sign on the embedded curve. Both formulas cover every degree and source genus.</p>
-    </details>
-    <p class="small experiment-link"><a href="https://github.com/bwuebben/universal-curve-counting">Manuscripts, sources and exact calculations ↗</a></p>
-  </div>
+<section class="ucc-paths" id="further">
+  <p class="kicker">Further explorations</p>
+  <h2>Four illustrated topic guides</h2>
+  <p>Follow a question into the calculations, examples and papers behind it. Each guide opens here.</p>
+{{TOPICS}}
+</section>
+
+<section class="ucc-reading" id="first-papers">
+  <p class="kicker">A short reading path</p>
+  <h2>Where to begin in the papers</h2>
+  <p>The <a href="/papers/curves-particles-and-symmetry/">lecture</a> starts with the particle. The mathematical physics survey <a href="/papers/what-belongs-to-a-curve/"><i>What Belongs to a Curve?</i></a> follows a moving double from geometry to the problem of binding.</p>
+  <ol>
+    <li><a href="/papers/universal-integrality-counterexample/">The counterexample</a> &nbsp; Where the two thirds enter Pardon’s product.</li>
+    <li><a href="/papers/triple-curves-unbounded-denominators/">The denominators</a> &nbsp; Why no fixed denominator will do.</li>
+    <li><a href="/papers/integral-generators-threefold-curves/">The integral generators</a> &nbsp; Why one model works at every multiplicity.</li>
+    <li><a href="/papers/geometric-universal-curve-product/">The geometric product</a> &nbsp; Where the signed clusters appear.</li>
+    <li><a href="/papers/integral-local-series/">The reflection test</a> &nbsp; How to recover the two normal degrees.</li>
+    <li><a href="/papers/all-orders-circle-exchange/">The exchange of circles</a> &nbsp; When the counting variable becomes a rotation.</li>
+  </ol>
 </section>

@@ -1,0 +1,143 @@
+<section class="ucc-experiment" id="experiment" aria-labelledby="ucc-title">
+  <p class="kicker">An experiment in three parts</p>
+  <h2 id="ucc-title">What belongs to one curve?</h2>
+  <div class="ucc-plate">
+    <fieldset class="ucc-selector">
+      <legend>Choose a calculation</legend>
+      <input type="radio" name="study" id="see-covers" checked><label for="see-covers">I &nbsp; Covers</label>
+      <input type="radio" name="study" id="see-factors"><label for="see-factors">II &nbsp; Factors</label>
+      <input type="radio" name="study" id="see-reflection"><label for="see-reflection">III &nbsp; Reflection</label>
+    </fieldset>
+
+    <div class="ucc-panel ucc-covers">
+      <div class="ucc-drawing">
+        <svg viewBox="0 0 520 304" role="img" aria-label="A map between two spheres. The marked points on the left all map to the one point on the right. A ring picks out one of the preimages.">
+          <defs>
+            <radialGradient id="ucc-glaze" cx=".28" cy=".24" r=".8">
+              <stop stop-color="var(--bg)" offset="0"/><stop stop-color="var(--green)" stop-opacity=".04" offset=".62"/><stop stop-color="var(--green)" stop-opacity=".19" offset="1"/>
+            </radialGradient>
+            <g id="ucc-sphere">
+              <circle r="103" fill="url(#ucc-glaze)" stroke="currentColor" stroke-width="1.3"/>
+              {{SPHERE}}
+              <ellipse rx="103" ry="53" stroke="currentColor" fill="none" stroke-width="2"/>
+            </g>
+          </defs>
+          <use href="#ucc-sphere" x="117" y="146"/>
+          <use href="#ucc-sphere" x="403" y="146"/>
+          <path d="M231 146H288M280 139L288 146L280 153" stroke="var(--ink)" stroke-width="1.8" fill="none"/>
+          <g class="ucc-fibre" stroke="var(--bg)" stroke-width="2">
+            <circle r="7" cx="220" cy="146"/><circle r="7" cx="14" cy="146"/>
+            <circle r="0"/><circle r="0"/>
+          </g>
+          <circle class="ucc-lift" r="12" cx="220" cy="146" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+          <circle class="ucc-image" r="7" cx="506" cy="146" stroke="var(--bg)" stroke-width="2"/>
+          <g text-anchor="middle" fill="var(--ink)"><text x="117" y="287">Covering sphere</text><text x="403" y="287">Image curve</text></g>
+        </svg>
+        <div class="ucc-sweep" hidden>
+          <label for="ucc-angle">Move the point on the right <span class="ucc-readout" aria-hidden="true">0°</span></label>
+          <input type="range" min="0" max="720" value="0" step="1" id="ucc-angle">
+          <button type="button" class="ucc-turn">One full turn ↻</button>
+        </div>
+      </div>
+      <div class="ucc-notes">
+        <p class="kicker">A rational curve</p>
+        <h3>How many times around?</h3>
+        <p>For the map <i>z</i> ↦ <i>z</i><sup class="ucc-power">2</sup>, every marked point on the left maps to the point on the right.</p>
+        <fieldset class="ucc-choice ucc-degrees" hidden>
+          <legend>Covering degree</legend>
+          <input type="radio" name="covering" id="sheet-1" value="1"><label for="sheet-1">1</label>
+          <input type="radio" name="covering" id="sheet-2" value="2" checked><label for="sheet-2">2</label>
+          <input type="radio" name="covering" id="sheet-3" value="3"><label for="sheet-3">3</label>
+          <input type="radio" name="covering" id="sheet-4" value="4"><label for="sheet-4">4</label>
+        </fieldset>
+        <div class="ucc-result" aria-live="polite" aria-atomic="true">
+          <p class="ucc-answer">1 / 2³ = ⅛</p>
+          <p class="ucc-return">One turn on the right exchanges the two points on the left. Follow the ring.</p>
+        </div>
+        <p class="small">The drawing shows one map. The number counts all covers of this degree with their Gromov–Witten weights, for normal degrees −1, −1.</p>
+        <button type="button" data-study="see-factors" hidden>Change the grouping →</button>
+      </div>
+    </div>
+
+    <div class="ucc-panel ucc-factors">
+      <div class="ucc-drawing">
+        <svg viewBox="0 0 520 346" role="img" aria-label="At degree two, switching to opposite rotations transfers two copies of a genus-four class out of the factor for the genus-two curve. The sum stays fixed.">
+          <g text-anchor="middle" fill="var(--ink)">
+            <text x="130" y="35">Inside the factor</text><text x="390" y="35">Counted separately</text>
+            <rect x="9" y="56" width="242" height="226" rx="8" class="ucc-core"/>
+            <rect x="269" y="56" width="242" height="226" rx="8" class="ucc-outside"/>
+            <text class="ucc-fixed" x="130" y="112" font-size="38" font-style="italic">A</text>
+            <g class="ucc-pair">
+              <g transform="translate(78 205)"><use href="#ucc-token"/><text y="9">G</text></g>
+              <g transform="translate(182 205)"><use href="#ucc-token"/><text y="9">G</text></g>
+            </g>
+            <text class="ucc-empty" x="390" y="182" font-size="38">0</text>
+            <text x="260" y="328">Total &nbsp; A + 2G</text>
+          </g>
+          <defs><circle id="ucc-token" r="36" stroke="var(--accent)" fill="var(--bg)" stroke-width="2"/></defs>
+        </svg>
+        <p><i>A</i> is the double in the opposite-weight model. Each <i>G</i> is a genus-four class, one from each moving family.</p>
+      </div>
+      <div class="ucc-notes">
+        <p class="kicker">The genus-two double</p>
+        <h3>Which factor gets the two families?</h3>
+        <fieldset class="ucc-choice">
+          <legend>Rotate the two normal lines</legend>
+          <input type="radio" name="factor" id="scalar" checked><label for="scalar"><svg viewBox="0 0 104 48" aria-hidden="true"><g color="var(--green)"><use href="#normal-line" transform="translate(26 24) scale(.44)"/><use href="#normal-line" transform="translate(78 24) scale(.44)"/></g></svg>Together</label>
+          <input type="radio" name="factor" id="opposite"><label for="opposite"><svg viewBox="0 0 104 48" aria-hidden="true"><use href="#normal-line" color="var(--green)" transform="translate(26 24) scale(.44)"/><use href="#normal-line" color="var(--accent)" transform="translate(78 24) scale(.44 -.44)"/></svg>In opposition</label>
+        </fieldset>
+        <div class="ucc-result" aria-live="polite" aria-atomic="true">
+          <p class="ucc-answer"><span class="when-scalar">(A + 2G) + 0</span><span class="when-opposite">A + (2G)</span></p>
+          <p class="when-scalar">The scalar factor already includes the two copies of <i>G</i>. Both belong to the double in this grouping.</p>
+          <p class="when-opposite">The double loses two copies of <i>G</i>. Both must reappear separately to keep the same total.</p>
+        </div>
+        <p class="small">In the separate <a href="#the-fraction">quartic example</a>, this rotation gives the following genus-ten exponent for the triple. Here <i>N</i> is an unknown integer.</p>
+        <p class="ucc-shift" aria-live="polite"><span class="when-scalar"><i>N</i> + 22,026 + ⅔</span><span class="when-opposite"><i>N</i></span></p>
+        <button type="button" data-study="see-reflection" hidden>Try the mirror test →</button>
+      </div>
+    </div>
+
+    <div class="ucc-panel ucc-reflection">
+      <div class="ucc-drawing">
+        <svg viewBox="0 0 520 328" role="img" aria-label="Two rows of weights. Solid dots are the coefficients. Rings show their reflections. A common mirror must pair every dot with a ring in both rows.">
+          <g text-anchor="middle" fill="var(--ink-soft)" font-size="21">
+            <text x="260" y="26">First coefficient</text>
+            <text x="260" y="162">Two powers of q later</text>
+          </g>
+          <g class="ucc-axis"><path d="M260 39V123M260 181V279" stroke="var(--accent)" stroke-dasharray="4 5" stroke-width="2"/><path d="M252 39H268L260 51Z" fill="var(--accent)"/></g>
+          {{REFLECTION}}
+        </svg>
+        <p>Each dot contributes one unit at its weight. Each ring is a reflected dot. Can you put a ring around every dot in both rows at once?</p>
+      </div>
+      <div class="ucc-notes">
+        <p class="kicker">Genus two, multiplicity three</p>
+        <h3>Can one mirror do both?</h3>
+        <p>Keep the rotations opposite. Both pairs of degrees give integral expansions.</p>
+        <fieldset class="ucc-choice">
+          <legend>Normal degrees</legend>
+          <input type="radio" name="split" id="unequal" checked><label for="unequal">2 and 0</label>
+          <input type="radio" name="split" id="equal"><label for="equal">1 and 1</label>
+        </fieldset>
+        <fieldset class="ucc-choice">
+          <legend>Mirror position</legend>
+          <input type="radio" name="mirror" id="behind"><label for="behind">−1</label>
+          <input type="radio" name="mirror" id="centre" checked><label for="centre">0</label>
+          <input type="radio" name="mirror" id="ahead"><label for="ahead">+1</label>
+        </fieldset>
+        <div class="ucc-result" aria-live="polite" aria-atomic="true">
+          <p class="when-both"><strong>Both rows match.</strong> The two degrees agree. Transposing the partitions gives the symmetry at every order.</p>
+          <p class="when-first"><strong>Only the first row matches.</strong> Its lone dot forces the mirror to sit at zero. Try moving it one step to the right.</p>
+          <p class="when-second"><strong>Only the second row matches.</strong> Its centre is one. The first row needs zero. No common mirror exists.</p>
+          <p class="when-neither"><strong>Neither row matches.</strong> Start by finding the centre of the first row.</p>
+        </div>
+        <button type="button" data-study="see-covers" hidden>Return to the covers ↺</button>
+      </div>
+    </div>
+  </div>
+  <details class="ucc-equations">
+    <summary>How to reproduce the three calculations</summary>
+    <p><b>I.</b> On the equator, a target point at angle θ has preimages at (θ + 2π<i>k</i>)/<i>d</i> for <i>k</i> from 0 to <i>d</i> − 1. Each full turn advances the ring by one place. The <a href="/papers/curves-particles-and-symmetry/">lecture</a> explains the separate multiple-cover formula 1/<i>d</i>³.</p>
+    <p><b>II.</b> In the rational universal algebra the <a href="/papers/geometric-universal-curve-product/">degree-two comparison</a> is <i>a</i><sub>2,2</sub> − <i>x</i><sub>2,2</sub> = −2<i>x</i><sub>4,1</sub>. The diagram holds <i>x</i><sub>2,2</sub> fixed and writes <i>A</i> = <i>a</i><sub>2,2</sub> and <i>G</i> = <i>x</i><sub>4,1</sub>. The sign comes from the oriented comparison. The <a href="/papers/universal-integrality-counterexample/">compact quartic calculation</a> is a different example. Its balanced exponent <i>N</i> is an integer. The scalar correction is (−4720/3)(−14).</p>
+    <p><b>III.</b> Use the <a href="/papers/integral-local-series/">refined partition formula</a> for Ω₃ with both auxiliary variables set to one. Each row shows the powers of <i>t</i> in one coefficient of <i>q</i>. For degrees 2 and 0 multiply the whole series by <i>t</i>⁹. The first term is then 1 and two powers later we have 1 + 4<i>t</i> + <i>t</i>². For degrees 1 and 1 the first coefficient is <i>t</i>⁻³ + <i>t</i>³. Two powers later the multiplicities from −3 to 3 are 1, 4, 1, 4, 1, 4, 1. Two rows can rule out a symmetry. The proof for equal degrees uses all the partitions.</p>
+  </details>
+</section>

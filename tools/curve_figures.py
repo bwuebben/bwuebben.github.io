@@ -60,8 +60,45 @@ def fourth_power():
     return 'M'+' '.join(f"{24+244*t:.2f},{158-140*t**4:.2f}" for t in (i/64 for i in range(65)))
 
 
+def sphere():
+    # Orthographic projection of the sphere. Its equator has axes 103,53.
+    r, tilt = 103, 53/103
+    h = sqrt(1-tilt**2)
+    paths = []
+    for i in range(1,12):
+        v = tau*i/24
+        paths.append(f'<ellipse cy="{-r*h*cos(v):.2f}" rx="{r*sin(v):.2f}" ry="{r*tilt*sin(v):.2f}"/>')
+    for i in range(12):
+        u = tau*i/24
+        paths.append(f'<circle r="{r}" transform="matrix({cos(u):.4f} {tilt*sin(u):.4f} 0 {-h:.4f} 0 0)"/>')
+    return '<g fill="none" stroke="currentColor" opacity=".27">' + ''.join(paths) + '</g>'
+
+
+def reflection():
+    # Two coefficients of Ω₃, genus two, u₁=u₂=1. At a=1 centre by t⁹.
+    # At a=0 the second row is the row diagram's 1,4,1, its transpose
+    # and a central 4 from the hook after subtracting the product K₁K₂.
+    axes = []
+    for w in range(-5,6):
+        x = 260+44*w
+        axes.append(f'<path d="M{x} 45v78M{x} 181v92" stroke="var(--ink-soft)" stroke-opacity=".19"/>')
+        axes.append(f'<text x="{x}" y="305" fill="var(--ink-soft)" text-anchor="middle">{str(w).replace("-", "−")}</text>')
+    for split,rows in [('unequal',({0:1},{0:1,1:4,2:1})),
+                       ('equal',({-3:1,3:1},dict(enumerate([1,4,1,4,1,4,1],-3))))]:
+        points = []
+        for y,row in zip((85,226),rows):
+            for w,n in row.items():
+                for j in range(n):
+                    points.append(f'<circle cx="{44*w}" cy="{y+21*j-10.5*(n-1):g}"/>')
+        axes.append(f'<g class="weights-{split}" transform="translate(260 0)">'
+                    f'<g class="ucc-dots">{"".join(points)}</g>'
+                    f'<g class="ucc-rings">{"".join(points)}</g></g>')
+    return '\n'.join(axes)
+
+
 def draw_figures(text):
-    for name, draw in [('QUARTICS',quartics), ('TORUS',torus), ('FOURTH',fourth_power), ('LIFTS',lifts)]:
+    for name, draw in [('QUARTICS',quartics), ('TORUS',torus), ('FOURTH',fourth_power), ('LIFTS',lifts),
+                       ('SPHERE', sphere), ('REFLECTION', reflection)]:
         mark = '{{'+name+'}}'
         assert text.count(mark)==1, f'Expected one {name} diagram'
         text = text.replace(mark,draw())

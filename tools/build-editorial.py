@@ -414,12 +414,12 @@ SUBGUIDES={
            ("Relations on the mirror","mirror-relations",["cy-conifold-relations"])]),
  dict(slug="universal-curve-counting",name="Universal curve counting",short="Universal curve counting",
    question="The hunt for the integers",
-   intro="How two thirds led to a rotation in the topological string, a test with moving double covers and a missing line on a quintic.",
+   intro="Which contributions belong to one curve? How two thirds led to integer multiplicities, a symmetry of the topological string and a missing line on a quintic.",
    intro_paragraphs=["To disprove a conjecture about counting curves, I needed only the fractional part of one number. It was two thirds.",
                      "The fraction came from a choice of how to rotate two lines. Keep the same threefold, the same curves and all their multiples. Reverse the rotation of the second line, and every exponent in the new product is an integer.",
                      "Why should that work? What is the very same rotation doing in the topological string? And where, on an actual curve, do we find the two lines we want to rotate?"],
-   entry_links=[("#the-fraction","Start with two thirds"),("#normal-geometry","Try the two degrees"),("#manuscripts","Find a paper")],
-   image="conifold",hero_fragment="universal-curve-weights",illustrated=True,stylesheet="assets/universal-curve-counting.css",
+   entry_links=[("#what-counts-as-one","Start with one curve"),("#experiment","Try the experiment"),("#further","Topic guides"),("#manuscripts","Find a paper")],
+   image="conifold",hero_fragment="universal-curve-weights",illustrated=True,stylesheet="assets/universal-curve-counting.css",script="assets/universal-curve-counting.js",
    stem="universal-curve-counting-guide",section="universal-curve-counting",
    inline_archives=True,
    companion_slugs={"circle-exchange-local-curves"},
@@ -815,6 +815,9 @@ def build_subguides():
     for p in programs:
         for sg in SUBGUIDES.get(p["slug"],[]):
             text=(ROOT/f"content/{sg['stem']}.html").read_text()
+            if sg["slug"]=="universal-curve-counting":
+                experiment=(ROOT/"content/universal-curve-counting-experiment.html").read_text()
+                text=text.replace("{{EXPERIMENT}}",experiment)
             sections=re.findall(r'<section\b[^>]*\bid="([^"]+)"[^>]*>.*?<h2[^>]*>(.*?)</h2>',text,re.S)
             assert sections,"A focused guide needs sections with ids and headings: "+sg["slug"]
             slugs=[s for _,_,group in sg["groups"] for s in group]
@@ -823,7 +826,9 @@ def build_subguides():
             assert all(s in roles for s in slugs if s in by_slug),"Every catalogue paper in a focused guide needs a role"
             if sg["slug"]=="universal-curve-counting":
                 from curve_figures import draw_figures
-                text=draw_figures(text)
+                # The companion topics have their own contents inside the main route.
+                topics=(ROOT/"content/universal-curve-counting-topics.html").read_text()
+                text=draw_figures(text.replace("{{TOPICS}}",topics))
             if sg.get("inline_archives"):
                 text=inline_archive_links(text,slugs)
             hero_art=(ROOT/f'content/{sg["hero_fragment"]}.html').read_text() if sg.get("hero_fragment") else f'<img src="/assets/illustrations/{sg["image"]}.svg" width="800" height="500" alt="Schematic illustration of {E(sg["short"])}">'

@@ -614,16 +614,26 @@ Paper 3 is a specialist branch after 2. Its source fragments are
 Maintain the reached-component and physical-model qualifications.
 
 The [Universal curve counting guide](research/calabi-yau/universal-curve-counting/)
-gives reading paths through integral generators, circle exchange and spectral
-curves, conifold specialization and local wall crossing. Its source is
-`content/universal-curve-counting-guide.html`. Link each listed paper in the prose
-using `/papers/<slug>/`. With `inline_archives` enabled, the editorial build checks
-coverage and turns these links into arXiv links or direct Zenodo records for the
-catalogued editions. The numbered reading list keeps the local paper pages.
+opens with a seven-part route from multiple covers to the missing normal line
+on a quintic. Edit `content/universal-curve-counting-guide.html` for the story,
+the question of identity and the short reading path. Keep the detailed arguments
+in `content/universal-curve-counting-topics.html`. The four illustrated guides
+open in place, so links to individual calculations retain their original URLs.
+Link each listed paper in the prose using `/papers/<slug>/`. With
+`inline_archives` enabled the editorial build checks coverage across all three
+fragments and turns the links into arXiv links or direct Zenodo records for
+the catalogued editions. The numbered list keeps the local paper pages.
 The parent guide keeps the transition examples at `#universal-curve-counting`.
-The nine margin figures are in the section headers. For the quartics, torus,
-order-four graph and four-node lift table, `tools/curve_figures.py` generates
-the SVG geometry at build time. Test the guide with
+
+Edit `content/universal-curve-counting-experiment.html` for the three experiments.
+The equatorial lifts for the map z ↦ zᵈ are in `assets/universal-curve-counting.js`.
+Keep the degree-two universal class comparison distinct from the compact
+genus-ten quartic example. The reflection rows come from Ω₃ in genus two with
+both auxiliary variables set to one, at the leading q power and two powers
+later. Translate the weights by nine for degrees 2 and 0. The first coefficient
+alone fixes the only possible centre. `tools/curve_figures.py` generates the
+sphere, weights, quartics, torus, order-four graph and four-node lift table.
+Test all fifteen margin figures, the experiments and the four topic routes with
 `node tools/check-universal-curve-counting.cjs http://127.0.0.1:8000`.
 The two-circle introduction belongs to
 Physics. The mathematical papers in `CIRCLE_MATH` in `tools/build-editorial.py`
