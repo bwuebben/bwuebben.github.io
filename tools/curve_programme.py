@@ -1,7 +1,7 @@
 """Build the cross-programme guide without changing papers' existing subject homes."""
 from hashlib import sha256
 from html import escape
-from math import atan2, cos, exp, sin, sqrt, tan, tau
+from math import atan2, cos, erfc, exp, pi, sin, sqrt, tan, tau
 from pathlib import Path
 import re
 
@@ -13,10 +13,10 @@ FEATURED = [
     ("dirac-hilbert-schemes", "Normalizable states on the resolved space"),
     ("witten-genus-two-double", "Why spin raising needs a filtration"),
     ("framed-wall-scattering", "What a disappearing particle leaves behind"),
+    ("four-bound-states-fi-wall", "Why four states stay bound"),
     ("integral-generators-threefold-curves", "Why the elementary contributions are integral"),
     ("all-orders-circle-exchange", "The identity a mirror duality must explain"),
     ("ordinary-classes-hilbert-schemes", "The singlet detected at infinity"),
-    ("two-quaternionic-branches", "When two transverse vacua give no bound state"),
 ]
 
 # Reading order across subject guides. Keep the lecture and survey at the top of the page.
@@ -262,6 +262,82 @@ def torus():
       </svg>"""
 
 
+def heat_plot(bound):
+    """Finite-window heat difference on two rays, initially beta=16, R=1.
+
+    Provide a complete static plate with no script. Each time slice uses a
+    local origin so the script changes only the profile and detector position.
+    See What belongs to a curve?, 5th edition, section 2.
+    """
+    tag, title = ("bound", "One bound state") if bound else ("free", "Continuum alone")
+    beta, reach = 16, 1
+
+    def tail(r, b, m):
+        return exp(-2*m*r) * erfc(2*r/sqrt(b) - m*sqrt(b)/2) / 2
+
+    def density(r, b):
+        if not bound:
+            return 4 * exp(-4*r*r/b) / sqrt(pi*b)
+        return (4 * exp(-4*r*r/b-b/4) / sqrt(pi*b)
+                + 2 * (tail(r, b, 1) - tail(r, b, -1)))
+
+    captured = 1 - sum(tail(reach, beta, m) for m in ((1,-1) if bound else (0,0)))
+    percent = f"{100*captured:.1f}%"
+    rows = []
+    for i in range(21):
+        b = beta**(i/20)
+        points = ' '.join(f'{j*4.5:g},{-44*density(j/20, b):.2f}' for j in range(81))
+        profile = f"M{points}V0H0Z"
+        rows.append(f'<path class="heat-slice" transform="translate({90-i*4.5:g} {3.6*i-72:.1f})" '
+                    f'd="{profile}"/>')
+    ticks = ''.join(f'<path d="M{90*i},0v6"/><text x="{90*i}" y="23">{i}</text>' for i in range(5))
+    grid = ''.join(f'M{i*22.5:g} 0l90 -72' for i in range(17))
+    return f"""<figure class="heat-plot heat-{tag}" data-model="{tag}">
+      <figcaption>
+        <h3>{title}</h3>
+        <div class="heat-reading"><span>In range</span> <b>{percent}</b></div>
+      </figcaption>
+      <svg viewBox="0 0 490 249" role="img" aria-labelledby="{tag}-title {tag}-desc">
+        <title id="{tag}-title">Heat density with {'one bound state' if bound else 'only scattering states'}</title>
+        <desc id="{tag}-desc">At time 16, the detector covers one unit and sees {percent} of a total of one.</desc>
+        <defs>
+          <path id="{tag}-now" class="heat-profile" d="{profile}"/>
+          <clipPath id="{tag}-window"><rect class="heat-window" x="0" y="-140" width="90" height="142"/></clipPath>
+          <linearGradient id="{tag}-tint" x2="0" y2="1">
+            <stop stop-color="currentColor" stop-opacity=".65"/>
+            <stop offset="1" stop-color="currentColor" stop-opacity=".18"/>
+          </linearGradient>
+          <pattern id="{tag}-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+            <path d="M0 0V5" stroke="currentColor" stroke-width="1.2" opacity=".65"/>
+          </pattern>
+        </defs>
+        <g transform="translate(19 211)">
+          <path d="M0 0l90 -72h360l-90 72Z" class="heat-bed"/>
+          <path d="{grid}" class="heat-grid"/>
+          <g class="heat-history">{''.join(rows[:-1])}</g>
+          <use href="#{tag}-now" class="heat-ghost"/>
+          <g clip-path="url(#{tag}-window)">
+            <use href="#{tag}-now" fill="url(#{tag}-tint)"/>
+            <use href="#{tag}-now" fill="url(#{tag}-hatch)"/>
+          </g>
+          <use href="#{tag}-now" class="heat-outline"/>
+          <text class="heat-note" x="450" y="-158" text-anchor="end" aria-hidden="true"></text>
+          <g class="heat-axis">
+            <path d="M0 0H452m-6 -4l6 4 -6 4"/>{ticks}
+            <text x="428" y="23">Distance</text>
+          </g>
+          <g class="heat-gate" transform="translate(90 0)">
+            <path d="M0 0V-130M-8 -130H8"/>
+            <circle class="heat-bead" cy="{-44*density(reach, beta):.2f}" r="5"/>
+            <path class="heat-grip" d="M-6 0L0 6 6 0 0 -6Z"/>
+          </g>
+        </g>
+      </svg>
+      <div class="heat-meter" aria-hidden="true"><span style="width:{percent}"></span></div>
+      <div class="heat-total">All space at any finite time <b>1</b></div>
+    </figure>"""
+
+
 def horn():
     """Sections of the probability horn at initial stretch L=4, with 48 units per axial step."""
     def rings(start, length, count):
@@ -325,6 +401,7 @@ def build(page, papers, write, subject_groups):
         for slug, role in FEATURED
     )
     body = source.replace("{{RIBBON}}", art).replace("{{QUESTIONS}}", contents).replace("{{STUDIES}}", studies)
+    body = body.replace("{{BOUND}}", heat_plot(True)).replace("{{CONTINUUM}}", heat_plot(False))
     body = body.replace("{{COLLISION}}", collision())
     body = body.replace("{{TORUS}}", torus()).replace("{{HORN}}", horn())
     body = body.replace("{{PAPER_GROUPS}}", paper_groups(papers, subject_groups))
@@ -334,6 +411,6 @@ def build(page, papers, write, subject_groups):
         return f'/{name}?v={sha256((ROOT / name).read_bytes()).hexdigest()[:12]}'
 
     page(f"research/{SLUG}/index.html", "Curves, Particles and Symmetry",
-         "How does a geometric class become a particle? Follow two membranes wrapped around a genus-two curve. What could tell us whether they bind, and what survives when they come apart?",
+         "Can a bound state and a continuum give the same count? Try a detector on two half-lines, then ask what could tell us whether two wrapped membranes bind.",
          body, extra=f'<link rel="stylesheet" href="{asset("css")}">\n<script defer src="{asset("js")}"></script>',
          cls="curve-programme")

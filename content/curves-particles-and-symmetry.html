@@ -3,16 +3,66 @@
     <p class="kicker"><a href="/research/">Research Programs</a> &nbsp; / &nbsp; Focused guide</p>
     <h1>Curves, Particles <br>and <em>Symmetry</em></h1>
     <p class="big-question">How are new particles born?</p>
-    <p class="curve-aim">Gopakumar and Vafa taught us how the geometry of curves can encode the properties of particles. We would like to understand how a geometric class becomes a particle, when that particle remains bound, and what becomes of its geometric identity when it falls apart.</p>
+    <p class="curve-aim">Gopakumar and Vafa taught us how the geometry of curves encodes a protected count of particles. Suppose we knew that count exactly. Could we tell whether a new particle had formed?</p>
     <div class="opening-prose">
-      <p>In M-theory, a membrane wrapped around a tiny curve looks like a particle. Now wrap two membranes around the same curve.</p>
-      <p>Could we tell whether they bind by weighing them? In the case I study, a bound pair would weigh exactly as much as the two membranes far apart and at rest.</p>
-      <p>The curve has two handles. When we count it twice, its geometry gives us <a href="#states">ten classes</a>. Which of them, if any, describe a bound pair?</p>
+      <p>We began by asking <em>why certain curve counts are integers.</em></p>
+      <p>We then asked <em>what those integers count.</em></p>
+      <p>We are now asking whether the same count can describe <em>fundamentally different physical realities</em>, and what mathematics and physics would allow us to tell them apart.</p>
     </div>
-    <nav class="curve-jumps" aria-label="Explore the programme"><a class="quiet-link" href="#conjectures">Three conjectures ↓</a><a class="quiet-link" href="#contents">Five questions ↓</a><a class="quiet-link" href="#research-papers">Papers ↓</a></nav>
+    <nav class="curve-jumps" aria-label="Explore the programme"><a class="quiet-link" href="#experiment">Try the experiment ↓</a><a class="quiet-link" href="#conjectures">Three conjectures ↓</a><a class="quiet-link" href="#contents">Five questions ↓</a><a class="quiet-link" href="#research-papers">Papers ↓</a></nav>
   </div>
   <img src="/assets/illustrations/genus-two-curve.svg" alt="A curve with two handles" width="550" height="380">
 </header>
+
+<section class="heat-study" id="experiment" aria-labelledby="heat-title">
+  <p class="kicker">An experiment on two half‑lines</p>
+  <h2 id="heat-title">Two ways to count to one</h2>
+  <p class="heat-lead">One quantum system has a single bound state. The other has none. Yet at every finite time, if we add up the signal over all space, the protected count is <em>one</em> in both. What will a detector of fixed range see?</p>
+  <div class="heat-plate">
+    <div class="heat-pair">
+      {{BOUND}}
+      {{CONTINUUM}}
+    </div>
+    <div class="heat-tools" hidden>
+      <div class="heat-dial">
+        <label for="heat-time">Observation time <i>β</i></label>
+        <output for="heat-time" id="heat-time-value" aria-live="off">16</output>
+        <input type="range" id="heat-time" min="0" max="121" value="40" aria-describedby="heat-prompt">
+      </div>
+      <div class="heat-dial">
+        <label for="heat-reach">Detector range <i>R</i></label>
+        <output for="heat-reach" id="heat-reach-value" aria-live="off">1.00</output>
+        <input type="range" id="heat-reach" min="0" max="81" value="20" aria-describedby="heat-prompt">
+      </div>
+      <div class="heat-playback">
+        <button type="button" id="heat-play"><span aria-hidden="true"></span><span>Let time pass</span></button>
+        <button type="button" id="heat-reset">Reset</button>
+      </div>
+    </div>
+    <div class="heat-result" hidden>
+      <div>
+        <p class="heat-prompt" id="heat-prompt">Move either slider to the end for infinity. Which limit do you take first?</p>
+        <div class="heat-order">
+          <button type="button" data-first="time" aria-pressed="false">Time first</button>
+          <button type="button" data-first="range" aria-pressed="false">Range first</button>
+        </div>
+      </div>
+      <p class="heat-verdict" role="status" aria-atomic="true"></p>
+    </div>
+  </div>
+  <p class="heat-key">Read the curves from back to front in order of increasing Euclidean time. The gold marker sets the detector’s reach. The shaded area shows what it sees within the drawing. Both systems extend to infinity.</p>
+  <noscript><p>At time 16 a detector reaching one unit sees 86.5% in the first system and 52.0% in the second. Wait indefinitely at this range and the readings approach 86.5% and zero. If the detector covers all space from the outset, both readings stay at 100%.</p></noscript>
+  <details class="heat-math">
+    <summary>What is the detector measuring?</summary>
+    <div>
+      <p>On each of two half-lines, subtract the odd heat density from the even one. Add the two differences at distance <i>r</i> from the ends. This is the signal. The detector integrates it from zero to <i>R</i>. The time <i>β</i> is Euclidean time. Waiting longer suppresses contributions from positive energies.</p>
+      <p>In the first system the two boundary parameters are +1 and −1. At late times the bound state contributes a fraction 1 − exp(−2<i>R</i>) within reach. In the second both parameters are zero. The signal spreads over a distance proportional to √<i>β</i>. The detector sees erf(2<i>R</i>/√<i>β</i>), which tends to zero at every fixed range.</p>
+      <p>Take the range to infinity first and both totals stay one. Take time to infinity first and then extend the range. Only the bound state remains. The two orders of limits answer different questions.</p>
+      <p><a href="what-belongs-to-a-curve.pdf#page=5">Calculation in the survey, §2 ↗</a></p>
+    </div>
+  </details>
+  <p class="heat-takeaway">Here we can solve both systems exactly. Even the full history of the total count cannot tell us whether a particle is bound. Could the same ambiguity arise for two membranes wrapped around a curve?</p>
+</section>
 
 <section class="curve-readings" id="readings" aria-label="Lecture, survey and film">
   <a href="curves-particles-and-symmetry.pdf" type="application/pdf">
@@ -42,24 +92,25 @@
 
 <section class="conjectures" id="conjectures" aria-labelledby="conjecture-title">
   <h2 id="conjecture-title">Three fundamental conjectures</h2>
-  <p class="conjecture-intro">The geometry of the curve taken twice gives ten classes. In a proposed quantum model, a Dirac equation gives ten independent normalizable wavefunctions. Group each set by internal weight and in both cases you get <a href="#states">three, four and three</a>.</p>
+  <p class="conjecture-intro">In M-theory a membrane wrapped around a tiny curve looks like a particle. Wrap two around the same curve. Could we tell whether they bind by weighing them? In the case I study, a bound pair would weigh exactly as much as the two membranes far apart and at rest.</p>
+  <p class="conjecture-intro">The curve has two handles. Count it twice and in one refinement its geometry gives us <a href="#states">ten classes</a>. In a proposed quantum model, a Dirac equation gives ten independent normalizable wavefunctions. Group each set by internal weight and in both cases you get <a href="#states">three, four and three</a>.</p>
   <p class="conjecture-intro">We can change the basis of the four wavefunctions in the middle without changing a single count. If I put my finger on one of the four classes in that row, which wavefunction should I prepare?</p>
   <div class="conjecture-list">
     <article id="mirror-symmetry">
-      <h3>Why do two circles give the same answer?</h3>
+      <h3>Why do two ways of counting agree?</h3>
       <p class="conjecture-name">Three-dimensional mirror symmetry</p>
-      <p>Exchange two circles of rotations around a curve and an integer in the count becomes a rotation weight. For balanced local curves of positive genus the <a href="#circles">two indices agree</a> after a shift. I conjecture that this identity reflects a mirror duality between the theory on the wrapped membrane and a Rozansky–Witten model.</p>
+      <p>Exchange two circles of rotations around a curve and an integer in the count becomes a rotation weight. For balanced local curves of positive genus the <a href="#circles">two indices agree</a> after a shift. I conjecture that three-dimensional mirror symmetry explains this exchange, including the information we can see only by varying the geometry.</p>
       <details>
         <summary>A test for the duality</summary>
         <p>The <a href="/papers/all-orders-circle-exchange/">identity holds in every positive degree</a>, even as a normal line varies over its whole family. Already in degree one a class associated with the theta divisor appears. Comparing numbers at each fixed line would miss it.</p>
-        <p>At a fixed line we can compare the individual terms of two gauge theories of membranes. For generic parameters in any rank, <a href="/papers/adhm-abjm-bethe-vacua/">each regular Bethe vacuum</a> in one theory has a partner in the other with the same handle weight. In rank two these weights also give the two diagram factors in the curve count.</p>
-        <p>The <a href="/papers/stable-pair-bethe-families/">family calculation</a> follows each vacuum as the rotation weight varies. In degree one the derivative of the logarithm of the flux operator recovers the theta term. In every positive degree the derivatives of the flux and handle operators give the Chern character in rational Chow. Can the proposed mirror duality explain why the wrapped membrane supplies these operators?</p>
+        <p>At a fixed line we can compare the individual terms of two three-dimensional gauge theories, ADHM and ABJM. For generic parameters in any rank, <a href="/papers/adhm-abjm-bethe-vacua/">each regular Bethe vacuum</a> in one theory has a partner in the other with the same handle weight and three matching flux operators. In rank two these weights also give the two diagram factors in the curve count.</p>
+        <p>The <a href="/papers/stable-pair-bethe-families/">family calculation</a> follows each vacuum as the rotation weight varies. In degree one the negative logarithmic derivative of the flux operator recovers the theta term. In every positive degree the derivatives of the flux and handle operators give the Chern character in rational Chow. Can the proposed mirror duality explain why the wrapped membrane supplies these operators?</p>
       </details>
     </article>
     <article id="wrapped-membrane">
-      <h3>Which quantum system supplies the states?</h3>
+      <h3>Which theory prepares the states?</h3>
       <p class="conjecture-name">Wrapped-membrane–<wbr>Rozansky–Witten correspondence</p>
-      <p>When <a href="#collision">two points meet</a>, the Hilbert scheme remembers the line along which they approached each other. I conjecture that a Rozansky–Witten model on this space describes the protected states of wrapped membranes.</p>
+      <p>When <a href="#collision">two points meet</a>, the Hilbert scheme remembers the line along which they approached each other. I conjecture that the protected sector of the wrapped membranes admits a description by a Rozansky–Witten model on this space. Can the microscopic theory tell us how to turn a geometric class into a particular wavefunction?</p>
       <details>
         <summary>A test for the correspondence</summary>
         <p>Can the membrane theory specify how to prepare a state from a point on the curve? It must also fix the line bundle in the Dirac equation. For three points in genus two, <a href="/research/geometry/from-curve-counts-to-harmonic-forms/#periods">changing the determinant power</a> from zero to −1 changes the answer from 173 states to 429.</p>
@@ -103,6 +154,18 @@
     <p>There are two families of these curves, one for each direction. They meet at the original curve counted twice, the <em>double</em>. How much of the count belongs to the double and how much to the moving curves?</p>
     <p>Rotate both normal directions together and you get one answer. Rotate them oppositely and you get another. Subtract the first answer from the second. The difference is <a href="what-belongs-to-a-curve.pdf#page=3">−2 times the elementary genus-four contribution</a>. Each family accounts for one copy. The sign comes from the orientation in the comparison.</p>
     <p>Why prefer one rule? With equal rotation weights, a proposed universal product can require <a href="/papers/universal-integrality-counterexample/">fractional exponents</a>. With opposite weights and equal normal degrees I proved that the <a href="/papers/integral-generators-threefold-curves/">exponents are integers</a> for smooth projective Calabi–Yau threefolds. Could the −2 itself be telling us something about particles?</p>
+    <aside class="two-signs" id="two-minus-twos" aria-labelledby="sign-title">
+      <h3 id="sign-title">Why are there two minus twos?</h3>
+      <p>After we subtract what charge one already predicts, the <a href="what-belongs-to-a-curve.pdf#page=14">answer for opposite rotations</a> has three terms. Each extra power of <i>s</i> adds one handle.</p>
+      <div class="genus-sum" role="img" aria-label="Minus two s in genus two, plus eight s squared in genus three, minus two s cubed in genus four">
+        <span><b>−2<i>s</i></b>Genus two</span>
+        <span><b>+ 8<i>s</i>²</b>Genus three</span>
+        <span><b>− 2<i>s</i>³</b>Genus four</span>
+      </div>
+      <p>Here <i>s</i> = 4 sin²(<i>u</i>/2), where <i>u</i> measures the background graviphoton field.</p>
+      <p><strong>The first −2 cancels a forbidden term.</strong> A particle of charge one going twice around the space-time circle contributes 2<i>s</i> − ½<i>s</i>². But a connected double cover of our curve needs at least three handles. The −2<i>s</i> cancels the unwanted 2<i>s</i>. Gopakumar and Vafa had already asked what could produce this cancellation. Bryan and Pandharipande already found <a href="https://arxiv.org/pdf/math/0009025#page=32">the coefficients −2 and 8</a>.</p>
+      <p><strong>The second −2 depends on which curves we include.</strong> Change back to equal rotations and the genus-four term disappears. The other two terms stay. Can we identify the states that carry this second −2?</p>
+    </aside>
     <details id="balance">
       <summary>Why choose opposite rotations and equal degrees?</summary>
       <p><a href="https://arxiv.org/abs/2308.02948">John Pardon</a> asked whether one could write the universal answer as a product of integer powers of model series, one series for each genus. The choice of rotations and the degrees of the two normal lines enter the model.</p>
@@ -213,7 +276,7 @@
         <mrow><mo>(</mo><mi>t</mi><mo>+</mo><msup><mi>t</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>)</mo></mrow><mo>+</mo><mn>4</mn><mo>.</mo>
       </math>
       <p>The powers of <i>q</i> tell us the column and the powers of <i>t</i> the row. The four classes in the centre have weight zero in both variables.</p>
-      <p>The massless choice <i>y</i><sub>1</sub> = <i>y</i><sub>2</sub> = 1 gives a different expression. At <i>t</i> = −1 the two answers agree. The signed count alone cannot tell us which table to use.</p>
+      <p>The massless choice <i>y</i><sub>1</sub> = <i>y</i><sub>2</sub> = 1 gives a different expression. At <i>q</i> = <i>t</i> = 1 the two expressions give 10 and 2. The second number is a signed sum. At <i>t</i> = −1 the two answers agree for every <i>q</i>. The signed count alone cannot tell us which table to use.</p>
     </details>
     <p>Read the table by rows. The top row has one class at each of the weights −2, 0 and 2. These are the three weights of spin one in our convention, a <em>triplet</em>. The bottom row gives a second triplet with the opposite internal weight. Between them are four spin-zero <em>singlets</em>. That makes ten.</p>
     <h3>Start with the curve</h3>
@@ -333,32 +396,46 @@
     </figure>
   </header>
   <div>
-    <p>Let’s return to the scales. A hydrogen atom weighs a little less than a free proton and electron together. Why would a bound pair of membranes weigh exactly as much as two free ones?</p>
+    <p>Let’s return to the question of mass. A hydrogen atom weighs a little less than a free proton and electron together. Why would a bound pair of membranes weigh exactly as much as two free ones?</p>
     <p>Suppose a membrane wrapped around the curve is as light as supersymmetry allows for its charge. Such a state is called BPS. Wrap two identical membranes in the same direction. A BPS particle carrying twice the charge would weigh exactly as much as the two at rest, far apart.</p>
     <p>We have to look at the motion of one membrane relative to the other. Can we find a <a href="what-belongs-to-a-curve.pdf#page=34">normalizable state</a> at the very energy at which the two can separate?</p>
     <h3 id="framed-model">What becomes of the six charged states?</h3>
     <p>There is a related quantum system in which we can follow both triplets. It has an extra field, called a framing. In the sector studied in the <a href="/papers/framed-wall-scattering/">framed U(2) model</a> there is one normalizable spin-one triplet at each of the two internal weights +1 and −1 for every positive value of the binding parameter. At zero, neither survives as a normalizable ground state.</p>
     <p>I prepare a state in one triplet and suddenly switch off the binding. Can you tell which triplet I chose? The entire energy distribution is identical in the two cases. Yet near threshold the waves escape in opposite directions along a field coordinate. Its sign remembers the choice. The states and their images under the supercharge select the <a href="curves-particles-and-symmetry.pdf#page=12">reflecting boundary condition</a> that keeps the waves apart.</p>
     <p>What if I choose one of the <a href="/papers/four-bound-states-fi-wall/">four neutral singlets</a> instead? All four stay bound. They account for every normalizable ground state at zero binding parameter. Put a detector in a small ball around the origin of field space and keep it there. As the initial binding tends to zero, its chance of seeing a triplet goes to zero. Its chance of seeing a singlet stays positive.</p>
-    <p>After the switch, all ten states have the same mean energy. For a singlet, almost every measurement now gives zero. The rare positive readings account for the mean. Turning off the binding leaves the framing in place. We still have to derive the dynamics of the two wrapped membranes themselves.</p>
+    <p>After the switch, all ten states have the same mean energy. For a singlet, the probability of a zero reading tends to one as the initial binding tends to zero. The rare positive readings account for the mean. Turning off the binding leaves the framing in place. We still have to derive the dynamics of the two wrapped membranes themselves.</p>
     <details>
       <summary>What can go wrong at the binding threshold?</summary>
       <p>On Eguchi–Hanson space, create and annihilate a fermion between two normalizable ground states. Add the two orders of the operations. Keeping only intermediate ground states gives twice the equal-time answer in the large detector limit. The <a href="/papers/threshold-matrix-elements/">missing contribution</a> comes from continuum states with energies arbitrarily close to zero. Double the detector range and the time needed to reach the same point on the limiting curve grows fourfold.</p>
       <p>Even the existence of a ground state can be deceptive. In a <a href="/papers/two-quaternionic-branches/">model with two intersecting branches</a>, freeze a point away from the crossing on either branch. The transverse oscillator has a supersymmetric ground state. Let both coordinates move and there is no normalizable ground state anywhere, even at the crossing. This conclusion depends on the interaction and measure in that model.</p>
     </details>
-    <h3>Where did the minus two go?</h3>
-    <p>At the beginning we found <a href="#integers">two families of genus-four curves</a>. Now take the signed count of the ten and restore the common factor. The two triplets together contribute exactly <a href="what-belongs-to-a-curve.pdf#page=16">−2 to the genus-four coefficient</a>. Can the theory of the wrapped membranes produce this number from normalizable relative states? Or could waves free to separate contribute to the same count?</p>
-    <p>Even a correct answer of −2 would leave us with work to do. We would have to find a triplet at each of the two opposite weights. In the framed model I can choose a basis of cycles on the curve and <a href="what-belongs-to-a-curve.pdf#page=26">calibrate four sources</a> to prepare the four singlets. With a phase reference, the four local measurements recover the relative amplitudes in the threshold limit. Could the membrane theory itself tell me which wavefunction to prepare for a class in the centre of the table?</p>
+    <h3 id="missing-six">Where did the minus two go?</h3>
+    <p>Remember the <a href="#two-minus-twos">two minus twos</a>. In the refinement that gives our ten classes, the triplets account for <a href="what-belongs-to-a-curve.pdf#page=16">the entire genus-four term</a>. Precisely those six states escape in the framed model. If we kept only the four survivors, even the cancellation required by winding in genus two would fail.</p>
+    <p>What could account for the answer in the theory of two closed wrapped membranes? There are <a href="what-belongs-to-a-curve.pdf#page=34">three possibilities worth distinguishing</a>.</p>
+    <dl class="binding-possibilities">
+      <dt>The particles bind.</dt>
+      <dd>We should find a normalizable triplet at each of the two opposite internal weights. Can we prepare them and detect them in a fixed region?</dd>
+      <dt>The continuum contributes.</dt>
+      <dd>The membranes can separate. Could the scattering waves still supply the missing terms in the count? The <a href="#experiment">two half-lines</a> show how a signal can survive integration even as it disappears locally.</dd>
+      <dt>Only the sum over curves has physical meaning.</dt>
+      <dd>Perhaps we assigned a contribution to the double that belongs elsewhere in the same class. Can we follow it as the <a href="#moving-curves">support moves</a>?</dd>
+    </dl>
+    <p>These mechanisms could coexist. We still have to derive what the membrane theory actually counts. Even a perfect match with the number −2 would leave a question about each individual state.</p>
+    <p>In the framed model I can choose a basis of cycles on the curve and <a href="what-belongs-to-a-curve.pdf#page=26">calibrate four sources</a> to prepare the four singlets. With a phase reference, four local measurements recover their relative amplitudes at threshold. Could the membrane theory itself tell me which wavefunction to prepare for a class in the centre of the table?</p>
     <p>And if the membranes come apart, could we tell from the outgoing waves which geometric class we started with?</p>
-    <p class="closing-question">Have we been following the same ten states all along?</p>
     <a class="quiet-link" href="/research/physics/#topological-strings">Topological strings and curve counting ↗</a>
   </div>
+  <footer class="curve-coda">
+    <p>Enumerative geometry gives us an extraordinarily precise answer to a physical question. We are trying to understand how nature produces that answer.</p>
+    <p>Does the geometry tell us that a particle exists? Can it tell us how to prepare one? And if the particle ceases to bind, where does the information that once distinguished it go?</p>
+    <p class="closing-question">How much of the identity of a geometric object survives its passage into physics?</p>
+  </footer>
 </section>
 
 <section class="curve-studies" id="research-papers">
   <p class="kicker">Further reading</p>
   <h2>Eight papers to start with</h2>
-  <p class="reading-intro">The first two papers arrive at the ten from opposite directions. The next two ask how to recognize spin and how to follow a state when the binding disappears. The full list below includes the work on integral counts, symmetry and moving curves.</p>
+  <p class="reading-intro">The first two papers arrive at the ten from opposite directions. The next three ask how to recognize spin, follow the six states that escape and identify the four that stay bound. The full list below includes the work on integral counts, symmetry and moving curves.</p>
   <ol>{{STUDIES}}</ol>
   <details id="complete-list">
     <summary>All papers in this programme <span>Grouped by subject</span></summary>

@@ -697,13 +697,23 @@ positions of the six-qubit experiment.
 
 The [programme guide](research/curves-particles-and-symmetry/) connects the
 Calabi–Yau, Geometry and Physics guides. Each paper keeps its existing catalogue
-home. Edit the two-point collision, three conjectures and five questions about the genus-two double in
+home. Edit the detector experiment, two-point collision, three conjectures and
+five questions about the genus-two double in
 `content/curves-particles-and-symmetry.html`
 and the shared homepage and Research feature in `content/curve-programme-feature.html`.
-The editorial build calls `tools/curve_programme.py` to draw the collision,
+The editorial build calls `tools/curve_programme.py` to draw the heat profiles, collision,
 Möbius strip, torus and probability horn and to assemble the contents and reading lists.
 The determinant chains are inline SVG in the guide source. The figures remain readable
 without scripting. Interactive controls are enabled by `assets/curves-particles-and-symmetry.js`.
+
+The experiment uses the paired half-lines in §2 of the fifth survey edition.
+Each plot shows the even minus odd heat density summed over the two rays.
+Keep the Python illustration at β = 16 and R = 1 in sync with the interactive
+starting values. The sliders use β = 2^(t/10) and R = r/20, with a separate
+infinite endpoint on each. Integrate analytically and retain the order of the
+limits. Time first gives 1 and 0. Range first gives 1 and 1. These are
+properties of the half-line models. The wrapped-membrane problem remains open.
+
 The torus exchanges the roles of the exponents of x⁻²y with a shift of two.
 The chains show multiplication before and after passing to the associated graded.
 The horn displays the rescaled limiting density in the framed model. The opening

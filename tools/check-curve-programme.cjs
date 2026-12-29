@@ -8,6 +8,88 @@ const route = '/research/curves-particles-and-symmetry/';
 const url = new URL(route, origin).href;
 const title = 'Curves, Particles and Symmetry';
 
+async function testDetector(page) {
+  const plate = page.locator('#experiment');
+  await page.locator('.curve-jumps [href="#experiment"]').click();
+  assert.equal(page.url(), url+'#experiment');
+  const time = plate.locator('#heat-time'), range = plate.locator('#heat-reach');
+  const play = plate.locator('#heat-play'), reset = plate.locator('#heat-reset');
+  const readings = plate.locator('.heat-reading b');
+  const values = async (bound, free) => {
+    assert.deepEqual(await readings.allTextContents(), [bound,free]);
+    for (const slider of [time,range]) {
+      const spoken = await slider.getAttribute('aria-valuetext');
+      assert.ok(spoken.includes(bound) && spoken.includes(free));
+    }
+  };
+  await values('86.5%', '52.0%');
+  // Samples evaluated with Python math.erfc from section 2 of the survey.
+  for (const [t,r,b,f] of [[0,20,'99.6%','99.5%'], [10,5,'47.0%','38.3%'],
+    [21,15,'82.2%','69.4%'], [60,40,'98.2%','52.0%'], [120,1,'9.5%','0.2%'],
+    [120,80,'>99.9%','14.0%']]) {
+    await time.fill(String(t));
+    await range.fill(String(r));
+    await values(b,f);
+  }
+  assert.equal(await plate.locator('#heat-time-value').textContent(), '4,096');
+  await range.press('Home');
+  await values('0.0%', '0.0%');
+  await reset.click();
+  for (const svg of await plate.locator('svg').all()) {
+    await svg.scrollIntoViewIfNeeded();
+    const [start,end] = await svg.evaluate(el => [109,176.5].map(x => {
+      const p = new DOMPoint(x,165).matrixTransform(el.getScreenCTM());
+      return {x:p.x,y:p.y};
+    }));
+    await page.mouse.move(start.x,start.y);
+    await page.mouse.down();
+    await page.mouse.move(end.x,end.y,{steps:5});
+    await page.mouse.up();
+    await values('97.1%','78.4%');
+    assert.deepEqual(await plate.locator('.heat-window').evaluateAll(nodes =>
+      nodes.map(n=>n.width.baseVal.value)),[157.5,157.5]);
+    await reset.click();
+  }
+  for (const order of ['time','range']) {
+    const timeFirst = order === 'time';
+    const first = timeFirst ? time : range, second = timeFirst ? range : time;
+    const preset = plate.locator('[data-first="'+order+'"]');
+    await first.press('End');
+    if (timeFirst) await values('86.5%','0.0%');
+    else await values('100.0%','100.0%');
+    await second.press('End');
+    await values('100.0%',timeFirst ? '0.0%' : '100.0%');
+    assert.equal(await preset.getAttribute('aria-pressed'),'true');
+    assert.equal(await plate.locator('.heat-gate[visibility="hidden"]').count(),2);
+    await reset.click();
+    await preset.click();
+    await values('100.0%',timeFirst ? '0.0%' : '100.0%');
+    assert.match(await plate.locator('.heat-verdict').textContent(),timeFirst ? /^One and zero/ : /^One and one/);
+    await reset.click();
+  }
+  await play.click();
+  await page.waitForFunction(() => document.querySelector('#heat-time').valueAsNumber > 40);
+  await play.click();
+  const paused = await time.inputValue();
+  assert.ok(+paused > 40 && +paused < 121);
+  assert.equal(await play.innerText(),'Let time pass');
+  await time.fill('119');
+  await play.click();
+  await page.waitForFunction(() => document.querySelector('#heat-time').value === '121');
+  await values('86.5%','0.0%');
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.getByRole('button',{name:'Start again',exact:true}).click();
+  await values('99.6%','99.5%');
+  await play.click();
+  await values('86.5%','0.0%');
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  await reset.click();
+  await values('86.5%','52.0%');
+  await plate.locator('summary').press('Enter');
+  assert.ok(await plate.locator('a[href="what-belongs-to-a-curve.pdf#page=5"]').isVisible());
+  await plate.locator('summary').press('Enter');
+}
+
 async function run(browser) {
   const page = await browser.newPage();
   const errors = [];
@@ -24,22 +106,28 @@ async function run(browser) {
     links.map(a=>a.hash.slice(1))), chapters);
   assert.deepEqual(await page.locator('.question').evaluateAll(sections =>
     sections.map(section=>section.id)), chapters);
-  const sameTen = 'Have we been following the same ten states all along?';
-  assert.equal(await page.getByText(sameTen, {exact:true}).count(), 1);
-  assert.equal(await page.locator('#membranes .closing-question').textContent(), sameTen);
+  const finalQuestion = 'How much of the identity of a geometric object survives its passage into physics?';
+  assert.equal(await page.getByText(finalQuestion, {exact:true}).count(), 1);
+  assert.equal(await page.locator('#membranes .closing-question').textContent(), finalQuestion);
   const surface = page.locator('.curve-opening img');
   assert.equal(await surface.getAttribute('alt'), 'A curve with two handles');
   assert.ok(await surface.evaluate(img => img.complete && img.naturalWidth > 0));
   const aim = page.locator('.curve-opening .big-question + .curve-aim');
   assert.ok(await aim.isVisible());
-  assert.match(await aim.textContent(), /^Gopakumar and Vafa .*how a geometric class becomes a particle, when that particle remains bound, and what becomes of its geometric identity when it falls apart\.$/);
-  assert.equal(await page.locator('.opening-prose a[href="#states"]').textContent(), 'ten classes');
+  assert.match(await aim.textContent(), /^Gopakumar and Vafa .*protected count of particles.*whether a new particle had formed\?$/);
+  assert.deepEqual(await page.locator('.opening-prose em').allTextContents(), [
+    'why certain curve counts are integers.', 'what those integers count.', 'fundamentally different physical realities'
+  ]);
+  assert.equal(await page.locator('#conjectures .conjecture-intro a[href="#states"]').first().textContent(), 'ten classes');
+  assert.deepEqual(await page.locator('#two-minus-twos .genus-sum b').allTextContents(),['−2s','+ 8s²','− 2s³']);
+  assert.equal(await page.locator('#membranes .binding-possibilities dt').count(),3);
+  await testDetector(page);
   assert.ok(await page.locator('#integers a[href="https://arxiv.org/pdf/hep-th/9812127#page=18"]').isVisible());
   assert.ok(await page.locator('#states a[href="https://arxiv.org/pdf/1507.02662#page=5"]').isVisible());
   assert.equal(await page.locator('.curve-opening input').count(), 0);
-  assert.equal(await page.locator('.curve-opening + #readings + .small + #conjectures + #contents').count(), 1);
+  assert.equal(await page.locator('.curve-opening + #experiment + #readings + .small + #conjectures + #contents').count(), 1);
   assert.deepEqual(await page.locator('.curve-jumps a').evaluateAll(links =>
-    links.map(a => a.hash)), ['#conjectures','#contents','#research-papers']);
+    links.map(a => a.hash)), ['#experiment','#conjectures','#contents','#research-papers']);
   assert.equal(await page.locator('h1').textContent(), title);
   assert.equal(await page.locator('h1 em').textContent(), 'Symmetry');
   assert.equal(await page.locator('h1 + .big-question').textContent(), 'How are new particles born?');
@@ -125,6 +213,8 @@ async function run(browser) {
   assert.equal(studies.length, 8);
   assert.deepEqual(studies.slice(0,2).map(href=>new URL(href).pathname),
     ['/papers/genus-two-double/', '/papers/dirac-hilbert-schemes/']);
+  assert.deepEqual(studies.slice(3,5).map(href=>new URL(href).pathname),
+    ['/papers/framed-wall-scattering/','/papers/four-bound-states-fi-wall/']);
   assert.equal(new Set(studies).size, studies.length);
   assert.ok(await starters.evaluateAll(links => links.every(link => link.firstElementChild.textContent.trim())));
   const catalogue = page.locator('#complete-list');
@@ -233,6 +323,11 @@ async function run(browser) {
   assert.ok(await page.locator('#ten-from-gauge-theory p:last-child').isVisible());
   for (const width of [320,375,390,520,521,620,740,741,768,820,821,950,951,960,1024,1440]) {
     await page.setViewportSize({width,height:800});
+    const frames = await page.locator('.heat-plot').evaluateAll(els => els.map(el=>el.getBoundingClientRect().toJSON()));
+    assert.ok(width <= 680 ? frames[1].top >= frames[0].bottom-1 : frames[1].left >= frames[0].right-1,
+      'Paired heat profiles at '+width+'px');
+    assert.ok(await page.locator('.heat-plot, .heat-tools, .heat-dial, .heat-result, .heat-order').evaluateAll(els =>
+      els.every(el=>el.scrollWidth<=el.clientWidth+1)), 'Detector controls at '+width+'px');
     const opening = await page.locator('.opening-prose').boundingBox();
     const drawing = await surface.boundingBox();
     const lead = await aim.boundingBox();
@@ -273,6 +368,11 @@ async function run(browser) {
   const plain = await browser.newPage({javaScriptEnabled:false, viewport:{width:360,height:780}});
   await plain.goto(url);
   assert.ok(await plain.locator('.curve-opening img').isVisible());
+  assert.equal(await plain.locator('#experiment svg:visible').count(),2);
+  assert.equal(await plain.locator('#experiment input:visible, #experiment button:visible').count(),0);
+  assert.deepEqual(await plain.locator('#experiment .heat-reading b').allTextContents(),['86.5%','52.0%']);
+  await plain.locator('#experiment summary').click();
+  assert.ok(await plain.locator('#experiment .heat-math a').isVisible());
   assert.ok(await plain.locator('#collision svg').isVisible());
   assert.ok(await plain.locator('#collision input').first().isHidden());
   await plain.locator('#collision summary').click();
@@ -291,14 +391,14 @@ async function run(browser) {
   assert.ok(await plain.locator('.split-weights').isVisible());
   await plain.locator('label[for=total-weight]').click();
   assert.ok(await plain.locator('.total-weights').isVisible());
-  for (const source of [...studies, '/papers/elementary-characters/', '/papers/del-pezzo-periods/',
+  for (const source of [...studies, '/papers/two-quaternionic-branches/', '/papers/elementary-characters/', '/papers/del-pezzo-periods/',
       '/', '/research/', '/research/calabi-yau/', '/research/calabi-yau/universal-curve-counting/', '/research/geometry/', '/research/physics/']) {
     await plain.goto(new URL(source,origin).href);
     const targets = await plain.locator('main a').evaluateAll(links => links.map(link=>link.href.split('#')[0]));
     assert.ok(targets.includes(url), 'Missing programme link from '+source);
   }
   assert.deepEqual(errors,[]);
-  console.log('Genus-two illustration, five questions and ten states, two-point collision, all three conjectures, guide links, both PDFs, film, both ribbon turns, circle exchange, determinant chains, probability horn, reduced motion, sixteen viewport widths, weights and script-free reading passed.');
+  console.log('Genus-two illustration, detector readings, dragging and both limit orders, five questions and ten states, two-point collision, all three conjectures, guide links, both PDFs, film, both ribbon turns, circle exchange, determinant chains, probability horn, reduced motion, sixteen viewport widths, weights and script-free reading passed.');
 }
 
 (async () => {

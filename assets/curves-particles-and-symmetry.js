@@ -171,3 +171,226 @@
   draw();
   figure.querySelector('.sketch-controls').hidden = false;
 })();
+
+// The paired half-lines in §2 of What belongs to a curve? β is heat
+// time, not real time. Integrate to the detector edge analytically,
+// independently of the mesh. The two infinite endpoints are ordered.
+(() => {
+  const root = document.querySelector('.curve-programme #experiment');
+  if (!root) return;
+  const find = selector => root.querySelector(selector);
+  const time = find('#heat-time'), reach = find('#heat-reach');
+  const clock = find('#heat-time-value'), radius = find('#heat-reach-value');
+  const play = find('#heat-play'), reset = find('#heat-reset');
+  const result = find('.heat-verdict');
+  const presets = root.querySelectorAll('[data-first]');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const plots = Array.from(root.querySelectorAll('.heat-plot'), figure => ({
+    bound: figure.dataset.model === 'bound',
+    svg: figure.querySelector('svg'),
+    slices: [...figure.querySelectorAll('.heat-slice'), figure.querySelector('.heat-profile')],
+    gate: figure.querySelector('.heat-gate'),
+    note: figure.querySelector('.heat-note'),
+    bead: figure.querySelector('.heat-bead'),
+    window: figure.querySelector('.heat-window'),
+    number: figure.querySelector('.heat-reading b'),
+    meter: figure.querySelector('.heat-meter span'),
+    desc: figure.querySelector('desc')
+  }));
+
+  // erfc(x) = Q(1/2, x²). Use a series for small x and a continued
+  // fraction for the tail, where subtracting erf from 1 loses accuracy.
+  function erfc(x) {
+    if (x < 0) return 2 - erfc(-x);
+    if (x > 27) return 0;
+    const z = x*x, factor = x * Math.exp(-z) / Math.sqrt(Math.PI);
+    if (z < 1.5) {
+      let term = 2, sum = term;
+      for (let i = 1; i <= 30 && term > 1e-16; ++i) {
+        term *= z / (i + 0.5);
+        sum += term;
+      }
+      return 1 - factor*sum;
+    }
+    let b = z + 0.5, c = 1e100, d = 1/b, h = d;
+    for (let i = 1; i <= 80; ++i) {
+      const a = -i * (i - 0.5);
+      b += 2;
+      c = b + a/c;
+      d = 1 / (b + a*d);
+      const step = c*d;
+      h *= step;
+      if (Math.abs(step - 1) < 2e-15) break;
+    }
+    return factor*h;
+  }
+
+  // For m = ±1 this is exp(-β/4) F_m(2r). The m=0 pair is Gaussian.
+  const tail = (r, s, m) => 0.5*Math.exp(-2*m*r)*erfc(2*r/s - m*s/2);
+  function density(r, beta, bound) {
+    if (beta === Infinity) return bound ? 2*Math.exp(-2*r) : 0;
+    const s = Math.sqrt(beta);
+    const free = 4*Math.exp(-4*r*r/beta) / (s*Math.sqrt(Math.PI));
+    return bound ? free*Math.exp(-beta/4) + 2*(tail(r,s,1) - tail(r,s,-1)) : free;
+  }
+  function inside(R, beta, bound, first) {
+    if (R === Infinity) return beta === Infinity && first === 'time' && !bound ? 0 : 1;
+    if (beta === Infinity) return bound ? -Math.expm1(-2*R) : 0;
+    if (!R) return 0;
+    const s = Math.sqrt(beta);
+    return bound ? 1 - tail(R,s,1) - tail(R,s,-1) : 1 - erfc(2*R/s);
+  }
+
+  function drawSurface(plot, beta) {
+    const last = plot.slices.length - 1;
+    plot.slices.forEach((path, i) => {
+      // The last finite tick is 2^12. At infinity only the front
+      // profile is replaced by the pointwise limit.
+      const b = i === last ? beta : Math.min(beta,4096)**(i/last);
+      let line = 'M';
+      for (let j=0; j<=80; ++j) {
+        line += (4.5*j) + ',' + (-44*density(j/20,b,plot.bound)).toFixed(2) + ' ';
+      }
+      path.setAttribute('d', line + 'V0H0Z');
+    });
+  }
+
+  let first = '', previousTime, frame, started, initial;
+  function render(order) {
+    const beta = time.value === time.max ? Infinity : 2**(time.valueAsNumber/10);
+    const R = reach.value === reach.max ? Infinity : reach.valueAsNumber/20;
+    const late = beta === Infinity, wide = R === Infinity;
+    if (late && wide) first = order || first || 'time';
+    else first = late ? 'time' : wide ? 'range' : '';
+    const t = late ? '∞' : beta.toLocaleString('en-US', {maximumFractionDigits:2});
+    const r = wide ? '∞' : R.toFixed(2);
+    clock.value = t;
+    radius.value = r;
+    const reading = [];
+    for (const plot of plots) {
+      if (beta !== previousTime) drawSurface(plot, beta);
+      const percentage = 100*inside(R,beta,plot.bound,first);
+      // A finite window never contains the entire signal, even if
+      // the tail falls below machine precision.
+      const percent = !wide && percentage > 99.95 ? '>99.9%' : percentage.toFixed(1) + '%';
+      const note = beta < 256 ? '' : plot.bound ? 'Stays near the origin'
+        : late && first === 'time' ? 'Gone at every fixed range' : 'Spreads beyond view →';
+      if (plot.note.textContent !== note) plot.note.textContent = note;
+      plot.window.setAttribute('width', wide ? 360 : R*90);
+      plot.gate.setAttribute('visibility', wide ? 'hidden' : 'visible');
+      if (!wide) {
+        plot.gate.setAttribute('transform','translate(' + R*90 + ' 0)');
+        plot.bead.setAttribute('cy',-44*density(R,beta,plot.bound));
+      }
+      plot.number.textContent = percent;
+      plot.meter.style.width = percentage + '%';
+      plot.desc.textContent = 'Time ' + t + ', range ' + r + '. Detector reading ' + percent +
+        (late && wide ? ', taking ' + first + ' first.' : '.');
+      reading.push(percent);
+    }
+    previousTime = beta;
+    const spoken = ', bound system ' + reading[0] + ', continuum alone ' + reading[1];
+    time.setAttribute('aria-valuetext', (late ? 'Infinite time' : t) + spoken);
+    reach.setAttribute('aria-valuetext', (wide ? 'All distances' : r) + spoken);
+    for (const button of presets) {
+      button.setAttribute('aria-pressed', String(late && wide && button.dataset.first === first));
+    }
+    let text;
+    if (late && wide) {
+      text = first === 'time'
+        ? 'One and zero. Wait at fixed range first. By the time you widen the detector, the continuum signal has vanished from every finite interval.'
+        : 'One and one. Include all distances first. The detector follows the spreading signal however far it goes. Both totals stay one.';
+    } else if (wide) {
+      text = 'Both readings are one. You have included even the part beyond the drawing. Now let time tend to infinity.';
+    } else if (!R) {
+      text = 'At zero range the detector sees nothing. Move the gold marker to the right to include some of the signal.';
+    } else if (late) {
+      text = 'The bound state leaves a signal inside the marker. The continuum leaves none. Now extend the range to infinity.';
+    } else if (beta >= 256) {
+      text = 'The bound profile has settled. The continuum spreads farther as you wait. Widen the detector to recover more of it.';
+    } else if (R >= 2.5 || beta <= 2) {
+      text = 'Hold the range fixed and let time pass. Watch how much of each signal stays to the left of the marker.';
+    } else {
+      text = 'Keep the gold marker fixed and let time pass. One signal stays near the origin. The other spreads out beyond the detector.';
+    }
+    if (result.textContent !== text) result.textContent = text;
+    play.lastElementChild.textContent = reduced.matches ? (late ? 'Start again' : 'Late time')
+      : frame ? 'Pause' : late ? 'Replay' : 'Let time pass';
+    play.classList.toggle('playing', Boolean(frame));
+  }
+
+  function stop() {
+    if (frame) cancelAnimationFrame(frame);
+    frame = null;
+  }
+  function tick(now) {
+    const next = Math.min(+time.max, initial + Math.floor((now-started)/75));
+    if (next === +time.max) stop();
+    else frame = requestAnimationFrame(tick);
+    if (next !== time.valueAsNumber) {
+      time.value = next;
+      render();
+    }
+  }
+  play.addEventListener('click', () => {
+    if (frame) stop();
+    else if (reduced.matches) time.value = time.value === time.max ? 0 : time.max;
+    else {
+      if (time.value === time.max) time.value = 0;
+      initial = time.valueAsNumber;
+      started = performance.now();
+      frame = requestAnimationFrame(tick);
+    }
+    render();
+  });
+  reset.addEventListener('click', () => {
+    stop();
+    time.value = time.defaultValue;
+    reach.value = reach.defaultValue;
+    render();
+  });
+  for (const button of presets) button.addEventListener('click', () => {
+    stop();
+    time.value = time.max;
+    reach.value = reach.max;
+    render(button.dataset.first);
+  });
+  reduced.addEventListener('change', () => { stop(); render(); });
+  time.addEventListener('input', () => { stop(); render(); });
+  reach.addEventListener('input', () => render());
+  for (const {svg} of plots) {
+    function move(event) {
+      const point = new DOMPoint(event.clientX,event.clientY).matrixTransform(svg.getScreenCTM().inverse());
+      reach.value = Math.min(80, Math.round((point.x-19)/4.5));
+      render();
+    }
+    // A vertical swipe through either plot should only scroll the page.
+    let touchStart;
+    svg.addEventListener('pointerdown', event => {
+      if (!event.isPrimary || event.button !== 0) return;
+      svg.setPointerCapture(event.pointerId);
+      touchStart = event.pointerType === 'touch' ? event : null;
+      if (!touchStart) move(event);
+    });
+    svg.addEventListener('pointermove', event => {
+      if (!event.isPrimary || !svg.hasPointerCapture(event.pointerId)) return;
+      if (touchStart) {
+        const dx = Math.abs(event.clientX-touchStart.clientX);
+        if (dx < 6 || dx < Math.abs(event.clientY-touchStart.clientY)) return;
+        touchStart = null;
+      }
+      move(event);
+    });
+    svg.addEventListener('pointerup', event => {
+      if (event.pointerId === touchStart?.pointerId) move(event);
+      touchStart = null;
+    });
+    svg.addEventListener('pointercancel', () => { touchStart = null; });
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden && frame) { stop(); render(); }
+  });
+  render();
+  find('.heat-tools').hidden = false;
+  find('.heat-result').hidden = false;
+})();
