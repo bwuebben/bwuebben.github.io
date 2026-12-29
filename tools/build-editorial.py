@@ -243,8 +243,8 @@ roles={
  'singular-hym-metric-growth':'Singular graded sheaves: a general rank-two surface obstruction, with toric and K3 examples.',
 
  'repeated-factor-he-spectra':'Repeated stable factors: actual HE metric comparison and every small matrix mode, uniformly at arbitrarily separated positive scales.',
- "curves-particles-and-symmetry":"The lecture asks what we can follow as a surface varies, a curve acquires multiple covers or a particle ceases to be bound.",
- "what-belongs-to-a-curve":"The survey tests the spin action on a genus-two double and asks what a period at infinity detects for three points.",
+ "curves-particles-and-symmetry":"The lecture asks how much of the identity of a geometric object survives its passage into physics. It follows a line, a class on a double curve and a wave after binding ends.",
+ "what-belongs-to-a-curve":"The survey follows a coefficient of −2 from two families of curves to two spin-one triplets and asks how to recover a one-cycle from a prepared state.",
  "universal-conifold-counting":"Specialization: a rational universal transition formula and a complete compact source calculation with 37 candidates.",
  "integral-generators-threefold-curves":"Opposite circle weights give explicit integral polynomial generators and a unique product on the zero-Chern face of a compact Kähler threefold with nonnegative first Chern class on curves.",
  "triple-curves-unbounded-denominators":"Scalar exponents have unbounded denominators on one smooth projective Calabi–Yau threefold, even in classes of divisibility three.",

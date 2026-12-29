@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>How much of the identity of a geometric object survives its passage into physics?</title>
+      <link>https://bwuebben.github.io/research/curves-particles-and-symmetry/#readings</link>
+      <guid>https://bwuebben.github.io/research/curves-particles-and-symmetry/#readings#update-2026-12-28</guid>
+      <description>A genus-two curve counted twice gives ten classes in the example that runs through both readings. Can we recognize one of them after the binding is switched off? The lecture and survey follow the question into a framed quantum model. Two triplets escape in opposite directions. Four singlets remain bound, and calibrated measurements recover the combination prepared from a one-cycle on the curve. How a wrapped membrane would make that preparation is still open.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Exterior Powers and Ordered Sphere Correlators in Three-Dimensional Mirror Symmetry</title>
       <link>https://bwuebben.github.io/papers/exterior-sphere-correlators/</link>
       <guid>https://bwuebben.github.io/papers/exterior-sphere-correlators/#update-2026-12-27</guid>

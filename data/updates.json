@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "How much of the identity of a geometric object survives its passage into physics?",
+    "url": "/research/curves-particles-and-symmetry/#readings",
+    "description": "A genus-two curve counted twice gives ten classes in the example that runs through both readings. Can we recognize one of them after the binding is switched off? The lecture and survey follow the question into a framed quantum model. Two triplets escape in opposite directions. Four singlets remain bound, and calibrated measurements recover the combination prepared from a one-cycle on the curve. How a wrapped membrane would make that preparation is still open."
+  },
+  {
     "date": "2026-12-27",
     "title": "Exterior Powers and Ordered Sphere Correlators in Three-Dimensional Mirror Symmetry",
     "url": "/papers/exterior-sphere-correlators/",

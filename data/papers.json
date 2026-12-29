@@ -1396,13 +1396,13 @@
       "label": "Introductory lecture",
       "status": "Preprint",
       "publication_date": "2026-12-23",
-      "revision_date": "2026-12-26",
+      "revision_date": "2026-12-28",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25583590",
         "url": "https://doi.org/10.5281/zenodo.25583590",
-        "version_doi": "10.5281/zenodo.25667432",
-        "deposited_at": "2026-12-26T20:15:35.893468+00:00"
+        "version_doi": "10.5281/zenodo.25735322",
+        "deposited_at": "2026-12-29T01:47:51.526585+00:00"
       },
       "citation_doi": "10.5281/zenodo.25583590",
       "resources": [
@@ -1443,18 +1443,22 @@
         {
           "label": "Absence of Normalizable Ground States in a Model with Two Quaternionic Branches",
           "url": "https://bwuebben.github.io/papers/two-quaternionic-branches/"
+        },
+        {
+          "label": "Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics",
+          "url": "https://bwuebben.github.io/papers/four-bound-states-fi-wall/"
         }
       ],
-      "verified_on": "2026-12-26",
-      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/76fe7d98c99654d762efc3a5c08b93a2ff674c8d/curves_particles_and_symmetry/main.tex",
-      "abstract_html": "<p>We can follow the twenty-seven lines on a smooth cubic surface individually as the surface varies. What can we follow when a curve may be covered many times and the count is a signed sum? Physics suggests that the elementary objects are particles. I explain how the contributions of a curve and its multiples are grouped in an integral product formula for smooth projective threefolds with trivial canonical bundle and <math aria-label=\"H1(𝒪)=H2(𝒪)=0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>H</mi><mn>1</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D4AA;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><msup><mi>H</mi><mn>2</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>&#x1D4AA;</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mn>0</mn></mrow></math>. For a curve of positive genus take two normal lines of equal degree whose tensor product is the canonical bundle. Circle exchange allows the Euler characteristic which labels a stable-pair counting problem to be read, after a shift, as the weight of a rotation. For a general genus-two curve of this kind taken twice, the predicted internal states form two spin-one triplets and four singlets. Applying the spin raising operator three times must give zero. On the ten cohomology classes obtained from stable sheaves, multiplication by the determinant class fails this test. It passes on the successive quotients of a filtration. In a framed supersymmetric gauge model we can follow two triplets with the predicted weights even after they cease to be bound. Their energy distributions agree exactly. Their directions of escape at threshold distinguish them.</p>",
+      "verified_on": "2026-12-28",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/c4d4699fcd840a0df49b228bdba242450c5d2838/curves_particles_and_symmetry/main.tex",
+      "abstract_html": "<p>How much of the identity of a geometric object survives its passage into physics? Each of the twenty-seven lines on a smooth cubic surface can be followed individually. I ask what we can follow when a curve is counted twice and the answer is a signed sum. Gopakumar and Vafa interpreted such counts in terms of particles. Consider a genus-two curve with two general normal line bundles of degree one whose tensor product is the canonical bundle. After removing the Jacobian contribution, a calculation with stable sheaves gives two spin-one triplets and four singlets on the graded space of the perverse filtration. Spin raising on these representations has cube zero. Multiplication by the determinant class passes this test on the graded space and fails it on the original ten classes. In a framed supersymmetric model with the same weights the triplets cease to be bound. Their energy distributions agree, yet the direction of escape in field space identifies the triplet with probability tending to one near threshold. Calibrated probes distinguish the four surviving singlets. How a wrapped membrane would prepare a specified state remains open.</p>",
       "pdf": {
-        "sha256": "5e6385035deeb3eac1bce2ac425b7060770bdf243fd85266e87c969e93ce490f",
-        "size_bytes": 353079,
+        "sha256": "6e04286a42c6335099ee05c8825cf37844dedff538b455dbdc2d336a544f90d1",
+        "size_bytes": 332168,
         "pages": 18,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/76fe7d98c99654d762efc3a5c08b93a2ff674c8d/curves_particles_and_symmetry/main.pdf",
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/c4d4699fcd840a0df49b228bdba242450c5d2838/curves_particles_and_symmetry/main.pdf",
         "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/curves_particles_and_symmetry/main.pdf",
-        "source_commit": "76fe7d98c99654d762efc3a5c08b93a2ff674c8d",
+        "source_commit": "c4d4699fcd840a0df49b228bdba242450c5d2838",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "curves_particles_and_symmetry/main.pdf"
       },
@@ -1468,6 +1472,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.25635845",
           "url": "https://doi.org/10.5281/zenodo.25635845"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25667432",
+          "url": "https://doi.org/10.5281/zenodo.25667432"
         }
       ]
     },
@@ -1485,13 +1494,13 @@
       "label": "Mathematical survey",
       "status": "Preprint",
       "publication_date": "2026-12-23",
-      "revision_date": "2026-12-26",
+      "revision_date": "2026-12-28",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25583592",
         "url": "https://doi.org/10.5281/zenodo.25583592",
-        "version_doi": "10.5281/zenodo.25667430",
-        "deposited_at": "2026-12-26T20:15:03.758695+00:00"
+        "version_doi": "10.5281/zenodo.25735329",
+        "deposited_at": "2026-12-29T01:47:53.673663+00:00"
       },
       "citation_doi": "10.5281/zenodo.25583592",
       "resources": [
@@ -1544,18 +1553,26 @@
         {
           "label": "Vanishing cycles of a balanced genus-two triple",
           "url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/"
+        },
+        {
+          "label": "Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics",
+          "url": "https://bwuebben.github.io/papers/four-bound-states-fi-wall/"
+        },
+        {
+          "label": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
+          "url": "https://bwuebben.github.io/papers/framed-wall-scattering/"
         }
       ],
-      "verified_on": "2026-12-26",
-      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/76fe7d98c99654d762efc3a5c08b93a2ff674c8d/what_belongs_to_a_curve/main.tex",
-      "abstract_html": "<p>An isolated curve can have moving doubles. Which contributions of the doubles belong to the original curve? We survey this question for local curves with two normal lines of equal degree and canonical product. Circle exchange preserves a family of indices. What can such identities tell us about individual states? In every positive multiplicity the reduced character extracted from the local hook series by a plethystic logarithm is realized by a twisted square-integrable Dirac kernel on the centred Hilbert scheme of points in the plane at positive resolution parameter. For a general genus-two double, this kernel and the perverse graded space of reduced vanishing cohomology both give two spin-one triplets and four singlets. On the original ten classes determinant multiplication has nonzero cube, so it cannot act as spatial raising. For three points in genus two, the map from harmonic forms to ordinary cohomology kills one line among twelve spatial singlets at weight zero. A period at infinity detects it. In a framed gauge theory the two charged triplets of the double cease to be bound and their directions of escape at threshold distinguish them.</p>",
+      "verified_on": "2026-12-28",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/c4d4699fcd840a0df49b228bdba242450c5d2838/what_belongs_to_a_curve/main.tex",
+      "abstract_html": "<p>Which contributions of a multiply covered curve belong to the curve itself? We survey this question for a genus-two curve with two general normal lines of degree one whose tensor product is the canonical bundle. Its doubles move in two families. Changing equal to opposite circle weights subtracts twice the elementary genus-four class from the universal double-cover contribution. We recover this coefficient by subtracting the contributions of charge one. A separate circle exchange identifies the Euler characteristic indexing stable pairs with a rotation weight up to a shift. Do the weights identify individual states? Taking the perverse filtration of the direct image of vanishing cycles under the support map before restricting to one branch gives two spin-one triplets and four singlets in compactly supported graded cohomology, with fixed odd-degree determinant and two-torsion invariants. A square-integrable twisted Dirac kernel on the centred Hilbert scheme of two points in the plane gives the same weights. Cup product by the normalized determinant class has nonzero cube on the ungraded vanishing cohomology and cube zero on its associated graded, where it acts by spin raising. At threshold in a framed gauge theory both triplets escape. The four surviving states allow calibrated probes to recover a one-cycle's homology class in a chosen frame on the curve. Deriving this preparation for closed wrapped membranes remains open.</p>",
       "pdf": {
-        "sha256": "6b5b6d6137c0a191ae8210df68744bcae26d13231df732b712dfcc3a0982a7cd",
-        "size_bytes": 438910,
-        "pages": 28,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/76fe7d98c99654d762efc3a5c08b93a2ff674c8d/what_belongs_to_a_curve/main.pdf",
+        "sha256": "0f2f69585ef9fd9941304a94961ed431d2ad9559c3fe0f7692c355d1b0f60427",
+        "size_bytes": 448903,
+        "pages": 29,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/c4d4699fcd840a0df49b228bdba242450c5d2838/what_belongs_to_a_curve/main.pdf",
         "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/what_belongs_to_a_curve/main.pdf",
-        "source_commit": "76fe7d98c99654d762efc3a5c08b93a2ff674c8d",
+        "source_commit": "c4d4699fcd840a0df49b228bdba242450c5d2838",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "what_belongs_to_a_curve/main.pdf"
       },
@@ -1569,6 +1586,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.25635844",
           "url": "https://doi.org/10.5281/zenodo.25635844"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25667430",
+          "url": "https://doi.org/10.5281/zenodo.25667430"
         }
       ]
     },
