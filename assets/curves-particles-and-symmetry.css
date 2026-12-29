@@ -4,6 +4,11 @@
 .curve-opening .kicker { margin-bottom:1.45rem; }
 .curve-opening h1 { font-size:clamp(2.45rem,5.44vw,4.83rem); line-height:1.035; margin:.15rem 0 1.5rem; letter-spacing:-.045em; }
 .curve-opening .big-question { font-size:clamp(1.5rem,2.4vw,2.1rem); font-style:italic; line-height:1.25; letter-spacing:-.02em; text-wrap:balance; margin:0; }
+.curve-opening .curve-aim { max-width:35rem; margin:1rem 0 0; font:clamp(1.25rem,1.76vw,1.56rem)/1.4 var(--serif); letter-spacing:-.012em; text-wrap:pretty; }
+.curve-aim::after { content:""; display:block; margin-top:1.35rem; width:3.5rem; border-bottom:2px solid var(--accent); }
+.opening-prose a { white-space:nowrap; }
+#ten-from-gauge-theory { margin-bottom:1.2rem; }
+#ten-from-gauge-theory math[display=block] { margin:1rem 0; font-size:1.15rem; }
 .curve-opening img { display:block; width:100%; margin:auto; color-scheme:light dark; }
 .opening-prose { max-width:35rem; margin:1.35rem 0 0; font-size:clamp(1.04rem,1.41vw,1.155rem); line-height:1.5; color:var(--ink-soft); }
 .opening-prose p { margin:0 0 .9em; text-wrap:pretty; }
@@ -205,9 +210,10 @@
   .curve-opening .kicker { margin:0 0 .1rem; }
   .curve-opening h1 { font-size:clamp(2.36rem,10.65vw,4rem); margin:1.15rem 0 .85rem; }
   .curve-opening .big-question { font-size:clamp(1.3rem,6.4vw,1.9rem); }
-  .opening-prose { max-width:37rem; margin-top:1.4rem; font-size:1.13rem; line-height:1.52; }
+  .curve-aim::after { display:none; }
+  .opening-prose { order:1; max-width:37rem; margin-top:1.4rem; font-size:1.13rem; line-height:1.52; }
   .curve-opening img { max-width:15rem; margin:1.25rem auto 0; }
-  .curve-jumps { order:1; justify-content:center; margin-top:1.4rem; }
+  .curve-jumps { order:2; justify-content:center; margin-top:1.4rem; }
 }
 @media(max-width:520px) {
   .opening-prose { font-size:1.045rem; }

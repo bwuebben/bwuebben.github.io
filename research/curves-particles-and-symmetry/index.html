@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Curves, Particles and Symmetry — Bernd Johannes Wuebben</title><meta name="description" content="How are new particles born? A genus-two curve taken twice gives ten geometric classes and a Dirac equation gives ten states. How could we tell whether two wrapped membranes had bound together?">
+<title>Curves, Particles and Symmetry — Bernd Johannes Wuebben</title><meta name="description" content="How does a geometric class become a particle? Follow two membranes wrapped around a genus-two curve. What could tell us whether they bind, and what survives when they come apart?">
 <meta name="author" content="Bernd Johannes Wuebben"><link rel="canonical" href="https://bwuebben.github.io/research/curves-particles-and-symmetry/">
-<meta property="og:title" content="Curves, Particles and Symmetry"><meta property="og:description" content="How are new particles born? A genus-two curve taken twice gives ten geometric classes and a Dirac equation gives ten states. How could we tell whether two wrapped membranes had bound together?">
+<meta property="og:title" content="Curves, Particles and Symmetry"><meta property="og:description" content="How does a geometric class become a particle? Follow two membranes wrapped around a genus-two curve. What could tell us whether they bind, and what survives when they come apart?">
 <meta property="og:type" content="website"><meta property="og:url" content="https://bwuebben.github.io/research/curves-particles-and-symmetry/">
 <meta property="og:image" content="https://bwuebben.github.io/assets/social-card.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="Bernd Wuebben — Updates" href="/feed.xml">
@@ -15,7 +15,7 @@
 <script defer src="../../assets/analytics.js?v=3ebf269ec1c7" data-measurement-id="G-03YWPDZM7Z"></script>
 <!-- /site:styles -->
 <link rel="stylesheet" href="/assets/editorial.css?v=6558f421ed29">
-<link rel="stylesheet" href="/assets/curves-particles-and-symmetry.css?v=23b8885c8a85">
+<link rel="stylesheet" href="/assets/curves-particles-and-symmetry.css?v=ac93e475cddc">
 <script defer src="/assets/curves-particles-and-symmetry.js?v=fe643d8bab29"></script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>∑</text></svg>">
 </head><body class="editorial curve-programme">
@@ -103,10 +103,11 @@
     <p class="kicker"><a href="/research/">Research Programs</a> &nbsp; / &nbsp; Focused guide</p>
     <h1>Curves, Particles <br>and <em>Symmetry</em></h1>
     <p class="big-question">How are new particles born?</p>
+    <p class="curve-aim">Gopakumar and Vafa taught us how the geometry of curves can encode the properties of particles. We would like to understand how a geometric class becomes a particle, when that particle remains bound, and what becomes of its geometric identity when it falls apart.</p>
     <div class="opening-prose">
-      <p>In M-theory, a membrane wrapped around a tiny curve looks like a particle. Can two membranes wrapped around the same curve bind to form a new particle?</p>
-      <p>We might try weighing it. In the case I study, a bound pair would weigh exactly as much as the two membranes far apart and at rest.</p>
-      <p>The curve itself offers a clue. In this example it has two handles, and its geometry predicts <a href="#states">ten internal states</a> for the new particle.</p>
+      <p>In M-theory, a membrane wrapped around a tiny curve looks like a particle. Now wrap two membranes around the same curve.</p>
+      <p>Could we tell whether they bind by weighing them? In the case I study, a bound pair would weigh exactly as much as the two membranes far apart and at rest.</p>
+      <p>The curve has two handles. When we count it twice, its geometry gives us <a href="#states">ten classes</a>. Which of them, if any, describe a bound pair?</p>
     </div>
     <nav class="curve-jumps" aria-label="Explore the programme"><a class="quiet-link" href="#conjectures">Three conjectures ↓</a><a class="quiet-link" href="#contents">Five questions ↓</a><a class="quiet-link" href="#research-papers">Papers ↓</a></nav>
   </div>
@@ -216,7 +217,8 @@
   </header>
   <div>
     <p>Follow a mark on the edge of the Möbius strip. After one trip around the central circle it has traded places with the other mark. You need a second trip to bring it home.</p>
-    <p>Now imagine counting journeys around a circle. A particle of charge one going round twice and a particle of charge two going round once both contribute in degree two. In the proposal of <a href="https://arxiv.org/abs/hep-th/9812127">Rajesh Gopakumar and Cumrun Vafa</a>, we must account for repeated journeys before we can read off the contribution of new particles.</p>
+    <p>Now imagine counting journeys around a circle. A particle of charge one going round twice and a particle of charge two going round once both contribute in degree two. In the <a href="https://arxiv.org/abs/hep-th/9812127">Gopakumar–Vafa proposal</a>, we must account for repeated journeys before we can read off the contribution of new particles.</p>
+    <p>In 1998 Rajesh Gopakumar and Cumrun Vafa <a href="https://arxiv.org/pdf/hep-th/9812127#page=18">pointed out a surprise</a>. A curve may be unable to move on its own, yet several sheets together can move and form a curve with more handles. For the double we can see exactly how that happens.</p>
     <p>Return to our genus-two curve. It sits in a space of three complex dimensions. In our example the two directions normal to the curve are given by two line bundles of the same degree. We call this the balanced case. A single sheet cannot move off the curve. Two sheets can separate along either normal direction. They exchange places as we go around either of two branch points. Joined in this way, they form a smooth curve of genus four.</p>
     <p>There are two families of these curves, one for each direction. They meet at the original curve counted twice, the <em>double</em>. How much of the count belongs to the double and how much to the moving curves?</p>
     <p>Rotate both normal directions together and you get one answer. Rotate them oppositely and you get another. Subtract the first answer from the second. The difference is <a href="what-belongs-to-a-curve.pdf#page=1">−2 times the elementary genus-four contribution</a>. Each family accounts for one copy. The sign comes from the orientation in the comparison.</p>
@@ -369,7 +371,19 @@
     </figure>
   </div>
   <div>
-    <p>Return to the double and set aside everything that charge one already predicts, including two independent particles. Remove the freedom to translate the system as a whole and the common contribution of line bundles on the curve. What remains is a prediction for the internal states of a new particle.</p>
+    <p>Subtract everything charge one predicts and set aside the common motion and the contribution from line bundles on the curve. The signed count that remains could come from several different groups of states.</p>
+    <p>With a particular choice of parameters, we can read the numbers in the table from an <a href="https://arxiv.org/pdf/1507.02662#page=5">earlier gauge theory formula</a>. Can we find all ten classes on the curve and recover the same pattern from normalizable wavefunctions?</p>
+    <details id="ten-from-gauge-theory">
+      <summary>Which choice gives ten?</summary>
+      <p>In equations (2.9)–(2.10) of Iqbal, Khan, Qureshi, Shabbir and Shehper, take <i>N</i> = 1, <i>g</i> = 2 and <i>p</i> = −1. Write their two rotation variables as <i>qt</i> and <i>q</i>/<i>t</i>, and set <i>y</i><sub>1</sub> = <i>y</i><sub>2</sub> = −<i>t</i>. Let <i>K</i><sub>1</sub> and <i>K</i><sub>2</sub> be the coefficients of degrees one and two in their rescaled variable <math><mover><mi>Q</mi><mo>~</mo></mover></math>.</p>
+      <p>From <i>K</i><sub>2</sub> subtract half the square of <i>K</i><sub>1</sub> for the independent pair and half of <i>K</i><sub>1</sub>(−<i>q</i>², −<i>t</i>²) for double winding. Divide by <i>K</i><sub>1</sub>. We obtain</p>
+      <math display="block" aria-label="(q squared plus one plus q to the minus two) times (t plus t inverse) plus four">
+        <mrow><mo>(</mo><msup><mi>q</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo>+</mo><msup><mi>q</mi><mrow><mo>−</mo><mn>2</mn></mrow></msup><mo>)</mo></mrow>
+        <mrow><mo>(</mo><mi>t</mi><mo>+</mo><msup><mi>t</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>)</mo></mrow><mo>+</mo><mn>4</mn><mo>.</mo>
+      </math>
+      <p>The powers of <i>q</i> tell us the column and the powers of <i>t</i> the row. The four classes in the centre have weight zero in both variables.</p>
+      <p>The massless choice <i>y</i><sub>1</sub> = <i>y</i><sub>2</sub> = 1 gives a different expression. At <i>t</i> = −1 the two answers agree. The signed count alone cannot tell us which table to use.</p>
+    </details>
     <p>Read the table by rows. The top row has one class at each of the weights −2, 0 and 2. These are the three weights of spin one in our convention, a <em>triplet</em>. The bottom row gives a second triplet with the opposite internal weight. Between them are four spin-zero <em>singlets</em>. That makes ten.</p>
     <h3>Start with the curve</h3>
     <p>A line bundle assigns a line to each point of a curve. A sheaf lets us keep track of data of this kind even when the two sheets come together. We can vary the sheaf while keeping its supporting curve fixed, or allow the curve itself to move. The two degrees in the table keep track of these two kinds of variation. Add them too soon and classes from different triplets have the same label.</p>
@@ -518,6 +532,7 @@
     <h3>Where did the minus two go?</h3>
     <p>At the beginning we found <a href="#integers">two families of genus-four curves</a>. Now take the signed count of the ten and restore the common factor. The two triplets together contribute exactly <a href="what-belongs-to-a-curve.pdf#page=8">−2 to the genus-four coefficient</a>. Can the theory of the wrapped membranes produce this number from normalizable relative states? Or could waves free to separate contribute to the same count?</p>
     <p>Even a correct answer of −2 would leave us with work to do. We would have to find a triplet at each of the two opposite weights. In the framed model I can choose a basis of cycles on the curve and calibrate four sources to prepare the four singlets. Could the membrane theory itself tell me which wavefunction to prepare for a class in the centre of the table?</p>
+    <p>And if the membranes come apart, could we tell from the outgoing waves which geometric class we started with?</p>
     <p class="closing-question">Have we been following the same ten states all along?</p>
     <a class="quiet-link" href="/research/physics/#topological-strings">Topological strings and curve counting ↗</a>
   </div>

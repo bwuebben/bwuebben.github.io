@@ -30,7 +30,12 @@ async function run(browser) {
   const surface = page.locator('.curve-opening img');
   assert.equal(await surface.getAttribute('alt'), 'A curve with two handles');
   assert.ok(await surface.evaluate(img => img.complete && img.naturalWidth > 0));
-  assert.equal(await page.locator('.opening-prose a[href="#states"]').textContent(), 'ten internal states');
+  const aim = page.locator('.curve-opening .big-question + .curve-aim');
+  assert.ok(await aim.isVisible());
+  assert.match(await aim.textContent(), /^Gopakumar and Vafa .*how a geometric class becomes a particle, when that particle remains bound, and what becomes of its geometric identity when it falls apart\.$/);
+  assert.equal(await page.locator('.opening-prose a[href="#states"]').textContent(), 'ten classes');
+  assert.ok(await page.locator('#integers a[href="https://arxiv.org/pdf/hep-th/9812127#page=18"]').isVisible());
+  assert.ok(await page.locator('#states a[href="https://arxiv.org/pdf/1507.02662#page=5"]').isVisible());
   assert.equal(await page.locator('.curve-opening input').count(), 0);
   assert.equal(await page.locator('.curve-opening + #readings + .small + #conjectures + #contents').count(), 1);
   assert.deepEqual(await page.locator('.curve-jumps a').evaluateAll(links =>
@@ -224,11 +229,16 @@ async function run(browser) {
   const rows = await page.locator('#ten .split-weights tbody tr').evaluateAll(rows =>
     rows.map(row => Array.from(row.cells).slice(1).map(cell=>Number(cell.textContent))));
   assert.deepEqual(rows,[[1,0,1,0,1],[0,0,4,0,0],[1,0,1,0,1]]);
+  await page.locator('#ten-from-gauge-theory summary').click();
+  assert.ok(await page.locator('#ten-from-gauge-theory p:last-child').isVisible());
   for (const width of [320,375,390,520,521,620,740,741,768,820,821,950,951,960,1024,1440]) {
     await page.setViewportSize({width,height:800});
     const opening = await page.locator('.opening-prose').boundingBox();
     const drawing = await surface.boundingBox();
-    assert.ok(width <= 820 ? drawing.y >= opening.y + opening.height - 1 :
+    const lead = await aim.boundingBox();
+    assert.ok(await page.locator('#ten-from-gauge-theory').evaluate(el =>
+      el.scrollWidth <= el.clientWidth + 1), 'Gauge theory calculation at '+width+'px');
+    assert.ok(width <= 820 ? drawing.y >= lead.y + lead.height - 1 && drawing.y + drawing.height <= opening.y + 1 :
       drawing.x >= opening.x + opening.width - 1, 'Opening layout at '+width+'px');
     const diagram = await exhibit.boundingBox();
     const paragraph = await page.locator('#states p:has(a[href="#collision"])').boundingBox();
