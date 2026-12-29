@@ -1417,7 +1417,7 @@
       ],
       "related": [
         {
-          "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+          "label": "What belongs to a curve? Curve Counting, Wrapped Membranes and the Fate of BPS States",
           "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
         },
         {
@@ -1482,16 +1482,16 @@
     },
     {
       "slug": "what-belongs-to-a-curve",
-      "catalogue_title": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+      "catalogue_title": "What belongs to a curve? Curve Counting, Wrapped Membranes and the Fate of BPS States",
       "catalogue_anchor": "what-belongs-to-a-curve",
-      "title": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+      "title": "What belongs to a curve? Curve Counting, Wrapped Membranes and the Fate of BPS States",
       "authors": [
         {
           "name": "Bernd Johannes Wuebben",
           "orcid": "https://orcid.org/0009-0002-4588-3284"
         }
       ],
-      "label": "Mathematical survey",
+      "label": "Mathematical physics survey",
       "status": "Preprint",
       "publication_date": "2026-12-23",
       "revision_date": "2026-12-28",
@@ -1499,8 +1499,8 @@
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25583592",
         "url": "https://doi.org/10.5281/zenodo.25583592",
-        "version_doi": "10.5281/zenodo.25735329",
-        "deposited_at": "2026-12-29T01:47:53.673663+00:00"
+        "version_doi": "10.5281/zenodo.25735949",
+        "deposited_at": "2026-12-29T02:30:39.874073+00:00"
       },
       "citation_doi": "10.5281/zenodo.25583592",
       "resources": [
@@ -1561,18 +1561,34 @@
         {
           "label": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
           "url": "https://bwuebben.github.io/papers/framed-wall-scattering/"
+        },
+        {
+          "label": "Threshold Contributions to Supersymmetric Matrix Elements on Eguchi–Hanson Space",
+          "url": "https://bwuebben.github.io/papers/threshold-matrix-elements/"
+        },
+        {
+          "label": "A Correspondence between ADHM and ABJM Bethe Vacua",
+          "url": "https://bwuebben.github.io/papers/adhm-abjm-bethe-vacua/"
+        },
+        {
+          "label": "A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves",
+          "url": "https://bwuebben.github.io/papers/stable-pair-bethe-families/"
+        },
+        {
+          "label": "Exterior Powers and Ordered Sphere Correlators in Three-Dimensional Mirror Symmetry",
+          "url": "https://bwuebben.github.io/papers/exterior-sphere-correlators/"
         }
       ],
       "verified_on": "2026-12-28",
-      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/c4d4699fcd840a0df49b228bdba242450c5d2838/what_belongs_to_a_curve/main.tex",
-      "abstract_html": "<p>Which contributions of a multiply covered curve belong to the curve itself? We survey this question for a genus-two curve with two general normal lines of degree one whose tensor product is the canonical bundle. Its doubles move in two families. Changing equal to opposite circle weights subtracts twice the elementary genus-four class from the universal double-cover contribution. We recover this coefficient by subtracting the contributions of charge one. A separate circle exchange identifies the Euler characteristic indexing stable pairs with a rotation weight up to a shift. Do the weights identify individual states? Taking the perverse filtration of the direct image of vanishing cycles under the support map before restricting to one branch gives two spin-one triplets and four singlets in compactly supported graded cohomology, with fixed odd-degree determinant and two-torsion invariants. A square-integrable twisted Dirac kernel on the centred Hilbert scheme of two points in the plane gives the same weights. Cup product by the normalized determinant class has nonzero cube on the ungraded vanishing cohomology and cube zero on its associated graded, where it acts by spin raising. At threshold in a framed gauge theory both triplets escape. The four surviving states allow calibrated probes to recover a one-cycle's homology class in a chosen frame on the curve. Deriving this preparation for closed wrapped membranes remains open.</p>",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/ac0866866c55a46d7737cae8bbc77d55d5ef1e8f/what_belongs_to_a_curve/main.tex",
+      "abstract_html": "<p>Gopakumar and Vafa related curve counts to a protected spin trace of BPS particles arising from wrapped membranes. Can fundamentally different physical mechanisms give the same count? We survey this question for a rigid genus-two curve with two general normal lines of degree one whose product is the canonical bundle. Its doubles move in two families. When the circle weights on the normal lines change from equal to opposite, the genus-four coefficient decreases by two. After subtraction of the charge-one contributions, two spin-one triplets account for the entire genus-four term in a refined character. This character, which also contains four singlets, occurs both in the perverse graded pieces of compactly supported vanishing cohomology over one branch, with fixed odd-degree determinant and two-torsion invariants, and in a square-integrable twisted Dirac kernel on the centred Hilbert square of the plane. In a framed supersymmetric quantum mechanics with this character the triplets escape at threshold. The singlets stay bound. All ten states have the same mean energy immediately after the binding parameter is switched off. On two half-lines we show how a bound state and a continuum can give the same integrated difference of heat kernels at every positive time. We give a measurement distinguishing them. Deriving the corresponding trace and state preparation for closed wrapped membranes remains open.</p>",
       "pdf": {
-        "sha256": "0f2f69585ef9fd9941304a94961ed431d2ad9559c3fe0f7692c355d1b0f60427",
-        "size_bytes": 448903,
-        "pages": 29,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/c4d4699fcd840a0df49b228bdba242450c5d2838/what_belongs_to_a_curve/main.pdf",
+        "sha256": "99b5b86c4a72998627a9498ba179c87a64e4ddaa1951988a42ab87f07d6033c7",
+        "size_bytes": 500869,
+        "pages": 37,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/ac0866866c55a46d7737cae8bbc77d55d5ef1e8f/what_belongs_to_a_curve/main.pdf",
         "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/what_belongs_to_a_curve/main.pdf",
-        "source_commit": "c4d4699fcd840a0df49b228bdba242450c5d2838",
+        "source_commit": "ac0866866c55a46d7737cae8bbc77d55d5ef1e8f",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "what_belongs_to_a_curve/main.pdf"
       },
@@ -1591,6 +1607,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.25667430",
           "url": "https://doi.org/10.5281/zenodo.25667430"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25735329",
+          "url": "https://doi.org/10.5281/zenodo.25735329"
         }
       ]
     },
@@ -7575,7 +7596,7 @@
           "url": "https://bwuebben.github.io/papers/genus-two-double/"
         },
         {
-          "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+          "label": "What belongs to a curve? Curve Counting, Wrapped Membranes and the Fate of BPS States",
           "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
         },
         {
@@ -8971,7 +8992,7 @@
       ],
       "related": [
         {
-          "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+          "label": "What belongs to a curve? Curve Counting, Wrapped Membranes and the Fate of BPS States",
           "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
         },
         {
@@ -9036,7 +9057,7 @@
       ],
       "related": [
         {
-          "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+          "label": "What belongs to a curve? Curve Counting, Wrapped Membranes and the Fate of BPS States",
           "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
         },
         {
@@ -9097,7 +9118,7 @@
           "url": "https://bwuebben.github.io/papers/curves-particles-and-symmetry/"
         },
         {
-          "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+          "label": "What belongs to a curve? Curve Counting, Wrapped Membranes and the Fate of BPS States",
           "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
         },
         {
@@ -9166,7 +9187,7 @@
       ],
       "related": [
         {
-          "label": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+          "label": "What belongs to a curve? Curve Counting, Wrapped Membranes and the Fate of BPS States",
           "url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/"
         },
         {

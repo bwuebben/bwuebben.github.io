@@ -244,7 +244,7 @@ roles={
 
  'repeated-factor-he-spectra':'Repeated stable factors: actual HE metric comparison and every small matrix mode, uniformly at arbitrarily separated positive scales.',
  "curves-particles-and-symmetry":"The lecture asks how much of the identity of a geometric object survives its passage into physics. It follows a line, a class on a double curve and a wave after binding ends.",
- "what-belongs-to-a-curve":"The survey follows a coefficient of −2 from two families of curves to two spin-one triplets and asks how to recover a one-cycle from a prepared state.",
+ "what-belongs-to-a-curve":"Can a bound state and a continuum give the same protected count? The survey follows two spin-one triplets from a moving double to the threshold of binding.",
  "universal-conifold-counting":"Specialization: a rational universal transition formula and a complete compact source calculation with 37 candidates.",
  "integral-generators-threefold-curves":"Opposite circle weights give explicit integral polynomial generators and a unique product on the zero-Chern face of a compact Kähler threefold with nonnegative first Chern class on curves.",
  "triple-curves-unbounded-denominators":"Scalar exponents have unbounded denominators on one smooth projective Calabi–Yau threefold, even in classes of divisibility three.",
@@ -457,7 +457,7 @@ SUBGUIDES={
                   "spectral-cover-poles":"spectral-covers",
                   "spectral-cubic-crossing-formula":"spectral-cubics"},
    overview="For smoothability, mirror relations and the geometry of the transition, see the",
-   groups=[("Lecture and mathematical survey","the-fraction",["curves-particles-and-symmetry","what-belongs-to-a-curve"]),
+   groups=[("Lecture and mathematical physics survey","the-fraction",["curves-particles-and-symmetry","what-belongs-to-a-curve"]),
            ("Integral generators and local factors","integral-generators",["integral-generators-threefold-curves","universal-integrality-counterexample","antidiagonal-universal-curve-counting","geometric-universal-curve-product","one-mark-specialization","triple-curves-unbounded-denominators","integral-local-series"]),
            ("Circle exchange and mirror symmetry","circle-exchange",["circle-exchange-local-curves"]+CIRCLE_MATH[:9]),
            ("Hitchin systems and harmonic forms","hitchin-dirac-three-points",["hitchin-dirac-three-points","dirac-hilbert-schemes","ordinary-classes-hilbert-schemes","hilbert-chow-hooks"]),

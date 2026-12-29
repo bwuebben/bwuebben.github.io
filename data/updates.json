@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-28",
+    "title": "Can different physical mechanisms give the same protected count?",
+    "url": "/papers/what-belongs-to-a-curve/",
+    "description": "The fifth edition of What Belongs to a Curve? begins with two systems that give the answer one at every positive time. Only one has a bound state. A measurement in a fixed region tells them apart. The survey follows this question from the Gopakumar–Vafa formula to a pair of wrapped membranes and asks which measurements could establish whether they bind."
+  },
+  {
+    "date": "2026-12-28",
     "title": "How much of the identity of a geometric object survives its passage into physics?",
     "url": "/research/curves-particles-and-symmetry/#readings",
     "description": "A genus-two curve counted twice gives ten classes in the example that runs through both readings. Can we recognize one of them after the binding is switched off? The lecture and survey follow the question into a framed quantum model. Two triplets escape in opposite directions. Four singlets remain bound, and calibrated measurements recover the combination prepared from a one-cycle on the curve. How a wrapped membrane would make that preparation is still open."
