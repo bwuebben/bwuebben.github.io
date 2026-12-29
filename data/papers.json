@@ -7683,6 +7683,10 @@
         {
           "label": "A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves",
           "url": "https://bwuebben.github.io/papers/stable-pair-bethe-families/"
+        },
+        {
+          "label": "Transverse deformations of stable pairs on spectral curves",
+          "url": "https://bwuebben.github.io/papers/transverse-spectral-pairs/"
         }
       ],
       "verified_on": "2026-12-11",
@@ -7744,6 +7748,10 @@
         {
           "label": "Universal curve counting programme",
           "url": "https://bwuebben.github.io/research/calabi-yau/universal-curve-counting/"
+        },
+        {
+          "label": "Transverse deformations of stable pairs on spectral curves",
+          "url": "https://bwuebben.github.io/papers/transverse-spectral-pairs/"
         }
       ],
       "verified_on": "2026-12-11",
@@ -9794,6 +9802,10 @@
         {
           "label": "Circle exchange for stable pairs on balanced local curves",
           "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+        },
+        {
+          "label": "Transverse deformations of stable pairs on spectral curves",
+          "url": "https://bwuebben.github.io/papers/transverse-spectral-pairs/"
         }
       ],
       "verified_on": "2026-12-29",
@@ -9808,6 +9820,67 @@
         "source_commit": "067120e4768099bcfdd8e7cf320ecc88e2f0f0e7",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "jacobian_zero/main.pdf"
+      }
+    },
+    {
+      "slug": "transverse-spectral-pairs",
+      "catalogue_title": "Transverse deformations of stable pairs on spectral curves",
+      "catalogue_anchor": "transverse-spectral-pairs",
+      "title": "Transverse deformations of stable pairs on spectral curves",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-29",
+      "revision_date": "2026-12-29",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25768234",
+        "url": "https://doi.org/10.5281/zenodo.25768234",
+        "version_doi": "10.5281/zenodo.25768235",
+        "deposited_at": "2026-12-29T20:22:41.923736+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25768234",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/transverse_pairs/main.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/transverse_pairs"
+        }
+      ],
+      "related": [
+        {
+          "label": "Spectral covers and poles of the stable-pair index on balanced local curves",
+          "url": "https://bwuebben.github.io/papers/spectral-cover-poles/"
+        },
+        {
+          "label": "A crossing formula for the refined index of spectral cubics through length three",
+          "url": "https://bwuebben.github.io/papers/spectral-cubic-crossing-formula/"
+        },
+        {
+          "label": "The tautological ring of a Jacobian from one zero in stable-pair theory",
+          "url": "https://bwuebben.github.io/papers/jacobian-stable-pair-zero/"
+        }
+      ],
+      "verified_on": "2026-12-29",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/19657a36af3704cf2193764ade7a84675f8a82ac/transverse_pairs/abstract.tex",
+      "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth connected complex projective curve of genus <math aria-label=\"g\\ge2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math> and <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi></mrow></math> a general line bundle of degree <math aria-label=\"g-1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math> on <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>. We ask when a stable pair on a cyclic cubic <math aria-label=\"y^3+a=0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>y</mi><mn>3</mn></msup><mo>&#x0002B;</mo><mi>a</mi><mo>&#x0003D;</mo><mn>0</mn></mrow></math>, <math aria-label=\"0\\ne a\\in H^0(C,L^3)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>0</mn><mo>&#x02260;</mo><mi>a</mi><mo>&#x02208;</mo><msup><mi>H</mi><mn>0</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>C</mi><mo>&#x0002C;</mo><msup><mi>L</mi><mn>3</mn></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, in <math aria-label=\"S=\\operatorname{Tot}_C L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>S</mi><mo>&#x0003D;</mo><msub><mrow><mi mathvariant=\"normal\">T</mi><mi mathvariant=\"normal\">o</mi><mi mathvariant=\"normal\">t</mi></mrow><mrow><mi>C</mi></mrow></msub><mi>L</mi></mrow></math> can move in the canonical bundle of <math aria-label=\"S\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>S</mi></mrow></math> with its projection to <math aria-label=\"S\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>S</mi></mrow></math> fixed. Such pairs exist precisely for <math aria-label=\"g\\ge6\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02265;</mo><mn>6</mn></mrow></math>. The least length of the cokernel of the surface section is <math aria-label=\"3p\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>3</mn><mi>p</mi></mrow></math>, where <math aria-label=\"p=\\lceil g/2\\rceil\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi><mo>&#x0003D;</mo><mi>&#x02308;</mi><mi>g</mi><mo>&#x0002F;</mo><mn>2</mn><mi>&#x02309;</mi></mrow></math>. At this length the locus of <math aria-label=\"[a]\\in |L^3|\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">[</mo><mi>a</mi><mo stretchy=\"false\">]</mo><mo>&#x02208;</mo><mo stretchy=\"false\">&#x0007C;</mo><msup><mi>L</mi><mn>3</mn></msup><mo stretchy=\"false\">&#x0007C;</mo></mrow></math> has dimension <math aria-label=\"g-3-p\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02212;</mo><mn>3</mn><mo>&#x02212;</mo><mi>p</mi></mrow></math> and degree <math aria-label=\"\\binom gp\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo minsize=\"2.047em\" maxsize=\"2.047em\">&#x00028;</mo><mfrac linethickness=\"0\"><mrow><mi>g</mi></mrow><mrow><mi>p</mi></mrow></mfrac><mo minsize=\"2.047em\" maxsize=\"2.047em\">&#x00029;</mo></mrow></math> in even genus and <math aria-label=\"6(g-1)\\binom gp\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>6</mn><mo stretchy=\"false\">&#x00028;</mo><mi>g</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mo minsize=\"2.047em\" maxsize=\"2.047em\">&#x00028;</mo><mfrac linethickness=\"0\"><mrow><mi>g</mi></mrow><mrow><mi>p</mi></mrow></mfrac><mo minsize=\"2.047em\" maxsize=\"2.047em\">&#x00029;</mo></mrow></math> in odd genus. In genera six and seven this gives respectively <math aria-label=\"20\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>20</mn></mrow></math> and <math aria-label=\"1260\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1260</mn></mrow></math> distinct equations up to scalar.</p><p>For <math aria-label=\"g\\ge6\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02265;</mo><mn>6</mn></mrow></math> consider the relative Hilbert scheme of <math aria-label=\"3p\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>3</mn><mi>p</mi></mrow></math> points in the full family of reduced monic cubics. We identify its singular scheme over the cyclic equations with a smooth incidence of divisors. Every nonzero transverse field there is of the form <math aria-label=\"fy\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>f</mi><mi>y</mi></mrow></math> with <math aria-label=\"f\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>f</mi></mrow></math> a meromorphic section of <math aria-label=\"K_C L^{-2}\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>K</mi><mi>C</mi></msub><msup><mi>L</mi><mrow><mo>&#x02212;</mo><mn>2</mn></mrow></msup></mrow></math>. For such a field the threefold section is surjective. The cokernel of the surface section has cycle on <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> equal to three times the pole divisor of <math aria-label=\"f\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>f</mi></mrow></math>.</p><p>For reduced monic curves of degree <math aria-label=\"d\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>d</mi></mrow></math> we compute the derived restriction of the normalized virtual pushforward at zero in the transverse characteristic coefficients. The formula retains the projected cycle in equivariant <math aria-label=\"K\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>K</mi></mrow></math>-theory on the relative symmetric power. With fibre weights <math aria-label=\"t,\\kappa/t\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi><mo>&#x0002C;</mo><mi>&#x003BA;</mi><mo>&#x0002F;</mo><mi>t</mi></mrow></math> and <math aria-label=\"\\kappa\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003BA;</mi></mrow></math> indeterminate, integration gives the full principal parts of the stable-pair index at roots of unity in <math aria-label=\"t\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi></mrow></math> of orders <math aria-label=\"d\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>d</mi></mrow></math> and <math aria-label=\"d-1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>d</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math> greater than one.</p>",
+      "pdf": {
+        "sha256": "1a6e146f70389042ab3d4cce791c612992226eadd4a79ae86d8bd99821d79b62",
+        "size_bytes": 392042,
+        "pages": 20,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/19657a36af3704cf2193764ade7a84675f8a82ac/transverse_pairs/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/transverse_pairs/main.pdf",
+        "source_commit": "19657a36af3704cf2193764ade7a84675f8a82ac",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "transverse_pairs/main.pdf"
       }
     }
   ]

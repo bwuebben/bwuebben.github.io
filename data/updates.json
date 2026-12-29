@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-29",
+    "title": "Transverse deformations of stable pairs on spectral curves",
+    "url": "/papers/transverse-spectral-pairs/",
+    "description": "A stable pair on a cyclic cubic can move off its surface while its projection stays fixed. For a general balanced splitting, this first occurs in genus six, where twenty projective equations admit such motion at length nine. In genus seven there are 1,260 at length twelve. Even when the threefold section generates the entire sheaf, the surface section remembers where the branches separated."
+  },
+  {
+    "date": "2026-12-29",
     "title": "The tautological ring of a Jacobian from one zero in stable-pair theory",
     "url": "/papers/jacobian-stable-pair-zero/",
     "description": "One zero of a stable-pair polynomial and its image under inversion recover the pointed tautological ring of a Jacobian. The zero records where two counts agree as the normal bundle varies. For a very general curve of genus at least three, the same component of the Ceresa cycle that survives this cancellation prevents the intersection weight from being the Chern character of a torsion-free sheaf."

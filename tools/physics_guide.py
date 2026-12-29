@@ -43,6 +43,7 @@ TOPICS = (
         "jacobian-stable-pair-zero",
         "spectral-cover-poles",
         "spectral-cubic-crossing-formula",
+        "transverse-spectral-pairs",
     )),
     Topic("vacua", "Gauge duality and mirror symmetry", (
         "adhm-abjm-bethe-vacua",

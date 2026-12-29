@@ -638,8 +638,8 @@ Test all fifteen margin figures, the experiments and the four topic routes with
 The two-circle introduction belongs to
 Physics. The mathematical papers in `CIRCLE_MATH` in `tools/build-editorial.py`
 share the `#circle-exchange` reading route, the Physics companion list and the
-Circle exchange & topological strings subject. The two spectral papers
-link directly to `#spectral-covers` and `#spectral-cubics` in that section.
+Circle exchange & topological strings subject. The spectral papers link to
+`#spectral-covers`, `#spectral-cubics` and `#transverse-spectral-pairs` in that section.
 
 ## Focused guides
 

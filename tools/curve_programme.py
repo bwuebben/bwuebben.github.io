@@ -66,6 +66,7 @@ PAPER_GROUPS = [
         "hilbert-chow-hooks",
         "spectral-cover-poles",
         "spectral-cubic-crossing-formula",
+        "transverse-spectral-pairs",
     ]),
     ("Balance, rigidity and the two normal directions", [
         "integral-local-series",

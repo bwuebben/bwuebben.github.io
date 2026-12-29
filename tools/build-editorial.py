@@ -183,7 +183,7 @@ explorers=[
 ]
 
 # The original two-circle calculation has its primary entry in Physics.
-CIRCLE_MATH=["refined-circle-exchange-local-curves","quadratic-cubic-circle-exchange","all-orders-circle-exchange","framed-vertex-exchange","hilbert-vertex-mirror","adhm-abjm-bethe-vacua","stable-pair-bethe-families","jacobian-stable-pair-zero","exterior-sphere-correlators","circle-exchange-before-index","spectral-cover-poles","spectral-cubic-crossing-formula"]
+CIRCLE_MATH=["refined-circle-exchange-local-curves","quadratic-cubic-circle-exchange","all-orders-circle-exchange","framed-vertex-exchange","hilbert-vertex-mirror","adhm-abjm-bethe-vacua","stable-pair-bethe-families","jacobian-stable-pair-zero","exterior-sphere-correlators","circle-exchange-before-index","spectral-cover-poles","spectral-cubic-crossing-formula","transverse-spectral-pairs"]
 
 HILBERT_CURVES=["derived-indecomposables-planar-curves", "proper-subcurves-plane-curve", "integral-hilbert-chow-multiple-curves", "length-exterior-degree-plane-curves", "integral-relations-nodal-curves", "stable-pairs-triple-curve"]
 NORMAL_GEOMETRY=["isolated-curves-normal-degrees", "homology-super-rigid-operators", "normal-degrees-area", "area-recovery-normal-bundles", "least-second-variation-covers"]
@@ -291,6 +291,7 @@ roles={
  "least-second-variation-covers":"The best uniform lower bound on covers decays quadratically for a sum of lines and quartically for a nonsplit self-extension of a square root of the canonical bundle.",
  "stable-pairs-triple-curve":"One-point enlargements and divisors with a moving pole give complementary Euler integrals over a triple curve. A boundary of order three obstructs an integral splitting.",
  "integral-relations-nodal-curves":"An integral splitting on a transverse slice can fail when monodromy permutes the components of a nodal curve. In a compact stable-pair example the obstruction at the node count is measured by a squared factorial. Counting identical factors without order changes which relations survive.",
+ "transverse-spectral-pairs":"For a general balanced splitting, twenty cyclic cubics up to scale admit a transverse field at the first length in genus six. The projected cycle records the pole divisor of its coefficient.",
  "spectral-cubic-crossing-formula":"After division by the smooth Hodge series, the first three logarithmic coefficients come from the crossings of a spectral cubic. In genus four the application at the involution covers Euler characteristics −18 through −15.",
  "spectral-cover-poles":"For a general balanced splitting in genus at least two, smooth covers give the coefficient of the highest possible pole at roots of unity whose order divides the curve degree. This coefficient can vanish.",
  "all-orders-circle-exchange":"The normalized stable-pair indices agree in integral K-theory over the Picard variety in every positive degree. A degree-one coefficient detects the theta divisor.",
@@ -457,7 +458,8 @@ SUBGUIDES={
                   "least-second-variation-covers":"least-variation",
                   "circle-exchange-before-index":"circle-complexes","one-mark-specialization":"one-mark","integral-relations-nodal-curves":"nodal-relations","stable-pairs-triple-curve":"triple-curve","length-exterior-degree-plane-curves":"two-lengths",
                   "spectral-cover-poles":"spectral-covers",
-                  "spectral-cubic-crossing-formula":"spectral-cubics"},
+                  "spectral-cubic-crossing-formula":"spectral-cubics",
+                  "transverse-spectral-pairs":"transverse-spectral-pairs"},
    overview="For smoothability, mirror relations and the geometry of the transition, see the",
    groups=[("Lecture and mathematical physics survey","the-fraction",["curves-particles-and-symmetry","what-belongs-to-a-curve"]),
            ("Integral generators and local factors","integral-generators",["integral-generators-threefold-curves","universal-integrality-counterexample","antidiagonal-universal-curve-counting","geometric-universal-curve-product","one-mark-specialization","triple-curves-unbounded-denominators","integral-local-series"]),

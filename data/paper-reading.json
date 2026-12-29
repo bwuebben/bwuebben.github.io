@@ -1254,5 +1254,15 @@
       "paper": "proper-subcurves-plane-curve",
       "reason": "A point on the intersection gives a direct way to see why the count on a union differs from the two separate counts."
     }
+  ],
+  "transverse-spectral-pairs": [
+    {
+      "paper": "spectral-cover-poles",
+      "reason": "Start with the leading coefficient from a smooth spectral cover, then compare it with the full principal part."
+    },
+    {
+      "paper": "spectral-cubic-crossing-formula",
+      "reason": "Compare the half-turn that fixes one sheet with the order-three rotation that permutes all three."
+    }
   ]
 }

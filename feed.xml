@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Transverse deformations of stable pairs on spectral curves</title>
+      <link>https://bwuebben.github.io/papers/transverse-spectral-pairs/</link>
+      <guid>https://bwuebben.github.io/papers/transverse-spectral-pairs/#update-2026-12-29</guid>
+      <description>A stable pair on a cyclic cubic can move off its surface while its projection stays fixed. For a general balanced splitting, this first occurs in genus six, where twenty projective equations admit such motion at length nine. In genus seven there are 1,260 at length twelve. Even when the threefold section generates the entire sheaf, the surface section remembers where the branches separated.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>The tautological ring of a Jacobian from one zero in stable-pair theory</title>
       <link>https://bwuebben.github.io/papers/jacobian-stable-pair-zero/</link>
       <guid>https://bwuebben.github.io/papers/jacobian-stable-pair-zero/#update-2026-12-29</guid>

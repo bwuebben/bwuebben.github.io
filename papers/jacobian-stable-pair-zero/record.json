@@ -43,6 +43,10 @@
     {
       "label": "Circle exchange for stable pairs on balanced local curves",
       "url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/"
+    },
+    {
+      "label": "Transverse deformations of stable pairs on spectral curves",
+      "url": "https://bwuebben.github.io/papers/transverse-spectral-pairs/"
     }
   ],
   "verified_on": "2026-12-29",
