@@ -249,7 +249,7 @@
 .heat-study {
   --teal:#10645f; --rust:#9b432c; --brass:#9a640d;
   --paper:var(--bg-panel); --edge:color-mix(in srgb,var(--ink) 21%,transparent);
-  border-top:1px solid var(--ink); padding:2.3rem 0 3rem; scroll-margin-top:.8rem;
+  border-bottom:1px solid var(--rule); padding:3rem 0; scroll-margin-top:.8rem;
 }
 @media (prefers-color-scheme:dark) {
   .heat-study { --teal:#77d8c7; --rust:#ff9b80; --brass:#ffc062; }
@@ -358,8 +358,8 @@
 .binding-possibilities { margin:1.4rem 0 1.55rem; }
 .binding-possibilities dt { color:var(--accent); margin-top:.9rem; font-weight:600; }
 .binding-possibilities dd { margin:0; }
-.curve-coda { grid-column:1/-1; padding-top:2.4rem; margin-top:-2rem; border-top:1px solid var(--ink); font:clamp(1.19rem,2.1vw,1.6rem)/1.47 var(--serif); letter-spacing:-.012em; }
-.curve-coda p { max-width:47rem; text-wrap:pretty; }
-.curve-programme .question .curve-coda .closing-question { max-width:47rem; margin:1.5rem 0 0; font-size:clamp(1.65rem,3vw,2.6rem); }
+.curve-coda { grid-column:1/-1; text-align:center; padding-top:2.4rem; margin-top:-2rem; border-top:1px solid var(--ink); font:clamp(1.19rem,2.1vw,1.6rem)/1.47 var(--serif); letter-spacing:-.012em; }
+.curve-coda p { max-width:47rem; margin-inline:auto; text-wrap:balance; }
+.curve-programme .question .curve-coda .closing-question { margin:1.5rem auto 0; font-size:clamp(1.65rem,3vw,2.6rem); }
 @media(max-width:950px) { .curve-coda { margin-top:.5rem; } }
 @media(max-width:520px) { .genus-sum span { font-size:.72rem; } }

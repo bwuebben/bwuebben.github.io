@@ -125,9 +125,10 @@ async function run(browser) {
   assert.ok(await page.locator('#integers a[href="https://arxiv.org/pdf/hep-th/9812127#page=18"]').isVisible());
   assert.ok(await page.locator('#states a[href="https://arxiv.org/pdf/1507.02662#page=5"]').isVisible());
   assert.equal(await page.locator('.curve-opening input').count(), 0);
-  assert.equal(await page.locator('.curve-opening + #experiment + #readings + .small + #conjectures + #contents').count(), 1);
+  assert.equal(await page.locator('.curve-opening + #readings + .small + #conjectures + #contents').count(), 1);
+  assert.equal(await page.locator('#membranes + #experiment + #research-papers').count(), 1);
   assert.deepEqual(await page.locator('.curve-jumps a').evaluateAll(links =>
-    links.map(a => a.hash)), ['#experiment','#conjectures','#contents','#research-papers']);
+    links.map(a => a.hash)), ['#conjectures','#contents','#experiment','#research-papers']);
   assert.equal(await page.locator('h1').textContent(), title);
   assert.equal(await page.locator('h1 em').textContent(), 'Symmetry');
   assert.equal(await page.locator('h1 + .big-question').textContent(), 'How are new particles born?');
@@ -323,6 +324,17 @@ async function run(browser) {
   assert.ok(await page.locator('#ten-from-gauge-theory p:last-child').isVisible());
   for (const width of [320,375,390,520,521,620,740,741,768,820,821,950,951,960,1024,1440]) {
     await page.setViewportSize({width,height:800});
+    const centered = await page.locator('#membranes .curve-coda p').evaluateAll(paragraphs =>
+      paragraphs.length === 3 && paragraphs.every(p => {
+        // The site reserves a scrollbar gutter outside the page body.
+        const body = document.body.getBoundingClientRect();
+        const range = document.createRange();
+        range.selectNodeContents(p);
+        return getComputedStyle(p).textAlign === 'center' &&
+          [...range.getClientRects()].every(line =>
+            Math.abs((line.left + line.right - body.left - body.right) / 2) < 1);
+      }));
+    assert.ok(centered, 'Centered conclusion at '+width+'px');
     const frames = await page.locator('.heat-plot').evaluateAll(els => els.map(el=>el.getBoundingClientRect().toJSON()));
     assert.ok(width <= 680 ? frames[1].top >= frames[0].bottom-1 : frames[1].left >= frames[0].right-1,
       'Paired heat profiles at '+width+'px');

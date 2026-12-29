@@ -9,60 +9,10 @@
       <p>We then asked <em>what those integers count.</em></p>
       <p>We are now asking whether the same count can describe <em>fundamentally different physical realities</em>, and what mathematics and physics would allow us to tell them apart.</p>
     </div>
-    <nav class="curve-jumps" aria-label="Explore the programme"><a class="quiet-link" href="#experiment">Try the experiment ↓</a><a class="quiet-link" href="#conjectures">Three conjectures ↓</a><a class="quiet-link" href="#contents">Five questions ↓</a><a class="quiet-link" href="#research-papers">Papers ↓</a></nav>
+    <nav class="curve-jumps" aria-label="Explore the programme"><a class="quiet-link" href="#conjectures">Three conjectures ↓</a><a class="quiet-link" href="#contents">Five questions ↓</a><a class="quiet-link" href="#experiment">Try the experiment ↓</a><a class="quiet-link" href="#research-papers">Papers ↓</a></nav>
   </div>
   <img src="/assets/illustrations/genus-two-curve.svg" alt="A curve with two handles" width="550" height="380">
 </header>
-
-<section class="heat-study" id="experiment" aria-labelledby="heat-title">
-  <p class="kicker">An experiment on two half‑lines</p>
-  <h2 id="heat-title">Two ways to count to one</h2>
-  <p class="heat-lead">One quantum system has a single bound state. The other has none. Yet at every finite time, if we add up the signal over all space, the protected count is <em>one</em> in both. What will a detector of fixed range see?</p>
-  <div class="heat-plate">
-    <div class="heat-pair">
-      {{BOUND}}
-      {{CONTINUUM}}
-    </div>
-    <div class="heat-tools" hidden>
-      <div class="heat-dial">
-        <label for="heat-time">Observation time <i>β</i></label>
-        <output for="heat-time" id="heat-time-value" aria-live="off">16</output>
-        <input type="range" id="heat-time" min="0" max="121" value="40" aria-describedby="heat-prompt">
-      </div>
-      <div class="heat-dial">
-        <label for="heat-reach">Detector range <i>R</i></label>
-        <output for="heat-reach" id="heat-reach-value" aria-live="off">1.00</output>
-        <input type="range" id="heat-reach" min="0" max="81" value="20" aria-describedby="heat-prompt">
-      </div>
-      <div class="heat-playback">
-        <button type="button" id="heat-play"><span aria-hidden="true"></span><span>Let time pass</span></button>
-        <button type="button" id="heat-reset">Reset</button>
-      </div>
-    </div>
-    <div class="heat-result" hidden>
-      <div>
-        <p class="heat-prompt" id="heat-prompt">Move either slider to the end for infinity. Which limit do you take first?</p>
-        <div class="heat-order">
-          <button type="button" data-first="time" aria-pressed="false">Time first</button>
-          <button type="button" data-first="range" aria-pressed="false">Range first</button>
-        </div>
-      </div>
-      <p class="heat-verdict" role="status" aria-atomic="true"></p>
-    </div>
-  </div>
-  <p class="heat-key">Read the curves from back to front in order of increasing Euclidean time. The gold marker sets the detector’s reach. The shaded area shows what it sees within the drawing. Both systems extend to infinity.</p>
-  <noscript><p>At time 16 a detector reaching one unit sees 86.5% in the first system and 52.0% in the second. Wait indefinitely at this range and the readings approach 86.5% and zero. If the detector covers all space from the outset, both readings stay at 100%.</p></noscript>
-  <details class="heat-math">
-    <summary>What is the detector measuring?</summary>
-    <div>
-      <p>On each of two half-lines, subtract the odd heat density from the even one. Add the two differences at distance <i>r</i> from the ends. This is the signal. The detector integrates it from zero to <i>R</i>. The time <i>β</i> is Euclidean time. Waiting longer suppresses contributions from positive energies.</p>
-      <p>In the first system the two boundary parameters are +1 and −1. At late times the bound state contributes a fraction 1 − exp(−2<i>R</i>) within reach. In the second both parameters are zero. The signal spreads over a distance proportional to √<i>β</i>. The detector sees erf(2<i>R</i>/√<i>β</i>), which tends to zero at every fixed range.</p>
-      <p>Take the range to infinity first and both totals stay one. Take time to infinity first and then extend the range. Only the bound state remains. The two orders of limits answer different questions.</p>
-      <p><a href="what-belongs-to-a-curve.pdf#page=5">Calculation in the survey, §2 ↗</a></p>
-    </div>
-  </details>
-  <p class="heat-takeaway">Here we can solve both systems exactly. Even the full history of the total count cannot tell us whether a particle is bound. Could the same ambiguity arise for two membranes wrapped around a curve?</p>
-</section>
 
 <section class="curve-readings" id="readings" aria-label="Lecture, survey and film">
   <a href="curves-particles-and-symmetry.pdf" type="application/pdf">
@@ -130,7 +80,7 @@
 
 <nav class="curve-index" id="contents" aria-label="On this page" tabindex="-1" data-return-label="Contents">
   <div><p class="kicker">Five questions</p><h2>The genus-two double</h2>
-    <a class="quiet-link" href="#research-papers">Research papers ↓</a>
+    <a class="quiet-link" href="#experiment">Try the experiment ↓</a><a class="quiet-link" href="#research-papers">Research papers ↓</a>
   </div>
   <ol>{{QUESTIONS}}</ol>
 </nav>
@@ -430,6 +380,56 @@
     <p>Does the geometry tell us that a particle exists? Can it tell us how to prepare one? And if the particle ceases to bind, where does the information that once distinguished it go?</p>
     <p class="closing-question">How much of the identity of a geometric object survives its passage into physics?</p>
   </footer>
+</section>
+
+<section class="heat-study" id="experiment" aria-labelledby="heat-title">
+  <p class="kicker">An experiment on two half‑lines</p>
+  <h2 id="heat-title">Two ways to count to one</h2>
+  <p class="heat-lead">One quantum system has a single bound state. The other has none. Yet at every finite time, if we add up the signal over all space, the protected count is <em>one</em> in both. What will a detector of fixed range see?</p>
+  <div class="heat-plate">
+    <div class="heat-pair">
+      {{BOUND}}
+      {{CONTINUUM}}
+    </div>
+    <div class="heat-tools" hidden>
+      <div class="heat-dial">
+        <label for="heat-time">Observation time <i>β</i></label>
+        <output for="heat-time" id="heat-time-value" aria-live="off">16</output>
+        <input type="range" id="heat-time" min="0" max="121" value="40" aria-describedby="heat-prompt">
+      </div>
+      <div class="heat-dial">
+        <label for="heat-reach">Detector range <i>R</i></label>
+        <output for="heat-reach" id="heat-reach-value" aria-live="off">1.00</output>
+        <input type="range" id="heat-reach" min="0" max="81" value="20" aria-describedby="heat-prompt">
+      </div>
+      <div class="heat-playback">
+        <button type="button" id="heat-play"><span aria-hidden="true"></span><span>Let time pass</span></button>
+        <button type="button" id="heat-reset">Reset</button>
+      </div>
+    </div>
+    <div class="heat-result" hidden>
+      <div>
+        <p class="heat-prompt" id="heat-prompt">Move either slider to the end for infinity. Which limit do you take first?</p>
+        <div class="heat-order">
+          <button type="button" data-first="time" aria-pressed="false">Time first</button>
+          <button type="button" data-first="range" aria-pressed="false">Range first</button>
+        </div>
+      </div>
+      <p class="heat-verdict" role="status" aria-atomic="true"></p>
+    </div>
+  </div>
+  <p class="heat-key">Read the curves from back to front in order of increasing Euclidean time. The gold marker sets the detector’s reach. The shaded area shows what it sees within the drawing. Both systems extend to infinity.</p>
+  <noscript><p>At time 16 a detector reaching one unit sees 86.5% in the first system and 52.0% in the second. Wait indefinitely at this range and the readings approach 86.5% and zero. If the detector covers all space from the outset, both readings stay at 100%.</p></noscript>
+  <details class="heat-math">
+    <summary>What is the detector measuring?</summary>
+    <div>
+      <p>On each of two half-lines, subtract the odd heat density from the even one. Add the two differences at distance <i>r</i> from the ends. This is the signal. The detector integrates it from zero to <i>R</i>. The time <i>β</i> is Euclidean time. Waiting longer suppresses contributions from positive energies.</p>
+      <p>In the first system the two boundary parameters are +1 and −1. At late times the bound state contributes a fraction 1 − exp(−2<i>R</i>) within reach. In the second both parameters are zero. The signal spreads over a distance proportional to √<i>β</i>. The detector sees erf(2<i>R</i>/√<i>β</i>), which tends to zero at every fixed range.</p>
+      <p>Take the range to infinity first and both totals stay one. Take time to infinity first and then extend the range. Only the bound state remains. The two orders of limits answer different questions.</p>
+      <p><a href="what-belongs-to-a-curve.pdf#page=5">Calculation in the survey, §2 ↗</a></p>
+    </div>
+  </details>
+  <p class="heat-takeaway">Here we can solve both systems exactly. Even the full history of the total count cannot tell us whether a particle is bound. Could the same ambiguity arise for two membranes wrapped around a curve?</p>
 </section>
 
 <section class="curve-studies" id="research-papers">
