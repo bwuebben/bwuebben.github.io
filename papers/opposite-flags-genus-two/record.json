@@ -1,0 +1,72 @@
+{
+  "slug": "opposite-flags-genus-two",
+  "catalogue_title": "Opposite flags for sheaves of multiplicity three on a local curve of genus two",
+  "catalogue_anchor": "opposite-flags-genus-two",
+  "title": "Opposite flags for sheaves of multiplicity three on a local curve of genus two",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-30",
+  "revision_date": "2026-12-30",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25810723",
+    "url": "https://doi.org/10.5281/zenodo.25810723",
+    "version_doi": "10.5281/zenodo.25810904",
+    "deposited_at": "2026-12-30T21:38:42.171000+00:00"
+  },
+  "citation_doi": "10.5281/zenodo.25810723",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/opposite_flags/main.pdf"
+    },
+    {
+      "label": "LaTeX source",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/opposite_flags"
+    }
+  ],
+  "related": [
+    {
+      "label": "Small eigenvalues of the deformed Dolbeault Laplacian on centred Hilbert schemes",
+      "url": "https://bwuebben.github.io/papers/small-eigenvalues-hilbert-schemes/"
+    },
+    {
+      "label": "Vanishing cycles of a balanced genus-two triple",
+      "url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/"
+    },
+    {
+      "label": "Classes without compact lifts on a local curve of genus two",
+      "url": "https://bwuebben.github.io/papers/compact-lifts-genus-two/"
+    },
+    {
+      "label": "Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points",
+      "url": "https://bwuebben.github.io/papers/ordinary-classes-hilbert-schemes/"
+    }
+  ],
+  "verified_on": "2026-12-30",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/3b1ac76b2c0ac0037a263a22813c6700df4f1746/opposite_flags/abstract.tex",
+  "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a general curve of genus two, <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi></mrow></math> a general line bundle of degree one and <math aria-label=\"M = K_C L⁻¹\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>M</mi><mo>&#x0003D;</mo><msub><mi>K</mi><mi>C</mi></msub><msup><mi>L</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math>. We study stable sheaves of class <math aria-label=\"3[C]\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>3</mn><mo stretchy=\"false\">[</mo><mi>C</mi><mo stretchy=\"false\">]</mo></mrow></math> on the total space of <math aria-label=\"L ⊕ M\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi><mo>&#x02295;</mo><mi>M</mi></mrow></math>. We fix the determinant of the projected bundle in degree one, orient the vanishing cycles by polar parts and take rational invariants under Jacobian three-torsion. A degree-zero subline defines a flag. We require one of the two induced fields to lower the flag strictly and the other to preserve it. We prove that in either order Jacobian insertions and powers of the determinant class generate the same <math aria-label=\"48\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>48</mn></mrow></math>-dimensional Lefschetz submodule of the <math aria-label=\"59\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>59</mn></mrow></math>-dimensional image of compactly supported vanishing-cycle cohomology in ordinary cohomology. We compute the pairing between the two orders by integration on the product of two Jacobians. The primitive polarization determines the change between the two parametrizations by <math aria-label=\"H•(Jac C, ℚ)[v]/(v³)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>H</mi><mi>&#x02022;</mi></msup><mo stretchy=\"false\">&#x00028;</mo><mo>Jac</mo><mi>C</mi><mo>&#x0002C;</mo><mi>&#x0211A;</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mi>v</mi><mo stretchy=\"false\">]</mo><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><msup><mi>v</mi><mn>3</mn></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. After matching the lowest classes they agree on <math aria-label=\"29\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>29</mn></mrow></math> dimensions and differ by a sign on the remaining <math aria-label=\"19\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>19</mn></mrow></math>. The common submodule selects a line in the plane of primitive symplectic invariants. The quotient is a scalar and a Tate twist of the symmetric square of <math aria-label=\"H¹(C, ℚ)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>H</mi><mn>1</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>C</mi><mo>&#x0002C;</mo><mi>&#x0211A;</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>.</p>",
+  "pdf": {
+    "sha256": "f54278f7edea429986a7c14038830822b8ac098220e0c7f27425c4d38b184edf",
+    "size_bytes": 443869,
+    "pages": 26,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/3b1ac76b2c0ac0037a263a22813c6700df4f1746/opposite_flags/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/opposite_flags/main.pdf",
+    "source_commit": "3b1ac76b2c0ac0037a263a22813c6700df4f1746",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "opposite_flags/main.pdf"
+  },
+  "archive_history": [
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.25810724",
+      "url": "https://doi.org/10.5281/zenodo.25810724"
+    }
+  ]
+}

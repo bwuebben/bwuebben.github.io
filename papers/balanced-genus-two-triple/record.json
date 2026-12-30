@@ -47,6 +47,14 @@
     {
       "label": "Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points",
       "url": "https://bwuebben.github.io/papers/ordinary-classes-hilbert-schemes/"
+    },
+    {
+      "label": "Opposite flags for sheaves of multiplicity three on a local curve of genus two",
+      "url": "https://bwuebben.github.io/papers/opposite-flags-genus-two/"
+    },
+    {
+      "label": "Classes without compact lifts on a local curve of genus two",
+      "url": "https://bwuebben.github.io/papers/compact-lifts-genus-two/"
     }
   ],
   "verified_on": "2026-12-25",

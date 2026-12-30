@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "Small eigenvalues of the deformed Dolbeault Laplacian on centred Hilbert schemes",
+    "url": "/papers/small-eigenvalues-hilbert-schemes/",
+    "description": "Weak confinement separates square-integrable harmonic forms on centred Hilbert schemes according to their ordinary Dolbeault classes. In middle antiholomorphic degree at the first weight where the class map loses injectivity, its rank counts the exact zeros and its nullity counts the eigenvalues of order t². The next eigenvalue is asymptotic to t. For three points and two exterior factors, eleven zeros remain and the other 48 modes split into five groups."
+  },
+  {
+    "date": "2026-12-30",
+    "title": "A stability threshold for Bagger–Lambert matter and the vanishing of transfer powers",
+    "url": "/papers/bagger-lambert-stability/",
+    "description": "The four-colour Bagger–Lambert matter Hamiltonian at one site is bounded below exactly when the quadratic coefficient ν is at least the coupling λ. With the full Yukawa interaction, the resolvent is noncompact at equality and the heat operator is trace class above it. On a fixed finite graph with the specified splitting and cutoffs, suppose one vertex lies below threshold. Every positive scalar normalization that keeps the gauge-projected transfer powers bounded at a fixed positive time forces them to converge strongly to zero."
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Opposite flags for sheaves of multiplicity three on a local curve of genus two",
+    "url": "/papers/opposite-flags-genus-two/",
+    "description": "On a general genus-two triple, opposite flags select the same 48-dimensional subspace of the 59-dimensional image of compactly supported vanishing cohomology in ordinary cohomology. For fixed degree-one determinant, polar orientation and rational three-torsion invariants, the construction uses Jacobian insertions and powers of the determinant class. After matching the lowest classes, the two parametrizations agree on 29 dimensions and differ by a sign on 19."
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Classes without compact lifts on a local curve of genus two",
+    "url": "/papers/compact-lifts-genus-two/",
+    "description": "On a local curve of genus two, a compactly supported class on one branch of spectral cycles can fail to extend even when it vanishes at the central cycle. For general normal data this obstruction is absent at multiplicity three. At multiplicity four, with fixed degree-one determinant, polar orientation and rational four-torsion invariants, each branch has at least eighteen independent obstructions. They give Lefschetz strings of lengths eight, six and four on the associated graded for the perverse filtration."
+  },
+  {
     "date": "2026-12-29",
     "title": "Transverse deformations of stable pairs on spectral curves",
     "url": "/papers/transverse-spectral-pairs/",

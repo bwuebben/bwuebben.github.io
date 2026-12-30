@@ -7537,6 +7537,10 @@
         {
           "label": "Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics",
           "url": "https://bwuebben.github.io/papers/four-bound-states-fi-wall/"
+        },
+        {
+          "label": "Small eigenvalues of the deformed Dolbeault Laplacian on centred Hilbert schemes",
+          "url": "https://bwuebben.github.io/papers/small-eigenvalues-hilbert-schemes/"
         }
       ],
       "verified_on": "2026-12-23",
@@ -9217,6 +9221,14 @@
         {
           "label": "Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points",
           "url": "https://bwuebben.github.io/papers/ordinary-classes-hilbert-schemes/"
+        },
+        {
+          "label": "Opposite flags for sheaves of multiplicity three on a local curve of genus two",
+          "url": "https://bwuebben.github.io/papers/opposite-flags-genus-two/"
+        },
+        {
+          "label": "Classes without compact lifts on a local curve of genus two",
+          "url": "https://bwuebben.github.io/papers/compact-lifts-genus-two/"
         }
       ],
       "verified_on": "2026-12-25",
@@ -9420,6 +9432,10 @@
         {
           "label": "Curves, Particles and Symmetry",
           "url": "https://bwuebben.github.io/papers/curves-particles-and-symmetry/"
+        },
+        {
+          "label": "A stability threshold for Bagger–Lambert matter and the vanishing of transfer powers",
+          "url": "https://bwuebben.github.io/papers/bagger-lambert-stability/"
         }
       ],
       "verified_on": "2026-12-26",
@@ -9485,6 +9501,14 @@
         {
           "label": "Higher direct images under Hilbert–Chow and positivity of hook polynomials",
           "url": "https://bwuebben.github.io/papers/hilbert-chow-hooks/"
+        },
+        {
+          "label": "Small eigenvalues of the deformed Dolbeault Laplacian on centred Hilbert schemes",
+          "url": "https://bwuebben.github.io/papers/small-eigenvalues-hilbert-schemes/"
+        },
+        {
+          "label": "Opposite flags for sheaves of multiplicity three on a local curve of genus two",
+          "url": "https://bwuebben.github.io/papers/opposite-flags-genus-two/"
         }
       ],
       "verified_on": "2026-12-26",
@@ -9741,6 +9765,10 @@
         {
           "label": "Witten deformation and the determinant class on a genus-two double",
           "url": "https://bwuebben.github.io/papers/witten-genus-two-double/"
+        },
+        {
+          "label": "A stability threshold for Bagger–Lambert matter and the vanishing of transfer powers",
+          "url": "https://bwuebben.github.io/papers/bagger-lambert-stability/"
         }
       ],
       "verified_on": "2026-12-27",
@@ -9881,6 +9909,253 @@
         "source_commit": "19657a36af3704cf2193764ade7a84675f8a82ac",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "transverse_pairs/main.pdf"
+      }
+    },
+    {
+      "slug": "small-eigenvalues-hilbert-schemes",
+      "catalogue_title": "Small eigenvalues of the deformed Dolbeault Laplacian on centred Hilbert schemes",
+      "catalogue_anchor": "small-eigenvalues-hilbert-schemes",
+      "title": "Small eigenvalues of the deformed Dolbeault Laplacian on centred Hilbert schemes",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-30",
+      "revision_date": "2026-12-30",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25810719",
+        "url": "https://doi.org/10.5281/zenodo.25810719",
+        "version_doi": "10.5281/zenodo.25810720",
+        "deposited_at": "2026-12-30T21:33:33.512127+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25810719",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/small_eigenvalues/main.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/small_eigenvalues"
+        }
+      ],
+      "related": [
+        {
+          "label": "Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points",
+          "url": "https://bwuebben.github.io/papers/ordinary-classes-hilbert-schemes/"
+        },
+        {
+          "label": "Opposite flags for sheaves of multiplicity three on a local curve of genus two",
+          "url": "https://bwuebben.github.io/papers/opposite-flags-genus-two/"
+        },
+        {
+          "label": "Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials",
+          "url": "https://bwuebben.github.io/papers/dirac-hilbert-schemes/"
+        }
+      ],
+      "verified_on": "2026-12-30",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/68acad42213c4678f06449addf8f10beda073b2c/small_eigenvalues/abstract.tex",
+      "abstract_html": "<p>We determine the small eigenvalues of the Dolbeault Laplacian <math aria-label=\"Δₜ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>&#x00394;</mi><mi>t</mi></msub></mrow></math> deformed by <math aria-label=\"t\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi></mrow></math> times the scalar moment map on the centred Hilbert scheme of <math aria-label=\"m ≥ 3\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math> points in <math aria-label=\"ℂ²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>&#x02102;</mi><mn>2</mn></msup></mrow></math>. We use the hyperkähler quotient at positive real and zero complex level, with <math aria-label=\"|dz̄| = 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x0007C;</mo><mi>d</mi><mover><mrow><mi>z</mi></mrow><mo stretchy=\"true\">&#x000AF;</mo></mover><mo stretchy=\"false\">&#x0007C;</mo><mo>&#x0003D;</mo><mn>1</mn></mrow></math> in Euclidean coordinates. The coefficient bundle is the <math aria-label=\"g\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi></mrow></math>th tensor power of the exterior algebra of the holomorphic cotangent bundle, <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math>. In antiholomorphic degree <math aria-label=\"m − 1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02212;</mo><mn>1</mn></mrow></math> we consider the first scalar weight where the class map from square-integrable harmonic forms to ordinary analytic Dolbeault cohomology has nonzero kernel. We shift the pullback weight by <math aria-label=\"m − 1 − d\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x02212;</mo><mn>1</mn><mo>&#x02212;</mo><mi>d</mi></mrow></math> in total holomorphic degree <math aria-label=\"d\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>d</mi></mrow></math>. Although zero lies in the essential spectrum at <math aria-label=\"t = 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi><mo>&#x0003D;</mo><mn>0</mn></mrow></math>, <math aria-label=\"(1 + t⁻²Δₜ)⁻¹\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><msup><mi>t</mi><mrow><mo>&#x02212;</mo><mn>2</mn></mrow></msup><msub><mi>&#x00394;</mi><mi>t</mi></msub><msup><mo stretchy=\"false\">&#x00029;</mo><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math> converges in operator norm as <math aria-label=\"t ↓ 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi><mo>&#x02193;</mo><mn>0</mn></mrow></math>. If the class map has rank <math aria-label=\"r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi></mrow></math> and nullity <math aria-label=\"ℓ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x02113;</mi></mrow></math>, the spectrum for small <math aria-label=\"t &gt; 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi><mo>&#x0003E;</mo><mn>0</mn></mrow></math> begins with <math aria-label=\"r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi></mrow></math> zeros and <math aria-label=\"ℓ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x02113;</mi></mrow></math> eigenvalues asymptotic to <math aria-label=\"cⱼt²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>c</mi><mi>j</mi></msub><msup><mi>t</mi><mn>2</mn></msup></mrow></math>, with <math aria-label=\"cⱼ &gt; 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>c</mi><mi>j</mi></msub><mo>&#x0003E;</mo><mn>0</mn></mrow></math>. The next eigenvalue is asymptotic to <math aria-label=\"t\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi></mrow></math>. On the kernel of the class map, the least squared norm of a primitive over the Hilbert–Chow inverse image of a ball of radius <math aria-label=\"R\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>R</mi></mrow></math>, divided by <math aria-label=\"R⁴\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>R</mi><mn>4</mn></msup></mrow></math>, converges to a quadratic form with eigenvalues <math aria-label=\"1/(2cⱼ)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mn>2</mn><msub><mi>c</mi><mi>j</mi></msub><mo stretchy=\"false\">&#x00029;</mo></mrow></math> in the harmonic metric. For <math aria-label=\"m = 3\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0003D;</mo><mn>3</mn></mrow></math> and <math aria-label=\"g = 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x0003D;</mo><mn>2</mn></mrow></math> we compute all five distinct coefficients.</p>",
+      "pdf": {
+        "sha256": "d4bcb89725955e82cbeb5a514c23f4cb69a08423e2cc8909d7a67438b6bc9885",
+        "size_bytes": 406145,
+        "pages": 20,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/68acad42213c4678f06449addf8f10beda073b2c/small_eigenvalues/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/small_eigenvalues/main.pdf",
+        "source_commit": "68acad42213c4678f06449addf8f10beda073b2c",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "small_eigenvalues/main.pdf"
+      }
+    },
+    {
+      "slug": "bagger-lambert-stability",
+      "catalogue_title": "A stability threshold for Bagger–Lambert matter and the vanishing of transfer powers",
+      "catalogue_anchor": "bagger-lambert-stability",
+      "title": "A stability threshold for Bagger–Lambert matter and the vanishing of transfer powers",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-30",
+      "revision_date": "2026-12-30",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25810722",
+        "url": "https://doi.org/10.5281/zenodo.25810722",
+        "version_doi": "10.5281/zenodo.25810726",
+        "deposited_at": "2026-12-30T21:33:33.532882+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25810722",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/regulator_stability/main.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/regulator_stability"
+        }
+      ],
+      "related": [
+        {
+          "label": "Absence of Normalizable Ground States in a Model with Two Quaternionic Branches",
+          "url": "https://bwuebben.github.io/papers/two-quaternionic-branches/"
+        },
+        {
+          "label": "Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics",
+          "url": "https://bwuebben.github.io/papers/four-bound-states-fi-wall/"
+        }
+      ],
+      "verified_on": "2026-12-30",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/68acad42213c4678f06449addf8f10beda073b2c/regulator_stability/abstract.tex",
+      "abstract_html": "<p>The four-colour Bagger–Lambert matter Hamiltonian at one lattice site with quadratic potential <math aria-label=\"ν|x|²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003BD;</mi><mo stretchy=\"false\">&#x0007C;</mo><mi>x</mi><msup><mo stretchy=\"false\">&#x0007C;</mo><mn>2</mn></msup></mrow></math> is bounded below if and only if <math aria-label=\"ν ≥ λ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003BD;</mi><mo>&#x02265;</mo><mi>&#x003BB;</mi></mrow></math>. Here <math aria-label=\"x\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi></mrow></math> is a real <math aria-label=\"4\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>4</mn></mrow></math> by <math aria-label=\"8\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>8</mn></mrow></math> matrix, the kinetic energy is <math aria-label=\"−Δ/2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mi>&#x00394;</mi><mo>&#x0002F;</mo><mn>2</mn></mrow></math>, the sextic potential is <math aria-label=\"λ²‖Λ³ x‖²/2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>&#x003BB;</mi><mn>2</mn></msup><mo fence=\"false\" stretchy=\"false\">&#x02016;</mo><msup><mi>&#x0039B;</mi><mn>3</mn></msup><mi>x</mi><msup><mo fence=\"false\" stretchy=\"false\">&#x02016;</mo><mn>2</mn></msup><mo>&#x0002F;</mo><mn>2</mn></mrow></math> with <math aria-label=\"λ &gt; 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003BB;</mi><mo>&#x0003E;</mo><mn>0</mn></mrow></math>, and we retain the full Yukawa interaction. At equality the resolvent is noncompact. Above the threshold the heat operator is trace class. The same transition occurs in every nonzero isotypic subspace for <math aria-label=\"SO(4) × S(U(2) × U(1) × U(1))\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mrow><mi mathvariant=\"normal\">S</mi><mi mathvariant=\"normal\">O</mi></mrow><mo stretchy=\"false\">&#x00028;</mo><mn>4</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x000D7;</mo><mi>&#x00053;</mi><mo stretchy=\"false\">&#x00028;</mo><mi>&#x00055;</mi><mo stretchy=\"false\">&#x00028;</mo><mn>2</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x000D7;</mo><mi>&#x00055;</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x000D7;</mo><mi>&#x00055;</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. We construct trial functions near rank-two matrices and obtain the matching lower bound by a weighted sum of squares. On a fixed finite graph with edge transports of norm at most one, suppose the quadratic coefficient at one vertex, including the diagonal terms from incident edges, lies below threshold. After compact gauge projection, every positive scalar normalization keeping the transfer powers bounded at fixed positive time forces strong convergence to zero as the time step tends to zero. We use symmetric splitting with free matter heat, separate equivariant auxiliary propagation and compactly supported invariant cutoffs equal to one on expanding balls.</p>",
+      "pdf": {
+        "sha256": "a2ea6162a9c229d218dad8b9ff2a53a644ff2866d2ac62d25a709483c5ea5923",
+        "size_bytes": 366645,
+        "pages": 15,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/68acad42213c4678f06449addf8f10beda073b2c/regulator_stability/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/regulator_stability/main.pdf",
+        "source_commit": "68acad42213c4678f06449addf8f10beda073b2c",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "regulator_stability/main.pdf"
+      }
+    },
+    {
+      "slug": "opposite-flags-genus-two",
+      "catalogue_title": "Opposite flags for sheaves of multiplicity three on a local curve of genus two",
+      "catalogue_anchor": "opposite-flags-genus-two",
+      "title": "Opposite flags for sheaves of multiplicity three on a local curve of genus two",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-30",
+      "revision_date": "2026-12-30",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25810723",
+        "url": "https://doi.org/10.5281/zenodo.25810723",
+        "version_doi": "10.5281/zenodo.25810904",
+        "deposited_at": "2026-12-30T21:38:42.171000+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25810723",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/opposite_flags/main.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/opposite_flags"
+        }
+      ],
+      "related": [
+        {
+          "label": "Small eigenvalues of the deformed Dolbeault Laplacian on centred Hilbert schemes",
+          "url": "https://bwuebben.github.io/papers/small-eigenvalues-hilbert-schemes/"
+        },
+        {
+          "label": "Vanishing cycles of a balanced genus-two triple",
+          "url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/"
+        },
+        {
+          "label": "Classes without compact lifts on a local curve of genus two",
+          "url": "https://bwuebben.github.io/papers/compact-lifts-genus-two/"
+        },
+        {
+          "label": "Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points",
+          "url": "https://bwuebben.github.io/papers/ordinary-classes-hilbert-schemes/"
+        }
+      ],
+      "verified_on": "2026-12-30",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/3b1ac76b2c0ac0037a263a22813c6700df4f1746/opposite_flags/abstract.tex",
+      "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a general curve of genus two, <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi></mrow></math> a general line bundle of degree one and <math aria-label=\"M = K_C L⁻¹\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>M</mi><mo>&#x0003D;</mo><msub><mi>K</mi><mi>C</mi></msub><msup><mi>L</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math>. We study stable sheaves of class <math aria-label=\"3[C]\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>3</mn><mo stretchy=\"false\">[</mo><mi>C</mi><mo stretchy=\"false\">]</mo></mrow></math> on the total space of <math aria-label=\"L ⊕ M\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi><mo>&#x02295;</mo><mi>M</mi></mrow></math>. We fix the determinant of the projected bundle in degree one, orient the vanishing cycles by polar parts and take rational invariants under Jacobian three-torsion. A degree-zero subline defines a flag. We require one of the two induced fields to lower the flag strictly and the other to preserve it. We prove that in either order Jacobian insertions and powers of the determinant class generate the same <math aria-label=\"48\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>48</mn></mrow></math>-dimensional Lefschetz submodule of the <math aria-label=\"59\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>59</mn></mrow></math>-dimensional image of compactly supported vanishing-cycle cohomology in ordinary cohomology. We compute the pairing between the two orders by integration on the product of two Jacobians. The primitive polarization determines the change between the two parametrizations by <math aria-label=\"H•(Jac C, ℚ)[v]/(v³)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>H</mi><mi>&#x02022;</mi></msup><mo stretchy=\"false\">&#x00028;</mo><mo>Jac</mo><mi>C</mi><mo>&#x0002C;</mo><mi>&#x0211A;</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mi>v</mi><mo stretchy=\"false\">]</mo><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><msup><mi>v</mi><mn>3</mn></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. After matching the lowest classes they agree on <math aria-label=\"29\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>29</mn></mrow></math> dimensions and differ by a sign on the remaining <math aria-label=\"19\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>19</mn></mrow></math>. The common submodule selects a line in the plane of primitive symplectic invariants. The quotient is a scalar and a Tate twist of the symmetric square of <math aria-label=\"H¹(C, ℚ)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>H</mi><mn>1</mn></msup><mo stretchy=\"false\">&#x00028;</mo><mi>C</mi><mo>&#x0002C;</mo><mi>&#x0211A;</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>.</p>",
+      "pdf": {
+        "sha256": "f54278f7edea429986a7c14038830822b8ac098220e0c7f27425c4d38b184edf",
+        "size_bytes": 443869,
+        "pages": 26,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/3b1ac76b2c0ac0037a263a22813c6700df4f1746/opposite_flags/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/opposite_flags/main.pdf",
+        "source_commit": "3b1ac76b2c0ac0037a263a22813c6700df4f1746",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "opposite_flags/main.pdf"
+      },
+      "archive_history": [
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25810724",
+          "url": "https://doi.org/10.5281/zenodo.25810724"
+        }
+      ]
+    },
+    {
+      "slug": "compact-lifts-genus-two",
+      "catalogue_title": "Classes without compact lifts on a local curve of genus two",
+      "catalogue_anchor": "compact-lifts-genus-two",
+      "title": "Classes without compact lifts on a local curve of genus two",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Universal curve counting",
+      "status": "Preprint",
+      "publication_date": "2026-12-30",
+      "revision_date": "2026-12-30",
+      "archive": {
+        "name": "Zenodo",
+        "doi": "10.5281/zenodo.25810721",
+        "url": "https://doi.org/10.5281/zenodo.25810721",
+        "version_doi": "10.5281/zenodo.25810725",
+        "deposited_at": "2026-12-30T21:33:33.547929+00:00"
+      },
+      "citation_doi": "10.5281/zenodo.25810721",
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/quartic_supports/main.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/quartic_supports"
+        }
+      ],
+      "related": [
+        {
+          "label": "Opposite flags for sheaves of multiplicity three on a local curve of genus two",
+          "url": "https://bwuebben.github.io/papers/opposite-flags-genus-two/"
+        },
+        {
+          "label": "Vanishing cycles of a balanced genus-two triple",
+          "url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/"
+        }
+      ],
+      "verified_on": "2026-12-30",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/68acad42213c4678f06449addf8f10beda073b2c/quartic_supports/abstract.tex",
+      "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth projective complex curve of genus two and <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi></mrow></math> a general line bundle of degree one. For stable sheaves on <math aria-label=\"Tot_C(L ⊕ K_C L⁻¹)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mrow><mi mathvariant=\"normal\">T</mi><mi mathvariant=\"normal\">o</mi><mi mathvariant=\"normal\">t</mi></mrow><mi>C</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>L</mi><mo>&#x02295;</mo><msub><mi>K</mi><mi>C</mi></msub><msup><mi>L</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math> with fixed degree-one determinant after pushforward to <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>, we use the direct image of vanishing cycles under the support morphism. At multiplicity three, every compactly supported class on one branch of spectral cycles restricting to zero at the central cycle extends with compact support to the full space of cycles. We prove that this fails at multiplicity four. We use the polar part orientation and take rational invariants under tensoring by four-torsion line bundles. For each line summand we find on its locus of cycles at least eighteen compactly supported classes restricting to zero at <math aria-label=\"4[C]\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>4</mn><mo stretchy=\"false\">[</mo><mi>C</mi><mo stretchy=\"false\">]</mo></mrow></math> and independent modulo compact lifts from the full space. In this quotient they give Lefschetz strings of lengths eight, six and four on the associated graded for the perverse filtration taken before restriction. Constant perverse summands on a plane of fibre products of double covers give the longest string. Pairing Prym classes extended across opposite coordinate axes detects the other two.</p>",
+      "pdf": {
+        "sha256": "f2c418b5822bb6f1248fc5fbd066aa0a9d759831dd962c8a0709d6da8f02242b",
+        "size_bytes": 348700,
+        "pages": 15,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/68acad42213c4678f06449addf8f10beda073b2c/quartic_supports/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/quartic_supports/main.pdf",
+        "source_commit": "68acad42213c4678f06449addf8f10beda073b2c",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "quartic_supports/main.pdf"
       }
     }
   ]

@@ -1264,5 +1264,45 @@
       "paper": "spectral-cubic-crossing-formula",
       "reason": "Compare the half-turn that fixes one sheet with the order-three rotation that permutes all three."
     }
+  ],
+  "small-eigenvalues-hilbert-schemes": [
+    {
+      "paper": "ordinary-classes-hilbert-schemes",
+      "reason": "Why can a nonzero square-integrable harmonic form have zero ordinary class? Periods at infinity detect precisely the missing forms in the first exceptional weight."
+    },
+    {
+      "paper": "opposite-flags-genus-two",
+      "reason": "The spectral cluster with coefficient two thirds also describes how the order of a flag changes the comparison on a genus-two triple."
+    }
+  ],
+  "bagger-lambert-stability": [
+    {
+      "paper": "two-quaternionic-branches",
+      "reason": "Compare a different problem in which each branch has a transverse vacuum, yet the full Hamiltonian has no normalizable ground state."
+    },
+    {
+      "paper": "four-bound-states-fi-wall",
+      "reason": "What would it take for states to survive a threshold limit? In a framed model four states exhaust the limiting ground space."
+    }
+  ],
+  "opposite-flags-genus-two": [
+    {
+      "paper": "balanced-genus-two-triple",
+      "reason": "Where do the 59 dimensions come from? Follow the two branches through their common central cycle."
+    },
+    {
+      "paper": "small-eigenvalues-hilbert-schemes",
+      "reason": "With the unit-level comparison, the 19 directions that change sign form the limiting spectral cluster with coefficient two thirds."
+    }
+  ],
+  "compact-lifts-genus-two": [
+    {
+      "paper": "balanced-genus-two-triple",
+      "reason": "See why the punctured branches at multiplicity three allow compact extension."
+    },
+    {
+      "paper": "opposite-flags-genus-two",
+      "reason": "At multiplicity three the two orders of a flag generate the same space. See how their parametrizations differ."
+    }
   ]
 }

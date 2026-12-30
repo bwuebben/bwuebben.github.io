@@ -1,0 +1,57 @@
+{
+  "slug": "bagger-lambert-stability",
+  "catalogue_title": "A stability threshold for Bagger–Lambert matter and the vanishing of transfer powers",
+  "catalogue_anchor": "bagger-lambert-stability",
+  "title": "A stability threshold for Bagger–Lambert matter and the vanishing of transfer powers",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Universal curve counting",
+  "status": "Preprint",
+  "publication_date": "2026-12-30",
+  "revision_date": "2026-12-30",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25810722",
+    "url": "https://doi.org/10.5281/zenodo.25810722",
+    "version_doi": "10.5281/zenodo.25810726",
+    "deposited_at": "2026-12-30T21:33:33.532882+00:00"
+  },
+  "citation_doi": "10.5281/zenodo.25810722",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/regulator_stability/main.pdf"
+    },
+    {
+      "label": "LaTeX source",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/regulator_stability"
+    }
+  ],
+  "related": [
+    {
+      "label": "Absence of Normalizable Ground States in a Model with Two Quaternionic Branches",
+      "url": "https://bwuebben.github.io/papers/two-quaternionic-branches/"
+    },
+    {
+      "label": "Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics",
+      "url": "https://bwuebben.github.io/papers/four-bound-states-fi-wall/"
+    }
+  ],
+  "verified_on": "2026-12-30",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/68acad42213c4678f06449addf8f10beda073b2c/regulator_stability/abstract.tex",
+  "abstract_html": "<p>The four-colour Bagger–Lambert matter Hamiltonian at one lattice site with quadratic potential <math aria-label=\"ν|x|²\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003BD;</mi><mo stretchy=\"false\">&#x0007C;</mo><mi>x</mi><msup><mo stretchy=\"false\">&#x0007C;</mo><mn>2</mn></msup></mrow></math> is bounded below if and only if <math aria-label=\"ν ≥ λ\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003BD;</mi><mo>&#x02265;</mo><mi>&#x003BB;</mi></mrow></math>. Here <math aria-label=\"x\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi></mrow></math> is a real <math aria-label=\"4\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>4</mn></mrow></math> by <math aria-label=\"8\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>8</mn></mrow></math> matrix, the kinetic energy is <math aria-label=\"−Δ/2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mi>&#x00394;</mi><mo>&#x0002F;</mo><mn>2</mn></mrow></math>, the sextic potential is <math aria-label=\"λ²‖Λ³ x‖²/2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>&#x003BB;</mi><mn>2</mn></msup><mo fence=\"false\" stretchy=\"false\">&#x02016;</mo><msup><mi>&#x0039B;</mi><mn>3</mn></msup><mi>x</mi><msup><mo fence=\"false\" stretchy=\"false\">&#x02016;</mo><mn>2</mn></msup><mo>&#x0002F;</mo><mn>2</mn></mrow></math> with <math aria-label=\"λ &gt; 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003BB;</mi><mo>&#x0003E;</mo><mn>0</mn></mrow></math>, and we retain the full Yukawa interaction. At equality the resolvent is noncompact. Above the threshold the heat operator is trace class. The same transition occurs in every nonzero isotypic subspace for <math aria-label=\"SO(4) × S(U(2) × U(1) × U(1))\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mrow><mi mathvariant=\"normal\">S</mi><mi mathvariant=\"normal\">O</mi></mrow><mo stretchy=\"false\">&#x00028;</mo><mn>4</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x000D7;</mo><mi>&#x00053;</mi><mo stretchy=\"false\">&#x00028;</mo><mi>&#x00055;</mi><mo stretchy=\"false\">&#x00028;</mo><mn>2</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x000D7;</mo><mi>&#x00055;</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x000D7;</mo><mi>&#x00055;</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. We construct trial functions near rank-two matrices and obtain the matching lower bound by a weighted sum of squares. On a fixed finite graph with edge transports of norm at most one, suppose the quadratic coefficient at one vertex, including the diagonal terms from incident edges, lies below threshold. After compact gauge projection, every positive scalar normalization keeping the transfer powers bounded at fixed positive time forces strong convergence to zero as the time step tends to zero. We use symmetric splitting with free matter heat, separate equivariant auxiliary propagation and compactly supported invariant cutoffs equal to one on expanding balls.</p>",
+  "pdf": {
+    "sha256": "a2ea6162a9c229d218dad8b9ff2a53a644ff2866d2ac62d25a709483c5ea5923",
+    "size_bytes": 366645,
+    "pages": 15,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/68acad42213c4678f06449addf8f10beda073b2c/regulator_stability/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/regulator_stability/main.pdf",
+    "source_commit": "68acad42213c4678f06449addf8f10beda073b2c",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "regulator_stability/main.pdf"
+  }
+}

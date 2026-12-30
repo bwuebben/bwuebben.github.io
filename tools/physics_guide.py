@@ -28,6 +28,7 @@ TOPICS = (
         "framed-wall-scattering",
         "threshold-matrix-elements",
         "two-quaternionic-branches",
+        "bagger-lambert-stability",
     )),
     Topic("particles", "Wrapped membranes and spin", (
         "curves-particles-and-symmetry",
@@ -38,7 +39,10 @@ TOPICS = (
         "genus-two-double",
         "hitchin-dirac-three-points",
         "balanced-genus-two-triple",
+        "opposite-flags-genus-two",
+        "compact-lifts-genus-two",
         "ordinary-classes-hilbert-schemes",
+        "small-eigenvalues-hilbert-schemes",
     )),
     Topic("circles", "Topological strings", (
         "circle-exchange-local-curves",
