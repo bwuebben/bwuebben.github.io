@@ -96,10 +96,10 @@ async function run(browser) {
   page.on('pageerror', error => errors.push(error.message));
   await page.goto(origin);
   const story = page.locator('.feature[aria-labelledby="curve-programme"]');
-  assert.equal(await story.locator('.curve-subtitle').textContent(),'From two thirds to a wavefunction');
+  assert.equal(await story.locator('.curve-subtitle').textContent(),'From counting curves to the birth of particles');
   const paragraphs = await story.locator('.feature-copy .curve-subtitle ~ p').allTextContents();
   assert.equal(paragraphs.length,2);
-  assert.match(paragraphs[0],/^I began with a fraction\. Two thirds/);
+  assert.match(paragraphs[0],/^A single curve can contribute to infinitely many terms in a count\..*universal curve counting/);
   assert.match(paragraphs[1],/^In M-theory, two membranes can wrap the same tiny curve\./);
   const finalQuestion = 'How much of the identity of a geometric object survives its passage into physics?';
   assert.equal(await story.locator('.curve-reflection p').textContent(),finalQuestion);
