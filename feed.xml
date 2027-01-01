@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>A Fano fivefold with a persistent node</title>
+      <link>https://bwuebben.github.io/papers/persistent-fano-node/</link>
+      <guid>https://bwuebben.github.io/papers/persistent-fano-node/#update-2027-01-01</guid>
+      <description>A complex Fano fivefold can have a single ordinary double point that persists under every small deformation. On a product with a degree-one del Pezzo threefold, the node follows the common zeros of two triples of sections. In a single weighted projective space, every well formed nodal Fano complete intersection of dimension four, five or six admits a smoothing by varying its equations. The first exception occurs in dimension seven.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Five fixed points and the integral Ceresa cycle</title>
       <link>https://bwuebben.github.io/papers/ceresa-five-fixed-points/</link>
       <guid>https://bwuebben.github.io/papers/ceresa-five-fixed-points/#update-2027-01-01</guid>

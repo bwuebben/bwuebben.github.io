@@ -1,0 +1,53 @@
+{
+  "slug": "persistent-fano-node",
+  "catalogue_title": "A Fano fivefold with a persistent node",
+  "catalogue_anchor": "persistent-fano-node",
+  "title": "A Fano fivefold with a persistent node",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Smoothability of nodal Fano varieties",
+  "status": "Preprint",
+  "publication_date": "2026-12-20",
+  "revision_date": "2027-01-01",
+  "archive": {
+    "name": "Zenodo",
+    "doi": "10.5281/zenodo.25859701",
+    "url": "https://doi.org/10.5281/zenodo.25859701",
+    "version_doi": "10.5281/zenodo.25859702",
+    "deposited_at": "2027-01-01T06:31:51.076550+00:00"
+  },
+  "citation_doi": "10.5281/zenodo.25859701",
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/calabi-yau-smoothability/blob/main/nodal-fano/main.pdf"
+    },
+    {
+      "label": "source",
+      "url": "https://github.com/bwuebben/calabi-yau-smoothability/tree/main/nodal-fano"
+    }
+  ],
+  "related": [
+    {
+      "label": "Smoothability and deformation spaces",
+      "url": "https://bwuebben.github.io/research/calabi-yau/smoothability/#infinitesimal"
+    }
+  ],
+  "verified_on": "2027-01-01",
+  "abstract_html": "<p>We construct a complex Fano fivefold with a single ordinary double point at which every small abstract deformation is locally trivial. The fivefold is a divisor of bidegree <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo>(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></math> on the product of a degree-one del Pezzo threefold and projective three-space. Varying the weighted sextic defining the threefold and the bilinear form defining the divisor gives all small deformations. The base point of the fundamental linear system forces the node to persist. In a single weighted projective space every well formed nodal Fano complete intersection of dimension four, five or six admits a smoothing by variation of its equations. More generally, let <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>I</mi></math> be the sum of the weights minus the sum of the degrees of a well formed nodal weighted complete intersection of dimension <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>n</mi><mo>≥</mo><mn>3</mn></math>. For <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>n</mi><mo>+</mo><mn>1</mn><mo>−</mo><mi>I</mi><mo>≤</mo><mn>7</mn></math>, smoothability fails precisely when cancelling equal degrees and weights leaves degrees <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2</mn><mo>,</mo><mn>12</mn></math> and weights <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mn>1</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn></math>, where the exponent denotes repetition. Exactly one node then persists. A cyclotomic factorization of the Hilbert series reduces the proof to a transversality calculation on two weighted lines.</p>",
+  "abstract_source": "https://github.com/bwuebben/calabi-yau-smoothability/blob/98682bfd27b3c009402474f513edc7858fc985c2/nodal-fano/main.tex",
+  "pdf": {
+    "sha256": "a15e0c713cf2272365d25742a6f26505efe0b5993b67a561de03fa26c5934416",
+    "size_bytes": 289020,
+    "pages": 9,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/calabi-yau-smoothability/98682bfd27b3c009402474f513edc7858fc985c2/nodal-fano/main.pdf",
+    "source_url": "https://github.com/bwuebben/calabi-yau-smoothability/blob/main/nodal-fano/main.pdf",
+    "source_commit": "98682bfd27b3c009402474f513edc7858fc985c2",
+    "source_repository": "https://github.com/bwuebben/calabi-yau-smoothability",
+    "source_path": "nodal-fano/main.pdf"
+  }
+}

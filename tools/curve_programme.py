@@ -45,6 +45,7 @@ PAPER_GROUPS = [
         "adhm-abjm-bethe-vacua",
         "stable-pair-bethe-families",
         "jacobian-stable-pair-zero",
+        "ceresa-five-fixed-points",
         "exterior-sphere-correlators",
     ]),
     ("Fan symmetries and mirror periods", [

@@ -201,6 +201,10 @@
     {
       "paper": "toric-link-periods",
       "reason": "Follow a cubic obstruction from the local toric cone to the compact threefold."
+    },
+    {
+      "paper": "persistent-fano-node",
+      "reason": "A smooth global deformation space can still force a single local smoothing parameter to vanish identically."
     }
   ],
   "toric-link-periods": [
@@ -1309,6 +1313,16 @@
     {
       "paper": "jacobian-stable-pair-zero",
       "reason": "Why does a Ceresa cycle of order six force a discrepancy of order three in the second Chern class of a sheaf?"
+    }
+  ],
+  "persistent-fano-node": [
+    {
+      "paper": "cy-mixed-smoothing",
+      "reason": "Compare the single persistent Fano node with the global conditions that couple smoothing parameters on a Calabi–Yau threefold."
+    },
+    {
+      "paper": "stratified-cy-deformation-germs",
+      "reason": "See why first-order data can miss the structure of a deformation space, even when its reduced space is smooth."
     }
   ]
 }
