@@ -3,7 +3,7 @@
     "date": "2027-01-01",
     "title": "A Fano fivefold with a persistent node",
     "url": "/papers/persistent-fano-node/",
-    "description": "A complex Fano fivefold can have a single ordinary double point that persists under every small deformation. On a product with a degree-one del Pezzo threefold, the node follows the common zeros of two triples of sections. In a single weighted projective space, every well formed nodal Fano complete intersection of dimension four, five or six admits a smoothing by varying its equations. The first exception occurs in dimension seven."
+    "description": "Nonsmoothable nodal Fano varieties exist in dimension five and in every dimension at least seven. On a Fano fivefold a single node persists under every small deformation. In a single weighted projective space, every well formed nodal Fano complete intersection of dimension four, five or six smooths by varying its equations. The unrestricted question remains open in dimensions four and six."
   },
   {
     "date": "2027-01-01",
