@@ -99,7 +99,7 @@ async function run(browser) {
   assert.equal(await story.locator('.curve-subtitle').textContent(),'From counting curves to the birth of particles');
   const paragraphs = await story.locator('.feature-copy .curve-subtitle ~ p').allTextContents();
   assert.equal(paragraphs.length,2);
-  assert.match(paragraphs[0],/^A single curve can contribute infinitely many terms to a counting series\. Which of those terms belong together\? And what, ultimately, are we counting\?.*universal curve counting/);
+  assert.equal(paragraphs[0],'A single curve can contribute infinitely many terms to a counting series. Can geometry alone tell us which of those terms belong together? And what, ultimately, are we counting?');
   assert.match(paragraphs[1],/^In M-theory, two membranes can wrap the same tiny curve\./);
   const finalQuestion = 'How much of the identity of a geometric object survives its passage into physics?';
   assert.equal(await story.locator('.curve-reflection p').textContent(),finalQuestion);
