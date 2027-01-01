@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Virtual classes of double covers of a genus-two curve on quintic threefolds (revised)</title>
+      <link>https://bwuebben.github.io/papers/quintic-double-covers/</link>
+      <guid>https://bwuebben.github.io/papers/quintic-double-covers/#update-2027-01-01</guid>
+      <description>Every smooth genus-two curve of degree five on a general quintic has a normal bundle that remains without sections on every connected double cover. A shorter proof starts with a prescribed bundle on a fixed curve of type (2,3) on a smooth quadric. Every semistable rank-two bundle with canonical determinant on this curve occurs as its normal bundle in some smooth quintic. Varying the curve and the quintic then gives the result for all such curves on a general quintic.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Nonsmoothable nodal Fano varieties</title>
       <link>https://bwuebben.github.io/papers/persistent-fano-node/</link>
       <guid>https://bwuebben.github.io/papers/persistent-fano-node/#update-2027-01-01</guid>

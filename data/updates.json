@@ -1,6 +1,12 @@
 [
   {
     "date": "2027-01-01",
+    "title": "Virtual classes of double covers of a genus-two curve on quintic threefolds (revised)",
+    "url": "/papers/quintic-double-covers/",
+    "description": "Every smooth genus-two curve of degree five on a general quintic has a normal bundle that remains without sections on every connected double cover. A shorter proof starts with a prescribed bundle on a fixed curve of type (2,3) on a smooth quadric. Every semistable rank-two bundle with canonical determinant on this curve occurs as its normal bundle in some smooth quintic. Varying the curve and the quintic then gives the result for all such curves on a general quintic."
+  },
+  {
+    "date": "2027-01-01",
     "title": "Nonsmoothable nodal Fano varieties",
     "url": "/papers/persistent-fano-node/",
     "description": "In dimension five and in every dimension at least seven, we construct a nonsmoothable Fano variety with a single ordinary double point that persists under every small abstract deformation. In a single weighted projective space, every well formed nodal Fano complete intersection of dimension four, five or six smooths by varying its equations. The unrestricted question remains open in dimensions four and six."
