@@ -39,6 +39,7 @@ def curve_counting_subjects(guide_groups):
                 'Which local factors give integral exponents in threefold curve counting?',
                 guide + '#the-fraction', [
                     ('Lecture & mathematical survey', 'universal-curve-counting', groups['the-fraction']),
+                    ('Jacobians & the Ceresa cycle', None, groups['ceresa-five-fixed-points']),
                     ('Integral generators, products & transitions', None, generators + groups['conifold-specialization']),
                 ], ('field-curve-counting',)),
         Subject('circle-exchange', 'Circle exchange & topological strings',

@@ -1,0 +1,46 @@
+{
+  "slug": "ceresa-five-fixed-points",
+  "catalogue_title": "Five fixed points and the integral Ceresa cycle",
+  "catalogue_anchor": "ceresa-five-fixed-points",
+  "title": "Five fixed points and the integral Ceresa cycle",
+  "authors": [
+    {
+      "name": "Bernd Johannes Wuebben",
+      "orcid": "https://orcid.org/0009-0002-4588-3284"
+    }
+  ],
+  "label": "Jacobians and algebraic cycles",
+  "status": "Preprint",
+  "publication_date": "2027-01-01",
+  "archive": null,
+  "citation_doi": null,
+  "resources": [
+    {
+      "label": "current version (PDF)",
+      "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/ceresa_five_points/main.pdf"
+    },
+    {
+      "label": "LaTeX source",
+      "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/ceresa_five_points"
+    }
+  ],
+  "related": [
+    {
+      "label": "The tautological ring of a Jacobian from one zero in stable-pair theory",
+      "url": "https://bwuebben.github.io/papers/jacobian-stable-pair-zero/"
+    }
+  ],
+  "verified_on": "2027-01-01",
+  "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/04900389f4def614015542fb588f11c97c926889/ceresa_five_points/main.tex",
+  "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth complex projective curve of genus at least three. If an automorphism of odd prime order <math aria-label=\"p\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi></mrow></math> fixes at least five points of <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>, the Ceresa cycle is nonzero in the integral Chow group of the Jacobian for every choice of a degree-one divisor class. More precisely, the primitive Abel--Jacobi image represents an element of order <math aria-label=\"p\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi></mrow></math> in the component group of the fixed locus of the automorphism on the intermediate Jacobian. We detect this element by cutting the surface along two separating circles and subtracting two periods. The bound of five is sharp. For a Picard quartic based at infinity we determine the full order of the cycle. It is three times the order of the elliptic point associated to the quartic by Laga and Shnidman.</p>",
+  "pdf": {
+    "sha256": "f079ad76678ddfe57c55d15bf7a06738234df877bfad5ee315e2ed2531c5562e",
+    "size_bytes": 366530,
+    "pages": 10,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/04900389f4def614015542fb588f11c97c926889/ceresa_five_points/main.pdf",
+    "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/ceresa_five_points/main.pdf",
+    "source_commit": "04900389f4def614015542fb588f11c97c926889",
+    "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+    "source_path": "ceresa_five_points/main.pdf"
+  }
+}

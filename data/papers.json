@@ -9799,7 +9799,7 @@
       "label": "Universal curve counting",
       "status": "Preprint",
       "publication_date": "2026-12-29",
-      "revision_date": "2026-12-29",
+      "revision_date": "2027-01-01",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25766668",
@@ -9820,6 +9820,10 @@
       ],
       "related": [
         {
+          "label": "Five fixed points and the integral Ceresa cycle",
+          "url": "https://bwuebben.github.io/papers/ceresa-five-fixed-points/"
+        },
+        {
           "label": "A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves",
           "url": "https://bwuebben.github.io/papers/stable-pair-bethe-families/"
         },
@@ -9836,18 +9840,66 @@
           "url": "https://bwuebben.github.io/papers/transverse-spectral-pairs/"
         }
       ],
-      "verified_on": "2026-12-29",
-      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/067120e4768099bcfdd8e7cf320ecc88e2f0f0e7/jacobian_zero/abstract.tex",
-      "abstract_html": "<p>We recover the pointed tautological ring of a Jacobian from one zero of a stable-pair polynomial. Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth pointed complex projective curve of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math> with Jacobian <math aria-label=\"J\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>J</mi></mrow></math>. We count stable pairs on <math aria-label=\"Tot_C(L ⊕ K_C L⁻¹)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mrow><mi mathvariant=\"normal\">T</mi><mi mathvariant=\"normal\">o</mi><mi mathvariant=\"normal\">t</mi></mrow><mi>C</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>L</mi><mo>&#x02295;</mo><msub><mi>K</mi><mi>C</mi></msub><msup><mi>L</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math> as <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi></mrow></math> varies in <math aria-label=\"Pic^(g−1) C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">c</mi></mrow><mrow><mi>g</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mi>C</mi></mrow></math>, with fibre weights <math aria-label=\"t\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi></mrow></math> and <math aria-label=\"eʳ/t\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>e</mi><mi>r</mi></msup><mo>&#x0002F;</mo><mi>t</mi></mrow></math>. From the modified index in degree three we subtract the product of the modified indices in degrees one and two. We take the Chern character of the difference and normalize its principal part at <math aria-label=\"t = −1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>t</mi><mo>&#x0003D;</mo><mo>&#x02212;</mo><mn>1</mn></mrow></math>. The result is a polynomial in <math aria-label=\"Q + Q⁻¹\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>Q</mi><mo>&#x0002B;</mo><msup><mi>Q</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math>, where <math aria-label=\"Q = e^(r/2) q\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>Q</mi><mo>&#x0003D;</mo><msup><mi>e</mi><mrow><mi>r</mi><mo>&#x0002F;</mo><mn>2</mn></mrow></msup><mi>q</mi></mrow></math> and <math aria-label=\"q\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>q</mi></mrow></math> records Euler characteristic.</p><p>With Laurent coefficients in <math aria-label=\"r\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi></mrow></math> over rational Chow modulo top codimension, the polynomial has a unique zero whose codimension-zero part vanishes at <math aria-label=\"r = 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi><mo>&#x0003D;</mo><mn>0</mn></mrow></math>. This zero is simple. Its coefficients of <math aria-label=\"r^(2−h)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>r</mi><mrow><mn>2</mn><mo>&#x02212;</mo><mi>h</mi></mrow></msup></mrow></math> in codimensions <math aria-label=\"1 ≤ h ≤ ⌈g/2⌉\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x02264;</mo><mi>h</mi><mo>&#x02264;</mo><mi>&#x02308;</mi><mi>g</mi><mo>&#x0002F;</mo><mn>2</mn><mi>&#x02309;</mi></mrow></math>, together with their images under inversion through <math aria-label=\"⌊g/2⌋\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x0230A;</mi><mi>g</mi><mo>&#x0002F;</mo><mn>2</mn><mi>&#x0230B;</mi></mrow></math>, generate the pointed tautological ring under intersection in full rational Chow.</p><p>At the limiting zero the rescaled degree-three contribution agrees with the lower-degree product. We express the difference of their logarithmic slopes as a weighted intersection of the zero section with its double in <math aria-label=\"Tot_C L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mrow><mi mathvariant=\"normal\">T</mi><mi mathvariant=\"normal\">o</mi><mi mathvariant=\"normal\">t</mi></mrow><mi>C</mi></msub><mi>L</mi></mrow></math>. In genus at least three the zero detects the first Beauville component of the Ceresa cycle modulo algebraic equivalence. For a very general such curve this component prevents the weight from being the Chern character of a torsion-free sheaf on <math aria-label=\"C × J\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi><mo>&#x000D7;</mo><mi>J</mi></mrow></math>.</p>",
+      "verified_on": "2027-01-01",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/04900389f4def614015542fb588f11c97c926889/jacobian_zero/abstract.tex",
+      "abstract_html": "<p>Let <math aria-label=\"(C,o)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>(</mo><mi>C</mi><mo>,</mo><mi>o</mi><mo>)</mo></mrow></math> be a smooth pointed complex projective curve of genus <math aria-label=\"g ≥ 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>2</mn></mrow></math> with Jacobian <math aria-label=\"J\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>J</mi></mrow></math>. We recover the pointed tautological ring of <math aria-label=\"J\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>J</mi></mrow></math> from one zero of a stable-pair polynomial. Vary <math aria-label=\"L\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>L</mi></mrow></math> in <math aria-label=\"Pic^g-1C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>Pic</mi><mrow><mi>g</mi><mo>−</mo><mn>1</mn></mrow></msup><mi>C</mi></mrow></math> and count stable pairs on <math aria-label=\"Tot_C(L ⊕ K_C L^-1)\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>Tot</mi><mi>C</mi></msub><mo>(</mo><mi>L</mi><mo>⊕</mo><msub><mi>K</mi><mi>C</mi></msub><msup><mi>L</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>)</mo></mrow></math>. Subtract the product of the first two indices from the third and normalize the principal part at fibre weight <math aria-label=\"-1\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>−</mo><mn>1</mn></mrow></math>. Modulo top codimension there is a unique zero in the symmetric Euler variable whose rank tends to zero as the product of the fibre weights tends to one. Homogeneous components of its Laurent coefficients and their images under inversion generate the ring by intersection in full rational Chow. For <math aria-label=\"g ≥ 3\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>g</mi><mo>≥</mo><mn>3</mn></mrow></math> one codimension-two coefficient on <math aria-label=\"J\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>J</mi></mrow></math> determines the Abel curve class.</p><p>Marking a point gives an intersection weight on <math aria-label=\"C × J\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi><mo>×</mo><mi>J</mi></mrow></math>. It is the Chern character of a torsion-free sheaf exactly when the pointed Ceresa cycle vanishes in rational Chow. On a pencil of Picard curves we determine the minimum order of the difference between the prescribed integral second Chern class and that of a rank-one torsion-free sheaf.</p>",
       "pdf": {
-        "sha256": "076f38cebfb2d3e7cf6a8414ea1903050ae83a61e9ea294f183ee2b8f360494f",
-        "size_bytes": 443048,
-        "pages": 28,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/067120e4768099bcfdd8e7cf320ecc88e2f0f0e7/jacobian_zero/main.pdf",
+        "sha256": "9e7651f06cbd36e0977140ba8f6551c644a57201b66845527b8abdbb3e48e4bc",
+        "size_bytes": 595646,
+        "pages": 43,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/04900389f4def614015542fb588f11c97c926889/jacobian_zero/main.pdf",
         "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/jacobian_zero/main.pdf",
-        "source_commit": "067120e4768099bcfdd8e7cf320ecc88e2f0f0e7",
+        "source_commit": "04900389f4def614015542fb588f11c97c926889",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "jacobian_zero/main.pdf"
+      },
+      "status_note": "The PDF on this page is the revision of 1 January 2027. The Zenodo record linked below contains the first edition of 29 December 2026.",
+      "archive_update_pending": true
+    },
+    {
+      "slug": "ceresa-five-fixed-points",
+      "catalogue_title": "Five fixed points and the integral Ceresa cycle",
+      "catalogue_anchor": "ceresa-five-fixed-points",
+      "title": "Five fixed points and the integral Ceresa cycle",
+      "authors": [
+        {
+          "name": "Bernd Johannes Wuebben",
+          "orcid": "https://orcid.org/0009-0002-4588-3284"
+        }
+      ],
+      "label": "Jacobians and algebraic cycles",
+      "status": "Preprint",
+      "publication_date": "2027-01-01",
+      "archive": null,
+      "citation_doi": null,
+      "resources": [
+        {
+          "label": "current version (PDF)",
+          "url": "https://github.com/bwuebben/universal-curve-counting/blob/main/ceresa_five_points/main.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "url": "https://github.com/bwuebben/universal-curve-counting/tree/main/ceresa_five_points"
+        }
+      ],
+      "related": [
+        {
+          "label": "The tautological ring of a Jacobian from one zero in stable-pair theory",
+          "url": "https://bwuebben.github.io/papers/jacobian-stable-pair-zero/"
+        }
+      ],
+      "verified_on": "2027-01-01",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/04900389f4def614015542fb588f11c97c926889/ceresa_five_points/main.tex",
+      "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth complex projective curve of genus at least three. If an automorphism of odd prime order <math aria-label=\"p\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi></mrow></math> fixes at least five points of <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>, the Ceresa cycle is nonzero in the integral Chow group of the Jacobian for every choice of a degree-one divisor class. More precisely, the primitive Abel--Jacobi image represents an element of order <math aria-label=\"p\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi></mrow></math> in the component group of the fixed locus of the automorphism on the intermediate Jacobian. We detect this element by cutting the surface along two separating circles and subtracting two periods. The bound of five is sharp. For a Picard quartic based at infinity we determine the full order of the cycle. It is three times the order of the elliptic point associated to the quartic by Laga and Shnidman.</p>",
+      "pdf": {
+        "sha256": "f079ad76678ddfe57c55d15bf7a06738234df877bfad5ee315e2ed2531c5562e",
+        "size_bytes": 366530,
+        "pages": 10,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/04900389f4def614015542fb588f11c97c926889/ceresa_five_points/main.pdf",
+        "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/ceresa_five_points/main.pdf",
+        "source_commit": "04900389f4def614015542fb588f11c97c926889",
+        "source_repository": "https://github.com/bwuebben/universal-curve-counting",
+        "source_path": "ceresa_five_points/main.pdf"
       }
     },
     {

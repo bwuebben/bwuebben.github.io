@@ -1247,12 +1247,12 @@
   ],
   "jacobian-stable-pair-zero": [
     {
-      "paper": "stable-pair-bethe-families",
-      "reason": "Compare what the full family index remembers about the normal bundle with what survives in a single zero."
+      "paper": "ceresa-five-fixed-points",
+      "reason": "The integral count on the Picard pencil uses the exact order of the Ceresa cycle proved here."
     },
     {
-      "paper": "proper-subcurves-plane-curve",
-      "reason": "A point on the intersection gives a direct way to see why the count on a union differs from the two separate counts."
+      "paper": "stable-pair-bethe-families",
+      "reason": "Compare what the full family index remembers about the normal bundle with what survives in a single zero."
     }
   ],
   "transverse-spectral-pairs": [
@@ -1303,6 +1303,12 @@
     {
       "paper": "opposite-flags-genus-two",
       "reason": "At multiplicity three the two orders of a flag generate the same space. See how their parametrizations differ."
+    }
+  ],
+  "ceresa-five-fixed-points": [
+    {
+      "paper": "jacobian-stable-pair-zero",
+      "reason": "Why does a Ceresa cycle of order six force a discrepancy of order three in the second Chern class of a sheaf?"
     }
   ]
 }
