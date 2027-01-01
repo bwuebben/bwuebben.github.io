@@ -622,7 +622,9 @@ open in place, so links to individual calculations retain their original URLs.
 Link each listed paper in the prose using `/papers/<slug>/`. With
 `inline_archives` enabled the editorial build checks coverage across all three
 fragments and turns the links into arXiv links or direct Zenodo records for
-the catalogued editions. The numbered list keeps the local paper pages.
+the catalogued editions. A paper with `guide_use_concept_doi` set to true uses
+its verified Zenodo concept link in the guide so the link follows revisions.
+The numbered list keeps the local paper pages.
 The parent guide keeps the transition examples at `#universal-curve-counting`.
 
 Edit `content/universal-curve-counting-experiment.html` for the three experiments.

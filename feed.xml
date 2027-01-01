@@ -16,14 +16,14 @@
       <title>Five fixed points and the integral Ceresa cycle</title>
       <link>https://bwuebben.github.io/papers/ceresa-five-fixed-points/</link>
       <guid>https://bwuebben.github.io/papers/ceresa-five-fixed-points/#update-2027-01-01</guid>
-      <description>An automorphism of odd prime order fixing at least five points forces the integral Ceresa cycle to be nonzero for every degree-one marking. On Picard quartics the order at infinity is three times the order of an elliptic point. For y³ = x⁴ + 1 it is six.</description>
+      <description>An automorphism of odd prime order fixing at least five points forces the integral Ceresa cycle to be nonzero for every degree-one marking. On smooth Picard quartics the order at infinity is three times the order of the associated elliptic point. It is six on y³ = x⁴ + 1 and nine on every smooth member of y³ = x⁴ − 12x² + tx − 12.</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The tautological ring of a Jacobian from one zero in stable-pair theory (revised)</title>
       <link>https://bwuebben.github.io/papers/jacobian-stable-pair-zero/</link>
       <guid>https://bwuebben.github.io/papers/jacobian-stable-pair-zero/#update-2027-01-01</guid>
-      <description>A single coefficient of a stable-pair zero on a Jacobian determines the Abel curve class in genus at least three. The revision characterizes when the marked intersection weight comes from a torsion-free sheaf and counts the parameters satisfying an integral second Chern class condition on a Picard pencil.</description>
+      <description>In genus at least three, one coefficient of a stable-pair zero on a Jacobian determines the Abel curve class. A marked intersection weight is the Chern character of a torsion-free sheaf exactly when the pointed Ceresa cycle vanishes in rational Chow. On a Picard pencil, if that cycle has finite integral order n, the least order of the second Chern class discrepancy among rank-one torsion-free sheaves is n/gcd(n, 2).</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
     </item>
     <item>

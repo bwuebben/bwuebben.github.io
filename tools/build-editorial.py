@@ -817,7 +817,7 @@ def inline_archive_links(text, slugs):
             # Keep the current text accessible until its archival edition is available.
             cited.add(slug)
             return match[0]
-        if archive["name"]=="arXiv":
+        if archive["name"]=="arXiv" or (archive["name"]=="Zenodo" and paper.get("guide_use_concept_doi")):
             url=archive["url"]
         elif archive["name"]=="Zenodo":
             edition=archive["version_doi"].rsplit(".",1)[1]
