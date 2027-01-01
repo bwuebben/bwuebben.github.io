@@ -1401,8 +1401,8 @@
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25859701",
         "url": "https://doi.org/10.5281/zenodo.25859701",
-        "version_doi": "10.5281/zenodo.25868262",
-        "deposited_at": "2027-01-01T13:53:53.739618+00:00"
+        "version_doi": "10.5281/zenodo.25870702",
+        "deposited_at": "2027-01-01T15:53:16.355669+00:00"
       },
       "citation_doi": "10.5281/zenodo.25859701",
       "resources": [
@@ -1423,14 +1423,14 @@
       ],
       "verified_on": "2027-01-01",
       "abstract_html": "<p>We construct nonsmoothable nodal Fano varieties over <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>ℂ</mi></math> in dimension five and in every dimension at least seven. In each of these dimensions we obtain an example with a single ordinary double point at which every small abstract deformation is locally trivial.</p><p>The fivefold is a divisor of bidegree <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo>(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></math> on the product of a degree-one del Pezzo threefold and projective three-space. Varying the weighted sextic defining the threefold and the bilinear form defining the divisor gives all small deformations. The base point of the fundamental linear system forces the node to persist.</p><p>The examples in dimensions at least seven arise from a sharp smoothing criterion for well formed nodal weighted complete intersections. Let <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>n</mi><mo>≥</mo><mn>3</mn></math> be the dimension and <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>I</mi></math> the sum of the weights minus the sum of the degrees. For <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>n</mi><mo>+</mo><mn>1</mn><mo>−</mo><mi>I</mi><mo>≤</mo><mn>7</mn></math>, smoothability fails precisely when cancellation of equal degrees and weights leaves degrees <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2</mn><mo>,</mo><mn>12</mn></math> and weights <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>3</mn><mo>,</mo><mn>4</mn></math> together with <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>n</mi><mo>+</mo><mn>1</mn></math> copies of <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>. Exactly one node then persists.</p><p>In particular, every well formed nodal Fano complete intersection in a single weighted projective space admits a smoothing in dimensions four through six. The unrestricted question remains open in dimensions four and six.</p>",
-      "abstract_source": "https://github.com/bwuebben/calabi-yau-smoothability/blob/bad5a6892f290d405103ef853a27ac2303b80600/nodal-fano/main.tex",
+      "abstract_source": "https://github.com/bwuebben/calabi-yau-smoothability/blob/6c50735c8ced14c319ec2c4e33a142b4d44d8dd9/nodal-fano/main.tex",
       "pdf": {
-        "sha256": "c5441bb871d06c73f30ed3894203a070a2d9c7b47e1b27ec35c774c2a278a9dc",
-        "size_bytes": 288698,
+        "sha256": "8ac1ffcad4e2a93a1e85487b265c9ae477152c0c92e436c26607e8c6d55453af",
+        "size_bytes": 288605,
         "pages": 9,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/calabi-yau-smoothability/bad5a6892f290d405103ef853a27ac2303b80600/nodal-fano/main.pdf",
+        "download_url": "https://raw.githubusercontent.com/bwuebben/calabi-yau-smoothability/6c50735c8ced14c319ec2c4e33a142b4d44d8dd9/nodal-fano/main.pdf",
         "source_url": "https://github.com/bwuebben/calabi-yau-smoothability/blob/main/nodal-fano/main.pdf",
-        "source_commit": "bad5a6892f290d405103ef853a27ac2303b80600",
+        "source_commit": "6c50735c8ced14c319ec2c4e33a142b4d44d8dd9",
         "source_repository": "https://github.com/bwuebben/calabi-yau-smoothability",
         "source_path": "nodal-fano/main.pdf"
       },
@@ -1455,6 +1455,13 @@
           "url": "https://doi.org/10.5281/zenodo.25859701",
           "version_doi": "10.5281/zenodo.25868113",
           "deposited_at": "2027-01-01T13:46:08.586994+00:00"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25859701",
+          "url": "https://doi.org/10.5281/zenodo.25859701",
+          "version_doi": "10.5281/zenodo.25868262",
+          "deposited_at": "2027-01-01T13:53:53.739618+00:00"
         }
       ]
     },
