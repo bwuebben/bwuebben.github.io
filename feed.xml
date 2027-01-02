@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Five fixed points and the integral Ceresa cycle (revised)</title>
+      <link>https://bwuebben.github.io/papers/ceresa-five-fixed-points/</link>
+      <guid>https://bwuebben.github.io/papers/ceresa-five-fixed-points/#update-2027-01-01</guid>
+      <description>On y³ = x⁴ + x the Ceresa cycle based at infinity has order nine in the integral Chow group. A direct calculation gives an Abel–Jacobi period of denominator nine by integrating over a unit square. The order is constant on the smooth locus a² + 12c = 0 in the Picard family y³ = x⁴ + ax² + bx + c. For every smooth Picard quartic the order at infinity is three times the order of the elliptic point of Laga and Shnidman.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Virtual classes of double covers of a genus-two curve on quintic threefolds (revised)</title>
       <link>https://bwuebben.github.io/papers/quintic-double-covers/</link>
       <guid>https://bwuebben.github.io/papers/quintic-double-covers/#update-2027-01-01</guid>
@@ -17,13 +24,6 @@
       <link>https://bwuebben.github.io/papers/persistent-fano-node/</link>
       <guid>https://bwuebben.github.io/papers/persistent-fano-node/#update-2027-01-01</guid>
       <description>In dimension five and in every dimension at least seven, we construct a nonsmoothable Fano variety with a single ordinary double point that persists under every small abstract deformation. In a single weighted projective space, every well formed nodal Fano complete intersection of dimension four, five or six smooths by varying its equations. The unrestricted question remains open in dimensions four and six.</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Five fixed points and the integral Ceresa cycle</title>
-      <link>https://bwuebben.github.io/papers/ceresa-five-fixed-points/</link>
-      <guid>https://bwuebben.github.io/papers/ceresa-five-fixed-points/#update-2027-01-01</guid>
-      <description>An automorphism of odd prime order fixing at least five points forces the integral Ceresa cycle to be nonzero for every degree-one marking. On smooth Picard quartics the order at infinity is three times the order of the associated elliptic point. It is six on y³ = x⁴ + 1 and nine on every smooth member of y³ = x⁴ − 12x² + tx − 12.</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
     </item>
     <item>

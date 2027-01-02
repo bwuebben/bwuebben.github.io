@@ -9978,8 +9978,8 @@
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25868501",
         "url": "https://doi.org/10.5281/zenodo.25868501",
-        "version_doi": "10.5281/zenodo.25868502",
-        "deposited_at": "2027-01-01T14:05:14.098545+00:00"
+        "version_doi": "10.5281/zenodo.25886616",
+        "deposited_at": "2027-01-02T01:28:56Z"
       },
       "citation_doi": "10.5281/zenodo.25868501",
       "resources": [
@@ -9999,20 +9999,27 @@
         }
       ],
       "verified_on": "2027-01-01",
-      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/7d5dfe23c6d2d0a97ca7ac8debb098383ce67ec4/ceresa_five_points/main.tex",
+      "abstract_source": "https://github.com/bwuebben/universal-curve-counting/blob/5ed4fc64672c077eeb5a7f0c5fe9a9899442a08f/ceresa_five_points/main.tex",
       "abstract_html": "<p>Let <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> be a smooth complex projective curve of genus at least three. If an automorphism of odd prime order <math aria-label=\"p\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi></mrow></math> fixes at least five points of <math aria-label=\"C\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math>, the Ceresa cycle is nonzero in the integral Chow group of the Jacobian for every choice of a degree-one divisor class. More precisely, the primitive Abel–Jacobi image represents an element of order <math aria-label=\"p\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi></mrow></math> in the component group of the fixed locus of the automorphism on the primitive intermediate Jacobian. We detect this element by cutting the surface along two separating circles and subtracting two periods. The bound of five is sharp. For a Picard quartic based at infinity we determine the full order of the cycle. It is three times the order of the point on the elliptic curve associated to the quartic by Laga and Shnidman.</p>",
       "pdf": {
-        "sha256": "a6482612e5f7ade3f490f24518bcc4a6888c691e19d3456f4321cde58b9dbab0",
-        "size_bytes": 364333,
-        "pages": 10,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/7d5dfe23c6d2d0a97ca7ac8debb098383ce67ec4/ceresa_five_points/main.pdf",
+        "sha256": "1ef4d0478cec9fc6eae82702016a0ea821fd9c58ef89c38c9e9e0e4f0d584c7f",
+        "size_bytes": 377016,
+        "pages": 11,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/universal-curve-counting/5ed4fc64672c077eeb5a7f0c5fe9a9899442a08f/ceresa_five_points/main.pdf",
         "source_url": "https://github.com/bwuebben/universal-curve-counting/blob/main/ceresa_five_points/main.pdf",
-        "source_commit": "7d5dfe23c6d2d0a97ca7ac8debb098383ce67ec4",
+        "source_commit": "5ed4fc64672c077eeb5a7f0c5fe9a9899442a08f",
         "source_repository": "https://github.com/bwuebben/universal-curve-counting",
         "source_path": "ceresa_five_points/main.pdf"
       },
       "revision_date": "2027-01-01",
-      "guide_use_concept_doi": true
+      "guide_use_concept_doi": true,
+      "archive_history": [
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25868502",
+          "url": "https://zenodo.org/records/25868502"
+        }
+      ]
     },
     {
       "slug": "transverse-spectral-pairs",
