@@ -4136,8 +4136,7 @@
         "source_commit": "74d58fc1bfcd7d5a53192b8592fdd4ce5f3d5151",
         "source_repository": "https://github.com/bwuebben/page-curve-papers",
         "source_path": "paper1/page-curve-transition.pdf"
-      },
-      "archive_is_earlier_version": true
+      }
     },
     {
       "slug": "page-curve-higher-dimensions",
@@ -4192,8 +4191,7 @@
         "source_commit": "74d58fc1bfcd7d5a53192b8592fdd4ce5f3d5151",
         "source_repository": "https://github.com/bwuebben/page-curve-papers",
         "source_path": "paper2/page-curve-higher-dimensions.pdf"
-      },
-      "archive_is_earlier_version": true
+      }
     },
     {
       "slug": "page-curve-not-enough",
@@ -4248,8 +4246,7 @@
         "source_commit": "74d58fc1bfcd7d5a53192b8592fdd4ce5f3d5151",
         "source_repository": "https://github.com/bwuebben/page-curve-papers",
         "source_path": "paper3/page-curve-not-enough.pdf"
-      },
-      "archive_is_earlier_version": true
+      }
     },
     {
       "slug": "hawking-to-marchenko-pastur",
