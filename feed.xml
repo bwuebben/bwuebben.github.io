@@ -6,10 +6,10 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
-      <title>Ordered wall crossings and signed residue counts in open FJRW theory</title>
-      <link>https://bwuebben.github.io/research/geometry/open-fjrw/</link>
+      <title>Open FJRW theory — coordinated revisions of Papers I–VIII</title>
+      <link>https://bwuebben.github.io/research/geometry/open-fjrw/#manuscripts</link>
       <guid>https://bwuebben.github.io/research/geometry/open-fjrw/#update-2027-01-01</guid>
-      <description>A homotopy can cross the boundary rays in any prescribed order while keeping the data on earlier disks fixed. In the quartic theory this gives a single compatible realization across finite sets of labels. Interchanging two critical times produces five signed gluings. On loops of residue data, their winding determines two opposite intersection numbers on distinct rooted disk spaces.</description>
+      <description>The revised proof in Paper II constructs a homotopy that crosses the boundary rays in any prescribed order while keeping the data on earlier disks fixed. Paper III uses this construction to remove the extra extension hypothesis from Corollary 8.7. In the quartic case, a single homotopy realizes increasing slope order compatibly across finite sets of labels. In Paper V, the proof of Theorem 5.1 interchanges two critical times on the critical cylinders and completes the homotopy separately on each side. The five signed gluings in the quartic example of Paper V and the two opposite intersection numbers in Paper VI are unchanged.</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
     </item>
     <item>

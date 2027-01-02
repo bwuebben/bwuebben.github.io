@@ -917,9 +917,11 @@ def build_writing_updates():
     for route,img,kind,title,desc in essays:
         body+=f'<a class="visual-link" href="/{route}"><div class="art-panel"><img src="/assets/illustrations/{img}.svg" width="800" height="500" alt="" loading="lazy"></div><p class="kicker">{kind}</p><h3>{title} <span class="arrow">↗</span></h3><p>{desc}</p></a>'
     page("writing/index.html","Writing","Essays and a poem about mathematics, markets, and intelligence.",body+"</div>",image="institution")
-    updates=[(x["date"],x["title"],x["url"],x["description"]) for x in json.loads((ROOT/"data/updates.json").read_text())]
+    # Keep the published RSS identifier when an update's destination changes.
+    updates=[(x["date"],x["title"],x["url"],x["description"],x.get("guid_path",x["url"]))
+             for x in json.loads((ROOT/"data/updates.json").read_text())]
     body='''<header class="page-intro"><p class="kicker">Updates</p><h1>The work continues.</h1><p class="intro">New papers, substantial revisions, and additions to the site.</p><a class="feed-link" href="/feed.xml">Subscribe with an RSS reader ↗</a></header>'''
-    for d,t,u,x in updates:
+    for d,t,u,x,_ in updates:
         date_label=datetime.fromisoformat(d).strftime("%-d %B %Y")
         body+=f'<article class="update-row"><time datetime="{d}">{date_label}</time><div><h3><a href="{u}">{E(t)}</a></h3><p>{E(x)}</p></div></article>'
     body+='''<aside class="guide-aside"><p class="small">RSS is a feed you can follow in a reader of your choice. Copy <a href="/feed.xml">the feed address</a> into your reader to receive additions.</p></aside>'''
@@ -928,10 +930,10 @@ def build_writing_updates():
     channel=ET.SubElement(rss,"channel")
     for k,v in [("title","Bernd Wuebben — Updates"),("link",BASE+"/updates/"),("description","New papers, revised manuscripts, and additions to the website."),("language","en")]:
         ET.SubElement(channel,k).text=v
-    for d,t,u,x in updates:
+    for d,t,u,x,guid_path in updates:
         item=ET.SubElement(channel,"item")
         date_rss=format_datetime(datetime.fromisoformat(d).replace(tzinfo=timezone.utc))
-        for k,v in [("title",t),("link",BASE+u),("guid",BASE+u+"#update-"+d),("description",x),("pubDate",date_rss)]:
+        for k,v in [("title",t),("link",BASE+u),("guid",BASE+guid_path+"#update-"+d),("description",x),("pubDate",date_rss)]:
             ET.SubElement(item,k).text=v
     ET.indent(rss)
     write("feed.xml",'<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(rss,encoding="unicode"))
