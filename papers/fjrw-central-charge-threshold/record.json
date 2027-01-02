@@ -12,12 +12,12 @@
   "label": "Wall crossing and scattering in open FJRW theory",
   "status": "Preprint",
   "publication_date": "2026-08-24",
-  "revision_date": "2026-12-20",
+  "revision_date": "2027-01-01",
   "archive": {
     "name": "Zenodo",
     "doi": "10.5281/zenodo.23643210",
     "url": "https://doi.org/10.5281/zenodo.23643210",
-    "version_doi": "10.5281/zenodo.25465994"
+    "version_doi": "10.5281/zenodo.25887195"
   },
   "citation_doi": "10.5281/zenodo.23643210",
   "resources": [
@@ -60,16 +60,16 @@
       "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
     }
   ],
-  "verified_on": "2026-12-20",
-  "abstract_html": "<p>For a two-variable Fermat polynomial with maximal diagonal symmetry, the genus-zero primary open FJRW invariants are independent of symmetric canonical boundary conditions for every finite set of narrow interior markings if and only if the central charge is less than one. This characterizes the simple singularities in this family, as predicted by Gross, Kelly and Tessler. Fix nonempty interior data and the counts on proper subsets. If any boundary marking profiles are admissible, their counts satisfy one linear equation. All but one can be chosen freely. Gross, Kelly and Tessler's realization theorem gives disk counts for every rational choice. At or above the threshold, dependence first occurs with two primary insertions if both exponents are at least four, and three otherwise. A single first descendent of any narrow twist suffices at every central charge. For each finite label set the wall-crossing action on symmetric systems of values, including descendents, becomes simply transitive upon adjoining the reciprocal rescalings associated to critical disks with two boundary marks. At central charge one these rescalings account for all primary wall-crossing.</p>",
-  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/e7de802c0be6f627fc8fd5bfb523302a515d1f58/central-charge-threshold/main.tex",
+  "verified_on": "2027-01-01",
+  "abstract_html": "<p>For a two-variable Fermat polynomial with maximal diagonal symmetry, the genus-zero primary open FJRW invariants are independent of symmetric canonical boundary conditions for every finite set of narrow interior markings if and only if the central charge is less than one. This characterizes the simple singularities in this family, as predicted by Gross, Kelly and Tessler. Fix nonempty interior data and the counts on proper subsets. If any boundary marking profiles are admissible, their counts satisfy one linear equation. All but one can be chosen freely. Gross, Kelly and Tessler&#x27;s realization theorem gives disk counts for every rational choice. At or above the threshold, dependence first occurs with two primary insertions if both exponents are at least four, and three otherwise. A single first descendent of any narrow twist suffices at every central charge. For each finite label set the wall-crossing action on symmetric systems of values, including descendents, becomes simply transitive upon adjoining the reciprocal rescalings associated to critical disks with two boundary marks. At central charge one these rescalings account for all primary wall-crossing.</p>",
+  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/central-charge-threshold/main.tex",
   "pdf": {
-    "sha256": "ad449d25b1b996b8e60cf5af06af1a365a62d2eda2bc648ad21311dbcd8f23bf",
-    "size_bytes": 401570,
+    "sha256": "b3d2c7fb991a27d9ce9ba16a717da1c9a5ec47ab461f96941c0525ef4ed44db4",
+    "size_bytes": 401579,
     "pages": 17,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/e7de802c0be6f627fc8fd5bfb523302a515d1f58/central-charge-threshold/central-charge-threshold.pdf",
+    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/central-charge-threshold/central-charge-threshold.pdf",
     "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/central-charge-threshold/central-charge-threshold.pdf",
-    "source_commit": "e7de802c0be6f627fc8fd5bfb523302a515d1f58",
+    "source_commit": "9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d",
     "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
     "source_path": "central-charge-threshold/central-charge-threshold.pdf"
   },
@@ -83,6 +83,11 @@
       "name": "Zenodo",
       "doi": "10.5281/zenodo.25385811",
       "url": "https://zenodo.org/records/25385811"
+    },
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.25465994",
+      "url": "https://zenodo.org/records/25465994"
     }
   ]
 }

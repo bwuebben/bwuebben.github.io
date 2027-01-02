@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Ordered wall crossings and signed residue counts in open FJRW theory</title>
+      <link>https://bwuebben.github.io/research/geometry/open-fjrw/</link>
+      <guid>https://bwuebben.github.io/research/geometry/open-fjrw/#update-2027-01-01</guid>
+      <description>A homotopy can cross the boundary rays in any prescribed order while keeping the data on earlier disks fixed. In the quartic theory this gives a single compatible realization across finite sets of labels. Interchanging two critical times produces five signed gluings. On loops of residue data, their winding determines two opposite intersection numbers on distinct rooted disk spaces.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Five fixed points and the integral Ceresa cycle (revised)</title>
       <link>https://bwuebben.github.io/papers/ceresa-five-fixed-points/</link>
       <guid>https://bwuebben.github.io/papers/ceresa-five-fixed-points/#update-2027-01-01</guid>

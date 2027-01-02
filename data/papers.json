@@ -2087,12 +2087,12 @@
       "label": "Wall crossing and scattering in open FJRW theory",
       "status": "Preprint",
       "publication_date": "2026-08-24",
-      "revision_date": "2026-12-20",
+      "revision_date": "2027-01-01",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.23643210",
         "url": "https://doi.org/10.5281/zenodo.23643210",
-        "version_doi": "10.5281/zenodo.25465994"
+        "version_doi": "10.5281/zenodo.25887195"
       },
       "citation_doi": "10.5281/zenodo.23643210",
       "resources": [
@@ -2135,16 +2135,16 @@
           "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
         }
       ],
-      "verified_on": "2026-12-20",
-      "abstract_html": "<p>For a two-variable Fermat polynomial with maximal diagonal symmetry, the genus-zero primary open FJRW invariants are independent of symmetric canonical boundary conditions for every finite set of narrow interior markings if and only if the central charge is less than one. This characterizes the simple singularities in this family, as predicted by Gross, Kelly and Tessler. Fix nonempty interior data and the counts on proper subsets. If any boundary marking profiles are admissible, their counts satisfy one linear equation. All but one can be chosen freely. Gross, Kelly and Tessler's realization theorem gives disk counts for every rational choice. At or above the threshold, dependence first occurs with two primary insertions if both exponents are at least four, and three otherwise. A single first descendent of any narrow twist suffices at every central charge. For each finite label set the wall-crossing action on symmetric systems of values, including descendents, becomes simply transitive upon adjoining the reciprocal rescalings associated to critical disks with two boundary marks. At central charge one these rescalings account for all primary wall-crossing.</p>",
-      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/e7de802c0be6f627fc8fd5bfb523302a515d1f58/central-charge-threshold/main.tex",
+      "verified_on": "2027-01-01",
+      "abstract_html": "<p>For a two-variable Fermat polynomial with maximal diagonal symmetry, the genus-zero primary open FJRW invariants are independent of symmetric canonical boundary conditions for every finite set of narrow interior markings if and only if the central charge is less than one. This characterizes the simple singularities in this family, as predicted by Gross, Kelly and Tessler. Fix nonempty interior data and the counts on proper subsets. If any boundary marking profiles are admissible, their counts satisfy one linear equation. All but one can be chosen freely. Gross, Kelly and Tessler&#x27;s realization theorem gives disk counts for every rational choice. At or above the threshold, dependence first occurs with two primary insertions if both exponents are at least four, and three otherwise. A single first descendent of any narrow twist suffices at every central charge. For each finite label set the wall-crossing action on symmetric systems of values, including descendents, becomes simply transitive upon adjoining the reciprocal rescalings associated to critical disks with two boundary marks. At central charge one these rescalings account for all primary wall-crossing.</p>",
+      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/central-charge-threshold/main.tex",
       "pdf": {
-        "sha256": "ad449d25b1b996b8e60cf5af06af1a365a62d2eda2bc648ad21311dbcd8f23bf",
-        "size_bytes": 401570,
+        "sha256": "b3d2c7fb991a27d9ce9ba16a717da1c9a5ec47ab461f96941c0525ef4ed44db4",
+        "size_bytes": 401579,
         "pages": 17,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/e7de802c0be6f627fc8fd5bfb523302a515d1f58/central-charge-threshold/central-charge-threshold.pdf",
+        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/central-charge-threshold/central-charge-threshold.pdf",
         "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/central-charge-threshold/central-charge-threshold.pdf",
-        "source_commit": "e7de802c0be6f627fc8fd5bfb523302a515d1f58",
+        "source_commit": "9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d",
         "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
         "source_path": "central-charge-threshold/central-charge-threshold.pdf"
       },
@@ -2158,6 +2158,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.25385811",
           "url": "https://zenodo.org/records/25385811"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25465994",
+          "url": "https://zenodo.org/records/25465994"
         }
       ]
     },
@@ -2175,12 +2180,12 @@
       "label": "Wall crossing and scattering in open FJRW theory",
       "status": "Preprint",
       "publication_date": "2026-08-24",
-      "revision_date": "2026-12-20",
+      "revision_date": "2027-01-01",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.23643214",
         "url": "https://doi.org/10.5281/zenodo.23643214",
-        "version_doi": "10.5281/zenodo.25468375"
+        "version_doi": "10.5281/zenodo.25887196"
       },
       "citation_doi": "10.5281/zenodo.23643214",
       "resources": [
@@ -2223,16 +2228,16 @@
           "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
         }
       ],
-      "verified_on": "2026-12-20",
-      "abstract_html": "<p>In the genus-zero open FJRW theory of Gross, Kelly and Tessler for two-variable Fermat polynomials, the two boundary marking multiplicities of a critical disk determine a ray. For two realizable systems of invariants, symmetric under relabeling of equal twists and compatible under restriction to finite label sets, we factor the automorphism carrying one disk potential to the other in any prescribed order of the rays. A homotopy of canonical boundary conditions realizes each factor on a separate interval. After signed cancellation every jump there has logarithm supported on the assigned ray. Even for dense slopes the homotopy is smooth on each graph with fixed descendent degrees and varies there on only finitely many intervals.</p><p>Requiring one critical time per subset of interior labels gives an obstruction. For fixed nonempty interior data, one extremal system permits a nonzero invariant only at the least admissible number of boundary marks of the first type. The other permits it only at the greatest. Above central charge one, increasing slope order between these systems first fails under this restriction at the least primary degree admitting two critical types on the same labels. In that degree, on sufficiently many labels of maximal twist, every order of subset times forces a jump whose logarithm has nonzero terms on two rays.</p>",
-      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bef6f4e2d8e71daed7d9a5cc807e535154a10f86/slope-ordered-factorization/main.tex",
+      "verified_on": "2027-01-01",
+      "abstract_html": "<p>We realize any prescribed order of boundary rays by a homotopy of canonical multisections in the genus-zero open FJRW theory of Gross, Kelly and Tessler for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mi>r</mi></msup><mo>&#x0002B;</mo><msup><mi>y</mi><mi>s</mi></msup></mrow></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi><mo>&#x0002C;</mo><mi>s</mi><mo>&#x02265;</mo><mn>2</mn></mrow></math>. The two boundary marking counts of a critical disk span its ray. Given two realizable systems of counts, symmetric under relabeling of equal twists and compatible under restriction to finite label sets, we choose representatives and a homotopy between them. Each nonidentity factor of the ordered transition has a separate time interval. After signed cancellation every jump there has logarithm supported on the assigned ray. Even for dense slopes, the homotopy on each graph with fixed descendent degrees is smooth and varies on only finitely many intervals.</p>\n<p>Now require one critical time per subset of interior labels, distinct for distinct subsets. Compare the potentials supported on each subset at the least and greatest admissible numbers of boundary marks of the first type. Above central charge one, increasing slope order first fails at the least primary degree admitting two critical types on the same labels. In that degree, on sufficiently many labels of maximal twist, every order of subset times forces a jump whose logarithm has nonzero terms on two rays.</p>",
+      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/slope-ordered-factorization/main.tex",
       "pdf": {
-        "sha256": "a274ad88884e3e03e94477aaeca0b0b3bf6b5abb7bb449487ff61b394c610305",
-        "size_bytes": 621897,
-        "pages": 47,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bef6f4e2d8e71daed7d9a5cc807e535154a10f86/slope-ordered-factorization/slope-ordered-factorization.pdf",
+        "sha256": "bb0b950f80318d31a59c2a5dfd622f1a20063ccd2caa0ae0f8834a39eb67cc0a",
+        "size_bytes": 643091,
+        "pages": 50,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/slope-ordered-factorization/slope-ordered-factorization.pdf",
         "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/slope-ordered-factorization/slope-ordered-factorization.pdf",
-        "source_commit": "bef6f4e2d8e71daed7d9a5cc807e535154a10f86",
+        "source_commit": "9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d",
         "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
         "source_path": "slope-ordered-factorization/slope-ordered-factorization.pdf"
       },
@@ -2251,6 +2256,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.25398556",
           "url": "https://zenodo.org/records/25398556"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25468375",
+          "url": "https://zenodo.org/records/25468375"
         }
       ]
     },
@@ -2268,12 +2278,12 @@
       "label": "Wall crossing and scattering in open FJRW theory",
       "status": "Preprint",
       "publication_date": "2026-09-29",
-      "revision_date": "2026-12-20",
+      "revision_date": "2027-01-01",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.23643218",
         "url": "https://doi.org/10.5281/zenodo.23643218",
-        "version_doi": "10.5281/zenodo.25464830"
+        "version_doi": "10.5281/zenodo.25887197"
       },
       "citation_doi": "10.5281/zenodo.23643218",
       "resources": [
@@ -2316,16 +2326,16 @@
           "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
         }
       ],
-      "verified_on": "2026-12-20",
-      "abstract_html": "<p>We characterize quartic open FJRW potentials for first descendents of twists <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo separator=\"true\">,</mo><mo stretchy=\"false\">(</mo><mn>0</mn><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1,0),(0,1)</annotation></semantics></math> by extension of a relative de Rham class. We impose the Gross–Kelly–Tessler degree and congruence conditions over <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow><annotation encoding=\"application/x-tex\">\\mathbb{Q}</annotation></semantics></math> on finite divisor-closed truncations. Let <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub><mo separator=\"true\">,</mo><msub><mi>T</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">T_1,T_2</annotation></semantics></math> be the respective sums of square-zero label variables.</p>\n<p>For a deformation <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">V</annotation></semantics></math> of <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><msup><mi>y</mi><mn>4</mn></msup></mrow><annotation encoding=\"application/x-tex\">x^4+y^4</annotation></semantics></math>, choose a graded axis-preserving trivialization <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>∘</mo><mi>ϕ</mi><mo>=</mo><msup><mi>X</mi><mn>4</mn></msup><mo>+</mo><msup><mi>Y</mi><mn>4</mn></msup></mrow><annotation encoding=\"application/x-tex\">V\\circ\\phi=X^4+Y^4</annotation></semantics></math>. Assume <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>det</mi><mo>⁡</mo><mi>d</mi><mi>ϕ</mi><mo>=</mo><mn>1</mn><mo>+</mo><msub><mi>T</mi><mn>1</mn></msub><mi>X</mi><mo>+</mo><msub><mi>T</mi><mn>2</mn></msub><mi>Y</mi></mrow><annotation encoding=\"application/x-tex\">\\det d\\phi=1+T_1X+T_2Y</annotation></semantics></math> through first order. On the smooth fibers <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>X</mi><mn>4</mn></msup><mo>+</mo><msup><mi>Y</mi><mn>4</mn></msup><mo>=</mo><mi>z</mi></mrow><annotation encoding=\"application/x-tex\">X^4+Y^4=z</annotation></semantics></math> marked at the axes, the relative class of <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>det</mi><mo>⁡</mo><mi>d</mi><mi>ϕ</mi><mo stretchy=\"false\">)</mo><mtext> </mtext><mi>d</mi><mi>X</mi><mi mathvariant=\"normal\">/</mi><mo stretchy=\"false\">(</mo><mn>4</mn><msup><mi>Y</mi><mn>3</mn></msup><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(\\det d\\phi)\\,dX/(4Y^3)</annotation></semantics></math> is independent of <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ϕ</mi></mrow><annotation encoding=\"application/x-tex\">\\phi</annotation></semantics></math>. Its period along the positive real arc of the unit fiber determines the class coefficientwise. In label degree <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>j</mi></mrow><annotation encoding=\"application/x-tex\">j</annotation></semantics></math> it equals the corresponding term of <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mo>∫</mo><msubsup><mi mathvariant=\"double-struck\">R</mi><mrow><mo>≥</mo><mn>0</mn></mrow><mn>2</mn></msubsup></msub><msup><mi>e</mi><mrow><mo>−</mo><mi>V</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mrow></msup><mtext> </mtext><mi>d</mi><mi>x</mi><mtext> </mtext><mi>d</mi><mi>y</mi></mrow><annotation encoding=\"application/x-tex\">\\int_{\\mathbb{R}_{\\ge0}^2} e^{-V(x,y)}\\,dx\\,dy</annotation></semantics></math> divided by <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">Γ</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">(</mo><mi>j</mi><mo>+</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">/</mi><mn>4</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\Gamma((j+2)/4)</annotation></semantics></math>.</p>\n<p>The chamber equations hold precisely when the class has a holomorphic representative on the completed fiber extending holomorphically through <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>w</mi><mo>=</mo><mi mathvariant=\"normal\">∞</mi></mrow><annotation encoding=\"application/x-tex\">w=\\infty</annotation></semantics></math> after <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>z</mi><mo>=</mo><msup><mi>w</mi><mn>4</mn></msup></mrow><annotation encoding=\"application/x-tex\">z=w^4</annotation></semantics></math> and rescaling to the unit fiber. The unique such form is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo>+</mo><msub><mi>T</mi><mn>1</mn></msub><mi>X</mi><mo>+</mo><msub><mi>T</mi><mn>2</mn></msub><mi>Y</mi><mo stretchy=\"false\">)</mo><mtext> </mtext><mi>d</mi><mi>X</mi><mi mathvariant=\"normal\">/</mi><mo stretchy=\"false\">(</mo><mn>4</mn><msup><mi>Y</mi><mn>3</mn></msup><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1+T_1X+T_2Y)\\,dX/(4Y^3)</annotation></semantics></math>. The solutions form one orbit under graded axis- and volume-preserving substitutions reducing to the identity.</p>\n<p>On an annular double cover of an affine disk we construct cooriented walls consistent at both smooth joints. Their supports lie in the plane dual to the exponent plane, with no tangency requirement. In each fixed sheet chart, differentiation of the crossings toward the first mixed ray in their independent parameters gives two vector fields. The coefficients of their Lie bracket in this basis recover the coordinates. Matching the fields across cuts and specializing to <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub><mo separator=\"true\">,</mo><msub><mi>T</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">T_1,T_2</annotation></semantics></math>, we recover the same differential on the prescribed quartic from first spatial jets of the normal multipliers along the axes. At parameter order zero, character transport around a chosen core loop preserves no nonconstant algebraic pencil, even on finite covers.</p>",
-      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/826b7490ca8025c173a7228518730b720c8d1c47/fjrw-annular-scattering/main.tex",
+      "verified_on": "2027-01-01",
+      "abstract_html": "<p>We characterize open FJRW potentials of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>&#x0002B;</mo><msup><mi>y</mi><mn>4</mn></msup></mrow></math> for first descendents of twists <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>0</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> by a relative period. We work over <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x0211A;</mi></mrow></math> on finite divisor-closed sets of square-free labelled monomials, using the grading, one-marking equations and realization theorem of Gross, Kelly and Tessler.</p>\n<p>A graded axis-preserving trivialization reducing to the identity pulls the Gelfand–Leray differential back to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>X</mi><mn>4</mn></msup><mo>&#x0002B;</mo><msup><mi>Y</mi><mn>4</mn></msup><mo>&#x0003D;</mo><mi>z</mi><mo>&#x02260;</mo><mn>0</mn></mrow></math>. Its class relative to the eight axis markings is independent of the trivialization. The period along the positive real arc of the unit fiber determines this class coefficientwise. The chamber equations hold precisely when the class has a representative holomorphic on the completed curve and, after <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>z</mi><mo>&#x0003D;</mo><msup><mi>w</mi><mn>4</mn></msup></mrow></math> and rescaling to the unit fiber, through <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>w</mi><mo>&#x0003D;</mo><mo>&#x0221E;</mo></mrow></math>.</p>\n<p>We recover the differential from a consistent scattering diagram on an annulus. Give the two one-marking transitions independent normalized parameters <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>T</mi><mn>1</mn></msub><mo>&#x0002C;</mo><msub><mi>T</mi><mn>2</mn></msub></mrow></math>. At each joint we differentiate the two chord crossings towards the unique ray appearing at second order. The Lie bracket of the resulting fields recovers <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>X</mi><mo>&#x0002C;</mo><mi>Y</mi></mrow></math>. Matching the fields across sheets by their parameters, we sum the linear terms of the normal multipliers along the axes. Every path from the opposite sector into the sector of the ray gives <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><msub><mi>T</mi><mn>1</mn></msub><mi>X</mi><mo>&#x0002B;</mo><msub><mi>T</mi><mn>2</mn></msub><mi>Y</mi><mo stretchy=\"false\">&#x00029;</mo><mspace width=\"0.167em\" /><mi>d</mi><mi>X</mi><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mn>4</mn><msup><mi>Y</mi><mn>3</mn></msup><mo stretchy=\"false\">&#x00029;</mo></mrow></math> on the prescribed quartic. Only then do we specialize to sums of label variables. At order zero the character transport around a core loop preserves no nonconstant algebraic pencil, even on finite covers.</p>",
+      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-annular-scattering/main.tex",
       "pdf": {
-        "sha256": "dd6c4913e77b4b3d105ed413b3db4ff9c55d929acbcec815b7bbaf38522458f7",
-        "size_bytes": 1109754,
-        "pages": 103,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/826b7490ca8025c173a7228518730b720c8d1c47/fjrw-annular-scattering/fjrw-annular-scattering.pdf",
+        "sha256": "ebf6e5c91a258247bbced51e7a0130e2c267620fc038c3a950032a27b84850f2",
+        "size_bytes": 1079649,
+        "pages": 104,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-annular-scattering/fjrw-annular-scattering.pdf",
         "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-annular-scattering/fjrw-annular-scattering.pdf",
-        "source_commit": "826b7490ca8025c173a7228518730b720c8d1c47",
+        "source_commit": "9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d",
         "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
         "source_path": "fjrw-annular-scattering/fjrw-annular-scattering.pdf"
       },
@@ -2344,6 +2354,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.25398559",
           "url": "https://zenodo.org/records/25398559"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25464830",
+          "url": "https://zenodo.org/records/25464830"
         }
       ],
       "status_note": "Earlier versions circulated under the title “Annular scattering in quartic open FJRW theory”."
@@ -2362,12 +2377,12 @@
       "label": "Wall crossing and scattering in open FJRW theory",
       "status": "Preprint",
       "publication_date": "2026-12-18",
-      "revision_date": "2026-12-20",
+      "revision_date": "2027-01-01",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25403221",
         "url": "https://doi.org/10.5281/zenodo.25403221",
-        "version_doi": "10.5281/zenodo.25469116"
+        "version_doi": "10.5281/zenodo.25887199"
       },
       "citation_doi": "10.5281/zenodo.25403221",
       "resources": [
@@ -2410,16 +2425,16 @@
           "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
         }
       ],
-      "verified_on": "2026-12-20",
-      "abstract_html": "<p>We compute Hamiltonian wall-crossing coefficients by counting configurations of poles on the affine line. Let <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0002C;</mo><mi>Q</mi></mrow></math> be monic polynomials of degrees <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi><mo>&#x02265;</mo><mn>1</mn></mrow></math> with all roots distinct and labelled. We prescribe the finite residues of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>Q</mi><mn>2</mn></msup><mspace width=\"0.167em\" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>P</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>P</mi><mn>2</mn></msup><mspace width=\"0.167em\" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>Q</mi></mrow></math> up to a separate scalar for each list. General data occur precisely when <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x02264;</mo><mn>2</mn><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>b</mi><mo>&#x02264;</mo><mn>2</mn><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math>. On the plane with its standard area form, we reorder the flows of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mn>2</mn></msup><mi>y</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi><msup><mi>y</mi><mn>2</mn></msup></mrow></math> by slope. After normalization, the mixed coefficients in the logarithms of the factors count solutions up to affine changes of coordinate. The same weighted trees govern collisions of poles and interchanges of factors.</p><p>A second problem concerns rational differentials with their only zero at the origin and a pole of order <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02265;</mo><mn>3</mn></mrow></math> at infinity. There are at least three finite poles, all simple and labelled. Two residues diverge with fixed sum and the others remain fixed. Suppose no nonempty subsum of the merged list of finite residues vanishes. Modulo dilation, a fraction <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> of the solutions extend unramified to a double pole. The remaining sheets form monodromy cycles of length <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>2</mn></mrow></math>.</p>",
-      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/462fc12f51e410a32bc65416c53dd07005f42b68/fjrw-simultaneous-residues/main.tex",
+      "verified_on": "2027-01-01",
+      "abstract_html": "<p>We compute Hamiltonian wall-crossing coefficients by prescribing two lists of residues on the affine line. Let <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0002C;</mo><mi>Q</mi></mrow></math> be monic polynomials of degrees <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi><mo>&#x02265;</mo><mn>1</mn></mrow></math> with all roots distinct and labelled. Prescribe the finite residues of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>Q</mi><mn>2</mn></msup><mspace width=\"0.167em\" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>P</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>P</mi><mn>2</mn></msup><mspace width=\"0.167em\" /><mi>d</mi><mi>z</mi><mo>&#x0002F;</mo><mi>Q</mi></mrow></math> up to a separate scalar for each list. General data occur precisely when <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>a</mi><mo>&#x02264;</mo><mn>2</mn><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>b</mi><mo>&#x02264;</mo><mn>2</mn><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></math>.</p>\n<p>Let <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>d</mi><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi></mrow></msub></mrow></math> count the configurations modulo affine changes for general data. Write <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>&#x003B9;</mi><mrow><msub><mi>D</mi><mi>H</mi></msub></mrow></msub><mo stretchy=\"false\">&#x00028;</mo><mi>d</mi><mi>x</mi><mo>&#x02227;</mo><mi>d</mi><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mi>d</mi><mi>H</mi></mrow></math>. On functions we refactor <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>exp</mi><mo stretchy=\"false\">&#x00028;</mo><mo>&#x02212;</mo><msub><mi>T</mi><mn>1</mn></msub><msub><mi>D</mi><mrow><msup><mi>x</mi><mn>2</mn></msup><mi>y</mi></mrow></msub><mo>&#x0002F;</mo><mn>2</mn><mo stretchy=\"false\">&#x00029;</mo><mi>exp</mi><mo stretchy=\"false\">&#x00028;</mo><mo>&#x02212;</mo><msub><mi>T</mi><mn>2</mn></msub><msub><mi>D</mi><mrow><mi>x</mi><msup><mi>y</mi><mn>2</mn></msup></mrow></msub><mo>&#x0002F;</mo><mn>2</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, acting from right to left, so that the factors act in increasing order of the slopes of their Hamiltonian exponents. In the logarithm of the factor of slope <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> the coefficient of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>T</mi><mn>1</mn><mi>a</mi></msubsup><msubsup><mi>T</mi><mn>2</mn><mi>b</mi></msubsup></mrow></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mn>3</mn><msub><mi>d</mi><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi></mrow></msub><msub><mi>D</mi><mrow><msup><mi>x</mi><mrow><mi>a</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msup><msup><mi>y</mi><mrow><mi>b</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msup></mrow></msub><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><msup><mn>2</mn><mrow><mi>a</mi><mo>&#x0002B;</mo><mi>b</mi></mrow></msup><mi>a</mi><mo>&#x00021;</mo><mi>b</mi><mo>&#x00021;</mo><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. The same weighted trees govern collisions of poles and interchanges of factors.</p>\n<p>We also consider rational differentials with their only zero at the origin and a pole of order <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02265;</mo><mn>3</mn></mrow></math> at infinity. All finite poles are simple and labelled, at least three in number. Set two finite residues equal to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>&#x003B7;</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mo>&#x0002C;</mo><mi>C</mi><mo>&#x02212;</mo><msup><mi>&#x003B7;</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math> and fix <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>C</mi></mrow></math> and the remaining residues. If no nonempty subsum of the merged list of finite residues vanishes, a fraction <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> of the solutions modulo dilation extend unramified to a double pole at <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003B7;</mi><mo>&#x0003D;</mo><mn>0</mn></mrow></math>. One turn of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003B7;</mi></mrow></math> around zero permutes the other sheets in cycles of length <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>2</mn></mrow></math>.</p>",
+      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-simultaneous-residues/main.tex",
       "pdf": {
-        "sha256": "e22bd560c4632919d8da20c6fb9334e6df614f2a9749c5572b6b1c181103f7e5",
-        "size_bytes": 530097,
+        "sha256": "69a10617a5b27006ac80a03b50429615596151e3b341f7ff498e14586f435061",
+        "size_bytes": 537339,
         "pages": 36,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/462fc12f51e410a32bc65416c53dd07005f42b68/fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf",
+        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf",
         "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf",
-        "source_commit": "462fc12f51e410a32bc65416c53dd07005f42b68",
+        "source_commit": "9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d",
         "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
         "source_path": "fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf"
       },
@@ -2433,6 +2448,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.25468376",
           "url": "https://zenodo.org/records/25468376"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25469116",
+          "url": "https://zenodo.org/records/25469116"
         }
       ]
     },
@@ -2450,12 +2470,12 @@
       "label": "Wall crossing and scattering in open FJRW theory",
       "status": "Preprint",
       "publication_date": "2026-12-18",
-      "revision_date": "2026-12-20",
+      "revision_date": "2027-01-01",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25403261",
         "url": "https://doi.org/10.5281/zenodo.25403261",
-        "version_doi": "10.5281/zenodo.25470222"
+        "version_doi": "10.5281/zenodo.25887200"
       },
       "citation_doi": "10.5281/zenodo.25403261",
       "resources": [
@@ -2498,16 +2518,16 @@
           "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
         }
       ],
-      "verified_on": "2026-12-20",
-      "abstract_html": "<p>For <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mi>r</mi></msup><mo>&#x0002B;</mo><msup><mi>y</mi><mi>s</mi></msup></mrow></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi><mo>&#x0002C;</mo><mi>s</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math>, we compute signed counts of zeros of Witten multisections on graded spin disks at individual wall crossings between the open FJRW potentials supported at the least and greatest allowed <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi></mrow></math>-exponents. For finitely many labels we prescribe the order of crossings. We cut the homotopy and use the chamber identity of Gross, Kelly and Tessler to reduce each count to proper subsets of the labels. We interchange crossings on disjoint label sets with nonparallel boundary count vectors, retaining even cancelling pairs.</p><p>Consider <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> first descendents of twists <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>0</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, both present. The zero divisors of two rational differentials <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>F</mi><mo>&#x0002C;</mo><mi>G</mi></mrow></math> are the respective sums of marks. Their only pole is a common boundary point at infinity. Prescribe the residues of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>G</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mi>F</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>F</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mi>G</mi></mrow></math> at the marks, working up to affine changes of coordinate and retaining both scalars. For generic Puiseux targets we assign successive gluings of complementary boundary marks on each admissible degeneration tree to individual solutions. The assignment depends on choices. A degree-one map of tori shows that over each solution the signs comparing orientations at disk corners, before adding homotopy times, sum to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mo>&#x02212;</mo><mn>1</mn><msup><mo stretchy=\"false\">&#x00029;</mo><mrow><mi>n</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math>.</p><p>For fixed nonzero residues we realize the equations on smooth disks by pairs of cotangent branches. At a general split separating two marks of one type, if both branch values at the mark on the pole component stay bounded, both values at the other mark tend to zero.</p>",
-      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/b7409ea0e67bd38bef133f11c062141cc2927db2/fjrw-graded-spin-disks/main.tex",
+      "verified_on": "2027-01-01",
+      "abstract_html": "<p>For <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mi>r</mi></msup><mo>&#x0002B;</mo><msup><mi>y</mi><mi>s</mi></msup></mrow></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi><mo>&#x0002C;</mo><mi>s</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math>, we compute the signed count of zeros of Witten multisections on each critical cylinder of a homotopy between the open FJRW potentials supported at the least and greatest allowed <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi></mrow></math>-exponents. For finitely many labels with fixed descendent degrees we prescribe the order of crossings. Cutting the homotopy at one crossing and applying the chamber identity of Gross, Kelly and Tessler reduces its count to proper subsets.</p>\n<p>On the union of two disjoint label sets we interchange crossings with nonparallel boundary count vectors. For each pair of vanishing branch germs every gluing of complementary boundary marks gives an entering branch, even when two contributions cancel. We relate these gluings to a residue problem for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> first descendents of twists <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>0</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, both present.</p>\n<p>Let <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>F</mi><mo>&#x0002C;</mo><mi>G</mi></mrow></math> be rational differentials on the line with the two sets of marks as their respective simple zeros and poles only at infinity. Prescribe the residues of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>G</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mi>F</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>F</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mi>G</mi></mrow></math> at the respective zeros. We work modulo affine changes and retain both scales. For generic Puiseux targets and each admissible degeneration tree we assign successive gluings to individual solutions. The assignment depends on choices. A degree-one map of tori shows that over each solution the disk corner signs sum to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mo>&#x02212;</mo><mn>1</mn><msup><mo stretchy=\"false\">&#x00029;</mo><mrow><mi>n</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math> before the homotopy times are included.</p>",
+      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-graded-spin-disks/main.tex",
       "pdf": {
-        "sha256": "6634c67e2be525ed8b62a9121cda63c2472abbd3fe12909c2b3844b51bb8db54",
-        "size_bytes": 561759,
-        "pages": 45,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/b7409ea0e67bd38bef133f11c062141cc2927db2/fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf",
+        "sha256": "77e9bccf5dcff9b6f20a1218c557bc74089d7fc6cb2d1ffe67675d24fbe9fc15",
+        "size_bytes": 574192,
+        "pages": 48,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf",
         "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf",
-        "source_commit": "b7409ea0e67bd38bef133f11c062141cc2927db2",
+        "source_commit": "9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d",
         "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
         "source_path": "fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf"
       },
@@ -2516,6 +2536,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.25403262",
           "url": "https://zenodo.org/records/25403262"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25470222",
+          "url": "https://zenodo.org/records/25470222"
         }
       ]
     },
@@ -2533,12 +2558,12 @@
       "label": "Wall crossing and scattering in open FJRW theory",
       "status": "Preprint",
       "publication_date": "2026-12-19",
-      "revision_date": "2026-12-20",
+      "revision_date": "2027-01-01",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25418860",
         "url": "https://doi.org/10.5281/zenodo.25418860",
-        "version_doi": "10.5281/zenodo.25488147"
+        "version_doi": "10.5281/zenodo.25887202"
       },
       "citation_doi": "10.5281/zenodo.25418860",
       "resources": [
@@ -2581,16 +2606,16 @@
           "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
         }
       ],
-      "verified_on": "2026-12-21",
-      "abstract_html": "<p>Three residue solutions can return individually around a loop and still obstruct a family of Witten multisections regular on every slice. On graded spin disks for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>&#x0002B;</mo><msup><mi>y</mi><mn>4</mn></msup></mrow></math> we interchange the wall crossings for first descendents of twists <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>0</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0002C;</mo><mo stretchy=\"false\">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, assuming one simple zero of weight <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mn>2</mn></mrow></math> at each. We fix the endpoints realizing the least and greatest allowed <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi></mrow></math>-exponents of the potential and the homotopies on proper subsets of the marks.</p><p>New zeros enter an unrooted disk shared by two rooted boundary problems. We fix all other zero germs there. After choosing a boundary flag we use upper half-plane coordinates <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi><mo>&#x0002C;</mo><mi>q</mi></mrow></math> for the marks and rescale <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>p</mi><mo>&#x02212;</mo><mi mathvariant=\"normal\">i</mi><mo>&#x0002C;</mo><mi>q</mi><mo>&#x02212;</mo><mi>p</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math> by a common positive factor to obtain <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><msub><mi>c</mi><mn>1</mn></msub><mo>&#x0002C;</mo><msub><mi>c</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00029;</mo></mrow></math>. We prescribe the motion of the marks by the residue equations <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>c</mi><mn>2</mn><mn>2</mn></msubsup><mo>&#x0002F;</mo><msub><mi>c</mi><mn>1</mn></msub><mo>&#x0003D;</mo><mi>A</mi></mrow></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>c</mi><mn>1</mn><mn>2</mn></msubsup><mo>&#x0002F;</mo><msub><mi>c</mi><mn>2</mn></msub><mo>&#x0003D;</mo><mi>B</mi></mrow></math>, following the assigned solution along each branch. A correspondence on the doubled disks gives total signed weight <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mn>4</mn></mrow></math> per solution.</p><p>For smooth nonvanishing targets on a compact connected manifold this motion extends to both rooted spaces with regularity on every slice and its internal strata exactly when <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>A</mi><mn>2</mn></msup><mi>B</mi></mrow></math> admits a logarithm. We impose real gluing without requiring pullback from closed components. Every loop admits a transverse total family. If <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>A</mi><mn>2</mn></msup><mi>B</mi></mrow></math> winds <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math> times, the zero surfaces for rooted boundary profiles <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>5</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0002C;</mo><mo stretchy=\"false\">&#x00028;</mo><mn>5</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> have signed weighted intersection numbers <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mn>2</mn><mi>m</mi><mo>&#x0002C;</mo><mn>2</mn><mi>m</mi></mrow></math>, respectively, with the coarse divisor where both marks lie on a sphere.</p>",
-      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/a0d4b7a6a22a7fb1f6afb5840fb3b01e89631552/fjrw-signed-residues/main.tex",
+      "verified_on": "2027-01-01",
+      "abstract_html": "<p>Three solutions of a residue problem can return individually around a loop and still obstruct a family of Witten multisections regular on every slice. For <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>&#x0002B;</mo><msup><mi>y</mi><mn>4</mn></msup></mrow></math> we interchange the wall crossings for first descendents of twists <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>0</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, each with one simple zero of weight <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mn>2</mn></mrow></math>. We fix the extremal endpoints, the homotopies on proper subsets and the persisting zero germs on the disk carrying both marks.</p>\n<p>On the cover choosing a solution, we prescribe the two marked positions for each of the five entering branches by the residue equations <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>c</mi><mn>2</mn><mn>2</mn></msubsup><mo>&#x0002F;</mo><msub><mi>c</mi><mn>1</mn></msub><mo>&#x0003D;</mo><mi>A</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msubsup><mi>c</mi><mn>1</mn><mn>2</mn></msubsup><mo>&#x0002F;</mo><msub><mi>c</mi><mn>2</mn></msub><mo>&#x0003D;</mo><mi>B</mi></mrow></math>. In a numbered half-plane chart <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><msub><mi>c</mi><mn>1</mn></msub><mo>&#x0002C;</mo><msub><mi>c</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00029;</mo></mrow></math> is a common positive rescaling of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mi>p</mi><mo>&#x02212;</mo><mi mathvariant=\"normal\">i</mi><mo>&#x0002C;</mo><mi>q</mi><mo>&#x02212;</mo><mi>p</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math> for the marks <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>p</mi><mo>&#x0002C;</mo><mi>q</mi></mrow></math>. A signed correspondence on the doubles gives weight <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mn>4</mn></mrow></math> over each solution.</p>\n<p>For smooth nonvanishing targets on a compact connected manifold, the prescribed motion extends to both rooted disk spaces with regularity on every slice, including the internal strata, exactly when <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>A</mi><mn>2</mn></msup><mi>B</mi></mrow></math> admits a logarithm. We impose real gluing and allow finite averaging with no other moving trace. Every smooth loop admits a transverse total family. If <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>A</mi><mn>2</mn></msup><mi>B</mi></mrow></math> winds <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>m</mi></mrow></math> times, the zero surfaces for boundary profiles <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>5</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>5</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> meet the coarse divisor where both marks lie on a sphere with signed multiplicities <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo>&#x02212;</mo><mn>2</mn><mi>m</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>2</mn><mi>m</mi></mrow></math>.</p>",
+      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-signed-residues/main.tex",
       "pdf": {
-        "sha256": "cf4b8283d6b07e6e0e13df731b336e0c85bd62b791a5dffd4cafe33c10f9f141",
-        "size_bytes": 388883,
+        "sha256": "ae0d6e645a242ced600c42c137c7fe2870f86d4194a2b9798b351fdac248d779",
+        "size_bytes": 390824,
         "pages": 22,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/a0d4b7a6a22a7fb1f6afb5840fb3b01e89631552/fjrw-signed-residues/fjrw-signed-residues.pdf",
+        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-signed-residues/fjrw-signed-residues.pdf",
         "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-signed-residues/fjrw-signed-residues.pdf",
-        "source_commit": "a0d4b7a6a22a7fb1f6afb5840fb3b01e89631552",
+        "source_commit": "9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d",
         "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
         "source_path": "fjrw-signed-residues/fjrw-signed-residues.pdf"
       },
@@ -2599,6 +2624,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.25418861",
           "url": "https://zenodo.org/records/25418861"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25488147",
+          "url": "https://zenodo.org/records/25488147"
         }
       ]
     },
@@ -2616,12 +2646,12 @@
       "label": "Wall crossing and scattering in open FJRW theory",
       "status": "Preprint",
       "publication_date": "2026-12-19",
-      "revision_date": "2026-12-21",
+      "revision_date": "2027-01-01",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25423365",
         "url": "https://doi.org/10.5281/zenodo.25423365",
-        "version_doi": "10.5281/zenodo.25510573"
+        "version_doi": "10.5281/zenodo.25887203"
       },
       "citation_doi": "10.5281/zenodo.25423365",
       "resources": [
@@ -2664,16 +2694,16 @@
           "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
         }
       ],
-      "verified_on": "2026-12-21",
-      "abstract_html": "<p>We compute the degrees of compact integral cycles under the residue argument map for two rational differentials on the line. Work modulo affine changes with both scales retained, poles only at infinity and at least two zeros in all, simple, labelled and distinct. At each zero take the residue of the square of the other differential divided by the vanishing one.</p><p>The degrees form the ideal generated by determinant products over rooted full binary trees on the labels. Each split pairs the vectors of zero counts below its two children, increased by one in each entry. Hamiltonian brackets give a closed formula for the gcd. For three zeros of one differential and two of the other it is 36, a quarter of the known generic degree.</p><p>On a spin disk with one interior zero per differential the degree does not determine how their separation winds. In a quartic wall-crossing start with a regular Witten homotopy with fixed ends, lower homotopies and compatible gluing data. At its five entering zeros the residue equations prescribe the two marked positions. We impose signed weights, allow finite averaging and keep all other zero germs fixed.</p><p>Suppose the scales after sending the marks to zero and one are monomials in the first position and separation in radial coordinates, with nonsingular exponent matrix. Elimination expresses a power of the separation as a monomial in the residues. Over a smooth loop of nonzero residues, a family of such homotopies transverse on each slice, including on the sphere divisor, exists exactly when this monomial has winding zero.</p>",
-      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/b84b28d7c5d5fb6408809087e24ffd217225cd8f/fjrw-residue-periods/main.tex",
+      "verified_on": "2027-01-01",
+      "abstract_html": "<p>For two rational differentials on the line with three and two distinct labelled simple zeros and poles only at infinity, the simultaneous residue map has generic degree <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>144</mn></mrow></math>. We prove that the degrees of compact integral cycles under its argument map are precisely the multiples of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>36</mn></mrow></math>.</p>\n<p>More generally, take at least two zeros in all, simple, labelled and distinct. At each zero take the residue of the square of the other differential divided by the vanishing one. We work modulo affine changes, retaining both scales. The ideal of degrees is generated by products over rooted full binary trees on the labels. At each split increase both zero counts in each child by one and take the determinant of the resulting vectors. Hamiltonian brackets give a closed formula for the gcd.</p>\n<p>For first descendents of twists <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>0</mn><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0002C;</mo><mo stretchy=\"false\">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> on a graded spin disk for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>u</mi><mn>4</mn></msup><mo>&#x0002B;</mo><msup><mi>v</mi><mn>4</mn></msup></mrow></math>, we prescribe the positions of the marks at the five entering zeros of a wall crossing. Suppose the two scales after sending the marks to zero and one are monomials in the first position and the separation in radial coordinates, with nonsingular exponent matrix. Elimination expresses a power of the separation as a monomial in the residues.</p>\n<p>Fix a regular Witten homotopy with compatible gluing data, retaining its ends, lower homotopies and persisting zeros. We prescribe total signed weight <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>1</mn><mo>&#x0002F;</mo><mn>4</mn></mrow></math> per solution for the two scales, allow finite averaging and exclude other moving traces. For smooth nonzero residues on a compact connected smooth manifold, a family regular on every slice exists exactly when the resulting monomial admits a logarithm.</p>",
+      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-residue-periods/main.tex",
       "pdf": {
-        "sha256": "ae6c32fc5d4919ec6ae1d5faca1a7357618f3edc69f55c1ed8977935f79b5100",
-        "size_bytes": 332944,
-        "pages": 15,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/b84b28d7c5d5fb6408809087e24ffd217225cd8f/fjrw-residue-periods/fjrw-residue-periods.pdf",
+        "sha256": "e32f55c8658b7ee099824f9ebafc9b6e0bfb51a1e4f8fc53c6b474ec683645b0",
+        "size_bytes": 342387,
+        "pages": 16,
+        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-residue-periods/fjrw-residue-periods.pdf",
         "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-residue-periods/fjrw-residue-periods.pdf",
-        "source_commit": "b84b28d7c5d5fb6408809087e24ffd217225cd8f",
+        "source_commit": "9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d",
         "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
         "source_path": "fjrw-residue-periods/fjrw-residue-periods.pdf"
       },
@@ -2682,6 +2712,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.25423367",
           "url": "https://zenodo.org/records/25423367"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25510573",
+          "url": "https://zenodo.org/records/25510573"
         }
       ]
     },
@@ -2699,12 +2734,12 @@
       "label": "Wall crossing and scattering in open FJRW theory",
       "status": "Preprint",
       "publication_date": "2026-12-19",
-      "revision_date": "2026-12-21",
+      "revision_date": "2027-01-01",
       "archive": {
         "name": "Zenodo",
         "doi": "10.5281/zenodo.25423372",
         "url": "https://doi.org/10.5281/zenodo.25423372",
-        "version_doi": "10.5281/zenodo.25511765"
+        "version_doi": "10.5281/zenodo.25887204"
       },
       "citation_doi": "10.5281/zenodo.25423372",
       "resources": [
@@ -2747,16 +2782,16 @@
           "url": "https://bwuebben.github.io/papers/fjrw-residue-periods/"
         }
       ],
-      "verified_on": "2026-12-21",
-      "abstract_html": "<p>We give a sufficient condition for monomial orbit sums on an annulus to lift to a topological basis of invariants with the same multiplication. The return is a monomial substitution with exponent matrix in <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi mathvariant=\"normal\">SL</mi><mn>2</mn></msub><mo>(</mo><mi>ℤ</mi><mo>)</mo></math> of trace greater than two, followed by a finite product of formal wall automorphisms trivial at order zero. At each order we allow Laurent support in a translate of a sector between consecutive eigenrays.</p><p>For each wall factor we require a linear form in the interior of the dual sector positive on every exponent shift of that factor minus the identity. There must be finitely many such shifts per factor and order. The rays of the forms must turn monotonically, returning after one period by precomposition with the inverse matrix. Splitting corrections between the two ends of the cyclic cover gives a continuous conjugacy to the monomial substitution.</p><p>On the sextic surface of <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo>(</mo><mn>3</mn><mo>,</mo><mn>6</mn><mo>)</mo></math> open FJRW theory twelve monomial gluings join six sheets. Of the 499 connected spanning subgraphs with a single circuit of trace greater than two, 495 admit such a theta basis in some sector. In the other four a first-order obstruction excludes a full lift in every sector, even on finite covers.</p>",
-      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bb7f63788fc0e3bde66ad76dd39af679aaf5010b/fjrw-theta-bases/main.tex",
+      "verified_on": "2027-01-01",
+      "abstract_html": "<p>We give a sufficient condition for monomial orbit sums on an annulus to lift to a topological basis of invariants with the same multiplication. Write the return as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>W</mi><mn>0</mn></msub><mo>&#x022EF;</mo><msub><mi>W</mi><mrow><mi>r</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msub><mi>P</mi></mrow></math>, acting from right to left, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi></mrow></math> is a monomial substitution with exponent matrix in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mrow><mi mathvariant=\"normal\">S</mi><mi mathvariant=\"normal\">L</mi></mrow><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>&#x02124;</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math> of trace greater than two. The <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msub><mi>W</mi><mi>i</mi></msub></mrow></math> are continuous formal wall automorphisms trivial at order zero. At each order we allow Laurent support in a translate of a sector between consecutive eigenrays.</p>\n<p>Suppose each wall introduces only finitely many exponent shifts per order. For each wall choose a linear form in the interior of the dual sector, positive on every shift of the wall automorphism minus the identity. In increasing order of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>i</mi></mrow></math> the rays of these forms must turn monotonically towards the contracting eigenform of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi></mrow></math>, returning after one period by precomposition with <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>P</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math>. Splitting corrections between the two ends of the cyclic cover then gives a continuous conjugacy to the monomial substitution.</p>\n<p>On the sextic surface of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>3</mn><mo>&#x0002C;</mo><mn>6</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> open FJRW theory twelve monomial gluings join six sheets. We fix on each sheet the two first-descendent walls and their ordered completion. Among the connected spanning subgraphs with one circuit whose monomial return has trace greater than two, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>495</mn></mrow></math> of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mn>499</mn></mrow></math> admit such a basis in some sector. In the remaining four a first-order obstruction excludes such a basis in every sector, even on finite covers.</p>",
+      "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-theta-bases/main.tex",
       "pdf": {
-        "sha256": "9eb8eeb9d3a42d51d45207d88acc753ed900d04c6f6018a90add345b847b9af2",
-        "size_bytes": 377227,
+        "sha256": "059481f227b9f09f0f05898c9716d3a59fba1f042bf7b6def49e95f9d7d0b46b",
+        "size_bytes": 386443,
         "pages": 16,
-        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/bb7f63788fc0e3bde66ad76dd39af679aaf5010b/fjrw-theta-bases/fjrw-theta-bases.pdf",
+        "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-theta-bases/fjrw-theta-bases.pdf",
         "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-theta-bases/fjrw-theta-bases.pdf",
-        "source_commit": "bb7f63788fc0e3bde66ad76dd39af679aaf5010b",
+        "source_commit": "9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d",
         "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
         "source_path": "fjrw-theta-bases/fjrw-theta-bases.pdf"
       },
@@ -2765,6 +2800,11 @@
           "name": "Zenodo",
           "doi": "10.5281/zenodo.25423373",
           "url": "https://zenodo.org/records/25423373"
+        },
+        {
+          "name": "Zenodo",
+          "doi": "10.5281/zenodo.25511765",
+          "url": "https://zenodo.org/records/25511765"
         }
       ]
     },

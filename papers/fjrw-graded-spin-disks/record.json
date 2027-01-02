@@ -12,12 +12,12 @@
   "label": "Wall crossing and scattering in open FJRW theory",
   "status": "Preprint",
   "publication_date": "2026-12-18",
-  "revision_date": "2026-12-20",
+  "revision_date": "2027-01-01",
   "archive": {
     "name": "Zenodo",
     "doi": "10.5281/zenodo.25403261",
     "url": "https://doi.org/10.5281/zenodo.25403261",
-    "version_doi": "10.5281/zenodo.25470222"
+    "version_doi": "10.5281/zenodo.25887200"
   },
   "citation_doi": "10.5281/zenodo.25403261",
   "resources": [
@@ -60,16 +60,16 @@
       "url": "https://bwuebben.github.io/papers/fjrw-theta-bases/"
     }
   ],
-  "verified_on": "2026-12-20",
-  "abstract_html": "<p>For <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mi>r</mi></msup><mo>&#x0002B;</mo><msup><mi>y</mi><mi>s</mi></msup></mrow></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi><mo>&#x0002C;</mo><mi>s</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math>, we compute signed counts of zeros of Witten multisections on graded spin disks at individual wall crossings between the open FJRW potentials supported at the least and greatest allowed <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi></mrow></math>-exponents. For finitely many labels we prescribe the order of crossings. We cut the homotopy and use the chamber identity of Gross, Kelly and Tessler to reduce each count to proper subsets of the labels. We interchange crossings on disjoint label sets with nonparallel boundary count vectors, retaining even cancelling pairs.</p><p>Consider <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> first descendents of twists <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>0</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, both present. The zero divisors of two rational differentials <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>F</mi><mo>&#x0002C;</mo><mi>G</mi></mrow></math> are the respective sums of marks. Their only pole is a common boundary point at infinity. Prescribe the residues of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>G</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mi>F</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>F</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mi>G</mi></mrow></math> at the marks, working up to affine changes of coordinate and retaining both scalars. For generic Puiseux targets we assign successive gluings of complementary boundary marks on each admissible degeneration tree to individual solutions. The assignment depends on choices. A degree-one map of tori shows that over each solution the signs comparing orientations at disk corners, before adding homotopy times, sum to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mo>&#x02212;</mo><mn>1</mn><msup><mo stretchy=\"false\">&#x00029;</mo><mrow><mi>n</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math>.</p><p>For fixed nonzero residues we realize the equations on smooth disks by pairs of cotangent branches. At a general split separating two marks of one type, if both branch values at the mark on the pole component stay bounded, both values at the other mark tend to zero.</p>",
-  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/b7409ea0e67bd38bef133f11c062141cc2927db2/fjrw-graded-spin-disks/main.tex",
+  "verified_on": "2027-01-01",
+  "abstract_html": "<p>For <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>x</mi><mi>r</mi></msup><mo>&#x0002B;</mo><msup><mi>y</mi><mi>s</mi></msup></mrow></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>r</mi><mo>&#x0002C;</mo><mi>s</mi><mo>&#x02265;</mo><mn>3</mn></mrow></math>, we compute the signed count of zeros of Witten multisections on each critical cylinder of a homotopy between the open FJRW potentials supported at the least and greatest allowed <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>x</mi></mrow></math>-exponents. For finitely many labels with fixed descendent degrees we prescribe the order of crossings. Cutting the homotopy at one crossing and applying the chamber identity of Gross, Kelly and Tessler reduces its count to proper subsets.</p>\n<p>On the union of two disjoint label sets we interchange crossings with nonparallel boundary count vectors. For each pair of vanishing branch germs every gluing of complementary boundary marks gives an entering branch, even when two contributions cancel. We relate these gluings to a residue problem for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>n</mi></mrow></math> first descendents of twists <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>0</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo></mrow></math>, both present.</p>\n<p>Let <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>F</mi><mo>&#x0002C;</mo><mi>G</mi></mrow></math> be rational differentials on the line with the two sets of marks as their respective simple zeros and poles only at infinity. Prescribe the residues of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>G</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mi>F</mi></mrow></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><msup><mi>F</mi><mn>2</mn></msup><mo>&#x0002F;</mo><mi>G</mi></mrow></math> at the respective zeros. We work modulo affine changes and retain both scales. For generic Puiseux targets and each admissible degeneration tree we assign successive gluings to individual solutions. The assignment depends on choices. A degree-one map of tori shows that over each solution the disk corner signs sum to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mo stretchy=\"false\">&#x00028;</mo><mo>&#x02212;</mo><mn>1</mn><msup><mo stretchy=\"false\">&#x00029;</mo><mrow><mi>n</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msup></mrow></math> before the homotopy times are included.</p>",
+  "abstract_source": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-graded-spin-disks/main.tex",
   "pdf": {
-    "sha256": "6634c67e2be525ed8b62a9121cda63c2472abbd3fe12909c2b3844b51bb8db54",
-    "size_bytes": 561759,
-    "pages": 45,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/b7409ea0e67bd38bef133f11c062141cc2927db2/fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf",
+    "sha256": "77e9bccf5dcff9b6f20a1218c557bc74089d7fc6cb2d1ffe67675d24fbe9fc15",
+    "size_bytes": 574192,
+    "pages": 48,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/open-fjrw-scattering/9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d/fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf",
     "source_url": "https://github.com/bwuebben/open-fjrw-scattering/blob/main/fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf",
-    "source_commit": "b7409ea0e67bd38bef133f11c062141cc2927db2",
+    "source_commit": "9b2b5714e6e3ba7d1c8f8d93241b6be2f8ad0b8d",
     "source_repository": "https://github.com/bwuebben/open-fjrw-scattering",
     "source_path": "fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf"
   },
@@ -78,6 +78,11 @@
       "name": "Zenodo",
       "doi": "10.5281/zenodo.25403262",
       "url": "https://zenodo.org/records/25403262"
+    },
+    {
+      "name": "Zenodo",
+      "doi": "10.5281/zenodo.25470222",
+      "url": "https://zenodo.org/records/25470222"
     }
   ]
 }

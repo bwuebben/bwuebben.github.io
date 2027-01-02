@@ -1,6 +1,12 @@
 [
   {
     "date": "2027-01-01",
+    "title": "Ordered wall crossings and signed residue counts in open FJRW theory",
+    "url": "/research/geometry/open-fjrw/",
+    "description": "A homotopy can cross the boundary rays in any prescribed order while keeping the data on earlier disks fixed. In the quartic theory this gives a single compatible realization across finite sets of labels. Interchanging two critical times produces five signed gluings. On loops of residue data, their winding determines two opposite intersection numbers on distinct rooted disk spaces."
+  },
+  {
+    "date": "2027-01-01",
     "title": "Five fixed points and the integral Ceresa cycle (revised)",
     "url": "/papers/ceresa-five-fixed-points/",
     "description": "On y³ = x⁴ + x the Ceresa cycle based at infinity has order nine in the integral Chow group. A direct calculation gives an Abel–Jacobi period of denominator nine by integrating over a unit square. The order is constant on the smooth locus a² + 12c = 0 in the Picard family y³ = x⁴ + ax² + bx + c. For every smooth Picard quartic the order at infinity is three times the order of the elliptic point of Laga and Shnidman."
