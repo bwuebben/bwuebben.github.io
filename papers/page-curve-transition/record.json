@@ -12,7 +12,7 @@
   "label": "Black hole information",
   "status": "Preprint",
   "publication_date": "2026-02-11",
-  "revision_date": "2026-10-09",
+  "revision_date": "2027-01-02",
   "archive": {
     "name": "SSRN",
     "doi": "10.2139/ssrn.6372958",
@@ -29,18 +29,28 @@
       "url": "https://github.com/bwuebben/page-curve-papers/tree/main/paper1"
     }
   ],
-  "related": [],
-  "verified_on": "2026-10-25",
-  "abstract_html": "<p>In the west-coast model of black hole evaporation, the diagonal approximation computes the entropy of the radiation near the Page time by averaging the entropy of fixed-area states over the black hole’s fluctuating area. We show that this approximation, written level by level, misses an order-one constant: as the area distribution becomes broad, whatever its shape, the exact entropy exceeds it by <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>−</mi><mi>q</mi><mrow><mi mathvariant=\"normal\">log</mi><mo>&#8289;</mo></mrow><mi>q</mi></mrow><annotation encoding=\"application/x-tex\">-q\\log q</annotation></semantics></math>, where <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>q</mi><annotation encoding=\"application/x-tex\">q</annotation></semantics></math> is the canonical probability that the black hole is larger than the radiation. The constant arises because the radiation, which has no energy of its own, can resolve area sectors only through the island, and so not those in which the black hole is larger than itself. For a symmetric distribution the excess is half of <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mrow><mi mathvariant=\"normal\">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\log 2</annotation></semantics></math> at the Page point and largest after it, so the exact transition is asymmetric. The proof reduces the entropy of the exact planar spectrum, a free multiplicative convolution, to a single integral. We compute the first correction and evaluate the constant in Jackiw–Teitelboim gravity. At fixed area, the two-saddle truncation misses the Rényi moments by Catalan factors.</p>",
-  "abstract_source": "https://github.com/bwuebben/page-curve-papers/blob/main/paper1/page-curve-transition.pdf",
+  "related": [
+    {
+      "label": "The Page Curve in Higher Dimensions: Phase Transitions, Critical Phenomena, and Finite-Size Broadening",
+      "url": "https://bwuebben.github.io/papers/page-curve-higher-dimensions/"
+    },
+    {
+      "label": "The Page Curve Is Not Enough: Universality, Ensemble Dependence, and Microscopic Ambiguity in Black Hole Information Recovery",
+      "url": "https://bwuebben.github.io/papers/page-curve-not-enough/"
+    }
+  ],
+  "verified_on": "2027-01-02",
+  "abstract_html": "<p>In the planar west-coast model, how much entropy does one miss by averaging the Page formula over black hole levels? For radiation dimension <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>k</mi><annotation encoding=\"application/x-tex\">k</annotation></semantics></math>, sample a black hole eigenstate with canonical probability <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>x</mi><annotation encoding=\"application/x-tex\">x</annotation></semantics></math> and use <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mi>/</mi><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">1/x</annotation></semantics></math> as the other dimension in the planar Page formula. For <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"double-struck\">𝔼</mi><mo stretchy=\"false\" form=\"prefix\">[</mo><mi>k</mi><mi>x</mi><mo stretchy=\"false\" form=\"postfix\">]</mo><mo>&lt;</mo><mi>∞</mi></mrow><annotation encoding=\"application/x-tex\">\\mathbb E[kx]&lt;\\infty</annotation></semantics></math> the difference between the radiation entropy and this average lies in <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\" form=\"prefix\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mi>/</mi><mi>e</mi><mo stretchy=\"false\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">[0,1/e)</annotation></semantics></math> nats. We prove sharpness and characterize all sequences approaching the bound. If <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\" form=\"prefix\">|</mo><mrow><mi mathvariant=\"normal\">log</mi><mo>&#8289;</mo></mrow><mo stretchy=\"false\" form=\"prefix\">(</mo><mi>k</mi><mi>x</mi><mo stretchy=\"false\" form=\"postfix\">)</mo><mo stretchy=\"false\" form=\"prefix\">|</mo></mrow><annotation encoding=\"application/x-tex\">|\\log(kx)|</annotation></semantics></math> tends to infinity in probability and <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mrow><mi mathvariant=\"normal\">Pr</mi><mo>&#8289;</mo></mrow><mo stretchy=\"false\" form=\"prefix\">(</mo><mi>k</mi><mi>x</mi><mo>&lt;</mo><mn>1</mn><mo stretchy=\"false\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\Pr(kx&lt;1)</annotation></semantics></math> tends to <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>q</mi><annotation encoding=\"application/x-tex\">q</annotation></semantics></math>, the excess tends to <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>−</mi><mi>q</mi><mrow><mi mathvariant=\"normal\">log</mi><mo>&#8289;</mo></mrow><mi>q</mi></mrow><annotation encoding=\"application/x-tex\">-q\\log q</annotation></semantics></math>. Inverting the resolvent on the negative real axis expresses the excess as an integral of Jensen gaps. For <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>q</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">0&lt;q&lt;1</annotation></semantics></math> we obtain the first finite-width correction under local density bounds. At the Page point in continuous pure Jackiw–Teitelboim gravity, the shifted thermal spectrum of Penington, Shenker, Stanford and Yang overestimates the planar entropy by an amount asymptotic to <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>β</mi><msup><mrow><mi mathvariant=\"normal\">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msup><mo stretchy=\"false\" form=\"prefix\">(</mo><mn>1</mn><mi>/</mi><mi>β</mi><mo stretchy=\"false\" form=\"postfix\">)</mo><mi>/</mi><mo stretchy=\"false\" form=\"prefix\">(</mo><mn>32</mn><msup><mi>π</mi><mn>3</mn></msup><mo stretchy=\"false\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\beta\\log^2(1/\\beta)/(32\\pi^3)</annotation></semantics></math> as the inverse temperature <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>β</mi><annotation encoding=\"application/x-tex\">\\beta</annotation></semantics></math> tends to zero.</p>",
+  "abstract_source": "https://github.com/bwuebben/page-curve-papers/blob/74d58fc1bfcd7d5a53192b8592fdd4ce5f3d5151/paper1/main.tex",
   "pdf": {
-    "sha256": "1cbf385185768806b14311b85520b6d89867482652d1ae35278ae3192409a492",
-    "size_bytes": 858634,
-    "pages": 45,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/page-curve-papers/392ddc054cf534d17ee7c295c0e5e1d0aacbc80a/paper1/page-curve-transition.pdf",
+    "sha256": "c488451eb3bf052bb09972a225f4cc40c843537f209f6ede24064e091011fe47",
+    "size_bytes": 897647,
+    "pages": 49,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/page-curve-papers/74d58fc1bfcd7d5a53192b8592fdd4ce5f3d5151/paper1/page-curve-transition.pdf",
     "source_url": "https://github.com/bwuebben/page-curve-papers/blob/main/paper1/page-curve-transition.pdf",
-    "source_commit": "392ddc054cf534d17ee7c295c0e5e1d0aacbc80a",
+    "source_commit": "74d58fc1bfcd7d5a53192b8592fdd4ce5f3d5151",
     "source_repository": "https://github.com/bwuebben/page-curve-papers",
     "source_path": "paper1/page-curve-transition.pdf"
-  }
+  },
+  "archive_is_earlier_version": true
 }

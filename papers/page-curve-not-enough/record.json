@@ -12,7 +12,7 @@
   "label": "Black hole information",
   "status": "Preprint",
   "publication_date": "2026-04-04",
-  "revision_date": "2026-10-10",
+  "revision_date": "2027-01-02",
   "archive": {
     "name": "SSRN",
     "doi": "10.2139/ssrn.6521478",
@@ -29,18 +29,28 @@
       "url": "https://github.com/bwuebben/page-curve-papers/tree/main/paper3"
     }
   ],
-  "related": [],
-  "verified_on": "2026-10-25",
-  "abstract_html": "<p>A Page curve constrains radiation entanglement, but its implications for microscopic information recovery depend on which state, ensemble, and channel data are specified. We examine this dependence through explicit finite-dimensional constructions and controlled random-state limits. Two density-matrix ensembles can have the same averaged spectral measure, every averaged replica moment, and the same mean von Neumann entropy, while their entropy and purity fluctuations differ. Fixed Marchenko–Pastur spectra and normalized Wishart spectra give a related large-dimension comparison. At the channel level, an isometry and a replacement channel can reproduce the complete nested radiation trajectory for one input while having different correlations with an external reference. For normalized states, annealed and quenched Rényi entropies have the same von Neumann limit; the derivative of their finite-order difference measures the entropy variance. We derive normalized replica-covariance identities and illustrate their normalization with the standard Haar purity covariance, separating these quantities from entropy of an averaged state. Finally, Gaussian and quartic fluctuations with equal variance give different entropy-transition profiles, illustrating the additional role of joint branch fluctuations and reservoir constraints. These calculations delimit what entropy and spectral agreement establish and specify further comparisons needed in gravitational models.</p>",
-  "abstract_source": "https://github.com/bwuebben/page-curve-papers/blob/main/paper3/page-curve-not-enough.pdf",
+  "related": [
+    {
+      "label": "The Page Curve Through the Transition: An Order-One Correction to the Diagonal Approximation",
+      "url": "https://bwuebben.github.io/papers/page-curve-transition/"
+    },
+    {
+      "label": "The Page Curve in Higher Dimensions: Phase Transitions, Critical Phenomena, and Finite-Size Broadening",
+      "url": "https://bwuebben.github.io/papers/page-curve-higher-dimensions/"
+    }
+  ],
+  "verified_on": "2027-01-02",
+  "abstract_html": "<p>Suppose the pure output of an isometric evaporation is known for one input. How well could the radiation already emitted carry an unknown quantum state? We maximize the worst-case entanglement fidelity, in the squared convention, over all compatible isometries and all decoders at one cut. When the input and the radiation are both qutrits, we obtain an exact formula for every prescribed output. We exhibit two histories, each emitting two qutrits, with identical von Neumann entropy curves for the prescribed input. Their optimal fidelities after the first emission differ by more than <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mn>0.104</mn><annotation encoding=\"application/x-tex\">0.104</annotation></semantics></math>. In equal input and radiation dimension <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>D</mi><mo>≥</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">D\\ge3</annotation></semantics></math>, with remaining dimension at least <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>D</mi><annotation encoding=\"application/x-tex\">D</annotation></semantics></math>, we determine the full interval of optima at fixed largest Schmidt probability <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mi>/</mi><mn>2</mn><mo>≤</mo><mi>p</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1/2\\le p&lt;1</annotation></semantics></math>. Equal smaller weights attain the minimum. Precisely the spectra of rank two attain the maximum. In arbitrary dimensions we reduce the problem to two fidelity tests on a positive matrix of rank at most the radiation dimension. We also solve the qubit problem at every cut and exhibit ensembles whose averaged single-trace moments agree at all positive integer orders while their mean optimal fidelities differ.</p>",
+  "abstract_source": "https://github.com/bwuebben/page-curve-papers/blob/74d58fc1bfcd7d5a53192b8592fdd4ce5f3d5151/paper3/main.tex",
   "pdf": {
-    "sha256": "dec8ec36d22bb55df3d34e20554c15df4e2ce30d717982608417aec1208e579c",
-    "size_bytes": 738721,
-    "pages": 44,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/page-curve-papers/392ddc054cf534d17ee7c295c0e5e1d0aacbc80a/paper3/page-curve-not-enough.pdf",
+    "sha256": "15ab6804bc2a67b44125891f4c0e0fbd2f0857321561ea93c9d4b29fe6b21aa9",
+    "size_bytes": 871014,
+    "pages": 64,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/page-curve-papers/74d58fc1bfcd7d5a53192b8592fdd4ce5f3d5151/paper3/page-curve-not-enough.pdf",
     "source_url": "https://github.com/bwuebben/page-curve-papers/blob/main/paper3/page-curve-not-enough.pdf",
-    "source_commit": "392ddc054cf534d17ee7c295c0e5e1d0aacbc80a",
+    "source_commit": "74d58fc1bfcd7d5a53192b8592fdd4ce5f3d5151",
     "source_repository": "https://github.com/bwuebben/page-curve-papers",
     "source_path": "paper3/page-curve-not-enough.pdf"
-  }
+  },
+  "archive_is_earlier_version": true
 }

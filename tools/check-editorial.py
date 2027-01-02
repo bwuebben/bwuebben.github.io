@@ -88,6 +88,10 @@ for path in pages:
   if not target.exists():errors.append(rel+": missing "+url)
   if parts.fragment and target.is_file() and target.suffix==".html":
    if unquote(parts.fragment) not in Page(target.read_text()).ids:errors.append(rel+": missing fragment "+url)
+# 2 January 2027. Page curve revisions retain their original SSRN records.
+for _i, _slug in enumerate(("page-curve-transition", "page-curve-higher-dimensions", "page-curve-not-enough"), 1):
+ AUTHORIZED_CATALOGUE_UPDATES.add(f"page-curve-paper{_i}")
+ REVISED_METADATA[_slug] = {"abstract_html", "abstract_source", "pdf", "revision_date", "verified_on", "archive_is_earlier_version"}
 # Preserve existing catalogue entries and manuscript metadata as new papers are added.
 before=subprocess.check_output(["git","show",BASE+":papers/index.html"],cwd=ROOT,text=True)
 after=(ROOT/"papers/index.html").read_text()

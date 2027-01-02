@@ -12,7 +12,7 @@
   "label": "Black hole information",
   "status": "Preprint",
   "publication_date": "2026-02-11",
-  "revision_date": "2026-10-10",
+  "revision_date": "2027-01-02",
   "archive": {
     "name": "SSRN",
     "doi": "10.2139/ssrn.6372978",
@@ -29,18 +29,28 @@
       "url": "https://github.com/bwuebben/page-curve-papers/tree/main/paper2"
     }
   ],
-  "related": [],
-  "verified_on": "2026-10-25",
-  "abstract_html": "<p>Thermodynamic fluctuations smooth Page transitions, but the usual Gaussian description fails at a black-hole critical point. We determine the resulting finite-size crossover in a canonical random-pure-state model whose density of states is specified by the Reissner–Nordström–AdS entropy. In four or more bulk dimensions, the critical fluctuations obey a quartic limiting law, and the transition width grows as the three-quarter power of the critical black-hole entropy. We derive the leading transition profile and its temperature dependence, and identify the reservoir heat capacity required to preserve the canonical critical behavior. Regular-phase examples provide a comparison with Gaussian fluctuations. The entanglement results hold in the planar limit of the specified random-state model; applications to gravitational entropy transitions require identifying the corresponding state and the fluctuating difference of generalized entropies.</p>",
-  "abstract_source": "https://github.com/bwuebben/page-curve-papers/blob/main/paper2/page-curve-higher-dimensions.pdf",
+  "related": [
+    {
+      "label": "The Page Curve Through the Transition: An Order-One Correction to the Diagonal Approximation",
+      "url": "https://bwuebben.github.io/papers/page-curve-transition/"
+    },
+    {
+      "label": "The Page Curve Is Not Enough: Universality, Ensemble Dependence, and Microscopic Ambiguity in Black Hole Information Recovery",
+      "url": "https://bwuebben.github.io/papers/page-curve-not-enough/"
+    }
+  ],
+  "verified_on": "2027-01-02",
+  "abstract_html": "<p>We study the breakdown of Gaussian rounding at a Page transition in a planar random-state model. A common reference system is entangled with a canonical ensemble of Reissner–Nordström–AdS black hole states at the fixed-charge critical point. In four or more bulk dimensions the rescaled fluctuations of the canonical modular energy have a quartic limiting law. The transition width in the logarithm of the reference dimension grows as the three-quarter power of the critical entropy. Where this logarithm equals the mean modular energy, we determine the entropy deficit through order one for the Bekenstein–Hawking state count with flat energy measure. A positive term proportional to the fourth root of the critical entropy separates the leading deficit from the constant. The planar entropy exceeds the average of fixed-dimension Page entropies by half the natural logarithm of two in the limit. A size-dependent change in the state count can shift the constant in the total deficit while preserving both this spectral correction and the quartic law. We also determine the temperature crossover and the effect of a reservoir with a controlled quadratic entropy expansion.</p>",
+  "abstract_source": "https://github.com/bwuebben/page-curve-papers/blob/74d58fc1bfcd7d5a53192b8592fdd4ce5f3d5151/paper2/main.tex",
   "pdf": {
-    "sha256": "0fcd3d559b36e5c331c6f60fb98b0d45c9f339e9c4a14923322ff54731bec177",
-    "size_bytes": 827439,
-    "pages": 41,
-    "download_url": "https://raw.githubusercontent.com/bwuebben/page-curve-papers/392ddc054cf534d17ee7c295c0e5e1d0aacbc80a/paper2/page-curve-higher-dimensions.pdf",
+    "sha256": "d84a93980c4cbae089fee4c6c33c9120dbce7210c0c23270a077c5e6ed4e8ed2",
+    "size_bytes": 761701,
+    "pages": 44,
+    "download_url": "https://raw.githubusercontent.com/bwuebben/page-curve-papers/74d58fc1bfcd7d5a53192b8592fdd4ce5f3d5151/paper2/page-curve-higher-dimensions.pdf",
     "source_url": "https://github.com/bwuebben/page-curve-papers/blob/main/paper2/page-curve-higher-dimensions.pdf",
-    "source_commit": "392ddc054cf534d17ee7c295c0e5e1d0aacbc80a",
+    "source_commit": "74d58fc1bfcd7d5a53192b8592fdd4ce5f3d5151",
     "source_repository": "https://github.com/bwuebben/page-curve-papers",
     "source_path": "paper2/page-curve-higher-dimensions.pdf"
-  }
+  },
+  "archive_is_earlier_version": true
 }

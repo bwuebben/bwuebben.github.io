@@ -228,7 +228,10 @@ def render(p, template, css_version, context, reading):
     pdf = p.get('pdf')
     archive = p.get('archive')
     archive_link = f'<a class="paper-download" href="{esc(archive["url"])}">Read on {esc(archive["name"])} <span aria-hidden="true">&nbsp;↗</span></a>' if archive else ''
-    if pdf and archive and archive['name'] in ('arXiv', 'SSRN'):
+    earlier = p.get('archive_is_earlier_version', False)
+    if earlier and not (pdf and archive and p.get('revision_date')):
+        raise ValueError(f'{p["slug"]}: an earlier archive requires a dated revision and a local PDF')
+    if pdf and archive and not earlier and archive['name'] in ('arXiv', 'SSRN'):
         # Lead with the archive, but keep the hosted copy linked so crawlers find the PDF.
         read_link = archive_link + f'\n        <span class="paper-file-detail"><a href="paper.pdf">PDF on this site</a> · {pdf["pages"]} pages · {round(pdf["size_bytes"] / 1000):,} KB</span>'
     elif pdf:
@@ -238,7 +241,8 @@ def render(p, template, css_version, context, reading):
     resources = list(p['resources'])
     if archive:
         identifier = archive['doi'].split('/')[-1].split('.', 1)[1] if archive['name'] in ('SSRN', 'arXiv', 'Zenodo') else archive['url'].rstrip('/').split('/')[-1]
-        resources.append({'label': archive['name'] + ':' + identifier, 'url': archive['url']})
+        label = archive['name'] + ':' + identifier
+        resources.append({'label': label + (' (earlier version)' if earlier else ''), 'url': archive['url']})
     links = '\n'.join(f'        <li><a href="{esc(r["url"])}">{esc(r["label"])}</a></li>' for r in resources)
     year = (p.get('revision_date') or date)[:4]
     citation_url = 'https://doi.org/' + p['citation_doi'] if p.get('citation_doi') else canonical

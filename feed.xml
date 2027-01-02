@@ -6,6 +6,13 @@
     <description>New papers, revised manuscripts, and additions to the website.</description>
     <language>en</language>
     <item>
+      <title>Entropy and quantum recovery at the Page transition (revised)</title>
+      <link>https://bwuebben.github.io/research/physics/#black-hole-information</link>
+      <guid>https://bwuebben.github.io/research/physics/#update-2027-01-02</guid>
+      <description>Two histories can have identical Page curves for one input and still differ in how well the radiation could preserve an unknown quantum state. For two successive qutrit emissions, the best compatible worst-case entanglement fidelities after the first emission differ by more than 0.104. The entropy itself admits a sharp estimate in the planar west-coast model. Averaging the Page formula over black hole levels misses less than 1/e nat. In a canonical random-state model at a charged AdS critical point, quartic fluctuations broaden the transition and the spectral correction at its center tends to half a bit.</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Open FJRW theory — coordinated revisions of Papers I–VIII</title>
       <link>https://bwuebben.github.io/research/geometry/open-fjrw/#manuscripts</link>
       <guid>https://bwuebben.github.io/research/geometry/open-fjrw/#update-2027-01-01</guid>
